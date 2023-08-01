@@ -1,4 +1,4 @@
-[gd_scene load_steps=27 format=2]
+[gd_scene load_steps=32 format=2]
 
 [ext_resource path="res://core/state_machine.gd" type="Script" id=1]
 [ext_resource path="res://Assets/Sprites/logo.png" type="Texture" id=2]
@@ -14,6 +14,11 @@
 [ext_resource path="res://Assets/Sprites/TextureProgress/Columns/Center/skin1_columna2_100.png" type="Texture" id=12]
 [ext_resource path="res://Assets/Sprites/TextureProgress/Columns/Right/skin1_columna3_100.png" type="Texture" id=13]
 [ext_resource path="res://Assets/Sprites/TextureProgress/Columns/Left/skin1_columna1_100.png" type="Texture" id=14]
+[ext_resource path="res://Assets/Sprites/TextureProgress/LowHigh/low-high2_75.png" type="Texture" id=15]
+[ext_resource path="res://Assets/Sprites/TextureProgress/Dozens/skin1_docena3_100.png" type="Texture" id=16]
+[ext_resource path="res://Assets/Sprites/TextureProgress/Dozens/skin1_docena1_100.png" type="Texture" id=17]
+[ext_resource path="res://Assets/Sprites/TextureProgress/Dozens/skin1_docena2_100.png" type="Texture" id=18]
+[ext_resource path="res://Assets/Sprites/TextureProgress/OddEven/skin1_impar_75.png" type="Texture" id=19]
 
 [sub_resource type="DynamicFont" id=1]
 size = 95
@@ -141,11 +146,11 @@ margin_top = 0.0199585
 margin_bottom = 64.72
 
 [node name="ColorBlock" type="VBoxContainer" parent="SecondBlock"]
-margin_right = 675.0
+margin_right = 788.0
 margin_bottom = 208.0
 
 [node name="Colors" type="Label" parent="SecondBlock/ColorBlock"]
-margin_right = 675.0
+margin_right = 788.0
 margin_bottom = 76.0
 theme = SubResource( 10 )
 text = "Colores"
@@ -153,39 +158,39 @@ align = 1
 
 [node name="ColorsProgress" type="HBoxContainer" parent="SecondBlock/ColorBlock"]
 margin_top = 80.0
-margin_right = 675.0
+margin_right = 788.0
 margin_bottom = 208.0
 custom_constants/separation = -20
 alignment = 1
 
 [node name="RedProgress" type="TextureProgress" parent="SecondBlock/ColorBlock/ColorsProgress"]
-margin_left = 94.0
-margin_right = 289.0
+margin_left = 150.0
+margin_right = 345.0
 margin_bottom = 128.0
 value = 100.0
 texture_progress = ExtResource( 11 )
 
 [node name="GreenProgress" type="TextureProgress" parent="SecondBlock/ColorBlock/ColorsProgress"]
-margin_left = 269.0
-margin_right = 403.0
+margin_left = 325.0
+margin_right = 459.0
 margin_bottom = 128.0
 value = 100.0
 texture_progress = ExtResource( 10 )
 
 [node name="BlackProgress" type="TextureProgress" parent="SecondBlock/ColorBlock/ColorsProgress"]
-margin_left = 383.0
-margin_right = 581.0
+margin_left = 439.0
+margin_right = 637.0
 margin_bottom = 128.0
 value = 100.0
 texture_progress = ExtResource( 9 )
 
 [node name="ColumnBlock" type="VBoxContainer" parent="SecondBlock"]
 margin_top = 212.0
-margin_right = 675.0
+margin_right = 788.0
 margin_bottom = 582.0
 
 [node name="Columns" type="Label" parent="SecondBlock/ColumnBlock"]
-margin_right = 675.0
+margin_right = 788.0
 margin_bottom = 76.0
 theme = SubResource( 12 )
 text = "Columnas"
@@ -193,34 +198,144 @@ align = 1
 
 [node name="ColumnsProgress" type="HBoxContainer" parent="SecondBlock/ColumnBlock"]
 margin_top = 80.0
-margin_right = 675.0
+margin_right = 788.0
 margin_bottom = 370.0
 custom_constants/separation = 30
 alignment = 1
 
 [node name="LeftYellow" type="TextureProgress" parent="SecondBlock/ColumnBlock/ColumnsProgress"]
-margin_left = 33.0
-margin_right = 217.0
+margin_left = 90.0
+margin_right = 274.0
 margin_bottom = 290.0
 value = 100.0
 texture_progress = ExtResource( 14 )
 fill_mode = 3
 
 [node name="CenterYellow" type="TextureProgress" parent="SecondBlock/ColumnBlock/ColumnsProgress"]
-margin_left = 247.0
-margin_right = 431.0
+margin_left = 304.0
+margin_right = 488.0
 margin_bottom = 290.0
 value = 100.0
 texture_progress = ExtResource( 12 )
 fill_mode = 3
 
 [node name="RightYellow" type="TextureProgress" parent="SecondBlock/ColumnBlock/ColumnsProgress"]
-margin_left = 461.0
-margin_right = 641.0
+margin_left = 518.0
+margin_right = 698.0
 margin_bottom = 290.0
 value = 100.0
 texture_progress = ExtResource( 13 )
 fill_mode = 3
+
+[node name="LowHighBlock" type="VBoxContainer" parent="SecondBlock"]
+margin_top = 586.0
+margin_right = 788.0
+margin_bottom = 864.0
+
+[node name="Columns" type="Label" parent="SecondBlock/LowHighBlock"]
+margin_right = 788.0
+margin_bottom = 76.0
+theme = SubResource( 12 )
+text = "Low/High"
+align = 1
+
+[node name="LHProgress" type="HBoxContainer" parent="SecondBlock/LowHighBlock"]
+margin_top = 80.0
+margin_right = 788.0
+margin_bottom = 278.0
+custom_constants/separation = 30
+alignment = 1
+
+[node name="LeftViolet" type="TextureProgress" parent="SecondBlock/LowHighBlock/LHProgress"]
+margin_right = 379.0
+margin_bottom = 198.0
+value = 100.0
+texture_progress = ExtResource( 15 )
+
+[node name="RightViolet" type="TextureProgress" parent="SecondBlock/LowHighBlock/LHProgress"]
+margin_left = 409.0
+margin_right = 788.0
+margin_bottom = 198.0
+value = 100.0
+texture_progress = ExtResource( 15 )
+fill_mode = 1
+
+[node name="DozensBlock" type="VBoxContainer" parent="SecondBlock"]
+margin_top = 868.0
+margin_right = 788.0
+margin_bottom = 1226.0
+
+[node name="Dozens" type="Label" parent="SecondBlock/DozensBlock"]
+margin_right = 788.0
+margin_bottom = 76.0
+theme = SubResource( 12 )
+text = "Docenas"
+align = 1
+
+[node name="DozensProgress" type="HBoxContainer" parent="SecondBlock/DozensBlock"]
+margin_top = 80.0
+margin_right = 788.0
+margin_bottom = 358.0
+custom_constants/separation = 30
+alignment = 1
+
+[node name="LeftCeleste" type="TextureProgress" parent="SecondBlock/DozensBlock/DozensProgress"]
+margin_left = 94.0
+margin_right = 277.0
+margin_bottom = 278.0
+value = 100.0
+texture_progress = ExtResource( 17 )
+fill_mode = 3
+
+[node name="CenterCeleste" type="TextureProgress" parent="SecondBlock/DozensBlock/DozensProgress"]
+margin_left = 307.0
+margin_right = 487.0
+margin_bottom = 278.0
+value = 100.0
+texture_progress = ExtResource( 18 )
+fill_mode = 3
+
+[node name="RightCeleste" type="TextureProgress" parent="SecondBlock/DozensBlock/DozensProgress"]
+margin_left = 517.0
+margin_right = 694.0
+margin_bottom = 278.0
+value = 100.0
+texture_progress = ExtResource( 16 )
+fill_mode = 3
+
+[node name="OddEven" type="VBoxContainer" parent="SecondBlock"]
+margin_top = 1230.0
+margin_right = 788.0
+margin_bottom = 1447.0
+
+[node name="Odd-Even" type="Label" parent="SecondBlock/OddEven"]
+margin_right = 788.0
+margin_bottom = 76.0
+theme = SubResource( 12 )
+text = "Par-Impar"
+align = 1
+
+[node name="LHProgress" type="HBoxContainer" parent="SecondBlock/OddEven"]
+margin_top = 80.0
+margin_right = 788.0
+margin_bottom = 217.0
+custom_constants/separation = 30
+alignment = 1
+
+[node name="LeftGreen" type="TextureProgress" parent="SecondBlock/OddEven/LHProgress"]
+margin_left = 6.0
+margin_right = 379.0
+margin_bottom = 137.0
+value = 100.0
+texture_progress = ExtResource( 19 )
+
+[node name="RightGreen" type="TextureProgress" parent="SecondBlock/OddEven/LHProgress"]
+margin_left = 409.0
+margin_right = 782.0
+margin_bottom = 137.0
+value = 100.0
+texture_progress = ExtResource( 19 )
+fill_mode = 1
 
 [node name="UltimateNumberBlock" type="VBoxContainer" parent="."]
 visible = false
