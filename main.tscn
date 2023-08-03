@@ -1,4 +1,4 @@
-[gd_scene load_steps=36 format=2]
+[gd_scene load_steps=40 format=2]
 
 [ext_resource path="res://core/state_machine.gd" type="Script" id=1]
 [ext_resource path="res://Assets/Sprites/logo.png" type="Texture" id=2]
@@ -23,6 +23,10 @@
 [ext_resource path="res://Assets/Sprites/TextureNumber/skin1_num_23.png" type="Texture" id=21]
 [ext_resource path="res://Assets/Sprites/TextureNumber/skin1_num_26.png" type="Texture" id=22]
 [ext_resource path="res://Assets/Sprites/TextureNumber/skin1_num_0.png" type="Texture" id=23]
+[ext_resource path="res://Assets/Sprites/Ruleta/skin1_cilest_00_americano.png" type="Texture" id=24]
+[ext_resource path="res://Assets/Sprites/Ruleta/skin1_cilest_cold.png" type="Texture" id=25]
+[ext_resource path="res://Assets/Sprites/Ruleta/skin1_cilest_hot.png" type="Texture" id=26]
+[ext_resource path="res://Assets/Sprites/Ruleta/skin1_cilest_fdo.png" type="Texture" id=27]
 
 [sub_resource type="DynamicFont" id=1]
 size = 95
@@ -149,7 +153,7 @@ margin_bottom = 1788.0
 
 [node name="SecondBlock" type="VBoxContainer" parent="SecondMargin"]
 margin_right = 788.0
-margin_bottom = 1447.0
+margin_bottom = 2031.0
 
 [node name="ColorBlock" type="VBoxContainer" parent="SecondMargin/SecondBlock"]
 margin_right = 788.0
@@ -342,6 +346,32 @@ margin_bottom = 137.0
 value = 100.0
 texture_progress = ExtResource( 19 )
 fill_mode = 1
+
+[node name="Base" type="VBoxContainer" parent="SecondMargin/SecondBlock"]
+margin_top = 1451.0
+margin_right = 788.0
+margin_bottom = 2031.0
+alignment = 1
+
+[node name="Numbes" type="TextureRect" parent="SecondMargin/SecondBlock/Base"]
+margin_right = 788.0
+margin_bottom = 580.0
+texture = ExtResource( 27 )
+
+[node name="Lines" type="TextureRect" parent="SecondMargin/SecondBlock/Base/Numbes"]
+margin_right = 40.0
+margin_bottom = 40.0
+texture = ExtResource( 24 )
+
+[node name="LineCold" type="TextureRect" parent="SecondMargin/SecondBlock/Base/Numbes/Lines"]
+margin_right = 580.0
+margin_bottom = 580.0
+texture = ExtResource( 25 )
+
+[node name="LineHot" type="TextureRect" parent="SecondMargin/SecondBlock/Base/Numbes/Lines"]
+margin_right = 580.0
+margin_bottom = 580.0
+texture = ExtResource( 26 )
 
 [node name="ThirdMargin" type="MarginContainer" parent="."]
 margin_left = 702.0
