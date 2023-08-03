@@ -2,15 +2,15 @@
 
 importer="texture"
 type="StreamTexture"
-path="res://.import/skin1_cilest_00_americano.png-a89809248c2935bf1b421545e1133576.stex"
+path="res://.import/skin1_cilest_00_americano.png-fab6175be0e95e5deab0148062919048.stex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://Assets/Sprites/Ruleta/skin1_cilest_00_americano.png"
-dest_files=[ "res://.import/skin1_cilest_00_americano.png-a89809248c2935bf1b421545e1133576.stex" ]
+source_file="res://assets/sprites/ruleta/skin1_cilest_00_americano.png"
+dest_files=[ "res://.import/skin1_cilest_00_americano.png-fab6175be0e95e5deab0148062919048.stex" ]
 
 [params]
 

@@ -1,0 +1,460 @@
+[gd_scene load_steps=39 format=2]
+
+[ext_resource path="res://assets/fonts/MyriadPro-BoldCond.otf" type="DynamicFontData" id=1]
+[ext_resource path="res://assets/fonts/MyriadPro-BlackIt.otf" type="DynamicFontData" id=2]
+[ext_resource path="res://assets/fonts/MyriadPro-BlackSemiCnIt.otf" type="DynamicFontData" id=3]
+[ext_resource path="res://assets/fonts/MyriadPro-SemiboldSemiCn.otf" type="DynamicFontData" id=4]
+[ext_resource path="res://assets/sprites/texture_number/skin1_num_16.png" type="Texture" id=5]
+[ext_resource path="res://assets/sprites/ruleta/skin1_cilest_cold.png" type="Texture" id=6]
+[ext_resource path="res://assets/sprites/ruleta/skin1_cilest_fdo.png" type="Texture" id=7]
+[ext_resource path="res://assets/sprites/texture_number/skin1_num_0.png" type="Texture" id=8]
+[ext_resource path="res://assets/sprites/ruleta/skin1_cilest_00_americano.png" type="Texture" id=9]
+[ext_resource path="res://assets/sprites/ruleta/skin1_cilest_hot.png" type="Texture" id=10]
+[ext_resource path="res://assets/sprites/texture_number/skin1_num_23.png" type="Texture" id=11]
+[ext_resource path="res://assets/sprites/texture_number/skin1_num_26.png" type="Texture" id=12]
+[ext_resource path="res://assets/sprites/denom_mon_ro.png" type="Texture" id=13]
+[ext_resource path="res://assets/sprites/texture_progress/colours/skin1_color_black_big.png" type="Texture" id=14]
+[ext_resource path="res://assets/sprites/texture_progress/dozens/skin1_docena1_100.png" type="Texture" id=15]
+[ext_resource path="res://assets/sprites/texture_progress/columns/Right/skin1_columna3_100.png" type="Texture" id=16]
+[ext_resource path="res://assets/sprites/texture_progress/colours/skin1_color_red_big.png" type="Texture" id=17]
+[ext_resource path="res://assets/sprites/texture_progress/colours/skin1_color_green.png" type="Texture" id=18]
+[ext_resource path="res://assets/sprites/texture_progress/columns/Left/skin1_columna1_100.png" type="Texture" id=19]
+[ext_resource path="res://assets/sprites/texture_progress/columns/Center/skin1_columna2_100.png" type="Texture" id=20]
+[ext_resource path="res://assets/sprites/skin1_fdo1.png" type="Texture" id=21]
+[ext_resource path="res://assets/sprites/texture_progress/dozens/skin1_docena3_100.png" type="Texture" id=22]
+[ext_resource path="res://assets/sprites/texture_progress/dozens/skin1_docena2_100.png" type="Texture" id=23]
+[ext_resource path="res://assets/sprites/texture_progress/odd_even/skin1_impar_75.png" type="Texture" id=24]
+[ext_resource path="res://assets/sprites/texture_progress/low_high/low-high2_75.png" type="Texture" id=25]
+[ext_resource path="res://assets/sprites/logo.png" type="Texture" id=26]
+
+[sub_resource type="DynamicFont" id=1]
+size = 95
+font_data = ExtResource( 2 )
+
+[sub_resource type="Theme" id=12]
+default_font = SubResource( 1 )
+
+[sub_resource type="DynamicFont" id=3]
+size = 30
+font_data = ExtResource( 3 )
+
+[sub_resource type="Theme" id=13]
+default_font = SubResource( 3 )
+
+[sub_resource type="DynamicFont" id=5]
+size = 76
+font_data = ExtResource( 1 )
+
+[sub_resource type="Theme" id=14]
+default_font = SubResource( 5 )
+
+[sub_resource type="DynamicFont" id=7]
+size = 128
+font_data = ExtResource( 4 )
+
+[sub_resource type="Theme" id=15]
+default_font = SubResource( 7 )
+
+[sub_resource type="DynamicFont" id=9]
+size = 76
+font_data = ExtResource( 1 )
+
+[sub_resource type="Theme" id=16]
+default_font = SubResource( 9 )
+
+[sub_resource type="DynamicFont" id=11]
+size = 76
+font_data = ExtResource( 1 )
+
+[sub_resource type="Theme" id=17]
+default_font = SubResource( 11 )
+
+[node name="FirtsScreen" type="Control"]
+anchor_right = 1.0
+anchor_bottom = 1.0
+rect_pivot_offset = Vector2( -1648, -685 )
+
+[node name="Background" type="TextureRect" parent="."]
+margin_right = 1081.0
+margin_bottom = 2561.0
+texture = ExtResource( 21 )
+
+[node name="FirstMargin" type="MarginContainer" parent="."]
+margin_left = 92.0
+margin_top = 18.0
+margin_right = 1041.0
+margin_bottom = 283.0
+
+[node name="FirstBlock" type="HBoxContainer" parent="FirstMargin"]
+margin_right = 949.0
+margin_bottom = 265.0
+custom_constants/separation = 60
+
+[node name="Logo" type="TextureRect" parent="FirstMargin/FirstBlock"]
+margin_right = 353.0
+margin_bottom = 265.0
+texture = ExtResource( 26 )
+
+[node name="Chip" type="TextureRect" parent="FirstMargin/FirstBlock"]
+margin_left = 413.0
+margin_right = 678.0
+margin_bottom = 265.0
+texture = ExtResource( 13 )
+
+[node name="Money" type="Label" parent="FirstMargin/FirstBlock/Chip"]
+anchor_left = 0.5
+anchor_right = 0.5
+margin_left = -48.5
+margin_top = 85.0
+margin_right = 146.5
+margin_bottom = 181.0
+theme = SubResource( 12 )
+custom_colors/font_color = Color( 0, 0, 0, 1 )
+text = "$1"
+
+[node name="Price" type="Label" parent="FirstMargin/FirstBlock/Chip"]
+anchor_left = 0.5
+anchor_right = 0.5
+margin_left = -33.0
+margin_top = 178.0
+margin_right = 33.0
+margin_bottom = 243.0
+theme = SubResource( 13 )
+custom_colors/font_color = Color( 0, 0, 0, 1 )
+text = "PESO
+"
+
+[node name="Table" type="TextureRect" parent="FirstMargin/FirstBlock"]
+margin_left = 738.0
+margin_right = 738.0
+margin_bottom = 265.0
+
+[node name="Mesa" type="Label" parent="FirstMargin/FirstBlock/Table"]
+margin_left = 34.819
+margin_top = 56.0
+margin_right = 226.819
+margin_bottom = 132.0
+theme = SubResource( 14 )
+text = "MESA"
+
+[node name="NumberPosition" type="Label" parent="FirstMargin/FirstBlock/Table"]
+margin_left = 8.81897
+margin_top = 133.0
+margin_right = 200.819
+margin_bottom = 261.0
+theme = SubResource( 15 )
+text = "008"
+
+[node name="SecondMargin" type="MarginContainer" parent="."]
+margin_top = 341.0
+margin_right = 788.0
+margin_bottom = 1788.0
+
+[node name="SecondBlock" type="VBoxContainer" parent="SecondMargin"]
+margin_right = 788.0
+margin_bottom = 2031.0
+
+[node name="ColorBlock" type="VBoxContainer" parent="SecondMargin/SecondBlock"]
+margin_right = 788.0
+margin_bottom = 208.0
+
+[node name="Colors" type="Label" parent="SecondMargin/SecondBlock/ColorBlock"]
+margin_right = 788.0
+margin_bottom = 76.0
+theme = SubResource( 16 )
+text = "Colores"
+align = 1
+
+[node name="ColorsProgress" type="HBoxContainer" parent="SecondMargin/SecondBlock/ColorBlock"]
+margin_top = 80.0
+margin_right = 788.0
+margin_bottom = 208.0
+custom_constants/separation = -20
+alignment = 1
+
+[node name="RedProgress" type="TextureProgress" parent="SecondMargin/SecondBlock/ColorBlock/ColorsProgress"]
+margin_left = 150.0
+margin_right = 345.0
+margin_bottom = 128.0
+value = 100.0
+texture_progress = ExtResource( 17 )
+
+[node name="GreenProgress" type="TextureProgress" parent="SecondMargin/SecondBlock/ColorBlock/ColorsProgress"]
+margin_left = 325.0
+margin_right = 459.0
+margin_bottom = 128.0
+value = 100.0
+texture_progress = ExtResource( 18 )
+
+[node name="BlackProgress" type="TextureProgress" parent="SecondMargin/SecondBlock/ColorBlock/ColorsProgress"]
+margin_left = 439.0
+margin_right = 637.0
+margin_bottom = 128.0
+value = 100.0
+texture_progress = ExtResource( 14 )
+
+[node name="ColumnBlock" type="VBoxContainer" parent="SecondMargin/SecondBlock"]
+margin_top = 212.0
+margin_right = 788.0
+margin_bottom = 582.0
+
+[node name="Columns" type="Label" parent="SecondMargin/SecondBlock/ColumnBlock"]
+margin_right = 788.0
+margin_bottom = 76.0
+theme = SubResource( 17 )
+text = "Columnas"
+align = 1
+
+[node name="ColumnsProgress" type="HBoxContainer" parent="SecondMargin/SecondBlock/ColumnBlock"]
+margin_top = 80.0
+margin_right = 788.0
+margin_bottom = 370.0
+custom_constants/separation = 30
+alignment = 1
+
+[node name="LeftYellow" type="TextureProgress" parent="SecondMargin/SecondBlock/ColumnBlock/ColumnsProgress"]
+margin_left = 90.0
+margin_right = 274.0
+margin_bottom = 290.0
+value = 100.0
+texture_progress = ExtResource( 19 )
+fill_mode = 3
+
+[node name="CenterYellow" type="TextureProgress" parent="SecondMargin/SecondBlock/ColumnBlock/ColumnsProgress"]
+margin_left = 304.0
+margin_right = 488.0
+margin_bottom = 290.0
+value = 100.0
+texture_progress = ExtResource( 20 )
+fill_mode = 3
+
+[node name="RightYellow" type="TextureProgress" parent="SecondMargin/SecondBlock/ColumnBlock/ColumnsProgress"]
+margin_left = 518.0
+margin_right = 698.0
+margin_bottom = 290.0
+value = 100.0
+texture_progress = ExtResource( 16 )
+fill_mode = 3
+
+[node name="LowHighBlock" type="VBoxContainer" parent="SecondMargin/SecondBlock"]
+margin_top = 586.0
+margin_right = 788.0
+margin_bottom = 864.0
+
+[node name="Columns" type="Label" parent="SecondMargin/SecondBlock/LowHighBlock"]
+margin_right = 788.0
+margin_bottom = 76.0
+theme = SubResource( 17 )
+text = "Low/High"
+align = 1
+
+[node name="LHProgress" type="HBoxContainer" parent="SecondMargin/SecondBlock/LowHighBlock"]
+margin_top = 80.0
+margin_right = 788.0
+margin_bottom = 278.0
+custom_constants/separation = 30
+alignment = 1
+
+[node name="LeftViolet" type="TextureProgress" parent="SecondMargin/SecondBlock/LowHighBlock/LHProgress"]
+margin_right = 379.0
+margin_bottom = 198.0
+value = 100.0
+texture_progress = ExtResource( 25 )
+
+[node name="RightViolet" type="TextureProgress" parent="SecondMargin/SecondBlock/LowHighBlock/LHProgress"]
+margin_left = 409.0
+margin_right = 788.0
+margin_bottom = 198.0
+value = 100.0
+texture_progress = ExtResource( 25 )
+fill_mode = 1
+
+[node name="DozensBlock" type="VBoxContainer" parent="SecondMargin/SecondBlock"]
+margin_top = 868.0
+margin_right = 788.0
+margin_bottom = 1226.0
+
+[node name="Dozens" type="Label" parent="SecondMargin/SecondBlock/DozensBlock"]
+margin_right = 788.0
+margin_bottom = 76.0
+theme = SubResource( 17 )
+text = "Docenas"
+align = 1
+
+[node name="DozensProgress" type="HBoxContainer" parent="SecondMargin/SecondBlock/DozensBlock"]
+margin_top = 80.0
+margin_right = 788.0
+margin_bottom = 358.0
+custom_constants/separation = 30
+alignment = 1
+
+[node name="LeftCeleste" type="TextureProgress" parent="SecondMargin/SecondBlock/DozensBlock/DozensProgress"]
+margin_left = 94.0
+margin_right = 277.0
+margin_bottom = 278.0
+value = 100.0
+texture_progress = ExtResource( 15 )
+fill_mode = 3
+
+[node name="CenterCeleste" type="TextureProgress" parent="SecondMargin/SecondBlock/DozensBlock/DozensProgress"]
+margin_left = 307.0
+margin_right = 487.0
+margin_bottom = 278.0
+value = 100.0
+texture_progress = ExtResource( 23 )
+fill_mode = 3
+
+[node name="RightCeleste" type="TextureProgress" parent="SecondMargin/SecondBlock/DozensBlock/DozensProgress"]
+margin_left = 517.0
+margin_right = 694.0
+margin_bottom = 278.0
+value = 100.0
+texture_progress = ExtResource( 22 )
+fill_mode = 3
+
+[node name="OddEven" type="VBoxContainer" parent="SecondMargin/SecondBlock"]
+margin_top = 1230.0
+margin_right = 788.0
+margin_bottom = 1447.0
+
+[node name="Odd-Even" type="Label" parent="SecondMargin/SecondBlock/OddEven"]
+margin_right = 788.0
+margin_bottom = 76.0
+theme = SubResource( 17 )
+text = "Par-Impar"
+align = 1
+
+[node name="LHProgress" type="HBoxContainer" parent="SecondMargin/SecondBlock/OddEven"]
+margin_top = 80.0
+margin_right = 788.0
+margin_bottom = 217.0
+custom_constants/separation = 30
+alignment = 1
+
+[node name="LeftGreen" type="TextureProgress" parent="SecondMargin/SecondBlock/OddEven/LHProgress"]
+margin_left = 6.0
+margin_right = 379.0
+margin_bottom = 137.0
+value = 100.0
+texture_progress = ExtResource( 24 )
+
+[node name="RightGreen" type="TextureProgress" parent="SecondMargin/SecondBlock/OddEven/LHProgress"]
+margin_left = 409.0
+margin_right = 782.0
+margin_bottom = 137.0
+value = 100.0
+texture_progress = ExtResource( 24 )
+fill_mode = 1
+
+[node name="Base" type="VBoxContainer" parent="SecondMargin/SecondBlock"]
+margin_top = 1451.0
+margin_right = 788.0
+margin_bottom = 2031.0
+alignment = 1
+
+[node name="Numbes" type="TextureRect" parent="SecondMargin/SecondBlock/Base"]
+margin_right = 788.0
+margin_bottom = 580.0
+texture = ExtResource( 7 )
+
+[node name="Lines" type="TextureRect" parent="SecondMargin/SecondBlock/Base/Numbes"]
+margin_right = 40.0
+margin_bottom = 40.0
+texture = ExtResource( 9 )
+
+[node name="LineCold" type="TextureRect" parent="SecondMargin/SecondBlock/Base/Numbes/Lines"]
+margin_right = 580.0
+margin_bottom = 580.0
+texture = ExtResource( 6 )
+
+[node name="LineHot" type="TextureRect" parent="SecondMargin/SecondBlock/Base/Numbes/Lines"]
+margin_right = 580.0
+margin_bottom = 580.0
+texture = ExtResource( 10 )
+
+[node name="ThirdMargin" type="MarginContainer" parent="."]
+margin_left = 702.0
+margin_top = 334.0
+margin_right = 1080.0
+margin_bottom = 2560.0
+
+[node name="UltimateNumberBlock" type="VBoxContainer" parent="ThirdMargin"]
+margin_right = 378.0
+margin_bottom = 2226.0
+
+[node name="FirstNumber" type="HBoxContainer" parent="ThirdMargin/UltimateNumberBlock"]
+margin_right = 378.0
+margin_bottom = 282.0
+alignment = 1
+
+[node name="TextureRect" type="TextureRect" parent="ThirdMargin/UltimateNumberBlock/FirstNumber"]
+margin_left = 57.0
+margin_right = 320.0
+margin_bottom = 282.0
+texture = ExtResource( 11 )
+
+[node name="SecondNumber" type="HBoxContainer" parent="ThirdMargin/UltimateNumberBlock"]
+margin_top = 286.0
+margin_right = 378.0
+margin_bottom = 568.0
+
+[node name="TextureRect" type="TextureRect" parent="ThirdMargin/UltimateNumberBlock/SecondNumber"]
+margin_right = 263.0
+margin_bottom = 282.0
+texture = ExtResource( 5 )
+
+[node name="ThirdNumber" type="HBoxContainer" parent="ThirdMargin/UltimateNumberBlock"]
+margin_top = 572.0
+margin_right = 378.0
+margin_bottom = 854.0
+alignment = 2
+
+[node name="TextureRect" type="TextureRect" parent="ThirdMargin/UltimateNumberBlock/ThirdNumber"]
+margin_left = 115.0
+margin_right = 378.0
+margin_bottom = 282.0
+texture = ExtResource( 12 )
+
+[node name="FourthNumber" type="HBoxContainer" parent="ThirdMargin/UltimateNumberBlock"]
+margin_top = 858.0
+margin_right = 378.0
+margin_bottom = 1140.0
+alignment = 1
+
+[node name="TextureRect" type="TextureRect" parent="ThirdMargin/UltimateNumberBlock/FourthNumber"]
+margin_left = 57.0
+margin_right = 320.0
+margin_bottom = 282.0
+texture = ExtResource( 8 )
+
+[node name="FifthNumber" type="HBoxContainer" parent="ThirdMargin/UltimateNumberBlock"]
+margin_top = 1144.0
+margin_right = 378.0
+margin_bottom = 1426.0
+
+[node name="TextureRect" type="TextureRect" parent="ThirdMargin/UltimateNumberBlock/FifthNumber"]
+margin_right = 263.0
+margin_bottom = 282.0
+texture = ExtResource( 5 )
+
+[node name="SixthNumber" type="HBoxContainer" parent="ThirdMargin/UltimateNumberBlock"]
+margin_top = 1430.0
+margin_right = 378.0
+margin_bottom = 1712.0
+alignment = 2
+
+[node name="TextureRect" type="TextureRect" parent="ThirdMargin/UltimateNumberBlock/SixthNumber"]
+margin_left = 115.0
+margin_right = 378.0
+margin_bottom = 282.0
+texture = ExtResource( 12 )
+
+[node name="SeventhNumber" type="HBoxContainer" parent="ThirdMargin/UltimateNumberBlock"]
+margin_top = 1716.0
+margin_right = 378.0
+margin_bottom = 1998.0
+
+[node name="TextureRect" type="TextureRect" parent="ThirdMargin/UltimateNumberBlock/SeventhNumber"]
+margin_right = 263.0
+margin_bottom = 282.0
+texture = ExtResource( 5 )

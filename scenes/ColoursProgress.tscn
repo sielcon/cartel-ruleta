@@ -1,0 +1,78 @@
+[gd_scene load_steps=8 format=2]
+
+[ext_resource path="res://assets/sprites/texture_progress/colours/black/black_center.png" type="Texture" id=1]
+[ext_resource path="res://assets/sprites/texture_progress/colours/black/black_right.png" type="Texture" id=2]
+[ext_resource path="res://assets/sprites/texture_progress/colours/green/green.png" type="Texture" id=3]
+[ext_resource path="res://assets/sprites/texture_progress/colours/red/red_left.png" type="Texture" id=4]
+[ext_resource path="res://assets/sprites/texture_progress/colours/red/red_right.png" type="Texture" id=5]
+[ext_resource path="res://assets/sprites/texture_progress/colours/red/red_center.png" type="Texture" id=6]
+[ext_resource path="res://assets/sprites/texture_progress/colours/black/black_left.png" type="Texture" id=7]
+
+[node name="ColoursProgress" type="HBoxContainer"]
+margin_right = 720.0
+margin_bottom = 222.0
+rect_min_size = Vector2( 720, 0 )
+rect_scale = Vector2( 0.5, 0.5 )
+custom_constants/separation = 0
+__meta__ = {
+"_edit_group_": true
+}
+
+[node name="Red" type="HBoxContainer" parent="."]
+margin_right = 253.0
+margin_bottom = 222.0
+size_flags_horizontal = 3
+custom_constants/separation = 0
+
+[node name="RedLeft" type="TextureRect" parent="Red"]
+margin_right = 57.0
+margin_bottom = 222.0
+texture = ExtResource( 4 )
+
+[node name="RedCenter" type="TextureRect" parent="Red"]
+margin_left = 57.0
+margin_right = 226.0
+margin_bottom = 222.0
+size_flags_horizontal = 3
+texture = ExtResource( 6 )
+expand = true
+stretch_mode = 1
+
+[node name="RedRight" type="TextureRect" parent="Red"]
+margin_left = 226.0
+margin_right = 253.0
+margin_bottom = 222.0
+texture = ExtResource( 5 )
+
+[node name="Green" type="TextureRect" parent="."]
+margin_left = 253.0
+margin_right = 467.0
+margin_bottom = 222.0
+texture = ExtResource( 3 )
+
+[node name="Black" type="HBoxContainer" parent="."]
+margin_left = 467.0
+margin_right = 720.0
+margin_bottom = 222.0
+size_flags_horizontal = 3
+custom_constants/separation = 0
+
+[node name="BlackLeft" type="TextureRect" parent="Black"]
+margin_right = 15.0
+margin_bottom = 222.0
+texture = ExtResource( 7 )
+
+[node name="BlackCenter" type="TextureRect" parent="Black"]
+margin_left = 15.0
+margin_right = 194.0
+margin_bottom = 222.0
+size_flags_horizontal = 3
+texture = ExtResource( 1 )
+expand = true
+stretch_mode = 1
+
+[node name="BlackRight" type="TextureRect" parent="Black"]
+margin_left = 194.0
+margin_right = 253.0
+margin_bottom = 222.0
+texture = ExtResource( 2 )
