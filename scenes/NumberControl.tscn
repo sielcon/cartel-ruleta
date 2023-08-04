@@ -1,0 +1,31 @@
+[gd_scene load_steps=4 format=2]
+
+[ext_resource path="res://assets/sprites/texture_number/black_number/number_2.png" type="Texture" id=1]
+[ext_resource path="res://assets/sprites/texture_number/red_number/number_1.png" type="Texture" id=2]
+[ext_resource path="res://assets/sprites/texture_number/green_number/number_0.png" type="Texture" id=3]
+
+[node name="NumberControl" type="Control"]
+margin_right = 384.0
+margin_bottom = 138.0
+
+[node name="RedNumber" type="TextureRect" parent="."]
+rect_scale = Vector2( 0.5, 0.5 )
+texture = ExtResource( 2 )
+
+[node name="GreenNumber" type="TextureRect" parent="."]
+anchor_left = 0.5
+anchor_right = 0.505
+margin_left = -64.0
+margin_right = 197.08
+margin_bottom = 282.0
+rect_scale = Vector2( 0.5, 0.5 )
+texture = ExtResource( 3 )
+
+[node name="BlackNumber" type="TextureRect" parent="."]
+anchor_left = 1.009
+anchor_right = 1.009
+margin_left = -131.456
+margin_right = 131.544
+margin_bottom = 282.0
+rect_scale = Vector2( 0.5, 0.5 )
+texture = ExtResource( 1 )
