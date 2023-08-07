@@ -1,0 +1,211 @@
+[gd_scene load_steps=11 format=2]
+
+[ext_resource path="res://scenes/dozens.tscn" type="PackedScene" id=1]
+[ext_resource path="res://scenes/header.tscn" type="PackedScene" id=2]
+[ext_resource path="res://scenes/odd_even.tscn" type="PackedScene" id=3]
+[ext_resource path="res://scenes/colours_progress.tscn" type="PackedScene" id=4]
+[ext_resource path="res://scenes/low_high.tscn" type="PackedScene" id=5]
+[ext_resource path="res://scenes/columns_progress.tscn" type="PackedScene" id=6]
+[ext_resource path="res://scenes/ruleta.tscn" type="PackedScene" id=8]
+[ext_resource path="res://scenes/number_control.tscn" type="PackedScene" id=10]
+[ext_resource path="res://assets/sprites/texture_number/red_number/number_25.png" type="Texture" id=35]
+[ext_resource path="res://assets/sprites/skin1_fdo1.png" type="Texture" id=49]
+
+[node name="FirstScreen" type="Control"]
+anchor_right = 1.0
+anchor_bottom = 1.0
+
+[node name="Background" type="TextureRect" parent="."]
+anchor_right = 1.0
+anchor_bottom = 1.0
+texture = ExtResource( 49 )
+
+[node name="MarginContainer" parent="." instance=ExtResource( 2 )]
+
+[node name="SecondBlock" type="VBoxContainer" parent="."]
+anchor_left = 0.1
+anchor_top = 0.15
+anchor_right = 0.511111
+anchor_bottom = 0.983256
+margin_top = -3.05176e-05
+margin_right = 336.0
+margin_bottom = 1433.2
+rect_scale = Vector2( 0.6, 0.6 )
+__meta__ = {
+"_edit_use_anchors_": true
+}
+
+[node name="Colores" parent="SecondBlock" instance=ExtResource( 4 )]
+anchor_right = 0.0
+anchor_bottom = 0.0
+margin_right = 780.0
+margin_bottom = 361.0
+
+[node name="Separator" type="Control" parent="SecondBlock"]
+margin_top = 365.0
+margin_right = 780.0
+margin_bottom = 464.0
+size_flags_vertical = 3
+size_flags_stretch_ratio = 0.5
+
+[node name="Columnas" parent="SecondBlock" instance=ExtResource( 6 )]
+anchor_right = 0.0
+anchor_bottom = 0.0
+margin_top = 468.0
+margin_right = 780.0
+margin_bottom = 1062.0
+
+[node name="Separator2" type="Control" parent="SecondBlock"]
+margin_top = 1066.0
+margin_right = 780.0
+margin_bottom = 1165.0
+size_flags_vertical = 3
+size_flags_stretch_ratio = 0.5
+
+[node name="LowHigh" parent="SecondBlock" instance=ExtResource( 5 )]
+anchor_right = 0.0
+anchor_bottom = 0.0
+margin_top = 1169.0
+margin_right = 780.0
+margin_bottom = 1566.0
+
+[node name="Separator3" type="Control" parent="SecondBlock"]
+margin_top = 1570.0
+margin_right = 780.0
+margin_bottom = 1669.0
+size_flags_vertical = 3
+size_flags_stretch_ratio = 0.5
+
+[node name="Docenas" parent="SecondBlock" instance=ExtResource( 1 )]
+anchor_right = 0.0
+anchor_bottom = 0.0
+margin_top = 1673.0
+margin_right = 780.0
+margin_bottom = 2102.0
+
+[node name="Separator4" type="Control" parent="SecondBlock"]
+margin_top = 2106.0
+margin_right = 780.0
+margin_bottom = 2205.0
+size_flags_vertical = 3
+size_flags_stretch_ratio = 0.5
+
+[node name="ParImpar" parent="SecondBlock" instance=ExtResource( 3 )]
+anchor_right = 0.0
+anchor_bottom = 0.0
+margin_top = 2209.0
+margin_right = 780.0
+margin_bottom = 2484.0
+
+[node name="Separator5" type="Control" parent="SecondBlock"]
+margin_top = 2488.0
+margin_right = 780.0
+margin_bottom = 2587.0
+size_flags_vertical = 3
+size_flags_stretch_ratio = 0.5
+
+[node name="Ruleta" parent="SecondBlock" instance=ExtResource( 8 )]
+anchor_right = 0.0
+anchor_bottom = 0.0
+margin_top = 2591.0
+margin_right = 780.0
+margin_bottom = 3583.0
+size_flags_horizontal = 3
+size_flags_vertical = 3
+size_flags_stretch_ratio = 5.0
+
+[node name="ThirdBlock" type="VBoxContainer" parent="."]
+anchor_left = 0.666667
+anchor_top = 0.15
+anchor_right = 0.983333
+anchor_bottom = 0.983333
+margin_top = -3.05176e-05
+margin_right = 18.0
+rect_scale = Vector2( 0.95, 1 )
+custom_constants/separation = 5
+__meta__ = {
+"_edit_use_anchors_": true
+}
+
+[node name="Number" type="TextureRect" parent="ThirdBlock"]
+margin_right = 360.0
+margin_bottom = 282.0
+texture = ExtResource( 35 )
+stretch_mode = 6
+
+[node name="NumberControl" parent="ThirdBlock" instance=ExtResource( 10 )]
+anchor_right = 0.0
+anchor_bottom = 0.0
+margin_top = 287.0
+margin_right = 360.0
+margin_bottom = 451.0
+
+[node name="NumberControl2" parent="ThirdBlock" instance=ExtResource( 10 )]
+anchor_right = 0.0
+anchor_bottom = 0.0
+margin_top = 456.0
+margin_right = 360.0
+margin_bottom = 621.0
+
+[node name="NumberControl3" parent="ThirdBlock" instance=ExtResource( 10 )]
+anchor_right = 0.0
+anchor_bottom = 0.0
+margin_top = 626.0
+margin_right = 360.0
+margin_bottom = 791.0
+
+[node name="NumberControl4" parent="ThirdBlock" instance=ExtResource( 10 )]
+anchor_right = 0.0
+anchor_bottom = 0.0
+margin_top = 796.0
+margin_right = 360.0
+margin_bottom = 961.0
+
+[node name="NumberControl5" parent="ThirdBlock" instance=ExtResource( 10 )]
+anchor_right = 0.0
+anchor_bottom = 0.0
+margin_top = 966.0
+margin_right = 360.0
+margin_bottom = 1131.0
+
+[node name="NumberControl6" parent="ThirdBlock" instance=ExtResource( 10 )]
+anchor_right = 0.0
+anchor_bottom = 0.0
+margin_top = 1136.0
+margin_right = 360.0
+margin_bottom = 1300.0
+
+[node name="NumberControl7" parent="ThirdBlock" instance=ExtResource( 10 )]
+anchor_right = 0.0
+anchor_bottom = 0.0
+margin_top = 1305.0
+margin_right = 360.0
+margin_bottom = 1470.0
+
+[node name="NumberControl8" parent="ThirdBlock" instance=ExtResource( 10 )]
+anchor_right = 0.0
+anchor_bottom = 0.0
+margin_top = 1475.0
+margin_right = 360.0
+margin_bottom = 1640.0
+
+[node name="NumberControl9" parent="ThirdBlock" instance=ExtResource( 10 )]
+anchor_right = 0.0
+anchor_bottom = 0.0
+margin_top = 1645.0
+margin_right = 360.0
+margin_bottom = 1810.0
+
+[node name="NumberControl10" parent="ThirdBlock" instance=ExtResource( 10 )]
+anchor_right = 0.0
+anchor_bottom = 0.0
+margin_top = 1815.0
+margin_right = 360.0
+margin_bottom = 1980.0
+
+[node name="NumberControl11" parent="ThirdBlock" instance=ExtResource( 10 )]
+anchor_right = 0.0
+anchor_bottom = 0.0
+margin_top = 1985.0
+margin_right = 360.0
+margin_bottom = 2150.0

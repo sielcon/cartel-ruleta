@@ -1,7 +1,7 @@
 [gd_scene load_steps=3 format=2]
 
 [ext_resource path="res://core/state_machine.gd" type="Script" id=1]
-[ext_resource path="res://scenes/screens/FirstScreen.tscn" type="PackedScene" id=2]
+[ext_resource path="res://screens/first_screen.tscn" type="PackedScene" id=2]
 
 [node name="Control" type="Control"]
 anchor_right = 1.0
@@ -10,3 +10,4 @@ script = ExtResource( 1 )
 states = {
 "FirstScreen": ExtResource( 2 )
 }
+next = "FirstScreen"

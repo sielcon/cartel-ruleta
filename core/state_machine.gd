@@ -12,9 +12,11 @@ var current: Node
 
 
 func _ready():
-	if states.size() > 0:
-		next = states.keys()[0]
-		enter_state()
+	pass
+	# Auto-enter first state
+#	if states.size() > 0:
+#		next = states.keys()[0]
+#		enter_state()
 
 
 func enter_state():
