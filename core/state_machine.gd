@@ -8,6 +8,7 @@ export var next: String
 # Debug controls
 export var switch_to_next: bool setget debug_switch_to_next
 
+
 var current: Node
 
 

@@ -9,7 +9,7 @@ export (int, 0, 100) var third_value setget set_third_value
 func set_first_value(v: int):
 	first_value = v
 	if has_node("ColumnsProgressCeleste/LeftColumn"):
-		$ColumnsProgressCeleste/LeftColumn/Control.size_flags_stretch_ratio = 1 - v / 100.0
+		$ColumnsProgressCeleste/LeftColumn/Control.size_flags_stretch_ratio = 0.5 - v / 100.0
 		$ColumnsProgressCeleste/LeftColumn/Center/Label.text = String(v) + "%"
 
 
