@@ -1,0 +1,93 @@
+tool
+extends Control
+
+
+enum BoardType {
+	AMERICANO_00,
+	FRANCES_00,
+	FRANCES_0,
+}
+
+export(BoardType) var board_type setget set_board_type
+export (PoolStringArray) var hot_values setget set_hot_values
+export (PoolStringArray) var cold_values setget set_cold_values
+
+var numbers := [
+	# AMERICANO_00
+	["0","28","9","26","30","11","7","20","32","17","5","22","34","15","3","24","36","13","1","00","27","10","25","29","12","8","19","31","18","6","21","33","16","4","23","35","14","2"],
+
+	# FRANCES_00
+	["0","32","15","19","4","21","2","25","17","34","6","27","13","36","11","30","8","23","10","00","5","24","16","33","1","20","14","31","9","22","18","29","7","28","12","35","3","26"],
+
+	# FRANCES_0
+	["0","32","15","19","4","21","2","25","17","34","6","27","13","36","11","30","8","23","10","5","24","16","33","1","20","14","31","9","22","18","29","7","28","12","35","3","26"],
+]
+
+var board_textures = [
+	preload("res://assets/sprites/ruleta/skin1_cilest_00_americano.png"),
+	preload("res://assets/sprites/ruleta/skin1_cilest_00_frances.png"),
+	preload("res://assets/sprites/ruleta/skin1_cilest_0_frances.png"),
+]
+
+
+# Called when the node enters the scene tree for the first time.
+func _ready():
+	# Just in case
+	$HotNeedle.set_visible(false)
+	$ColdNeedle.set_visible(false)
+
+	connect("item_rect_changed", self, "on_item_rect_changed")
+	on_item_rect_changed()
+	update_needles()
+
+
+func set_hot_values(v: PoolStringArray):
+	hot_values = v
+	update_needles()
+
+
+func set_cold_values(v: PoolStringArray):
+	cold_values = v
+	update_needles()
+
+
+func set_board_type(v):
+	board_type = v
+	$Table.set_texture(board_textures[v])
+	update_needles()
+
+
+func on_item_rect_changed():
+	# Update everyones pivot point
+	var center = Vector2(rect_size.x, rect_size.y) / 2.0
+	var all_needles = $Needles.get_children()
+	all_needles.append_array([$HotNeedle, $ColdNeedle])
+
+	for needle in all_needles:
+		needle.rect_pivot_offset = center
+		needle.rect_pivot_offset = center
+
+
+
+func update_needles():
+	if not has_node("Needles"):
+		return
+
+	var all_needles = PoolStringArray(hot_values)
+	all_needles.append_array(cold_values)
+	clear_needles()
+
+	for number in all_needles:
+		if numbers[board_type].has(number):
+			var source_needle = $HotNeedle if hot_values.has(number) else $ColdNeedle
+			var needle_instance = source_needle.duplicate(DUPLICATE_USE_INSTANCING)
+			var number_position = numbers[board_type].find(number)
+			var number_space = 360.0 / numbers[board_type].size()
+			needle_instance.set_rotation(deg2rad(number_position * number_space))
+			needle_instance.set_visible(true)
+			$Needles.add_child(needle_instance)
+
+
+func clear_needles():
+	for needle in $Needles.get_children():
+		needle.queue_free()
