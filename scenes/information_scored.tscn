@@ -1,0 +1,63 @@
+[gd_scene load_steps=3 format=2]
+
+[ext_resource path="res://assets/fonts/bitmap/myriad162 valor max min/myriad162.fnt" type="BitmapFont" id=1]
+[ext_resource path="res://assets/fonts/bitmap/myriad 150 titulos valor max min/myriad 150.fnt" type="BitmapFont" id=2]
+
+[node name="InformationScored" type="Control"]
+anchor_right = 0.985
+anchor_bottom = 0.233
+margin_right = 0.199951
+margin_bottom = 1.85999
+
+[node name="Money" type="Label" parent="."]
+anchor_left = 0.06
+anchor_right = 0.235
+anchor_bottom = 1.0
+margin_left = 0.159996
+margin_right = -0.0400085
+custom_fonts/font = ExtResource( 1 )
+text = "$1"
+valign = 1
+
+[node name="Max" type="Label" parent="."]
+margin_left = 312.0
+margin_top = 107.0
+margin_right = 609.0
+margin_bottom = 257.0
+custom_fonts/font = ExtResource( 2 )
+text = "Max."
+
+[node name="ScoredMax" type="Label" parent="Max"]
+margin_left = 360.0
+margin_right = 668.0
+margin_bottom = 150.0
+custom_fonts/font = ExtResource( 2 )
+text = "1000"
+align = 1
+valign = 1
+
+[node name="Min" type="Label" parent="."]
+anchor_left = 0.294
+anchor_top = 0.602
+anchor_right = 0.572
+anchor_bottom = 0.851
+margin_left = -0.81601
+margin_top = -0.00604248
+margin_right = 0.391968
+margin_bottom = -0.153015
+custom_fonts/font = ExtResource( 2 )
+text = "Max."
+
+[node name="ScoredMin" type="Label" parent="Min"]
+anchor_left = 1.239
+anchor_top = 0.053
+anchor_right = 2.236
+anchor_bottom = 0.96
+margin_left = -7.98303
+margin_top = -7.95
+margin_right = 3.90796
+margin_bottom = 6.0
+custom_fonts/font = ExtResource( 2 )
+text = "1"
+align = 1
+valign = 1

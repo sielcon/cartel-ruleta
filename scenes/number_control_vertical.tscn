@@ -1,0 +1,56 @@
+[gd_scene load_steps=4 format=2]
+
+[ext_resource path="res://assets/sprites/texture_number/black_number/number_35.png" type="Texture" id=1]
+[ext_resource path="res://assets/sprites/texture_number/red_number/number_36.png" type="Texture" id=2]
+[ext_resource path="res://assets/sprites/texture_number/green_number/number_0.png" type="Texture" id=3]
+
+[node name="NumberControlVertical" type="VBoxContainer"]
+anchor_right = 1.0
+anchor_bottom = 1.0
+rect_pivot_offset = Vector2( -2348, -917 )
+size_flags_horizontal = 3
+size_flags_vertical = 3
+custom_constants/separation = -100
+
+[node name="RedNumber" type="Control" parent="."]
+margin_right = 1080.0
+margin_bottom = 926.0
+size_flags_horizontal = 3
+size_flags_vertical = 3
+
+[node name="TextureRect" type="TextureRect" parent="RedNumber"]
+anchor_right = 1.0
+anchor_bottom = 1.0
+texture = ExtResource( 2 )
+expand = true
+stretch_mode = 6
+
+[node name="GreenNumber" type="Control" parent="."]
+margin_top = 826.0
+margin_right = 1080.0
+margin_bottom = 1753.0
+size_flags_horizontal = 3
+size_flags_vertical = 3
+
+[node name="TextureRect" type="TextureRect" parent="GreenNumber"]
+visible = false
+anchor_right = 1.0
+anchor_bottom = 1.0
+texture = ExtResource( 3 )
+expand = true
+stretch_mode = 6
+
+[node name="BlackNumber" type="Control" parent="."]
+margin_top = 1653.0
+margin_right = 1080.0
+margin_bottom = 2580.0
+size_flags_horizontal = 3
+size_flags_vertical = 3
+
+[node name="TextureRect" type="TextureRect" parent="BlackNumber"]
+visible = false
+anchor_right = 1.0
+anchor_bottom = 1.0
+texture = ExtResource( 1 )
+expand = true
+stretch_mode = 6
