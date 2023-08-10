@@ -41,8 +41,9 @@ uppercase = true
 [node name="LowHighViolet" type="HBoxContainer" parent="."]
 margin_top = 139.0
 margin_right = 1080.0
-margin_bottom = 335.0
+margin_bottom = 2580.0
 rect_pivot_offset = Vector2( -1637, -558 )
+size_flags_vertical = 3
 custom_constants/separation = 0
 __meta__ = {
 "_edit_group_": true
@@ -50,7 +51,7 @@ __meta__ = {
 
 [node name="LowLeft" type="TextureRect" parent="LowHighViolet"]
 margin_right = 31.0
-margin_bottom = 196.0
+margin_bottom = 2441.0
 rect_min_size = Vector2( 31, 196 )
 texture = ExtResource( 7 )
 expand = true
@@ -58,7 +59,7 @@ expand = true
 [node name="LowCenter" type="TextureRect" parent="LowHighViolet"]
 margin_left = 31.0
 margin_right = 521.0
-margin_bottom = 196.0
+margin_bottom = 2441.0
 rect_min_size = Vector2( 0, 196 )
 size_flags_horizontal = 3
 size_flags_stretch_ratio = 0.01
@@ -91,7 +92,7 @@ __meta__ = {
 [node name="LowRight" type="TextureRect" parent="LowHighViolet"]
 margin_left = 521.0
 margin_right = 536.0
-margin_bottom = 196.0
+margin_bottom = 2441.0
 rect_min_size = Vector2( 15, 196 )
 texture = ExtResource( 1 )
 expand = true
@@ -99,7 +100,7 @@ expand = true
 [node name="HighLeft" type="TextureRect" parent="LowHighViolet"]
 margin_left = 536.0
 margin_right = 554.0
-margin_bottom = 196.0
+margin_bottom = 2441.0
 rect_min_size = Vector2( 18, 196 )
 texture = ExtResource( 6 )
 expand = true
@@ -107,7 +108,7 @@ expand = true
 [node name="HighCenter" type="TextureRect" parent="LowHighViolet"]
 margin_left = 554.0
 margin_right = 1044.0
-margin_bottom = 196.0
+margin_bottom = 2441.0
 rect_min_size = Vector2( 0, 196 )
 size_flags_horizontal = 3
 size_flags_stretch_ratio = 0.01
@@ -140,7 +141,7 @@ __meta__ = {
 [node name="HighRight" type="TextureRect" parent="LowHighViolet"]
 margin_left = 1044.0
 margin_right = 1079.0
-margin_bottom = 196.0
+margin_bottom = 2441.0
 rect_min_size = Vector2( 35, 196 )
 texture = ExtResource( 2 )
 expand = true

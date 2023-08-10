@@ -49,9 +49,6 @@ margin_top = 139.0
 margin_right = 1080.0
 margin_bottom = 2580.0
 size_flags_vertical = 3
-__meta__ = {
-"_edit_group_": true
-}
 
 [node name="LeftColumn" type="VBoxContainer" parent="ColumnsProgressCeleste"]
 margin_right = 357.0
@@ -61,24 +58,25 @@ custom_constants/separation = 0
 
 [node name="Control" type="Control" parent="ColumnsProgressCeleste/LeftColumn"]
 margin_right = 357.0
-margin_bottom = 1556.0
-size_flags_vertical = 3
+margin_bottom = 2234.0
+size_flags_horizontal = 3
+size_flags_vertical = 11
 
 [node name="Top" type="TextureRect" parent="ColumnsProgressCeleste/LeftColumn"]
-margin_top = 1556.0
+margin_top = 2234.0
 margin_right = 357.0
-margin_bottom = 1575.0
+margin_bottom = 2253.0
 rect_min_size = Vector2( 182, 19 )
 texture = ExtResource( 5 )
 expand = true
 
 [node name="Center" type="TextureRect" parent="ColumnsProgressCeleste/LeftColumn"]
-margin_top = 1575.0
+margin_top = 2253.0
 margin_right = 357.0
 margin_bottom = 2353.0
-rect_min_size = Vector2( 182, 0 )
+rect_min_size = Vector2( 182, 100 )
 size_flags_vertical = 3
-size_flags_stretch_ratio = 0.5
+size_flags_stretch_ratio = 0.0
 texture = ExtResource( 6 )
 expand = true
 
@@ -115,24 +113,25 @@ custom_constants/separation = 0
 
 [node name="Control" type="Control" parent="ColumnsProgressCeleste/CenterColumn"]
 margin_right = 357.0
-margin_bottom = 1556.0
-size_flags_vertical = 3
+margin_bottom = 2234.0
+size_flags_horizontal = 3
+size_flags_vertical = 11
 
 [node name="Top" type="TextureRect" parent="ColumnsProgressCeleste/CenterColumn"]
-margin_top = 1556.0
+margin_top = 2234.0
 margin_right = 357.0
-margin_bottom = 1575.0
+margin_bottom = 2253.0
 rect_min_size = Vector2( 182, 19 )
 texture = ExtResource( 5 )
 expand = true
 
 [node name="Center" type="TextureRect" parent="ColumnsProgressCeleste/CenterColumn"]
-margin_top = 1575.0
+margin_top = 2253.0
 margin_right = 357.0
 margin_bottom = 2353.0
-rect_min_size = Vector2( 182, 0 )
+rect_min_size = Vector2( 182, 100 )
 size_flags_vertical = 3
-size_flags_stretch_ratio = 0.5
+size_flags_stretch_ratio = 0.0
 texture = ExtResource( 6 )
 expand = true
 
@@ -169,24 +168,25 @@ custom_constants/separation = 0
 
 [node name="Control" type="Control" parent="ColumnsProgressCeleste/RightColumn"]
 margin_right = 358.0
-margin_bottom = 1556.0
-size_flags_vertical = 3
+margin_bottom = 2234.0
+size_flags_horizontal = 3
+size_flags_vertical = 11
 
 [node name="Top" type="TextureRect" parent="ColumnsProgressCeleste/RightColumn"]
-margin_top = 1556.0
+margin_top = 2234.0
 margin_right = 358.0
-margin_bottom = 1575.0
+margin_bottom = 2253.0
 rect_min_size = Vector2( 182, 19 )
 texture = ExtResource( 1 )
 expand = true
 
 [node name="Center" type="TextureRect" parent="ColumnsProgressCeleste/RightColumn"]
-margin_top = 1575.0
+margin_top = 2253.0
 margin_right = 358.0
 margin_bottom = 2353.0
-rect_min_size = Vector2( 182, 0 )
+rect_min_size = Vector2( 182, 100 )
 size_flags_vertical = 3
-size_flags_stretch_ratio = 0.5
+size_flags_stretch_ratio = 0.0
 texture = ExtResource( 9 )
 expand = true
 

@@ -59,27 +59,27 @@ custom_constants/separation = 0
 
 [node name="Control" type="Control" parent="ColumnsProgressYellow/LeftColumn"]
 margin_right = 357.0
-margin_bottom = 1556.0
-size_flags_horizontal = 3
-size_flags_vertical = 3
+margin_bottom = 2234.0
+size_flags_horizontal = 11
+size_flags_vertical = 11
 
 [node name="Top" type="TextureRect" parent="ColumnsProgressYellow/LeftColumn"]
-margin_top = 1556.0
+margin_top = 2234.0
 margin_right = 357.0
-margin_bottom = 1575.0
+margin_bottom = 2253.0
 rect_min_size = Vector2( 182, 19 )
 size_flags_horizontal = 3
 texture = ExtResource( 3 )
 expand = true
 
 [node name="Center" type="TextureRect" parent="ColumnsProgressYellow/LeftColumn"]
-margin_top = 1575.0
+margin_top = 2253.0
 margin_right = 357.0
 margin_bottom = 2353.0
-rect_min_size = Vector2( 182, 0 )
+rect_min_size = Vector2( 182, 100 )
 size_flags_horizontal = 3
 size_flags_vertical = 3
-size_flags_stretch_ratio = 0.5
+size_flags_stretch_ratio = 0.0
 texture = ExtResource( 2 )
 expand = true
 
@@ -117,27 +117,26 @@ custom_constants/separation = 0
 
 [node name="Control" type="Control" parent="ColumnsProgressYellow/CenterColumn"]
 margin_right = 357.0
-margin_bottom = 1556.0
-size_flags_horizontal = 3
-size_flags_vertical = 3
+size_flags_horizontal = 11
+size_flags_vertical = 11
+size_flags_stretch_ratio = 0.0
 
 [node name="Top" type="TextureRect" parent="ColumnsProgressYellow/CenterColumn"]
-margin_top = 1556.0
 margin_right = 357.0
-margin_bottom = 1575.0
+margin_bottom = 19.0
 rect_min_size = Vector2( 182, 19 )
 size_flags_horizontal = 3
 texture = ExtResource( 1 )
 expand = true
 
 [node name="Center" type="TextureRect" parent="ColumnsProgressYellow/CenterColumn"]
-margin_top = 1575.0
+margin_top = 19.0
 margin_right = 357.0
 margin_bottom = 2353.0
-rect_min_size = Vector2( 182, 0 )
+rect_min_size = Vector2( 182, 100 )
 size_flags_horizontal = 3
 size_flags_vertical = 3
-size_flags_stretch_ratio = 0.5
+size_flags_stretch_ratio = 2.0
 texture = ExtResource( 6 )
 expand = true
 
@@ -175,27 +174,26 @@ custom_constants/separation = 0
 
 [node name="Control" type="Control" parent="ColumnsProgressYellow/RightColumn"]
 margin_right = 358.0
-margin_bottom = 1556.0
-size_flags_horizontal = 3
-size_flags_vertical = 3
+size_flags_horizontal = 11
+size_flags_vertical = 11
+size_flags_stretch_ratio = 0.0
 
 [node name="Top" type="TextureRect" parent="ColumnsProgressYellow/RightColumn"]
-margin_top = 1556.0
 margin_right = 358.0
-margin_bottom = 1575.0
+margin_bottom = 19.0
 rect_min_size = Vector2( 182, 19 )
 size_flags_horizontal = 3
 texture = ExtResource( 4 )
 expand = true
 
 [node name="Center" type="TextureRect" parent="ColumnsProgressYellow/RightColumn"]
-margin_top = 1575.0
+margin_top = 19.0
 margin_right = 358.0
 margin_bottom = 2353.0
-rect_min_size = Vector2( 182, 0 )
+rect_min_size = Vector2( 182, 100 )
 size_flags_horizontal = 3
 size_flags_vertical = 3
-size_flags_stretch_ratio = 0.5
+size_flags_stretch_ratio = 2.0
 texture = ExtResource( 9 )
 expand = true
 

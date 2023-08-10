@@ -21,7 +21,7 @@ func _ready():
 
 
 func enter_state():
-	if current:
+	if current and is_instance_valid(current):
 		current.queue_free()
 
 	if states.has(next):
