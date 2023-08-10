@@ -1,0 +1,87 @@
+[gd_scene load_steps=4 format=2]
+
+[ext_resource path="res://assets/fonts/bitmap/helvetica moneda/helvetica moneda.fnt" type="BitmapFont" id=1]
+[ext_resource path="res://assets/fonts/bitmap/hevetica denom num/hevetica denom num.fnt" type="BitmapFont" id=2]
+[ext_resource path="res://assets/sprites/header/rectangle_red.png" type="Texture" id=3]
+
+[node name="MarginContainer" type="MarginContainer"]
+anchor_right = 1.0
+anchor_bottom = 0.116667
+custom_constants/margin_right = 18
+custom_constants/margin_top = 18
+custom_constants/margin_left = 18
+custom_constants/margin_bottom = 18
+__meta__ = {
+"_editor_description_": ""
+}
+
+[node name="FirstBlock" type="HBoxContainer" parent="."]
+margin_left = 18.0
+margin_top = 18.0
+margin_right = 1062.0
+margin_bottom = 283.0
+__meta__ = {
+"_edit_use_anchors_": true
+}
+
+[node name="Table" type="Label" parent="FirstBlock"]
+margin_right = 345.0
+margin_bottom = 265.0
+size_flags_horizontal = 3
+size_flags_vertical = 5
+custom_fonts/font = ExtResource( 2 )
+text = "Mesa
+008"
+align = 1
+valign = 1
+__meta__ = {
+"_edit_use_anchors_": true
+}
+
+[node name="Cheap" type="TextureRect" parent="FirstBlock"]
+margin_left = 349.0
+margin_right = 694.0
+margin_bottom = 265.0
+size_flags_horizontal = 3
+texture = ExtResource( 3 )
+expand = true
+stretch_mode = 6
+__meta__ = {
+"_edit_group_": true,
+"_edit_use_anchors_": true
+}
+
+[node name="Price" type="Label" parent="FirstBlock/Cheap"]
+anchor_right = 1.0
+anchor_bottom = 1.0
+custom_fonts/font = ExtResource( 2 )
+text = "$1"
+align = 1
+valign = 1
+
+[node name="Money" type="Label" parent="FirstBlock/Cheap"]
+anchor_left = 0.291353
+anchor_top = 0.656604
+anchor_right = 0.708647
+anchor_bottom = 0.788679
+custom_fonts/font = ExtResource( 1 )
+text = "Peso"
+align = 1
+valign = 1
+__meta__ = {
+"_edit_use_anchors_": true
+}
+
+[node name="InformationScored" type="Label" parent="FirstBlock"]
+margin_left = 698.0
+margin_right = 1044.0
+margin_bottom = 265.0
+size_flags_horizontal = 3
+size_flags_vertical = 5
+custom_fonts/font = ExtResource( 2 )
+text = "Max. 1000
+Min. 1"
+valign = 1
+__meta__ = {
+"_edit_use_anchors_": true
+}

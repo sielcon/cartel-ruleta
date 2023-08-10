@@ -175,7 +175,6 @@ anchor_bottom = 0.0
 margin_top = 626.0
 margin_right = 359.0
 margin_bottom = 791.0
-value = ""
 
 [node name="NumberControl4" parent="ThirdBlock" instance=ExtResource( 10 )]
 anchor_right = 0.0
