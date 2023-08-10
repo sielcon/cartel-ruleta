@@ -1,0 +1,173 @@
+[gd_scene load_steps=7 format=2]
+
+[ext_resource path="res://assets/fonts/vector/MyriadPro-Black.otf" type="DynamicFontData" id=1]
+[ext_resource path="res://assets/sprites/texture_number/base_hot_and_cold/base_num_hot.png" type="Texture" id=2]
+[ext_resource path="res://assets/sprites/texture_number/base_hot_and_cold/base_num_cold.png" type="Texture" id=3]
+
+[sub_resource type="DynamicFont" id=1]
+size = 125
+outline_size = 2
+use_filter = true
+font_data = ExtResource( 1 )
+
+[sub_resource type="DynamicFont" id=2]
+size = 125
+outline_size = 2
+use_filter = true
+font_data = ExtResource( 1 )
+
+[sub_resource type="DynamicFont" id=3]
+size = 94
+outline_size = 2
+use_filter = true
+font_data = ExtResource( 1 )
+
+[node name="HotCold" type="Control"]
+anchor_right = 1.0
+anchor_bottom = 1.0
+
+[node name="Hot" type="Label" parent="."]
+margin_left = 168.0
+margin_top = 128.0
+margin_right = 418.0
+margin_bottom = 254.0
+custom_colors/font_color = Color( 0, 0, 0, 0 )
+custom_fonts/font = SubResource( 1 )
+text = "HOT"
+align = 1
+valign = 1
+
+[node name="Cold" type="Label" parent="."]
+margin_left = 696.0
+margin_top = 128.0
+margin_right = 1017.0
+margin_bottom = 254.0
+rect_pivot_offset = Vector2( -752, -400 )
+custom_colors/font_color = Color( 0, 0, 0, 0 )
+custom_fonts/font = SubResource( 2 )
+text = "COLD"
+align = 1
+valign = 1
+
+[node name="BaseNumHotOne" type="TextureRect" parent="."]
+margin_left = 80.0
+margin_top = 320.0
+margin_right = 265.0
+margin_bottom = 495.0
+rect_scale = Vector2( 0.5, 0.5 )
+texture = ExtResource( 2 )
+__meta__ = {
+"_edit_group_": true
+}
+
+[node name="FirstNumberHot" type="Label" parent="BaseNumHotOne"]
+anchor_right = 1.0
+anchor_bottom = 1.0
+custom_colors/font_color = Color( 0, 0, 0, 0 )
+custom_fonts/font = SubResource( 3 )
+text = "10"
+align = 1
+valign = 1
+
+[node name="BaseNumHotTwo" type="TextureRect" parent="."]
+margin_left = 208.0
+margin_top = 320.0
+margin_right = 393.0
+margin_bottom = 495.0
+rect_scale = Vector2( 0.5, 0.5 )
+texture = ExtResource( 2 )
+__meta__ = {
+"_edit_group_": true
+}
+
+[node name="SecondNumberHot" type="Label" parent="BaseNumHotTwo"]
+anchor_right = 1.0
+anchor_bottom = 1.0
+custom_colors/font_color = Color( 0, 0, 0, 0 )
+custom_fonts/font = SubResource( 3 )
+text = "10"
+align = 1
+valign = 1
+
+[node name="BaseNumHotThree" type="TextureRect" parent="."]
+margin_left = 336.0
+margin_top = 320.0
+margin_right = 521.0
+margin_bottom = 495.0
+rect_scale = Vector2( 0.5, 0.5 )
+texture = ExtResource( 2 )
+__meta__ = {
+"_edit_group_": true
+}
+
+[node name="ThirdNumberHot" type="Label" parent="BaseNumHotThree"]
+anchor_right = 1.0
+anchor_bottom = 1.0
+custom_colors/font_color = Color( 0, 0, 0, 0 )
+custom_fonts/font = SubResource( 3 )
+text = "10"
+align = 1
+valign = 1
+
+[node name="BaseNumColdOne" type="TextureRect" parent="."]
+margin_left = 712.0
+margin_top = 320.0
+margin_right = 897.0
+margin_bottom = 495.0
+rect_scale = Vector2( 0.5, 0.5 )
+texture = ExtResource( 3 )
+__meta__ = {
+"_edit_group_": true
+}
+
+[node name="FirstNumberCold" type="Label" parent="BaseNumColdOne"]
+anchor_right = 1.0
+anchor_bottom = 1.0
+rect_pivot_offset = Vector2( -752, -400 )
+custom_colors/font_color = Color( 0, 0, 0, 0 )
+custom_fonts/font = SubResource( 3 )
+text = "5"
+align = 1
+valign = 1
+
+[node name="BaseNumColdTwo" type="TextureRect" parent="."]
+margin_left = 816.0
+margin_top = 320.0
+margin_right = 1001.0
+margin_bottom = 495.0
+rect_scale = Vector2( 0.5, 0.5 )
+texture = ExtResource( 3 )
+__meta__ = {
+"_edit_group_": true
+}
+
+[node name="SecondNumberCold" type="Label" parent="BaseNumColdTwo"]
+anchor_right = 1.0
+anchor_bottom = 1.0
+rect_pivot_offset = Vector2( -752, -400 )
+custom_colors/font_color = Color( 0, 0, 0, 0 )
+custom_fonts/font = SubResource( 3 )
+text = "5"
+align = 1
+valign = 1
+
+[node name="BaseNumColdThree" type="TextureRect" parent="."]
+margin_left = 928.0
+margin_top = 320.0
+margin_right = 1113.0
+margin_bottom = 495.0
+rect_scale = Vector2( 0.5, 0.5 )
+texture = ExtResource( 3 )
+__meta__ = {
+"_edit_group_": true
+}
+
+[node name="ThirdNumberCold" type="Label" parent="BaseNumColdThree"]
+anchor_right = 1.0
+anchor_bottom = 1.0
+rect_pivot_offset = Vector2( -752, -400 )
+custom_colors/font_color = Color( 0, 0, 0, 0 )
+custom_fonts/font = SubResource( 3 )
+text = "5"
+align = 1
+valign = 1
