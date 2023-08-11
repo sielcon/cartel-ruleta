@@ -1,0 +1,194 @@
+[gd_scene load_steps=9 format=2]
+
+[ext_resource path="res://assets/fonts/vector/MyriadPro-Black.otf" type="DynamicFontData" id=1]
+[ext_resource path="res://assets/sprites/texture_number/base_hot_and_cold/base_num_hot.png" type="Texture" id=2]
+[ext_resource path="res://assets/sprites/texture_number/base_hot_and_cold/base_num_cold.png" type="Texture" id=3]
+
+[sub_resource type="DynamicFont" id=1]
+size = 125
+outline_size = 2
+use_filter = true
+font_data = ExtResource( 1 )
+
+[sub_resource type="DynamicFont" id=3]
+size = 94
+outline_size = 2
+use_filter = true
+font_data = ExtResource( 1 )
+
+[sub_resource type="StyleBoxTexture" id=4]
+texture = ExtResource( 2 )
+region_rect = Rect2( 10, 10, 165, 155 )
+margin_left = 20.0
+margin_right = 15.0
+margin_top = 31.0
+margin_bottom = 15.0
+
+[sub_resource type="DynamicFont" id=2]
+size = 125
+outline_size = 2
+use_filter = true
+font_data = ExtResource( 1 )
+
+[sub_resource type="StyleBoxTexture" id=5]
+texture = ExtResource( 3 )
+region_rect = Rect2( 0, 0, 185, 175 )
+margin_left = 20.0
+margin_right = 15.0
+margin_top = 31.0
+margin_bottom = 15.0
+expand_margin_left = 5.0
+expand_margin_right = 5.0
+expand_margin_top = 5.0
+expand_margin_bottom = 5.0
+
+[node name="HotCold" type="HBoxContainer"]
+anchor_right = 1.0
+anchor_bottom = 1.0
+margin_right = -36.0
+margin_bottom = -1978.0
+
+[node name="Hot" type="VBoxContainer" parent="."]
+margin_right = 520.0
+margin_bottom = 602.0
+size_flags_horizontal = 3
+size_flags_vertical = 3
+
+[node name="Label" type="Label" parent="Hot"]
+margin_right = 520.0
+margin_bottom = 299.0
+size_flags_horizontal = 3
+size_flags_vertical = 3
+custom_colors/font_color = Color( 0, 0, 0, 0 )
+custom_fonts/font = SubResource( 1 )
+text = "HOT"
+align = 1
+valign = 1
+
+[node name="HBoxContainer" type="HBoxContainer" parent="Hot"]
+margin_top = 303.0
+margin_right = 520.0
+margin_bottom = 602.0
+size_flags_horizontal = 3
+size_flags_vertical = 3
+custom_constants/separation = -90
+
+[node name="FirstNumberHot" type="Label" parent="Hot/HBoxContainer"]
+margin_left = 45.0
+margin_top = 78.0
+margin_right = 188.0
+margin_bottom = 221.0
+rect_min_size = Vector2( 143, 143 )
+size_flags_horizontal = 6
+size_flags_vertical = 6
+custom_colors/font_color = Color( 0, 0, 0, 0 )
+custom_fonts/font = SubResource( 3 )
+custom_styles/normal = SubResource( 4 )
+text = "16"
+align = 1
+valign = 1
+
+[node name="SecondNumberHot" type="Label" parent="Hot/HBoxContainer"]
+margin_left = 188.0
+margin_top = 78.0
+margin_right = 331.0
+margin_bottom = 221.0
+rect_min_size = Vector2( 143, 143 )
+size_flags_horizontal = 6
+size_flags_vertical = 6
+custom_colors/font_color = Color( 0, 0, 0, 0 )
+custom_fonts/font = SubResource( 3 )
+custom_styles/normal = SubResource( 4 )
+text = "28"
+align = 1
+valign = 1
+
+[node name="ThirdNumberHot" type="Label" parent="Hot/HBoxContainer"]
+margin_left = 331.0
+margin_top = 78.0
+margin_right = 474.0
+margin_bottom = 221.0
+rect_min_size = Vector2( 143, 143 )
+size_flags_horizontal = 6
+size_flags_vertical = 6
+custom_colors/font_color = Color( 0, 0, 0, 0 )
+custom_fonts/font = SubResource( 3 )
+custom_styles/normal = SubResource( 4 )
+text = "14"
+align = 1
+valign = 1
+
+[node name="Cold" type="VBoxContainer" parent="."]
+margin_left = 524.0
+margin_right = 1044.0
+margin_bottom = 602.0
+size_flags_horizontal = 3
+size_flags_vertical = 3
+
+[node name="Label" type="Label" parent="Cold"]
+margin_right = 520.0
+margin_bottom = 299.0
+rect_pivot_offset = Vector2( -752, -400 )
+size_flags_horizontal = 3
+size_flags_vertical = 3
+custom_colors/font_color = Color( 0, 0, 0, 0 )
+custom_fonts/font = SubResource( 2 )
+text = "COLD"
+align = 1
+valign = 1
+
+[node name="VBoxContainer" type="HBoxContainer" parent="Cold"]
+margin_top = 303.0
+margin_right = 520.0
+margin_bottom = 602.0
+size_flags_horizontal = 3
+size_flags_vertical = 3
+custom_constants/separation = -90
+
+[node name="FirstNumberCold" type="Label" parent="Cold/VBoxContainer"]
+margin_left = 45.0
+margin_top = 78.0
+margin_right = 188.0
+margin_bottom = 221.0
+rect_min_size = Vector2( 143, 143 )
+rect_pivot_offset = Vector2( -752, -400 )
+size_flags_horizontal = 6
+size_flags_vertical = 6
+custom_colors/font_color = Color( 0, 0, 0, 0 )
+custom_fonts/font = SubResource( 3 )
+custom_styles/normal = SubResource( 5 )
+text = "32"
+align = 1
+valign = 1
+
+[node name="SecondNumberCold" type="Label" parent="Cold/VBoxContainer"]
+margin_left = 188.0
+margin_top = 78.0
+margin_right = 331.0
+margin_bottom = 221.0
+rect_min_size = Vector2( 143, 143 )
+rect_pivot_offset = Vector2( -752, -400 )
+size_flags_horizontal = 6
+size_flags_vertical = 6
+custom_colors/font_color = Color( 0, 0, 0, 0 )
+custom_fonts/font = SubResource( 3 )
+custom_styles/normal = SubResource( 5 )
+text = "5"
+align = 1
+valign = 1
+
+[node name="ThirdNumberCold" type="Label" parent="Cold/VBoxContainer"]
+margin_left = 331.0
+margin_top = 78.0
+margin_right = 474.0
+margin_bottom = 221.0
+rect_min_size = Vector2( 143, 143 )
+rect_pivot_offset = Vector2( -752, -400 )
+size_flags_horizontal = 6
+size_flags_vertical = 6
+custom_colors/font_color = Color( 0, 0, 0, 0 )
+custom_fonts/font = SubResource( 3 )
+custom_styles/normal = SubResource( 5 )
+text = "17"
+align = 1
+valign = 1
