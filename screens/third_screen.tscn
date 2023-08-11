@@ -172,6 +172,7 @@ stretch_mode = 6
 margin_top = 43.0
 margin_right = 0.0
 margin_bottom = -43.0
+hot_numbers = PoolStringArray( "16", "28", "14" )
 
 [node name="Message" type="Label" parent="."]
 anchor_top = 0.9
