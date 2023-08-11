@@ -1,0 +1,57 @@
+[gd_scene load_steps=6 format=2]
+
+[ext_resource path="res://assets/fonts/vector/MyriadPro-Black.otf" type="DynamicFontData" id=1]
+[ext_resource path="res://assets/sprites/texture_number/base_hot_and_cold/base_num_cold.png" type="Texture" id=2]
+
+[sub_resource type="DynamicFont" id=9]
+size = 95
+use_filter = true
+font_data = ExtResource( 1 )
+
+[sub_resource type="DynamicFont" id=3]
+size = 94
+outline_size = 2
+use_filter = true
+font_data = ExtResource( 1 )
+
+[sub_resource type="StyleBoxTexture" id=10]
+texture = ExtResource( 2 )
+region_rect = Rect2( 0, 0, 185, 175 )
+margin_left = 20.0
+margin_right = 25.0
+margin_top = 31.0
+margin_bottom = 15.0
+expand_margin_left = 5.0
+expand_margin_right = 5.0
+expand_margin_top = 5.0
+expand_margin_bottom = 5.0
+
+[node name="NumberCold" type="Label"]
+margin_right = 143.0
+margin_bottom = 143.0
+rect_min_size = Vector2( 143, 143 )
+size_flags_horizontal = 6
+size_flags_vertical = 2
+custom_colors/font_color = Color( 0, 0, 0, 1 )
+custom_fonts/font = SubResource( 9 )
+text = "16"
+align = 1
+valign = 1
+__meta__ = {
+"_editor_description_": ""
+}
+
+[node name="Border" type="Label" parent="."]
+anchor_right = 1.0
+anchor_bottom = 1.0
+margin_left = -5.0
+margin_top = -9.0
+margin_right = 5.0
+margin_bottom = -9.0
+rect_min_size = Vector2( 143, 143 )
+custom_colors/font_color = Color( 0.3382, 0.89, 0.89, 0.607843 )
+custom_fonts/font = SubResource( 3 )
+custom_styles/normal = SubResource( 10 )
+text = "16"
+align = 1
+valign = 1

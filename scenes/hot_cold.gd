@@ -1,0 +1,37 @@
+tool
+extends HBoxContainer
+
+
+export (PoolStringArray) var hot_numbers setget set_hot_numbers
+export (PoolStringArray) var cold_numbers setget set_cold_numbers
+
+
+# Called when the node enters the scene tree for the first time.
+func _ready():
+	set_hot_numbers(hot_numbers)
+	set_cold_numbers(cold_numbers)
+
+
+func set_hot_numbers(v: PoolStringArray):
+	v.resize(3)
+	hot_numbers = v
+
+	if has_node("Hot"):
+		var number_nodes = [$Hot/HBoxContainer/FirstNumberHot, $Hot/HBoxContainer/SecondNumberHot, $Hot/HBoxContainer/ThirdNumberHot]
+		for i in range(3):
+			if v[i].is_valid_integer():
+				number_nodes[i].text = v[i]
+				number_nodes[i].get_node("Border").text = v[i]
+
+
+
+func set_cold_numbers(v: PoolStringArray):
+	v.resize(3)
+	cold_numbers = v
+
+	if has_node("Cold"):
+		var number_nodes = [$Cold/VBoxContainer/FirstNumberCold, $Cold/VBoxContainer/SecondNumberCold, $Cold/VBoxContainer/ThirdNumberCold]
+		for i in range(3):
+			if v[i].is_valid_integer():
+				number_nodes[i].text = v[i]
+				number_nodes[i].get_node("Border").text = v[i]
