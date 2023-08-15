@@ -68,7 +68,6 @@ func on_item_rect_changed():
 		needle.rect_pivot_offset = center
 
 
-
 func update_needles():
 	if not has_node("Needles"):
 		return
