@@ -67,12 +67,16 @@ expand = true
 stretch_mode = 1
 
 [node name="Label" type="Label" parent="ColoursProgress/Red/RedCenter"]
-anchor_right = 1.0
+anchor_left = -0.163324
+anchor_right = 1.0745
 anchor_bottom = 1.0
 custom_fonts/font = SubResource( 1 )
 text = "0%"
 align = 1
 valign = 1
+__meta__ = {
+"_edit_use_anchors_": true
+}
 
 [node name="RedRight" type="TextureRect" parent="ColoursProgress/Red"]
 show_behind_parent = true
@@ -125,12 +129,17 @@ expand = true
 stretch_mode = 1
 
 [node name="Label" type="Label" parent="ColoursProgress/Black/BlackCenter"]
-anchor_right = 1.0
+anchor_left = -0.0389972
+anchor_right = 1.16435
 anchor_bottom = 1.0
+margin_right = 3.05176e-05
 custom_fonts/font = SubResource( 1 )
 text = "0%"
 align = 1
 valign = 1
+__meta__ = {
+"_edit_use_anchors_": true
+}
 
 [node name="BlackRight" type="TextureRect" parent="ColoursProgress/Black"]
 show_behind_parent = true
