@@ -1,68 +1,34 @@
-[gd_scene load_steps=14 format=2]
+[gd_scene load_steps=12 format=2]
 
 [ext_resource path="res://assets/fonts/vector/MyriadPro-Black.otf" type="DynamicFontData" id=1]
 [ext_resource path="res://assets/sprites/texture_number/base_hot_and_cold/base_num_hot.png" type="Texture" id=2]
-
-[sub_resource type="Shader" id=5]
-code = "shader_type canvas_item;
-
-uniform sampler2D mask_texture;
-uniform sampler2D color_texture;
-uniform sampler2D noise_texture;
-
-uniform float fire_speed;
-uniform float fire_aperture;
-
-varying vec2 _pos;
-
-void vertex(){
-    _pos = VERTEX;
-}
-
-void fragment() {
-	vec4 pixel = texture(TEXTURE, UV);
-	if (pixel.a > 0.0) {
-		float mask = texture(mask_texture, UV).r;
-		float noise = texture(noise_texture, vec2(UV.x, UV.y + TIME * fire_speed)).r;
-		float fire_noise = UV.y * ((UV.y + fire_aperture) * noise - fire_aperture) * 20.0;
-		vec4 color = texture(color_texture, vec2(mask * fire_noise));
-		color.a = pixel.a;
-		COLOR = color;
-	} else {
-		COLOR = vec4(0.0);
-	}
-}"
+[ext_resource path="res://scenes/hot_cold_number.gd" type="Script" id=3]
+[ext_resource path="res://shaders/hot_cold_number.shader" type="Shader" id=4]
 
 [sub_resource type="Gradient" id=13]
-colors = PoolColorArray( 1, 0.75, 0.3, 1, 1, 0.03, 0, 1 )
+colors = PoolColorArray( 1, 0.941176, 0.380392, 1, 1, 0.0392157, 0, 1 )
 
 [sub_resource type="GradientTexture" id=14]
 gradient = SubResource( 13 )
 
-[sub_resource type="Gradient" id=10]
-
-[sub_resource type="GradientTexture2D" id=11]
-flags = 6
-gradient = SubResource( 10 )
-fill_from = Vector2( 0, 0.325 )
-fill_to = Vector2( 0, 0 )
-
 [sub_resource type="OpenSimplexNoise" id=15]
-period = 46.0
+octaves = 4
+period = 118.0
 persistence = 1.0
-lacunarity = 4.0
+lacunarity = 2.53
 
 [sub_resource type="NoiseTexture" id=16]
 seamless = true
 noise = SubResource( 15 )
 
 [sub_resource type="ShaderMaterial" id=8]
-shader = SubResource( 5 )
-shader_param/fire_speed = 0.15
-shader_param/fire_aperture = -0.988
-shader_param/mask_texture = SubResource( 11 )
-shader_param/color_texture = SubResource( 14 )
+shader = ExtResource( 4 )
+shader_param/speed = 0.15
+shader_param/aperture = -20.0
+shader_param/power = 1.5
+shader_param/y_offset = null
 shader_param/noise_texture = SubResource( 16 )
+shader_param/color_texture = SubResource( 14 )
 
 [sub_resource type="DynamicFont" id=9]
 size = 95
@@ -72,28 +38,28 @@ font_data = ExtResource( 1 )
 [sub_resource type="DynamicFont" id=3]
 size = 94
 outline_size = 2
-outline_color = Color( 1, 0.87451, 0.741176, 0.709804 )
+outline_color = Color( 1, 1, 0.94902, 0.709804 )
 use_filter = true
 font_data = ExtResource( 1 )
 
-[sub_resource type="StyleBoxTexture" id=17]
-texture = ExtResource( 2 )
-region_rect = Rect2( 0, 0, 185, 175 )
-margin_left = 20.0
-margin_right = 25.0
-margin_top = 31.0
-margin_bottom = 15.0
-expand_margin_left = 5.0
-expand_margin_right = 5.0
-expand_margin_top = 5.0
-expand_margin_bottom = 5.0
-
-[node name="NumberHot" type="Label"]
+[node name="NumberHot" type="Control"]
 material = SubResource( 8 )
 anchor_right = 1.0
 anchor_bottom = 1.0
 margin_right = -937.0
 margin_bottom = -2437.0
+rect_min_size = Vector2( 143, 143 )
+size_flags_horizontal = 6
+size_flags_vertical = 6
+script = ExtResource( 3 )
+__meta__ = {
+"_editor_description_": ""
+}
+
+[node name="Label" type="Label" parent="."]
+material = SubResource( 8 )
+anchor_right = 1.0
+anchor_bottom = 1.0
 rect_min_size = Vector2( 143, 143 )
 size_flags_horizontal = 6
 size_flags_vertical = 2
@@ -108,14 +74,23 @@ __meta__ = {
 [node name="Border" type="Label" parent="."]
 anchor_right = 1.0
 anchor_bottom = 1.0
-margin_left = -5.0
-margin_top = -9.0
-margin_right = 5.0
-margin_bottom = -9.0
 rect_min_size = Vector2( 143, 143 )
 custom_colors/font_color = Color( 0, 0, 0, 0 )
 custom_fonts/font = SubResource( 3 )
-custom_styles/normal = SubResource( 17 )
 text = "16"
 align = 1
 valign = 1
+
+[node name="Background" type="MarginContainer" parent="."]
+anchor_right = 1.0
+anchor_bottom = 1.0
+custom_constants/margin_top = -15
+custom_constants/margin_bottom = 3
+
+[node name="TextureRect" type="TextureRect" parent="Background"]
+margin_top = -15.0
+margin_right = 143.0
+margin_bottom = 140.0
+texture = ExtResource( 2 )
+expand = true
+stretch_mode = 7

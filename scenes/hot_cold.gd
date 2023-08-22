@@ -10,6 +10,10 @@ export (PoolStringArray) var cold_numbers setget set_cold_numbers
 func _ready():
 	set_hot_numbers(hot_numbers)
 	set_cold_numbers(cold_numbers)
+	$Hot/LabelFX/AnimationPlayer.play("heat_beat")
+	$Cold/AnimationPlayer.play("cold_beat")
+
+	$Hot/LabelFX/Label.connect("resized", $Hot/LabelFX/Viewport, "set_size", [$Hot/LabelFX/Label.get_rect_size()])
 
 
 func set_hot_numbers(v: PoolStringArray):

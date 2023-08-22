@@ -1,53 +1,281 @@
-[gd_scene load_steps=7 format=2]
+[gd_scene load_steps=31 format=2]
 
 [ext_resource path="res://assets/fonts/vector/MyriadPro-Black.otf" type="DynamicFontData" id=1]
 [ext_resource path="res://scenes/hot_number.tscn" type="PackedScene" id=2]
 [ext_resource path="res://scenes/cold_number.tscn" type="PackedScene" id=3]
 [ext_resource path="res://scenes/hot_cold.gd" type="Script" id=4]
+[ext_resource path="res://shaders/hot.shader" type="Shader" id=5]
+[ext_resource path="res://shaders/cold.shader" type="Shader" id=6]
+
+[sub_resource type="OpenSimplexNoise" id=6]
+octaves = 9
+period = 32.0
+persistence = 0.9
+lacunarity = 3.0
+
+[sub_resource type="NoiseTexture" id=7]
+seamless = true
+noise = SubResource( 6 )
+
+[sub_resource type="ViewportTexture" id=8]
+viewport_path = NodePath("Hot/LabelFX/Viewport")
+
+[sub_resource type="ShaderMaterial" id=9]
+resource_local_to_scene = true
+shader = ExtResource( 5 )
+shader_param/speed = 0.05
+shader_param/displacement = 0.05
+shader_param/screen_texture = SubResource( 8 )
+shader_param/noise_texture = SubResource( 7 )
+
+[sub_resource type="Environment" id=11]
+background_mode = 4
+glow_enabled = true
+glow_intensity = 3.0
+glow_strength = 1.2
+glow_bloom = 0.15
+glow_blend_mode = 0
+
+[sub_resource type="World" id=10]
+environment = SubResource( 11 )
+
+[sub_resource type="DynamicFont" id=12]
+size = 125
+outline_size = 3
+outline_color = Color( 0.93, 0.49, 0.14, 0.5 )
+use_filter = true
+font_data = ExtResource( 1 )
 
 [sub_resource type="DynamicFont" id=1]
 size = 125
-outline_size = 2
+outline_size = 1
+outline_color = Color( 1, 0.890196, 0.490196, 1 )
 use_filter = true
 font_data = ExtResource( 1 )
+
+[sub_resource type="Animation" id=13]
+length = 0.001
+tracks/0/type = "value"
+tracks/0/path = NodePath("Viewport:world:environment:glow_intensity")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/keys = {
+"times": PoolRealArray( 0 ),
+"transitions": PoolRealArray( 1 ),
+"update": 0,
+"values": [ 3.0 ]
+}
+
+[sub_resource type="Animation" id=14]
+resource_name = "heat_beat"
+length = 3.0
+loop = true
+tracks/0/type = "value"
+tracks/0/path = NodePath("Viewport:world:environment:glow_intensity")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/keys = {
+"times": PoolRealArray( 0, 1.5, 3 ),
+"transitions": PoolRealArray( 1, 1, 1 ),
+"update": 0,
+"values": [ 3.0, 2.0, 3.0 ]
+}
+
+[sub_resource type="OpenSimplexNoise" id=22]
+period = 36.4
+
+[sub_resource type="NoiseTexture" id=23]
+seamless = true
+noise = SubResource( 22 )
+
+[sub_resource type="ViewportTexture" id=24]
+viewport_path = NodePath("Cold/LabelFX/Viewport")
+
+[sub_resource type="ShaderMaterial" id=19]
+resource_local_to_scene = true
+shader = ExtResource( 6 )
+shader_param/speed = 0.04
+shader_param/screen_texture = SubResource( 24 )
+shader_param/noise_texture = SubResource( 23 )
+
+[sub_resource type="Environment" id=20]
+background_mode = 4
+glow_enabled = true
+glow_intensity = 8.0
+glow_strength = 0.8
+glow_bloom = 1.0
+glow_blend_mode = 0
+glow_hdr_scale = 1.17
+
+[sub_resource type="World" id=21]
+environment = SubResource( 20 )
 
 [sub_resource type="DynamicFont" id=2]
 size = 125
-outline_size = 2
+outline_size = 3
+outline_color = Color( 0, 0.870588, 1, 1 )
 use_filter = true
 font_data = ExtResource( 1 )
 
+[sub_resource type="ViewportTexture" id=32]
+viewport_path = NodePath("Cold/LabelFX/Glow/Viewport")
+
+[sub_resource type="Environment" id=26]
+background_mode = 4
+glow_enabled = true
+glow_intensity = 3.12
+glow_strength = 1.05
+glow_bloom = 0.31
+glow_blend_mode = 0
+glow_hdr_threshold = 0.0
+glow_hdr_scale = 2.33
+
+[sub_resource type="World" id=27]
+environment = SubResource( 26 )
+
+[sub_resource type="DynamicFont" id=28]
+size = 125
+outline_size = 2
+outline_color = Color( 0, 0.866667, 1, 1 )
+use_filter = true
+font_data = ExtResource( 1 )
+
+[sub_resource type="DynamicFont" id=29]
+size = 125
+outline_size = 1
+outline_color = Color( 1, 1, 1, 0.9 )
+use_filter = true
+font_data = ExtResource( 1 )
+
+[sub_resource type="Animation" id=30]
+length = 0.001
+tracks/0/type = "value"
+tracks/0/path = NodePath("LabelFX/Glow/Viewport:world:environment:glow_intensity")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/keys = {
+"times": PoolRealArray( 0 ),
+"transitions": PoolRealArray( 1 ),
+"update": 0,
+"values": [ 3.12 ]
+}
+tracks/1/type = "value"
+tracks/1/path = NodePath("LabelFX/Glow/Viewport:world:environment:glow_bloom")
+tracks/1/interp = 1
+tracks/1/loop_wrap = true
+tracks/1/imported = false
+tracks/1/enabled = true
+tracks/1/keys = {
+"times": PoolRealArray( 0 ),
+"transitions": PoolRealArray( 1 ),
+"update": 0,
+"values": [ 0.31 ]
+}
+
+[sub_resource type="Animation" id=31]
+resource_name = "cold_beat"
+length = 7.0
+loop = true
+tracks/0/type = "value"
+tracks/0/path = NodePath("LabelFX/Glow/Viewport:world:environment:glow_intensity")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/keys = {
+"times": PoolRealArray( 0, 3.5, 7 ),
+"transitions": PoolRealArray( 1, 1, 1 ),
+"update": 0,
+"values": [ 3.12, 4.06, 3.12 ]
+}
+tracks/1/type = "value"
+tracks/1/path = NodePath("LabelFX/Glow/Viewport:world:environment:glow_bloom")
+tracks/1/interp = 1
+tracks/1/loop_wrap = true
+tracks/1/imported = false
+tracks/1/enabled = true
+tracks/1/keys = {
+"times": PoolRealArray( 0, 3.5, 7 ),
+"transitions": PoolRealArray( 1, 1, 1 ),
+"update": 0,
+"values": [ 0.31, 0.4, 0.31 ]
+}
+
 [node name="HotCold" type="HBoxContainer"]
-anchor_right = 1.0
-anchor_bottom = 1.0
-margin_right = -36.0
-margin_bottom = -2036.0
+anchor_right = 0.966667
+anchor_bottom = 0.17093
 script = ExtResource( 4 )
+__meta__ = {
+"_edit_use_anchors_": true
+}
 hot_numbers = PoolStringArray( "16", "32", "14" )
 cold_numbers = PoolStringArray( "32", "5", "17" )
 
 [node name="Hot" type="VBoxContainer" parent="."]
 margin_right = 520.0
-margin_bottom = 544.0
+margin_bottom = 441.0
 size_flags_horizontal = 3
 size_flags_vertical = 3
 
-[node name="Label" type="Label" parent="Hot"]
+[node name="LabelFX" type="ColorRect" parent="Hot"]
+material = SubResource( 9 )
 margin_right = 520.0
 margin_bottom = 294.0
+rect_min_size = Vector2( 520, 294 )
+
+[node name="Viewport" type="Viewport" parent="Hot/LabelFX"]
+size = Vector2( 520, 294 )
+own_world = true
+world = SubResource( 10 )
+transparent_bg = true
+handle_input_locally = false
+hdr = false
+disable_3d = true
+usage = 3
+render_target_v_flip = true
+render_target_update_mode = 3
+gui_disable_input = true
+
+[node name="Label" type="Label" parent="Hot/LabelFX/Viewport"]
+anchor_right = 1.0
+anchor_bottom = 1.0
 size_flags_horizontal = 3
 size_flags_vertical = 3
 size_flags_stretch_ratio = 1.2
-custom_colors/font_color = Color( 0, 0, 0, 0 )
-custom_fonts/font = SubResource( 1 )
-text = "HOT"
+custom_colors/font_color = Color( 0.93, 0.29, 0.14, 0.6 )
+custom_fonts/font = SubResource( 12 )
+text = "hot"
 align = 1
 valign = 1
+uppercase = true
+
+[node name="Border" type="Label" parent="Hot/LabelFX"]
+anchor_right = 1.0
+anchor_bottom = 1.0
+size_flags_horizontal = 3
+size_flags_vertical = 3
+size_flags_stretch_ratio = 1.2
+custom_colors/font_color = Color( 1, 0.431373, 0.301961, 0 )
+custom_fonts/font = SubResource( 1 )
+text = "hot"
+align = 1
+valign = 1
+uppercase = true
+
+[node name="AnimationPlayer" type="AnimationPlayer" parent="Hot/LabelFX"]
+anims/RESET = SubResource( 13 )
+anims/heat_beat = SubResource( 14 )
 
 [node name="HBoxContainer" type="HBoxContainer" parent="Hot"]
 margin_top = 298.0
 margin_right = 520.0
-margin_bottom = 544.0
+margin_bottom = 441.0
 size_flags_horizontal = 3
 size_flags_vertical = 3
 custom_constants/separation = -105
@@ -58,6 +286,7 @@ anchor_bottom = 0.0
 margin_left = 50.0
 margin_right = 193.0
 margin_bottom = 143.0
+value = "16"
 
 [node name="SecondNumberHot" parent="Hot/HBoxContainer" instance=ExtResource( 2 )]
 anchor_right = 0.0
@@ -65,7 +294,7 @@ anchor_bottom = 0.0
 margin_left = 188.0
 margin_right = 331.0
 margin_bottom = 143.0
-text = "32"
+value = "28"
 
 [node name="ThirdNumberHot" parent="Hot/HBoxContainer" instance=ExtResource( 2 )]
 anchor_right = 0.0
@@ -73,16 +302,32 @@ anchor_bottom = 0.0
 margin_left = 326.0
 margin_right = 469.0
 margin_bottom = 143.0
-text = "14"
+value = "14"
 
 [node name="Cold" type="VBoxContainer" parent="."]
 margin_left = 524.0
 margin_right = 1044.0
-margin_bottom = 544.0
+margin_bottom = 441.0
 size_flags_horizontal = 3
 size_flags_vertical = 3
 
-[node name="Label" type="Label" parent="Cold"]
+[node name="LabelFX" type="ColorRect" parent="Cold"]
+material = SubResource( 19 )
+margin_right = 520.0
+margin_bottom = 294.0
+rect_min_size = Vector2( 520, 294 )
+rect_pivot_offset = Vector2( -638, 132 )
+
+[node name="Viewport" type="Viewport" parent="Cold/LabelFX"]
+size = Vector2( 520, 294 )
+own_world = true
+world = SubResource( 21 )
+transparent_bg = true
+render_target_v_flip = true
+render_target_update_mode = 3
+
+[node name="Label" type="Label" parent="Cold/LabelFX/Viewport"]
+modulate = Color( 2, 2, 2, 1 )
 margin_right = 520.0
 margin_bottom = 294.0
 rect_pivot_offset = Vector2( -752, -400 )
@@ -91,29 +336,95 @@ size_flags_vertical = 3
 size_flags_stretch_ratio = 1.2
 custom_colors/font_color = Color( 0, 0, 0, 0 )
 custom_fonts/font = SubResource( 2 )
-text = "COLD"
+text = "cold"
 align = 1
 valign = 1
+uppercase = true
+
+[node name="Glow" type="TextureRect" parent="Cold/LabelFX"]
+anchor_right = 1.0
+anchor_bottom = 1.0
+texture = SubResource( 32 )
+stretch_mode = 6
+
+[node name="Viewport" type="Viewport" parent="Cold/LabelFX/Glow"]
+size = Vector2( 520, 294 )
+own_world = true
+world = SubResource( 27 )
+transparent_bg = true
+render_target_v_flip = true
+render_target_update_mode = 3
+
+[node name="Label" type="Label" parent="Cold/LabelFX/Glow/Viewport"]
+modulate = Color( 2, 2, 2, 1 )
+margin_right = 520.0
+margin_bottom = 294.0
+rect_pivot_offset = Vector2( -752, -400 )
+size_flags_horizontal = 3
+size_flags_vertical = 3
+size_flags_stretch_ratio = 1.2
+custom_colors/font_color = Color( 0, 0, 0, 0 )
+custom_fonts/font = SubResource( 28 )
+text = "cold"
+align = 1
+valign = 1
+uppercase = true
+
+[node name="Border" type="Label" parent="Cold/LabelFX"]
+anchor_right = 1.0
+anchor_bottom = 1.0
+rect_pivot_offset = Vector2( -752, -400 )
+size_flags_horizontal = 3
+size_flags_vertical = 3
+size_flags_stretch_ratio = 1.2
+custom_colors/font_color = Color( 0, 0, 0, 0 )
+custom_fonts/font = SubResource( 29 )
+text = "cold"
+align = 1
+valign = 1
+uppercase = true
 
 [node name="VBoxContainer" type="HBoxContainer" parent="Cold"]
 margin_top = 298.0
 margin_right = 520.0
-margin_bottom = 544.0
+margin_bottom = 441.0
 size_flags_horizontal = 3
 size_flags_vertical = 3
 custom_constants/separation = -105
 
 [node name="FirstNumberCold" parent="Cold/VBoxContainer" instance=ExtResource( 3 )]
+anchor_left = 0.0
+anchor_top = 0.0
+anchor_right = 0.0
+anchor_bottom = 0.0
 margin_left = 50.0
+margin_top = 0.0
 margin_right = 193.0
-text = "32"
+margin_bottom = 143.0
+value = "35"
 
 [node name="SecondNumberCold" parent="Cold/VBoxContainer" instance=ExtResource( 3 )]
+anchor_left = 0.0
+anchor_top = 0.0
+anchor_right = 0.0
+anchor_bottom = 0.0
 margin_left = 188.0
+margin_top = 0.0
 margin_right = 331.0
-text = "5"
+margin_bottom = 143.0
+value = "5"
 
 [node name="ThirdNumberCold" parent="Cold/VBoxContainer" instance=ExtResource( 3 )]
+anchor_left = 0.0
+anchor_top = 0.0
+anchor_right = 0.0
+anchor_bottom = 0.0
 margin_left = 326.0
+margin_top = 0.0
 margin_right = 469.0
-text = "17"
+margin_bottom = 143.0
+value = "17"
+
+[node name="AnimationPlayer" type="AnimationPlayer" parent="Cold"]
+anims/RESET = SubResource( 30 )
+anims/cold_beat = SubResource( 31 )
