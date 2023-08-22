@@ -169,9 +169,12 @@ expand = true
 stretch_mode = 6
 
 [node name="HotCold" parent="CentralFrame" instance=ExtResource( 11 )]
-margin_top = 43.0
+margin_top = 10.0
 margin_right = 0.0
-margin_bottom = -43.0
+margin_bottom = -42.0
+__meta__ = {
+"_editor_description_": ""
+}
 hot_numbers = PoolStringArray( "16", "28", "14" )
 
 [node name="Message" type="Label" parent="."]

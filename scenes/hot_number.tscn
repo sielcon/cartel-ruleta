@@ -1,53 +1,37 @@
-[gd_scene load_steps=14 format=2]
+[gd_scene load_steps=12 format=2]
 
 [ext_resource path="res://assets/fonts/vector/MyriadPro-Black.otf" type="DynamicFontData" id=1]
 [ext_resource path="res://assets/sprites/texture_number/base_hot_and_cold/base_num_hot.png" type="Texture" id=2]
 
-[sub_resource type="Shader" id=5]
+[sub_resource type="Shader" id=18]
 code = "shader_type canvas_item;
-
-uniform sampler2D mask_texture;
-uniform sampler2D color_texture;
-uniform sampler2D noise_texture;
 
 uniform float fire_speed;
 uniform float fire_aperture;
 
-varying vec2 _pos;
-
-void vertex(){
-    _pos = VERTEX;
-}
+uniform sampler2D noise_texture;
+uniform sampler2D color_texture;
 
 void fragment() {
 	vec4 pixel = texture(TEXTURE, UV);
 	if (pixel.a > 0.0) {
-		float mask = texture(mask_texture, UV).r;
 		float noise = texture(noise_texture, vec2(UV.x, UV.y + TIME * fire_speed)).r;
 		float fire_noise = UV.y * ((UV.y + fire_aperture) * noise - fire_aperture) * 20.0;
-		vec4 color = texture(color_texture, vec2(mask * fire_noise));
-		color.a = pixel.a;
-		COLOR = color;
+		vec3 color = pow(texture(color_texture, vec2(fire_noise)).rgb, vec3(1.5));
+	    COLOR = vec4(color, pixel.a);
 	} else {
 		COLOR = vec4(0.0);
 	}
 }"
 
 [sub_resource type="Gradient" id=13]
-colors = PoolColorArray( 1, 0.75, 0.3, 1, 1, 0.03, 0, 1 )
+colors = PoolColorArray( 1, 0.74902, 0.301961, 1, 1, 0.03, 0, 1 )
 
 [sub_resource type="GradientTexture" id=14]
 gradient = SubResource( 13 )
 
-[sub_resource type="Gradient" id=10]
-
-[sub_resource type="GradientTexture2D" id=11]
-flags = 6
-gradient = SubResource( 10 )
-fill_from = Vector2( 0, 0.325 )
-fill_to = Vector2( 0, 0 )
-
 [sub_resource type="OpenSimplexNoise" id=15]
+octaves = 4
 period = 46.0
 persistence = 1.0
 lacunarity = 4.0
@@ -57,12 +41,11 @@ seamless = true
 noise = SubResource( 15 )
 
 [sub_resource type="ShaderMaterial" id=8]
-shader = SubResource( 5 )
+shader = SubResource( 18 )
 shader_param/fire_speed = 0.15
-shader_param/fire_aperture = -0.988
-shader_param/mask_texture = SubResource( 11 )
-shader_param/color_texture = SubResource( 14 )
+shader_param/fire_aperture = -1.0
 shader_param/noise_texture = SubResource( 16 )
+shader_param/color_texture = SubResource( 14 )
 
 [sub_resource type="DynamicFont" id=9]
 size = 95
@@ -88,12 +71,24 @@ expand_margin_right = 5.0
 expand_margin_top = 5.0
 expand_margin_bottom = 5.0
 
-[node name="NumberHot" type="Label"]
+[node name="NumberHot" type="Control"]
+modulate = Color( 1.25, 1.25, 1.25, 1 )
 material = SubResource( 8 )
 anchor_right = 1.0
 anchor_bottom = 1.0
 margin_right = -937.0
 margin_bottom = -2437.0
+rect_min_size = Vector2( 143, 143 )
+size_flags_horizontal = 6
+size_flags_vertical = 2
+__meta__ = {
+"_editor_description_": ""
+}
+
+[node name="Label" type="Label" parent="."]
+material = SubResource( 8 )
+anchor_right = 1.0
+anchor_bottom = 1.0
 rect_min_size = Vector2( 143, 143 )
 size_flags_horizontal = 6
 size_flags_vertical = 2
