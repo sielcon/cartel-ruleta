@@ -2,15 +2,15 @@
 
 importer="texture"
 type="StreamTexture"
-path="res://.import/cheap.png-5eeecf744cb543c6430eeda2d0fc5e99.stex"
+path="res://.import/denom_mon_raz.png-240e8a5d2fb801f5dcd366167593014d.stex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://assets/sprites/cheap.png"
-dest_files=[ "res://.import/cheap.png-5eeecf744cb543c6430eeda2d0fc5e99.stex" ]
+source_file="res://assets/sprites/texture_number/chips/denom_mon_raz.png"
+dest_files=[ "res://.import/denom_mon_raz.png-240e8a5d2fb801f5dcd366167593014d.stex" ]
 
 [params]
 
@@ -31,5 +31,5 @@ process/invert_color=false
 process/normal_map_invert_y=false
 stream=false
 size_limit=0
-detect_3d=false
+detect_3d=true
 svg/scale=1.0

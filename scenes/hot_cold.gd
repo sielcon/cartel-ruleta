@@ -24,8 +24,7 @@ func set_hot_numbers(v: PoolStringArray):
 		var number_nodes = [$Hot/HBoxContainer/FirstNumberHot, $Hot/HBoxContainer/SecondNumberHot, $Hot/HBoxContainer/ThirdNumberHot]
 		for i in range(3):
 			if v[i].is_valid_integer():
-				number_nodes[i].text = v[i]
-				number_nodes[i].get_node("Border").text = v[i]
+				number_nodes[i].value = v[i]
 
 
 
@@ -37,5 +36,4 @@ func set_cold_numbers(v: PoolStringArray):
 		var number_nodes = [$Cold/VBoxContainer/FirstNumberCold, $Cold/VBoxContainer/SecondNumberCold, $Cold/VBoxContainer/ThirdNumberCold]
 		for i in range(3):
 			if v[i].is_valid_integer():
-				number_nodes[i].text = v[i]
-				number_nodes[i].get_node("Border").text = v[i]
+				number_nodes[i].value = v[i]

@@ -1,11 +1,12 @@
-[gd_scene load_steps=11 format=2]
+[gd_scene load_steps=12 format=2]
 
 [ext_resource path="res://assets/fonts/vector/MyriadPro-SemiboldSemiCn.otf" type="DynamicFontData" id=1]
-[ext_resource path="res://assets/sprites/cheap.png" type="Texture" id=2]
+[ext_resource path="res://assets/sprites/texture_number/chips/denom_mon_am.png" type="Texture" id=2]
 [ext_resource path="res://assets/fonts/vector/MyriadPro-BoldCond.otf" type="DynamicFontData" id=3]
 [ext_resource path="res://assets/sprites/logo.png" type="Texture" id=4]
 [ext_resource path="res://assets/fonts/vector/MyriadPro-BlackIt.otf" type="DynamicFontData" id=5]
 [ext_resource path="res://assets/fonts/vector/MyriadPro-BlackSemiCnIt.otf" type="DynamicFontData" id=6]
+[ext_resource path="res://scenes/header.gd" type="Script" id=7]
 
 [sub_resource type="DynamicFont" id=1]
 size = 95
@@ -35,6 +36,7 @@ custom_constants/margin_right = 18
 custom_constants/margin_top = 18
 custom_constants/margin_left = 18
 custom_constants/margin_bottom = 18
+script = ExtResource( 7 )
 __meta__ = {
 "_editor_description_": ""
 }
@@ -59,7 +61,7 @@ __meta__ = {
 "_edit_use_anchors_": true
 }
 
-[node name="Cheap" type="TextureRect" parent="HBoxContainer"]
+[node name="Chip" type="TextureRect" parent="HBoxContainer"]
 margin_left = 349.0
 margin_right = 694.0
 margin_bottom = 265.0
@@ -72,7 +74,7 @@ __meta__ = {
 "_edit_use_anchors_": true
 }
 
-[node name="Price" type="Label" parent="HBoxContainer/Cheap"]
+[node name="Price" type="Label" parent="HBoxContainer/Chip"]
 anchor_right = 1.0
 anchor_bottom = 1.0
 custom_colors/font_color = Color( 0, 0, 0, 1 )
@@ -81,7 +83,7 @@ text = "$1"
 align = 1
 valign = 1
 
-[node name="Money" type="Label" parent="HBoxContainer/Cheap"]
+[node name="Money" type="Label" parent="HBoxContainer/Chip"]
 anchor_left = 0.291353
 anchor_top = 0.656604
 anchor_right = 0.708647
