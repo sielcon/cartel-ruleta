@@ -16,4 +16,4 @@ states = {
 "3": ExtResource( 5 ),
 "4": ExtResource( 4 )
 }
-next = "2"
+next = "3"
