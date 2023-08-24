@@ -13,11 +13,12 @@ var current: Node
 
 
 func _ready():
-	pass
+	if not Engine.editor_hint:
+
 	# Auto-enter first state
-#	if states.size() > 0:
-#		next = states.keys()[0]
-#		enter_state()
+		if states.size() > 0:
+			next = states.keys()[0]
+			enter_state()
 
 
 func enter_state():

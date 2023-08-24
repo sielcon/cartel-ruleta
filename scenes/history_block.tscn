@@ -1,0 +1,259 @@
+[gd_scene load_steps=43 format=2]
+
+[ext_resource path="res://assets/sprites/texture_number/black_number/number_2.png" type="Texture" id=1]
+[ext_resource path="res://assets/sprites/texture_number/red_number/number_12.png" type="Texture" id=2]
+[ext_resource path="res://assets/sprites/texture_number/red_number/number_5.png" type="Texture" id=3]
+[ext_resource path="res://assets/sprites/texture_number/red_number/number_9.png" type="Texture" id=4]
+[ext_resource path="res://assets/sprites/texture_number/black_number/number_31.png" type="Texture" id=5]
+[ext_resource path="res://assets/sprites/texture_number/black_number/number_24.png" type="Texture" id=6]
+[ext_resource path="res://assets/sprites/texture_number/black_number/number_17.png" type="Texture" id=7]
+[ext_resource path="res://assets/sprites/texture_number/red_number/number_27.png" type="Texture" id=8]
+[ext_resource path="res://assets/sprites/texture_number/red_number/number_25.png" type="Texture" id=9]
+[ext_resource path="res://assets/sprites/texture_number/black_number/number_4.png" type="Texture" id=10]
+[ext_resource path="res://assets/sprites/texture_number/black_number/number_20.png" type="Texture" id=11]
+[ext_resource path="res://assets/sprites/texture_number/black_number/number_28.png" type="Texture" id=13]
+[ext_resource path="res://assets/sprites/texture_number/black_number/number_10.png" type="Texture" id=14]
+[ext_resource path="res://assets/sprites/texture_number/red_number/number_23.png" type="Texture" id=15]
+[ext_resource path="res://assets/sprites/texture_number/black_number/number_6.png" type="Texture" id=16]
+[ext_resource path="res://assets/sprites/texture_number/red_number/number_1.png" type="Texture" id=17]
+[ext_resource path="res://assets/sprites/texture_number/red_number/number_18.png" type="Texture" id=18]
+[ext_resource path="res://assets/sprites/texture_number/red_number/number_32.png" type="Texture" id=19]
+[ext_resource path="res://assets/sprites/texture_number/black_number/number_8.png" type="Texture" id=20]
+[ext_resource path="res://assets/sprites/texture_number/black_number/number_15.png" type="Texture" id=21]
+[ext_resource path="res://assets/sprites/texture_number/red_number/number_14.png" type="Texture" id=22]
+[ext_resource path="res://assets/sprites/texture_number/black_number/number_33.png" type="Texture" id=23]
+[ext_resource path="res://assets/sprites/texture_number/red_number/number_30.png" type="Texture" id=24]
+[ext_resource path="res://assets/sprites/texture_number/red_number/number_3.png" type="Texture" id=25]
+[ext_resource path="res://assets/sprites/texture_number/black_number/number_26.png" type="Texture" id=26]
+[ext_resource path="res://assets/sprites/texture_number/black_number/number_29.png" type="Texture" id=27]
+[ext_resource path="res://assets/sprites/texture_number/red_number/number_19.png" type="Texture" id=28]
+[ext_resource path="res://assets/sprites/texture_number/green_number/number_00.png" type="Texture" id=29]
+[ext_resource path="res://assets/sprites/texture_number/green_number/number_0.png" type="Texture" id=30]
+[ext_resource path="res://assets/sprites/texture_number/black_number/number_35.png" type="Texture" id=31]
+[ext_resource path="res://scenes/number_control.tscn" type="PackedScene" id=32]
+[ext_resource path="res://assets/sprites/texture_number/black_number/number_11.png" type="Texture" id=33]
+[ext_resource path="res://assets/sprites/texture_number/black_number/number_22.png" type="Texture" id=34]
+[ext_resource path="res://assets/sprites/texture_number/black_number/number_13.png" type="Texture" id=35]
+[ext_resource path="res://assets/sprites/texture_number/red_number/number_16.png" type="Texture" id=36]
+[ext_resource path="res://assets/sprites/texture_number/red_number/number_21.png" type="Texture" id=37]
+[ext_resource path="res://scenes/history_block.gd" type="Script" id=38]
+[ext_resource path="res://assets/sprites/texture_number/red_number/number_34.png" type="Texture" id=39]
+[ext_resource path="res://assets/sprites/texture_number/red_number/number_7.png" type="Texture" id=40]
+[ext_resource path="res://assets/sprites/texture_number/red_number/number_36.png" type="Texture" id=41]
+
+[sub_resource type="Animation" id=1]
+length = 0.001
+tracks/0/type = "value"
+tracks/0/path = NodePath("MarginContainer:custom_constants/margin_top")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/keys = {
+"times": PoolRealArray( 0 ),
+"transitions": PoolRealArray( 1 ),
+"update": 0,
+"values": [ -164 ]
+}
+tracks/1/type = "value"
+tracks/1/path = NodePath("MarginContainer:custom_constants/margin_bottom")
+tracks/1/interp = 1
+tracks/1/loop_wrap = true
+tracks/1/imported = false
+tracks/1/enabled = true
+tracks/1/keys = {
+"times": PoolRealArray( 0 ),
+"transitions": PoolRealArray( 1 ),
+"update": 0,
+"values": [ 0 ]
+}
+tracks/2/type = "value"
+tracks/2/path = NodePath("Number:modulate")
+tracks/2/interp = 1
+tracks/2/loop_wrap = true
+tracks/2/imported = false
+tracks/2/enabled = true
+tracks/2/keys = {
+"times": PoolRealArray( 0 ),
+"transitions": PoolRealArray( 1 ),
+"update": 0,
+"values": [ Color( 1, 1, 1, 1 ) ]
+}
+
+[sub_resource type="Animation" id=2]
+resource_name = "new_number"
+length = 2.0
+tracks/0/type = "value"
+tracks/0/path = NodePath("MarginContainer:custom_constants/margin_top")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/keys = {
+"times": PoolRealArray( 0, 1, 2 ),
+"transitions": PoolRealArray( 1, 1, 1 ),
+"update": 0,
+"values": [ -164, -164, 0 ]
+}
+tracks/1/type = "value"
+tracks/1/path = NodePath("MarginContainer:custom_constants/margin_bottom")
+tracks/1/interp = 1
+tracks/1/loop_wrap = true
+tracks/1/imported = false
+tracks/1/enabled = true
+tracks/1/keys = {
+"times": PoolRealArray( 0, 1, 2 ),
+"transitions": PoolRealArray( 1, 1, 1 ),
+"update": 0,
+"values": [ 0, 0, -164 ]
+}
+tracks/2/type = "value"
+tracks/2/path = NodePath("Number:modulate")
+tracks/2/interp = 1
+tracks/2/loop_wrap = true
+tracks/2/imported = false
+tracks/2/enabled = true
+tracks/2/keys = {
+"times": PoolRealArray( 0, 1, 2 ),
+"transitions": PoolRealArray( 1, 1, 1 ),
+"update": 0,
+"values": [ Color( 1, 1, 1, 1 ), Color( 1, 1, 1, 0 ), Color( 1, 1, 1, 1 ) ]
+}
+
+[node name="History" type="VBoxContainer"]
+anchor_left = 0.666667
+anchor_top = 0.15
+anchor_right = 0.983333
+anchor_bottom = 0.983333
+margin_top = -3.05176e-05
+margin_right = 18.0
+rect_scale = Vector2( 0.95, 1 )
+custom_constants/separation = 5
+script = ExtResource( 38 )
+__meta__ = {
+"_edit_use_anchors_": true,
+"_editor_description_": ""
+}
+next_number = "10"
+numbers = [ ExtResource( 29 ), ExtResource( 30 ), ExtResource( 17 ), ExtResource( 1 ), ExtResource( 25 ), ExtResource( 10 ), ExtResource( 3 ), ExtResource( 16 ), ExtResource( 40 ), ExtResource( 20 ), ExtResource( 4 ), ExtResource( 14 ), ExtResource( 33 ), ExtResource( 2 ), ExtResource( 35 ), ExtResource( 22 ), ExtResource( 21 ), ExtResource( 36 ), ExtResource( 7 ), ExtResource( 18 ), ExtResource( 28 ), ExtResource( 11 ), ExtResource( 37 ), ExtResource( 34 ), ExtResource( 15 ), ExtResource( 6 ), ExtResource( 9 ), ExtResource( 26 ), ExtResource( 8 ), ExtResource( 13 ), ExtResource( 27 ), ExtResource( 24 ), ExtResource( 5 ), ExtResource( 19 ), ExtResource( 23 ), ExtResource( 39 ), ExtResource( 31 ), ExtResource( 41 ) ]
+
+[node name="Number" type="TextureRect" parent="."]
+margin_right = 359.0
+margin_bottom = 282.0
+texture = ExtResource( 14 )
+stretch_mode = 6
+
+[node name="MarginContainer" type="MarginContainer" parent="."]
+margin_top = 287.0
+margin_right = 359.0
+margin_bottom = 2149.0
+rect_clip_content = true
+size_flags_horizontal = 3
+size_flags_vertical = 3
+custom_constants/margin_top = -164
+custom_constants/margin_bottom = 0
+
+[node name="VBoxContainer" type="VBoxContainer" parent="MarginContainer"]
+margin_top = -164.0
+margin_right = 359.0
+margin_bottom = 1862.0
+
+[node name="NumberControl12" parent="MarginContainer/VBoxContainer" instance=ExtResource( 32 )]
+anchor_right = 0.0
+anchor_bottom = 0.0
+margin_right = 359.0
+margin_bottom = 165.0
+value = "16"
+
+[node name="NumberControl" parent="MarginContainer/VBoxContainer" instance=ExtResource( 32 )]
+anchor_right = 0.0
+anchor_bottom = 0.0
+margin_top = 169.0
+margin_right = 359.0
+margin_bottom = 334.0
+value = "26"
+
+[node name="NumberControl2" parent="MarginContainer/VBoxContainer" instance=ExtResource( 32 )]
+anchor_right = 0.0
+anchor_bottom = 0.0
+margin_top = 338.0
+margin_right = 359.0
+margin_bottom = 503.0
+value = "0"
+
+[node name="NumberControl3" parent="MarginContainer/VBoxContainer" instance=ExtResource( 32 )]
+anchor_right = 0.0
+anchor_bottom = 0.0
+margin_top = 507.0
+margin_right = 359.0
+margin_bottom = 672.0
+value = "14"
+
+[node name="NumberControl4" parent="MarginContainer/VBoxContainer" instance=ExtResource( 32 )]
+anchor_right = 0.0
+anchor_bottom = 0.0
+margin_top = 676.0
+margin_right = 359.0
+margin_bottom = 841.0
+value = "8"
+
+[node name="NumberControl5" parent="MarginContainer/VBoxContainer" instance=ExtResource( 32 )]
+anchor_right = 0.0
+anchor_bottom = 0.0
+margin_top = 845.0
+margin_right = 359.0
+margin_bottom = 1011.0
+value = "30"
+
+[node name="NumberControl6" parent="MarginContainer/VBoxContainer" instance=ExtResource( 32 )]
+anchor_right = 0.0
+anchor_bottom = 0.0
+margin_top = 1015.0
+margin_right = 359.0
+margin_bottom = 1180.0
+value = "31"
+
+[node name="NumberControl7" parent="MarginContainer/VBoxContainer" instance=ExtResource( 32 )]
+anchor_right = 0.0
+anchor_bottom = 0.0
+margin_top = 1184.0
+margin_right = 359.0
+margin_bottom = 1349.0
+value = "18"
+
+[node name="NumberControl8" parent="MarginContainer/VBoxContainer" instance=ExtResource( 32 )]
+anchor_right = 0.0
+anchor_bottom = 0.0
+margin_top = 1353.0
+margin_right = 359.0
+margin_bottom = 1518.0
+value = "2"
+
+[node name="NumberControl9" parent="MarginContainer/VBoxContainer" instance=ExtResource( 32 )]
+anchor_right = 0.0
+anchor_bottom = 0.0
+margin_top = 1522.0
+margin_right = 359.0
+margin_bottom = 1687.0
+value = "9"
+
+[node name="NumberControl10" parent="MarginContainer/VBoxContainer" instance=ExtResource( 32 )]
+anchor_right = 0.0
+anchor_bottom = 0.0
+margin_top = 1691.0
+margin_right = 359.0
+margin_bottom = 1856.0
+value = "10"
+
+[node name="NumberControl11" parent="MarginContainer/VBoxContainer" instance=ExtResource( 32 )]
+anchor_right = 0.0
+anchor_bottom = 0.0
+margin_top = 1860.0
+margin_right = 359.0
+margin_bottom = 2026.0
+value = "10"
+
+[node name="AnimationPlayer" type="AnimationPlayer" parent="."]
+method_call_mode = 1
+anims/RESET = SubResource( 1 )
+anims/new_number = SubResource( 2 )

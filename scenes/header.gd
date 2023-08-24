@@ -68,3 +68,5 @@ func set_chip_value(v):
 			var formatted_value = "$%.1f" % new_v
 			$HBoxContainer/Chip/Price.text = "%s" % formatted_value.trim_suffix(".0")
 		$HBoxContainer/Chip/Price.text += suffix
+
+		$HBoxContainer/Chip/Price.update_size()

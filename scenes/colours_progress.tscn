@@ -149,3 +149,5 @@ margin_bottom = 222.0
 rect_min_size = Vector2( 59, 222 )
 texture = ExtResource( 2 )
 expand = true
+
+[node name="Tween" type="Tween" parent="."]
