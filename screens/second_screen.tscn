@@ -30,28 +30,29 @@ texture = ExtResource( 2 )
 margin_top = 336.0
 margin_bottom = -1604.0
 
-[node name="CentralFrame" type="TextureRect" parent="."]
-anchor_left = 0.00740741
+[node name="CentralFrame" type="Control" parent="."]
 anchor_top = 0.383333
-anchor_right = 1.00741
+anchor_right = 1.0
 anchor_bottom = 0.617054
-texture = ExtResource( 7 )
+margin_left = 20.0
+margin_top = 0.000854492
+margin_right = 20.0
+margin_bottom = 0.000976562
+script = ExtResource( 10 )
+__meta__ = {
+"_editor_description_": ""
+}
+time_per_item = 5.0
+is_on = true
+items = [ NodePath("NumberHorizontal"), NodePath("LogoInformation"), NodePath("Colores"), NodePath("LowHigh"), NodePath("ParImpar"), NodePath("Docenas"), NodePath("InformationScored") ]
+
+[node name="NumberHorizontal" type="Control" parent="CentralFrame"]
+anchor_left = -0.0351852
+anchor_right = 1.0
+anchor_bottom = 1.0
 __meta__ = {
 "_edit_use_anchors_": true
 }
-
-[node name="InformationControl" type="Node" parent="CentralFrame"]
-script = ExtResource( 10 )
-time_per_item = 2.0
-is_on = true
-items = [ NodePath("../NumberHorizontal"), NodePath("../LogoInformation"), NodePath("../Colores"), NodePath("../LowHigh"), NodePath("../ParImpar"), NodePath("../Docenas"), NodePath("../InformationScored") ]
-
-[node name="NumberHorizontal" type="Control" parent="CentralFrame"]
-visible = false
-anchor_right = 1.0
-anchor_bottom = 1.0
-margin_top = 6.10352e-05
-margin_bottom = 0.000610352
 
 [node name="Number" type="TextureRect" parent="CentralFrame/NumberHorizontal"]
 anchor_left = 0.047
@@ -78,39 +79,43 @@ custom_constants/separation = 40
 [node name="NumberControlVertical" parent="CentralFrame/NumberHorizontal/InformationNumber" instance=ExtResource( 11 )]
 anchor_right = 0.0
 anchor_bottom = 0.0
-margin_right = 150.0
+margin_right = 157.0
 margin_bottom = 536.0
 value = "16"
 
 [node name="NumberControlVertical2" parent="CentralFrame/NumberHorizontal/InformationNumber" instance=ExtResource( 11 )]
 anchor_right = 0.0
 anchor_bottom = 0.0
-margin_left = 190.0
-margin_right = 341.0
+margin_left = 197.0
+margin_right = 354.0
 margin_bottom = 536.0
 value = "0"
 
 [node name="NumberControlVertical3" parent="CentralFrame/NumberHorizontal/InformationNumber" instance=ExtResource( 11 )]
 anchor_right = 0.0
 anchor_bottom = 0.0
-margin_left = 381.0
-margin_right = 531.0
+margin_left = 394.0
+margin_right = 551.0
 margin_bottom = 536.0
 value = "26"
 
 [node name="NumberControlVertical4" parent="CentralFrame/NumberHorizontal/InformationNumber" instance=ExtResource( 11 )]
 anchor_right = 0.0
 anchor_bottom = 0.0
-margin_left = 571.0
-margin_right = 722.0
+margin_left = 591.0
+margin_right = 748.0
 margin_bottom = 536.0
 value = "14"
 
 [node name="LogoInformation" type="Control" parent="CentralFrame"]
-anchor_right = 1.0
+visible = false
+modulate = Color( 1, 1, 1, 0 )
+anchor_left = 0.00932836
+anchor_right = 0.983209
 anchor_bottom = 1.0
-margin_top = 6.10352e-05
-margin_bottom = 0.000610352
+__meta__ = {
+"_edit_use_anchors_": true
+}
 
 [node name="Logo" type="TextureRect" parent="CentralFrame/LogoInformation"]
 anchor_left = 0.5
@@ -126,64 +131,81 @@ expand = true
 
 [node name="Colores" parent="CentralFrame" instance=ExtResource( 8 )]
 visible = false
-anchor_left = 0.5
-anchor_top = 0.5
-anchor_right = 0.5
-anchor_bottom = 0.5
-margin_left = -476.001
-margin_top = -172.5
-margin_right = 459.999
-margin_bottom = 214.5
+modulate = Color( 1, 1, 1, 0 )
+anchor_left = 0.0597015
+anchor_top = 0.21393
+anchor_right = 0.932836
+anchor_bottom = 0.855721
+__meta__ = {
+"_edit_use_anchors_": true
+}
+min_value = 35
 red_value = 50
 green_value = 3
 black_value = 47
 
 [node name="LowHigh" parent="CentralFrame" instance=ExtResource( 9 )]
 visible = false
-anchor_left = 0.5
-anchor_top = 0.5
-anchor_right = 0.5
-anchor_bottom = 0.5
-margin_left = -476.001
-margin_top = -172.5
-margin_right = 459.999
-margin_bottom = 171.5
+modulate = Color( 1, 1, 1, 0 )
+anchor_left = 0.0597015
+anchor_top = 0.21393
+anchor_right = 0.932836
+anchor_bottom = 0.784411
+margin_bottom = 3.05176e-05
+__meta__ = {
+"_edit_use_anchors_": true
+}
 low_value = 49
 high_value = 51
 
 [node name="ParImpar" parent="CentralFrame" instance=ExtResource( 12 )]
 visible = false
-anchor_left = 0.5
-anchor_top = 0.5
-anchor_right = 0.5
-anchor_bottom = 0.5
-margin_left = -476.001
-margin_top = -171.5
-margin_right = 459.999
-margin_bottom = 172.5
+modulate = Color( 1, 1, 1, 0 )
+anchor_left = 0.0597015
+anchor_top = 0.215589
+anchor_right = 0.932836
+anchor_bottom = 0.78607
+__meta__ = {
+"_edit_use_anchors_": true
+}
 even_value = 42
 odd_value = 48
 
 [node name="Docenas" parent="CentralFrame" instance=ExtResource( 13 )]
 visible = false
-anchor_left = 0.5
-anchor_top = 0.5
-anchor_right = 0.5
-anchor_bottom = 0.5
-margin_left = -476.001
-margin_top = -258.5
-margin_right = 459.999
-margin_bottom = 257.5
+modulate = Color( 1, 1, 1, 0 )
+anchor_left = 0.0597015
+anchor_top = 0.0713101
+anchor_right = 0.932836
+anchor_bottom = 0.927032
+__meta__ = {
+"_edit_use_anchors_": true
+}
 first_value = 39
 second_value = 32
 third_value = 29
 
 [node name="InformationScored" parent="CentralFrame" instance=ExtResource( 14 )]
 visible = false
+modulate = Color( 1, 1, 1, 0 )
+anchor_left = 0.00925926
+anchor_right = 0.983333
 margin_left = 10.0
-margin_top = 6.10352e-05
-margin_right = -9.99988
-margin_bottom = 0.000610352
+margin_right = 10.0
+__meta__ = {
+"_edit_use_anchors_": true
+}
+
+[node name="TextureRect" type="TextureRect" parent="CentralFrame"]
+anchor_left = -0.0185185
+anchor_right = 0.981481
+anchor_bottom = 1.0
+texture = ExtResource( 7 )
+stretch_mode = 6
+__meta__ = {
+"_edit_use_anchors_": true,
+"_editor_description_": ""
+}
 
 [node name="SecondVideo" parent="." instance=ExtResource( 6 )]
 margin_top = 1608.0
