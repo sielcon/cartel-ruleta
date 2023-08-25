@@ -8,7 +8,7 @@ enum BoardType {
 	FRANCES_0,
 }
 
-export(BoardType) var board_type setget set_board_type
+export (BoardType) var board_type setget set_board_type
 export (PoolStringArray) var hot_values setget set_hot_values
 export (PoolStringArray) var cold_values setget set_cold_values
 

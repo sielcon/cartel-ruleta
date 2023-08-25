@@ -6,7 +6,8 @@
 [ext_resource path="res://shaders/hot_cold_number.shader" type="Shader" id=4]
 
 [sub_resource type="Gradient" id=13]
-colors = PoolColorArray( 1, 0.941176, 0.380392, 1, 1, 0.0392157, 0, 1 )
+offsets = PoolRealArray( 0, 0.728111, 1 )
+colors = PoolColorArray( 1, 0.941176, 0.380392, 1, 1, 0.0392157, 0, 1, 1, 0, 0, 1 )
 
 [sub_resource type="GradientTexture" id=14]
 gradient = SubResource( 13 )
@@ -26,7 +27,7 @@ shader = ExtResource( 4 )
 shader_param/speed = 0.15
 shader_param/aperture = -20.0
 shader_param/power = 1.5
-shader_param/y_offset = null
+shader_param/y_offset = 0.0
 shader_param/noise_texture = SubResource( 16 )
 shader_param/color_texture = SubResource( 14 )
 
