@@ -33,7 +33,7 @@ var black_numbers = [2,4,6,8,10,11,13,15,17,20,22,24,26,28,29,31,33,35]
 
 func set_board_type(v):
 	board_type = v
-	$Numbers.set_texture(board_textures[v])
+	$Numbers/TextureRect.set_texture(board_textures[v])
 	update_winner()
 
 
@@ -49,7 +49,7 @@ func update_winner():
 		var w = int(winner)
 		var number_position = numbers[board_type].find(winner)
 		var number_space = 360.0 / numbers[board_type].size()
-		$Numbers.set_rotation(-deg2rad(number_position * number_space))
+		$Numbers/TextureRect.set_rotation(-deg2rad(number_position * number_space))
 		if winner in ["0", "00"]:
 			$Information/Color.text = "Cero" if winner == "0" else "Doble\nCero"
 			$Information/OddEven.visible = false
