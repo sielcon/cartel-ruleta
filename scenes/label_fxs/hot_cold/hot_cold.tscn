@@ -1,9 +1,9 @@
 [gd_scene load_steps=31 format=2]
 
 [ext_resource path="res://assets/fonts/vector/MyriadPro-Black.otf" type="DynamicFontData" id=1]
-[ext_resource path="res://scenes/hot_number.tscn" type="PackedScene" id=2]
-[ext_resource path="res://scenes/cold_number.tscn" type="PackedScene" id=3]
-[ext_resource path="res://scenes/hot_cold.gd" type="Script" id=4]
+[ext_resource path="res://scenes/label_fxs/numbers/hot_number.tscn" type="PackedScene" id=2]
+[ext_resource path="res://scenes/label_fxs/numbers/cold_number.tscn" type="PackedScene" id=3]
+[ext_resource path="res://scenes/label_fxs/hot_cold/hot_cold.gd" type="Script" id=4]
 [ext_resource path="res://shaders/hot.shader" type="Shader" id=5]
 [ext_resource path="res://shaders/cold.shader" type="Shader" id=6]
 

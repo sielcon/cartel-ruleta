@@ -9,7 +9,7 @@
 [ext_resource path="res://assets/sprites/texture_progress/columns/column_celeste/right/right_center_celeste.png" type="Texture" id=9]
 [ext_resource path="res://assets/sprites/texture_progress/columns/column_celeste/center/center_bottom_celeste.png" type="Texture" id=10]
 [ext_resource path="res://assets/fonts/vector/MyriadPro-BoldCond.otf" type="DynamicFontData" id=11]
-[ext_resource path="res://scenes/dozens.gd" type="Script" id=12]
+[ext_resource path="res://scenes/dozens/dozens.gd" type="Script" id=12]
 
 [sub_resource type="DynamicFont" id=1]
 size = 96

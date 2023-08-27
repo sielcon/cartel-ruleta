@@ -8,7 +8,7 @@
 [ext_resource path="res://assets/sprites/texture_progress/odd_even/odd/odd_left_green.png" type="Texture" id=6]
 [ext_resource path="res://assets/fonts/bitmap/myriad_135 titulos grandes/myriad_135.fnt" type="BitmapFont" id=7]
 [ext_resource path="res://assets/fonts/vector/MyriadPro-BoldCond.otf" type="DynamicFontData" id=8]
-[ext_resource path="res://scenes/odd_even.gd" type="Script" id=9]
+[ext_resource path="res://scenes/odd_even/odd_even.gd" type="Script" id=9]
 
 [sub_resource type="DynamicFont" id=1]
 size = 96

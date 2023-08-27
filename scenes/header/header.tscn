@@ -6,7 +6,7 @@
 [ext_resource path="res://assets/sprites/logo.png" type="Texture" id=4]
 [ext_resource path="res://assets/fonts/vector/MyriadPro-BlackIt.otf" type="DynamicFontData" id=5]
 [ext_resource path="res://assets/fonts/vector/MyriadPro-BlackSemiCnIt.otf" type="DynamicFontData" id=6]
-[ext_resource path="res://scenes/header.gd" type="Script" id=7]
+[ext_resource path="res://scenes/header/header.gd" type="Script" id=7]
 [ext_resource path="res://scenes/autoresize_font.gd" type="Script" id=8]
 
 [sub_resource type="DynamicFont" id=7]

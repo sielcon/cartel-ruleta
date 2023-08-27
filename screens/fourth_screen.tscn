@@ -4,8 +4,8 @@
 [ext_resource path="res://assets/sprites/background_fourth_screen.png" type="Texture" id=2]
 [ext_resource path="res://assets/fonts/bitmap/MyriadPro-BoldSemiCn 155/MyriadPro-BoldSemiCn 155.fnt" type="BitmapFont" id=3]
 [ext_resource path="res://assets/fonts/bitmap/MyriadPro-BoldSemiCn 200/MyriadPro-BoldSemiCn 200.fnt" type="BitmapFont" id=4]
-[ext_resource path="res://scenes/big_ruleta.tscn" type="PackedScene" id=5]
-[ext_resource path="res://scenes/header2.gd" type="Script" id=6]
+[ext_resource path="res://scenes/big_ruleta/big_ruleta.tscn" type="PackedScene" id=5]
+[ext_resource path="res://scenes/header/header.gd" type="Script" id=6]
 
 [sub_resource type="Animation" id=2]
 length = 0.001

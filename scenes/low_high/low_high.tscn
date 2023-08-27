@@ -8,7 +8,7 @@
 [ext_resource path="res://assets/sprites/texture_progress/low_high/high/high_left_violet.png" type="Texture" id=6]
 [ext_resource path="res://assets/sprites/texture_progress/low_high/low/low_left_violet.png" type="Texture" id=7]
 [ext_resource path="res://assets/fonts/vector/MyriadPro-BoldCond.otf" type="DynamicFontData" id=8]
-[ext_resource path="res://scenes/low_high.gd" type="Script" id=9]
+[ext_resource path="res://scenes/low_high/low_high.gd" type="Script" id=9]
 
 [sub_resource type="DynamicFont" id=1]
 size = 96
