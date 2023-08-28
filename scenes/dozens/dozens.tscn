@@ -33,6 +33,9 @@ size_flags_horizontal = 3
 size_flags_vertical = 3
 size_flags_stretch_ratio = 2.0
 script = ExtResource( 12 )
+first_column = NodePath("ColumnsProgressCeleste/LeftColumn")
+second_column = NodePath("ColumnsProgressCeleste/CenterColumn")
+third_column = NodePath("ColumnsProgressCeleste/RightColumn")
 
 [node name="Dozens" type="Label" parent="."]
 margin_right = 1080.0

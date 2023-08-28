@@ -27,6 +27,8 @@ size_flags_horizontal = 3
 size_flags_vertical = 3
 size_flags_stretch_ratio = 2.0
 script = ExtResource( 9 )
+first_group = NodePath("LowHighViolet/LowCenter")
+second_group = NodePath("LowHighViolet/HighCenter")
 
 [node name="LowHigh" type="Label" parent="."]
 margin_right = 1080.0

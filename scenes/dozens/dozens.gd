@@ -5,6 +5,10 @@ export (int, 0, 100) var first_value setget set_first_value
 export (int, 0, 100) var second_value setget set_second_value
 export (int, 0, 100) var third_value setget set_third_value
 
+export (NodePath) var first_column
+export (NodePath) var second_column
+export (NodePath) var third_column
+
 export (float, 0, 120) var tween_duration
 export (float, 0, 120) var tween_delay
 export (bool) var tween_values setget tween_values
@@ -16,61 +20,42 @@ func _ready():
 
 func set_first_value(v: int):
 	first_value = v
-	if has_node("ColumnsProgressCeleste/LeftColumn"):
-		var height_ratio = rect_size.y / ProjectSettings.get("display/window/size/height")
-		if height_ratio > 0.0:
-			var value01 = v / 100.0
-			$ColumnsProgressCeleste/LeftColumn/Control.size_flags_stretch_ratio = (1 - value01) * height_ratio
-			$ColumnsProgressCeleste/LeftColumn/Center.size_flags_stretch_ratio = value01 / height_ratio
-			$ColumnsProgressCeleste/LeftColumn/Center/Label.text = String(v) + "%"
+	update_value(first_column, v)
 
 
 func set_second_value(v: int):
 	second_value = v
-	if has_node("ColumnsProgressCeleste/CenterColumn"):
-		var height_ratio = rect_size.y / ProjectSettings.get("display/window/size/height")
-		if height_ratio > 0.0:
-			var value01 = v / 100.0
-			$ColumnsProgressCeleste/CenterColumn/Control.size_flags_stretch_ratio = (1 - value01) * height_ratio
-			$ColumnsProgressCeleste/CenterColumn/Center.size_flags_stretch_ratio = value01 / height_ratio
-			$ColumnsProgressCeleste/CenterColumn/Center/Label.text = String(v) + "%"
+	update_value(second_column, v)
 
 
 func set_third_value(v: int):
 	third_value = v
-	if has_node("ColumnsProgressCeleste/RightColumn"):
+	update_value(third_column, v)
+
+
+func update_value(column, value):
+	if has_node(column):
+		var column_node = get_node(column)
 		var height_ratio = rect_size.y / ProjectSettings.get("display/window/size/height")
 		if height_ratio > 0.0:
-			var value01 = v / 100.0
-			$ColumnsProgressCeleste/RightColumn/Control.size_flags_stretch_ratio = (1 - value01) * height_ratio
-			$ColumnsProgressCeleste/RightColumn/Center.size_flags_stretch_ratio = value01 / height_ratio
-			$ColumnsProgressCeleste/RightColumn/Center/Label.text = String(v) + "%"
+			var value01 = value / 100.0
+			column_node.get_node("Control").size_flags_stretch_ratio = (1 - value01) * height_ratio
+			column_node.get_node("Center").size_flags_stretch_ratio = value01 / height_ratio
+			column_node.get_node("Center/Label").text = String(value) + "%"
 
 
 func on_item_rect_changed():
-	if has_node("ColumnsProgressCeleste"):
-		set_first_value(first_value)
-		set_second_value(second_value)
-		set_third_value(third_value)
+	update_value(first_column, first_value)
+	update_value(second_column, second_value)
+	update_value(third_column, third_value)
 
 
 func tween_values(v):
-	if has_node("ColumnsProgressCeleste/LeftColumn"):
-		$ColumnsProgressCeleste/LeftColumn/Control.size_flags_stretch_ratio = 1
-		$ColumnsProgressCeleste/LeftColumn/Center.size_flags_stretch_ratio = 0
-		$ColumnsProgressCeleste/LeftColumn/Center/Label.text = "0%"
-
-	if has_node("ColumnsProgressCeleste/CenterColumn"):
-		$ColumnsProgressCeleste/CenterColumn/Control.size_flags_stretch_ratio = 1
-		$ColumnsProgressCeleste/CenterColumn/Center.size_flags_stretch_ratio = 0
-		$ColumnsProgressCeleste/CenterColumn/Center/Label.text = "0%"
-
-	if has_node("ColumnsProgressCeleste/RightColumn"):
-		$ColumnsProgressCeleste/RightColumn/Control.size_flags_stretch_ratio = 1
-		$ColumnsProgressCeleste/RightColumn/Center.size_flags_stretch_ratio = 0
-		$ColumnsProgressCeleste/RightColumn/Center/Label.text = "0%"
-
 	if has_node("Tween"):
+		update_value(first_column, 0)
+		update_value(second_column, 0)
+		update_value(third_column, 0)
+
 		$Tween.interpolate_method(self, "set_first_value", 0, first_value, tween_duration, Tween.TRANS_LINEAR, Tween.EASE_IN, tween_delay)
 		$Tween.interpolate_method(self, "set_second_value", 0, second_value, tween_duration, Tween.TRANS_LINEAR, Tween.EASE_IN, tween_delay)
 		$Tween.interpolate_method(self, "set_third_value", 0, third_value, tween_duration, Tween.TRANS_LINEAR, Tween.EASE_IN, tween_delay)
