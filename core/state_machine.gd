@@ -22,17 +22,20 @@ func _ready():
 
 
 func enter_state():
-	if current and is_instance_valid(current):
-		current.queue_free()
-
 	if states.has(next):
 		current = states[next].instance()
 		add_child(current)
+		current.transition_in(true)
 
 
 func exit_state():
 	if next != null:
+		var old = current
+		current.transition_out(true)
 		enter_state()
+
+		yield(old, "exited")
+		old.queue_free()
 
 
 func switch_state(state, exit_current = false):

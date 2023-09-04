@@ -61,7 +61,7 @@ func on_item_rect_changed():
 	# Update everyones pivot point
 	var center = Vector2(rect_size.x, rect_size.y) / 2.0
 	var all_needles = $Needles.get_children()
-	all_needles.append_array([$HotNeedle, $ColdNeedle])
+	all_needles.append_array([$Needles, $HotNeedle, $ColdNeedle])
 
 	for needle in all_needles:
 		needle.rect_pivot_offset = center

@@ -1,13 +1,5 @@
 tool
-extends Control
-
-
-export (bool) var transition_in setget transition_in
-
-
-# Called when the node enters the scene tree for the first time.
-func _ready():
-	pass # Replace with function body.
+extends "res://screens/screens.gd"
 
 
 func transition_in(v):
@@ -19,3 +11,8 @@ func transition_in(v):
 	$History.animate_next_number(true)
 
 	$AnimationPlayer.play("in")
+
+
+func transition_out(v):
+	$AnimationPlayer.play("out")
+	$AnimationPlayer.connect("animation_finished", self, "emit_signal", ["exited"])
