@@ -15,4 +15,5 @@ func transition_in(v):
 
 func transition_out(v):
 	$AnimationPlayer.play("out")
-	$AnimationPlayer.connect("animation_finished", self, "emit_signal", ["exited"])
+	yield($AnimationPlayer, "animation_finished")
+	emit_signal("exited")

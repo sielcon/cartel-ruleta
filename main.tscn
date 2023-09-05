@@ -2,7 +2,7 @@
 
 [ext_resource path="res://core/state_machine.gd" type="Script" id=1]
 [ext_resource path="res://screens/first_screen/first_screen.tscn" type="PackedScene" id=2]
-[ext_resource path="res://screens/second_screen.tscn" type="PackedScene" id=3]
+[ext_resource path="res://screens/second_screen/second_screen.tscn" type="PackedScene" id=3]
 [ext_resource path="res://screens/fourth_screen.tscn" type="PackedScene" id=4]
 [ext_resource path="res://screens/third_screen.tscn" type="PackedScene" id=5]
 
@@ -16,4 +16,4 @@ states = {
 "3": ExtResource( 5 ),
 "4": ExtResource( 4 )
 }
-next = "3"
+next = "2"

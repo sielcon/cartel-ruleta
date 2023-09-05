@@ -1,0 +1,464 @@
+[gd_scene load_steps=20 format=2]
+
+[ext_resource path="res://scenes/timed_swapper.gd" type="Script" id=1]
+[ext_resource path="res://assets/sprites/texture_number/red_number/number_23.png" type="Texture" id=2]
+[ext_resource path="res://screens/second_screen/second_screen.gd" type="Script" id=3]
+[ext_resource path="res://scenes/video_control/video_control.tscn" type="PackedScene" id=4]
+[ext_resource path="res://scenes/colours_progress/colours_progress.tscn" type="PackedScene" id=5]
+[ext_resource path="res://assets/sprites/central_frame.png" type="Texture" id=6]
+[ext_resource path="res://scenes/dozens/dozens.tscn" type="PackedScene" id=7]
+[ext_resource path="res://assets/sprites/background_two.png" type="Texture" id=8]
+[ext_resource path="res://assets/fonts/bitmap/hevetica denom num/hevetica denom num.fnt" type="BitmapFont" id=9]
+[ext_resource path="res://scenes/odd_even/odd_even.tscn" type="PackedScene" id=10]
+[ext_resource path="res://scenes/low_high/low_high.tscn" type="PackedScene" id=11]
+[ext_resource path="res://scenes/information_scored/information_scored.tscn" type="PackedScene" id=12]
+[ext_resource path="res://scenes/header/header.tscn" type="PackedScene" id=13]
+[ext_resource path="res://assets/sprites/logo.png" type="Texture" id=14]
+[ext_resource path="res://scenes/history_block/number_control_vertical/number_control_vertical.tscn" type="PackedScene" id=15]
+
+[sub_resource type="Animation" id=1]
+length = 0.001
+tracks/0/type = "value"
+tracks/0/path = NodePath("Background:modulate")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/keys = {
+"times": PoolRealArray( 0 ),
+"transitions": PoolRealArray( 1 ),
+"update": 0,
+"values": [ Color( 1, 1, 1, 0 ) ]
+}
+tracks/1/type = "value"
+tracks/1/path = NodePath("FirstVideo:modulate")
+tracks/1/interp = 1
+tracks/1/loop_wrap = true
+tracks/1/imported = false
+tracks/1/enabled = true
+tracks/1/keys = {
+"times": PoolRealArray( 0 ),
+"transitions": PoolRealArray( 1 ),
+"update": 0,
+"values": [ Color( 1, 1, 1, 0 ) ]
+}
+tracks/2/type = "value"
+tracks/2/path = NodePath("SecondVideo:modulate")
+tracks/2/interp = 1
+tracks/2/loop_wrap = true
+tracks/2/imported = false
+tracks/2/enabled = true
+tracks/2/keys = {
+"times": PoolRealArray( 0 ),
+"transitions": PoolRealArray( 1 ),
+"update": 0,
+"values": [ Color( 1, 1, 1, 0 ) ]
+}
+tracks/3/type = "value"
+tracks/3/path = NodePath("CentralFrame:modulate")
+tracks/3/interp = 1
+tracks/3/loop_wrap = true
+tracks/3/imported = false
+tracks/3/enabled = true
+tracks/3/keys = {
+"times": PoolRealArray( 0 ),
+"transitions": PoolRealArray( 1 ),
+"update": 0,
+"values": [ Color( 1, 1, 1, 0 ) ]
+}
+tracks/4/type = "value"
+tracks/4/path = NodePath("Message:percent_visible")
+tracks/4/interp = 1
+tracks/4/loop_wrap = true
+tracks/4/imported = false
+tracks/4/enabled = true
+tracks/4/keys = {
+"times": PoolRealArray( 0 ),
+"transitions": PoolRealArray( 1 ),
+"update": 0,
+"values": [ 0.0 ]
+}
+tracks/5/type = "value"
+tracks/5/path = NodePath("Message:modulate")
+tracks/5/interp = 1
+tracks/5/loop_wrap = true
+tracks/5/imported = false
+tracks/5/enabled = true
+tracks/5/keys = {
+"times": PoolRealArray( 0 ),
+"transitions": PoolRealArray( 1 ),
+"update": 0,
+"values": [ Color( 1, 1, 1, 1 ) ]
+}
+
+[sub_resource type="Animation" id=2]
+resource_name = "in"
+length = 0.6
+step = 0.12
+tracks/0/type = "value"
+tracks/0/path = NodePath("Background:modulate")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/keys = {
+"times": PoolRealArray( 0, 0.12, 0.36 ),
+"transitions": PoolRealArray( 1, 1, 1 ),
+"update": 0,
+"values": [ Color( 1, 1, 1, 0 ), Color( 1, 1, 1, 0 ), Color( 1, 1, 1, 1 ) ]
+}
+tracks/1/type = "value"
+tracks/1/path = NodePath("FirstVideo:modulate")
+tracks/1/interp = 1
+tracks/1/loop_wrap = true
+tracks/1/imported = false
+tracks/1/enabled = true
+tracks/1/keys = {
+"times": PoolRealArray( 0, 0.36, 0.48 ),
+"transitions": PoolRealArray( 1, 1, 1 ),
+"update": 0,
+"values": [ Color( 1, 1, 1, 0 ), Color( 1, 1, 1, 0 ), Color( 1, 1, 1, 1 ) ]
+}
+tracks/2/type = "value"
+tracks/2/path = NodePath("SecondVideo:modulate")
+tracks/2/interp = 1
+tracks/2/loop_wrap = true
+tracks/2/imported = false
+tracks/2/enabled = true
+tracks/2/keys = {
+"times": PoolRealArray( 0, 0.36, 0.48 ),
+"transitions": PoolRealArray( 1, 1, 1 ),
+"update": 0,
+"values": [ Color( 1, 1, 1, 0 ), Color( 1, 1, 1, 0 ), Color( 1, 1, 1, 1 ) ]
+}
+tracks/3/type = "value"
+tracks/3/path = NodePath("CentralFrame:modulate")
+tracks/3/interp = 1
+tracks/3/loop_wrap = true
+tracks/3/imported = false
+tracks/3/enabled = true
+tracks/3/keys = {
+"times": PoolRealArray( 0, 0.48, 0.6 ),
+"transitions": PoolRealArray( 1, 1, 1 ),
+"update": 0,
+"values": [ Color( 1, 1, 1, 0 ), Color( 1, 1, 1, 0 ), Color( 1, 1, 1, 1 ) ]
+}
+
+[sub_resource type="Animation" id=3]
+resource_name = "out"
+length = 0.36
+step = 0.12
+tracks/0/type = "value"
+tracks/0/path = NodePath("Background:modulate")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/keys = {
+"times": PoolRealArray( 0, 0.24, 0.36 ),
+"transitions": PoolRealArray( 1, 1, 1 ),
+"update": 0,
+"values": [ Color( 1, 1, 1, 1 ), Color( 1, 1, 1, 1 ), Color( 1, 1, 1, 0 ) ]
+}
+tracks/1/type = "value"
+tracks/1/path = NodePath("FirstVideo:modulate")
+tracks/1/interp = 1
+tracks/1/loop_wrap = true
+tracks/1/imported = false
+tracks/1/enabled = true
+tracks/1/keys = {
+"times": PoolRealArray( 0, 0.24 ),
+"transitions": PoolRealArray( 1, 1 ),
+"update": 0,
+"values": [ Color( 1, 1, 1, 1 ), Color( 1, 1, 1, 0 ) ]
+}
+tracks/2/type = "value"
+tracks/2/path = NodePath("CentralFrame:modulate")
+tracks/2/interp = 1
+tracks/2/loop_wrap = true
+tracks/2/imported = false
+tracks/2/enabled = true
+tracks/2/keys = {
+"times": PoolRealArray( 0, 0.24 ),
+"transitions": PoolRealArray( 1, 1 ),
+"update": 0,
+"values": [ Color( 1, 1, 1, 1 ), Color( 1, 1, 1, 0 ) ]
+}
+tracks/3/type = "value"
+tracks/3/path = NodePath("SecondVideo:modulate")
+tracks/3/interp = 1
+tracks/3/loop_wrap = true
+tracks/3/imported = false
+tracks/3/enabled = true
+tracks/3/keys = {
+"times": PoolRealArray( 0, 0.24 ),
+"transitions": PoolRealArray( 1, 1 ),
+"update": 0,
+"values": [ Color( 1, 1, 1, 1 ), Color( 1, 1, 1, 0 ) ]
+}
+tracks/4/type = "value"
+tracks/4/path = NodePath("Message:modulate")
+tracks/4/interp = 1
+tracks/4/loop_wrap = true
+tracks/4/imported = false
+tracks/4/enabled = true
+tracks/4/keys = {
+"times": PoolRealArray( 0, 0.24 ),
+"transitions": PoolRealArray( 1, 1 ),
+"update": 0,
+"values": [ Color( 1, 1, 1, 1 ), Color( 1, 1, 1, 0 ) ]
+}
+
+[sub_resource type="Animation" id=4]
+resource_name = "show_msg"
+length = 0.36
+step = 0.12
+tracks/0/type = "value"
+tracks/0/path = NodePath("Message:percent_visible")
+tracks/0/interp = 2
+tracks/0/loop_wrap = true
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/keys = {
+"times": PoolRealArray( 0, 0.36 ),
+"transitions": PoolRealArray( 1, 1 ),
+"update": 0,
+"values": [ 0.0, 1.0 ]
+}
+
+[node name="SecondScreen" type="Control"]
+anchor_right = 1.0
+anchor_bottom = 1.0
+script = ExtResource( 3 )
+
+[node name="Background" type="TextureRect" parent="."]
+modulate = Color( 1, 1, 1, 0 )
+anchor_right = 1.0
+anchor_bottom = 1.0
+texture = ExtResource( 8 )
+
+[node name="Header" parent="." instance=ExtResource( 13 )]
+
+[node name="FirstVideo" parent="." instance=ExtResource( 4 )]
+modulate = Color( 1, 1, 1, 0 )
+anchor_top = 0.130233
+anchor_bottom = 0.378295
+margin_bottom = -6.10352e-05
+__meta__ = {
+"_edit_use_anchors_": true
+}
+
+[node name="CentralFrame" type="Control" parent="."]
+modulate = Color( 1, 1, 1, 0 )
+anchor_top = 0.383333
+anchor_right = 1.0
+anchor_bottom = 0.617054
+margin_left = 20.0
+margin_top = 0.000854492
+margin_right = 20.0
+margin_bottom = 0.000976562
+script = ExtResource( 1 )
+__meta__ = {
+"_editor_description_": ""
+}
+time_per_item = 5.0
+items = [ NodePath("NumberHorizontal"), NodePath("LogoInformation"), NodePath("Colores"), NodePath("LowHigh"), NodePath("ParImpar"), NodePath("Docenas"), NodePath("InformationScored") ]
+
+[node name="NumberHorizontal" type="Control" parent="CentralFrame"]
+anchor_left = -0.0314815
+anchor_right = 1.0037
+anchor_bottom = 1.0
+__meta__ = {
+"_edit_use_anchors_": true
+}
+
+[node name="Number" type="TextureRect" parent="CentralFrame/NumberHorizontal"]
+anchor_left = 0.047
+anchor_top = 0.249
+anchor_right = 0.294
+anchor_bottom = 0.716
+margin_left = -0.00800323
+margin_top = -0.147003
+margin_right = 0.18399
+margin_bottom = 0.251984
+texture = ExtResource( 2 )
+
+[node name="InformationNumber" type="HBoxContainer" parent="CentralFrame/NumberHorizontal"]
+anchor_left = 0.293
+anchor_top = 0.058
+anchor_right = 0.962
+anchor_bottom = 0.934
+margin_left = 0.247986
+margin_top = 0.0259972
+margin_right = 0.431946
+margin_bottom = 7.79797
+custom_constants/separation = 40
+
+[node name="NumberControlVertical" parent="CentralFrame/NumberHorizontal/InformationNumber" instance=ExtResource( 15 )]
+anchor_right = 0.0
+anchor_bottom = 0.0
+margin_right = 157.0
+margin_bottom = 536.0
+value = "16"
+
+[node name="NumberControlVertical2" parent="CentralFrame/NumberHorizontal/InformationNumber" instance=ExtResource( 15 )]
+anchor_right = 0.0
+anchor_bottom = 0.0
+margin_left = 197.0
+margin_right = 354.0
+margin_bottom = 536.0
+value = "0"
+
+[node name="NumberControlVertical3" parent="CentralFrame/NumberHorizontal/InformationNumber" instance=ExtResource( 15 )]
+anchor_right = 0.0
+anchor_bottom = 0.0
+margin_left = 394.0
+margin_right = 551.0
+margin_bottom = 536.0
+value = "26"
+
+[node name="NumberControlVertical4" parent="CentralFrame/NumberHorizontal/InformationNumber" instance=ExtResource( 15 )]
+anchor_right = 0.0
+anchor_bottom = 0.0
+margin_left = 591.0
+margin_right = 748.0
+margin_bottom = 536.0
+value = "14"
+
+[node name="LogoInformation" type="Control" parent="CentralFrame"]
+visible = false
+modulate = Color( 1, 1, 1, 0 )
+anchor_left = -0.0185185
+anchor_right = 0.981481
+anchor_bottom = 1.0
+margin_left = 20.0
+margin_right = 20.0
+__meta__ = {
+"_edit_use_anchors_": true
+}
+
+[node name="Logo" type="TextureRect" parent="CentralFrame/LogoInformation"]
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+margin_left = -527.0
+margin_top = -296.5
+margin_right = 527.0
+margin_bottom = 296.5
+texture = ExtResource( 14 )
+expand = true
+
+[node name="Colores" parent="CentralFrame" instance=ExtResource( 5 )]
+visible = false
+modulate = Color( 1, 1, 1, 0 )
+anchor_left = 0.0314815
+anchor_top = 0.21393
+anchor_right = 0.931481
+anchor_bottom = 0.855721
+margin_left = 20.0
+margin_right = 20.0001
+__meta__ = {
+"_edit_use_anchors_": true
+}
+min_value = 35
+red_value = 50
+green_value = 3
+black_value = 47
+
+[node name="LowHigh" parent="CentralFrame" instance=ExtResource( 11 )]
+visible = false
+modulate = Color( 1, 1, 1, 0 )
+anchor_left = 0.0314815
+anchor_top = 0.21393
+anchor_right = 0.931481
+anchor_bottom = 0.784411
+margin_left = 20.0
+margin_right = 20.0005
+margin_bottom = -3.05176e-05
+__meta__ = {
+"_edit_use_anchors_": true
+}
+first_value = 55
+second_value = 45
+
+[node name="ParImpar" parent="CentralFrame" instance=ExtResource( 10 )]
+visible = false
+modulate = Color( 1, 1, 1, 0 )
+anchor_left = 0.0314815
+anchor_top = 0.215589
+anchor_right = 0.931482
+anchor_bottom = 0.786069
+margin_right = 0.000427246
+__meta__ = {
+"_edit_use_anchors_": true
+}
+first_value = 47
+second_value = 53
+
+[node name="Docenas" parent="CentralFrame" instance=ExtResource( 7 )]
+visible = false
+modulate = Color( 1, 1, 1, 0 )
+anchor_left = 0.0222222
+anchor_top = 0.0713101
+anchor_right = 0.948148
+anchor_bottom = 0.927031
+margin_left = -20.0
+margin_right = -20.0
+__meta__ = {
+"_edit_use_anchors_": true
+}
+first_value = 39
+second_value = 32
+third_value = 29
+
+[node name="InformationScored" parent="CentralFrame" instance=ExtResource( 12 )]
+visible = false
+modulate = Color( 1, 1, 1, 0 )
+anchor_right = 0.974074
+margin_left = 20.0
+margin_right = 20.0001
+__meta__ = {
+"_edit_use_anchors_": true
+}
+
+[node name="TextureRect" type="TextureRect" parent="CentralFrame"]
+anchor_left = -0.0185185
+anchor_right = 0.981481
+anchor_bottom = 1.0
+texture = ExtResource( 6 )
+stretch_mode = 6
+__meta__ = {
+"_edit_use_anchors_": true,
+"_editor_description_": ""
+}
+
+[node name="SecondVideo" parent="." instance=ExtResource( 4 )]
+modulate = Color( 1, 1, 1, 0 )
+anchor_top = 0.623256
+anchor_bottom = 0.883721
+margin_top = 0.00012207
+margin_bottom = 0.0
+__meta__ = {
+"_edit_use_anchors_": true
+}
+
+[node name="Message" type="Label" parent="."]
+anchor_top = 0.883333
+anchor_right = 1.0
+anchor_bottom = 1.0
+custom_fonts/font = ExtResource( 9 )
+text = "No mas apuestas!"
+align = 1
+valign = 1
+uppercase = true
+percent_visible = 0.0
+__meta__ = {
+"_edit_use_anchors_": true
+}
+
+[node name="AnimationPlayer" type="AnimationPlayer" parent="."]
+anims/RESET = SubResource( 1 )
+anims/in = SubResource( 2 )
+anims/out = SubResource( 3 )
+anims/show_msg = SubResource( 4 )

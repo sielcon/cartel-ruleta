@@ -31,20 +31,19 @@ func enter_state():
 func exit_state():
 	if next != null:
 		var old = current
-		current.transition_out(true)
 		enter_state()
 
-		yield(old, "exited")
-		old.queue_free()
+		if old:
+			old.transition_out(true)
+			yield(old, "exited")
+			old.queue_free()
 
 
 func switch_state(state, exit_current = false):
 	next = state
-
-	if exit_current:
-		exit_state()
+	exit_state()
 
 
 func debug_switch_to_next(_v: bool):
 	if not next.empty():
-		enter_state()
+		switch_state(next)
