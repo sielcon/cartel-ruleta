@@ -294,7 +294,7 @@ anchor_bottom = 0.0
 margin_left = 188.0
 margin_right = 331.0
 margin_bottom = 143.0
-value = "28"
+value = "32"
 
 [node name="ThirdNumberHot" parent="Hot/HBoxContainer" instance=ExtResource( 2 )]
 anchor_right = 0.0
@@ -401,7 +401,7 @@ margin_left = 50.0
 margin_top = 0.0
 margin_right = 193.0
 margin_bottom = 143.0
-value = "35"
+value = "32"
 
 [node name="SecondNumberCold" parent="Cold/VBoxContainer" instance=ExtResource( 3 )]
 anchor_left = 0.0
