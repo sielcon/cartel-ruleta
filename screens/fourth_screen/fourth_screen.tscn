@@ -7,6 +7,8 @@
 [ext_resource path="res://scenes/ruletas/big_ruleta/big_ruleta.tscn" type="PackedScene" id=5]
 [ext_resource path="res://scenes/header/header.gd" type="Script" id=6]
 [ext_resource path="res://screens/fourth_screen/fourth_screen.gd" type="Script" id=7]
+[ext_resource path="res://screens/fourth_screen/out.anim" type="Animation" id=8]
+[ext_resource path="res://screens/fourth_screen/in.anim" type="Animation" id=9]
 
 [sub_resource type="Animation" id=2]
 length = 0.001
@@ -103,119 +105,6 @@ tracks/7/keys = {
 "times": PoolRealArray( 0 )
 }
 
-[sub_resource type="Animation" id=1]
-resource_name = "in"
-length = 10.0
-step = 0.12
-tracks/0/type = "value"
-tracks/0/path = NodePath("BigRuleta/Information/Color:visible")
-tracks/0/interp = 1
-tracks/0/loop_wrap = true
-tracks/0/imported = false
-tracks/0/enabled = true
-tracks/0/keys = {
-"times": PoolRealArray( 0, 9.96 ),
-"transitions": PoolRealArray( 1, 1 ),
-"update": 1,
-"values": [ false, true ]
-}
-tracks/1/type = "value"
-tracks/1/path = NodePath("BigRuleta/Information/OddEven:visible")
-tracks/1/interp = 1
-tracks/1/loop_wrap = true
-tracks/1/imported = false
-tracks/1/enabled = true
-tracks/1/keys = {
-"times": PoolRealArray( 0, 9.96 ),
-"transitions": PoolRealArray( 1, 1 ),
-"update": 1,
-"values": [ false, true ]
-}
-tracks/2/type = "value"
-tracks/2/path = NodePath("BigRuleta/Numbers/Ball:visible")
-tracks/2/interp = 1
-tracks/2/loop_wrap = true
-tracks/2/imported = false
-tracks/2/enabled = true
-tracks/2/keys = {
-"times": PoolRealArray( 0, 7.5 ),
-"transitions": PoolRealArray( 1, 1 ),
-"update": 1,
-"values": [ false, true ]
-}
-tracks/3/type = "bezier"
-tracks/3/path = NodePath("BigRuleta/Numbers:rect_rotation")
-tracks/3/interp = 1
-tracks/3/loop_wrap = true
-tracks/3/imported = false
-tracks/3/enabled = true
-tracks/3/keys = {
-"points": PoolRealArray( -720, -0.25, 0, 0, 360, 720, -10, 0, 0.25, 0 ),
-"times": PoolRealArray( 0, 10 )
-}
-tracks/4/type = "value"
-tracks/4/path = NodePath("Background:modulate")
-tracks/4/interp = 1
-tracks/4/loop_wrap = true
-tracks/4/imported = false
-tracks/4/enabled = true
-tracks/4/keys = {
-"times": PoolRealArray( 0, 0.12, 0.36 ),
-"transitions": PoolRealArray( 1, 1, 1 ),
-"update": 0,
-"values": [ Color( 1, 1, 1, 0 ), Color( 1, 1, 1, 0 ), Color( 1, 1, 1, 1 ) ]
-}
-tracks/5/type = "value"
-tracks/5/path = NodePath("BigRuleta:modulate")
-tracks/5/interp = 1
-tracks/5/loop_wrap = true
-tracks/5/imported = false
-tracks/5/enabled = true
-tracks/5/keys = {
-"times": PoolRealArray( 0, 0.36, 0.6 ),
-"transitions": PoolRealArray( 1, 1, 1 ),
-"update": 0,
-"values": [ Color( 1, 1, 1, 0 ), Color( 1, 1, 1, 0 ), Color( 1, 1, 1, 1 ) ]
-}
-tracks/6/type = "bezier"
-tracks/6/path = NodePath("BigRuleta:rect_position:y")
-tracks/6/interp = 1
-tracks/6/loop_wrap = true
-tracks/6/imported = false
-tracks/6/enabled = true
-tracks/6/keys = {
-"points": PoolRealArray( 832.08, 0, 0, 0, 0, 832.08, 0, 0, 0, 0, 712.08, -0.12, -120, 0, 0 ),
-"times": PoolRealArray( 0, 0.36, 0.72 )
-}
-
-[sub_resource type="Animation" id=3]
-resource_name = "out"
-step = 0.12
-tracks/0/type = "value"
-tracks/0/path = NodePath("Background:modulate")
-tracks/0/interp = 1
-tracks/0/loop_wrap = true
-tracks/0/imported = false
-tracks/0/enabled = true
-tracks/0/keys = {
-"times": PoolRealArray( 0, 0.24, 0.36 ),
-"transitions": PoolRealArray( 1, 1, 1 ),
-"update": 0,
-"values": [ Color( 1, 1, 1, 1 ), Color( 1, 1, 1, 1 ), Color( 1, 1, 1, 0 ) ]
-}
-tracks/1/type = "value"
-tracks/1/path = NodePath("BigRuleta:modulate")
-tracks/1/interp = 1
-tracks/1/loop_wrap = true
-tracks/1/imported = false
-tracks/1/enabled = true
-tracks/1/keys = {
-"times": PoolRealArray( 0, 0.24 ),
-"transitions": PoolRealArray( 1, 1 ),
-"update": 0,
-"values": [ Color( 1, 1, 1, 1 ), Color( 1, 1, 1, 0 ) ]
-}
-
 [node name="FourthScreen" type="Control"]
 anchor_right = 1.0
 anchor_bottom = 1.0
@@ -304,5 +193,5 @@ winner = "14"
 
 [node name="AnimationPlayer" type="AnimationPlayer" parent="."]
 anims/RESET = SubResource( 2 )
-anims/in = SubResource( 1 )
-anims/out = SubResource( 3 )
+anims/in = ExtResource( 9 )
+anims/out = ExtResource( 8 )
