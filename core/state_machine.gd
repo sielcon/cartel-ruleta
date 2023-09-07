@@ -23,7 +23,9 @@ func _ready():
 
 func enter_state():
 	if states.has(next):
-		current = states[next].instance()
+		# do this to refresh cache
+		var scene = ResourceLoader.load(states[next].resource_path, "PackedScene", true)
+		current = scene.instance()
 		add_child(current)
 		current.transition_in(true)
 

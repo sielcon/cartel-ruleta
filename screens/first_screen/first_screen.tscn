@@ -282,7 +282,6 @@ cold_values = PoolStringArray( "28", "34", "30", "0" )
 
 [node name="History" parent="." instance=ExtResource( 7 )]
 modulate = Color( 1, 1, 1, 0 )
-next_number = "22"
 
 [node name="AnimationPlayer" type="AnimationPlayer" parent="."]
 anims/RESET = SubResource( 2 )
