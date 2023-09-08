@@ -1,0 +1,84 @@
+[gd_scene load_steps=8 format=2]
+
+[ext_resource path="res://scenes/odd_even/odd_even.tscn" type="PackedScene" id=1]
+[ext_resource path="res://assets/sprites/skin2/SKIN 2 FONTS/round120/round120.fnt" type="BitmapFont" id=2]
+[ext_resource path="res://assets/sprites/skin2/skin2 vista1/skin2_impar_left.png" type="Texture" id=3]
+[ext_resource path="res://assets/sprites/skin2/skin2 vista1/skin2_par_right.png" type="Texture" id=4]
+[ext_resource path="res://assets/sprites/skin2/skin2 vista1/skin2_par-impar_center.png" type="Texture" id=5]
+[ext_resource path="res://assets/sprites/skin2/skin2 vista1/skin2_par_left.png" type="Texture" id=6]
+[ext_resource path="res://assets/sprites/skin2/skin2 vista1/skin2_impar_right.png" type="Texture" id=7]
+
+[node name="ParImpar" instance=ExtResource( 1 )]
+anchor_right = 0.777778
+anchor_bottom = 0.106589
+__meta__ = {
+"_edit_use_anchors_": true
+}
+
+[node name="HBoxContainer" parent="." index="0"]
+margin_right = 840.0
+margin_bottom = 163.0
+
+[node name="Even" parent="HBoxContainer" index="0"]
+margin_right = 418.0
+margin_bottom = 163.0
+rect_min_size = Vector2( 0, 163 )
+size_flags_vertical = 1
+custom_fonts/font = ExtResource( 2 )
+__meta__ = {
+"_editor_description_": ""
+}
+
+[node name="OddEven" parent="HBoxContainer" index="1"]
+margin_left = 422.0
+margin_right = 840.0
+margin_bottom = 163.0
+rect_min_size = Vector2( 0, 163 )
+size_flags_vertical = 1
+custom_fonts/font = ExtResource( 2 )
+align = 0
+__meta__ = {
+"_editor_description_": ""
+}
+
+[node name="OddEvenGreen" parent="." index="1"]
+margin_top = 167.0
+margin_right = 840.0
+margin_bottom = 303.0
+
+[node name="OddLeft" parent="OddEvenGreen" index="0"]
+margin_right = 60.0
+margin_bottom = 136.0
+rect_min_size = Vector2( 60, 136 )
+texture = ExtResource( 6 )
+
+[node name="OddCenter" parent="OddEvenGreen" index="1"]
+margin_left = 60.0
+margin_right = 402.0
+margin_bottom = 136.0
+texture = ExtResource( 5 )
+
+[node name="OddRight" parent="OddEvenGreen" index="2"]
+margin_left = 402.0
+margin_right = 424.0
+margin_bottom = 136.0
+texture = ExtResource( 4 )
+
+[node name="EvenLeft" parent="OddEvenGreen" index="3"]
+margin_left = 424.0
+margin_right = 438.0
+margin_bottom = 136.0
+texture = ExtResource( 3 )
+
+[node name="EvenCenter" parent="OddEvenGreen" index="4"]
+margin_left = 438.0
+margin_right = 780.0
+margin_bottom = 136.0
+texture = ExtResource( 5 )
+
+[node name="EvenRight" parent="OddEvenGreen" index="5"]
+margin_left = 780.0
+margin_right = 840.0
+margin_bottom = 136.0
+rect_min_size = Vector2( 60, 136 )
+texture = ExtResource( 7 )

@@ -3,7 +3,7 @@ extends VBoxContainer
 
 
 export (String) var value setget set_value
-export (Array, StreamTexture) var numbers
+export (SpriteFrames) var numbers
 
 
 var red_numbers = [2,4,6,8,10,13,15,17,19,20,22,24,26,28,31,33,35,37]
@@ -20,13 +20,14 @@ func set_value(v: String):
 	if not has_node("RedNumber") and v.is_valid_integer():
 		return
 
-	var number_index = 0 if v == "00" else min(numbers.size(), max(1, int(v) + 1))
+	var anim_name = numbers.get_animation_names()[0]
+	var number_index = 0 if v == "00" else min(numbers.get_frame_count(anim_name), max(1, int(v) + 1))
 	if number_index < 2:
-		$GreenNumber.get_node("TextureRect").texture = numbers[number_index]
+		$GreenNumber.get_node("TextureRect").texture = numbers.get_frame(anim_name, number_index)
 		show_number($GreenNumber)
 	else:
 		var node = $RedNumber if number_index in red_numbers else $BlackNumber
-		node.get_node("TextureRect").texture = numbers[number_index]
+		node.get_node("TextureRect").texture = numbers.get_frame(anim_name, number_index)
 		show_number(node)
 
 func show_number(node: Node):

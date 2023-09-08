@@ -51,12 +51,15 @@ __meta__ = {
 "_edit_group_": true
 }
 
-[node name="LowLeft" type="TextureRect" parent="LowHighViolet"]
+[node name="MarginContainer" type="MarginContainer" parent="LowHighViolet"]
+margin_right = 31.0
+margin_bottom = 2441.0
+
+[node name="LowLeft" type="NinePatchRect" parent="LowHighViolet/MarginContainer"]
 margin_right = 31.0
 margin_bottom = 2441.0
 rect_min_size = Vector2( 31, 196 )
 texture = ExtResource( 7 )
-expand = true
 
 [node name="LowCenter" type="TextureRect" parent="LowHighViolet"]
 margin_left = 31.0

@@ -3,7 +3,7 @@ extends VBoxContainer
 
 export (String) var next_number
 export (bool) var animate_next_number setget animate_next_number
-export (Array, StreamTexture) var numbers
+export (SpriteFrames) var numbers setget set_numbers
 
 
 export (PoolStringArray) var history = ["10", "9", "2", "18", "31", "30", "8", "14", "0", "26", "16"] setget set_history
@@ -24,8 +24,9 @@ func set_history(v):
 
 
 func update_big_number():
-	var number_index = 0 if current == "00" else min(numbers.size(), max(1, int(current) + 1))
-	$Number.texture = numbers[number_index]
+	var anim_name = numbers.get_animation_names()[0]
+	var number_index = 0 if current == "00" else min(numbers.get_frame_count(anim_name), max(1, int(current) + 1))
+	$Number.texture = numbers.get_frame(anim_name, number_index)
 
 
 func update_history_numbers():
@@ -45,3 +46,11 @@ func animate_next_number(_v):
 	yield(get_tree().create_timer(1), "timeout")
 	current = next_number
 	update_big_number()
+
+
+func set_numbers(v):
+	numbers = v
+	
+	if has_node("MarginContainer/VBoxContainer"):
+		for child in $MarginContainer/VBoxContainer.get_children():
+			child.numbers = numbers

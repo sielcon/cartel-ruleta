@@ -1,0 +1,80 @@
+[gd_scene load_steps=8 format=2]
+
+[ext_resource path="res://scenes/low_high/low_high.tscn" type="PackedScene" id=1]
+[ext_resource path="res://assets/sprites/skin2/SKIN 2 FONTS/round140/round140.fnt" type="BitmapFont" id=2]
+[ext_resource path="res://assets/sprites/skin2/skin2 vista1/skin2_low-high_center.png" type="Texture" id=3]
+[ext_resource path="res://assets/sprites/skin2/skin2 vista1/skin2_high_left.png" type="Texture" id=4]
+[ext_resource path="res://assets/sprites/skin2/skin2 vista1/skin2_low_left.png" type="Texture" id=5]
+[ext_resource path="res://assets/sprites/skin2/skin2 vista1/skin2_low_right.png" type="Texture" id=6]
+[ext_resource path="res://assets/sprites/skin2/skin2 vista1/skin2_high_right.png" type="Texture" id=7]
+
+[node name="LowHigh" instance=ExtResource( 1 )]
+anchor_right = 0.777778
+anchor_bottom = 0.144186
+__meta__ = {
+"_edit_use_anchors_": true
+}
+
+[node name="LowHigh" parent="." index="0"]
+margin_right = 840.0
+margin_bottom = 163.0
+rect_min_size = Vector2( 0, 163 )
+custom_fonts/font = ExtResource( 2 )
+valign = 0
+__meta__ = {
+"_editor_description_": ""
+}
+
+[node name="LowHighViolet" parent="." index="1"]
+margin_top = 167.0
+margin_right = 840.0
+margin_bottom = 373.0
+
+[node name="MarginContainer" parent="LowHighViolet" index="0"]
+margin_right = 60.0
+margin_bottom = 206.0
+custom_constants/margin_bottom = 10
+
+[node name="LowLeft" parent="LowHighViolet/MarginContainer" index="0"]
+margin_right = 60.0
+margin_bottom = 196.0
+rect_min_size = Vector2( 60, 196 )
+texture = ExtResource( 5 )
+
+[node name="LowCenter" parent="LowHighViolet" index="1"]
+margin_left = 60.0
+margin_right = 403.0
+margin_bottom = 206.0
+texture = ExtResource( 3 )
+
+[node name="Label2" parent="LowHighViolet/LowCenter" index="1"]
+anchor_top = 0.640777
+anchor_bottom = 0.951456
+
+[node name="LowRight" parent="LowHighViolet" index="2"]
+margin_left = 403.0
+margin_right = 418.0
+margin_bottom = 206.0
+texture = ExtResource( 6 )
+
+[node name="HighLeft" parent="LowHighViolet" index="3"]
+margin_left = 418.0
+margin_right = 436.0
+margin_bottom = 206.0
+texture = ExtResource( 4 )
+
+[node name="HighCenter" parent="LowHighViolet" index="4"]
+margin_left = 436.0
+margin_right = 780.0
+margin_bottom = 206.0
+texture = ExtResource( 3 )
+
+[node name="Label2" parent="LowHighViolet/HighCenter" index="1"]
+anchor_bottom = 0.953537
+
+[node name="HighRight" parent="LowHighViolet" index="5"]
+margin_left = 780.0
+margin_right = 840.0
+margin_bottom = 206.0
+rect_min_size = Vector2( 60, 196 )
+texture = ExtResource( 7 )

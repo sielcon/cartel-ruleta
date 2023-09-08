@@ -1,0 +1,75 @@
+[gd_scene load_steps=10 format=2]
+
+[ext_resource path="res://scenes/colours_progress/colours_progress.tscn" type="PackedScene" id=1]
+[ext_resource path="res://assets/sprites/skin2/skin2 vista1/skin2_red_right.png" type="Texture" id=2]
+[ext_resource path="res://assets/sprites/skin2/skin2 vista1/skin2_color_black_l.png" type="Texture" id=3]
+[ext_resource path="res://assets/sprites/skin2/skin2 vista1/skin2_color_green.png" type="Texture" id=4]
+[ext_resource path="res://assets/sprites/skin2/skin2 vista1/skin2_red_center.png" type="Texture" id=5]
+[ext_resource path="res://assets/sprites/skin2/skin2 vista1/skin2_color_black_r.png" type="Texture" id=6]
+[ext_resource path="res://assets/sprites/skin2/skin2 vista1/skin2_red_left.png" type="Texture" id=7]
+[ext_resource path="res://assets/sprites/skin2/skin2 vista1/skin2_color_black_c.png" type="Texture" id=8]
+[ext_resource path="res://assets/sprites/skin2/SKIN 2 FONTS/round140/round140.fnt" type="BitmapFont" id=9]
+
+[node name="Colores" instance=ExtResource( 1 )]
+__meta__ = {
+"_edit_horizontal_guides_": [ 359.0 ]
+}
+
+[node name="Colours" parent="." index="0"]
+margin_bottom = 163.0
+rect_min_size = Vector2( 0, 163 )
+custom_fonts/font = ExtResource( 9 )
+valign = 0
+
+[node name="ColoursProgress" parent="." index="1"]
+margin_top = 167.0
+margin_bottom = 389.0
+
+[node name="RedLeft" parent="ColoursProgress/Red" index="0"]
+margin_right = 90.0
+rect_min_size = Vector2( 90, 222 )
+texture = ExtResource( 7 )
+
+[node name="RedCenter" parent="ColoursProgress/Red" index="1"]
+margin_left = 90.0
+margin_right = 433.0
+texture = ExtResource( 5 )
+
+[node name="Label" parent="ColoursProgress/Red/RedCenter" index="0"]
+anchor_left = -0.162234
+anchor_right = 1.07447
+anchor_bottom = 0.86036
+
+[node name="RedRight" parent="ColoursProgress/Red" index="2"]
+visible = false
+texture = ExtResource( 2 )
+
+[node name="Green" parent="ColoursProgress" index="1"]
+margin_bottom = 209.0
+rect_min_size = Vector2( 214, 209 )
+size_flags_vertical = 0
+texture = ExtResource( 4 )
+
+[node name="Label" parent="ColoursProgress/Green" index="0"]
+anchor_bottom = 0.91866
+__meta__ = {
+"_edit_use_anchors_": true
+}
+
+[node name="BlackLeft" parent="ColoursProgress/Black" index="0"]
+texture = ExtResource( 3 )
+
+[node name="BlackCenter" parent="ColoursProgress/Black" index="1"]
+margin_right = 343.0
+texture = ExtResource( 8 )
+stretch_mode = 0
+
+[node name="Label" parent="ColoursProgress/Black/BlackCenter" index="0"]
+anchor_bottom = 0.864865
+
+[node name="BlackRight" parent="ColoursProgress/Black" index="2"]
+margin_left = 343.0
+margin_bottom = 220.0
+rect_min_size = Vector2( 90, 220 )
+size_flags_vertical = 0
+texture = ExtResource( 6 )

@@ -1,0 +1,285 @@
+[gd_scene load_steps=14 format=2]
+
+[ext_resource path="res://screens/first_screen/first_screen.gd" type="Script" id=1]
+[ext_resource path="res://skins/skin2/scenes/dozens.tscn" type="PackedScene" id=2]
+[ext_resource path="res://skins/skin2/scenes/header.tscn" type="PackedScene" id=3]
+[ext_resource path="res://skins/skin2/scenes/odd_even.tscn" type="PackedScene" id=4]
+[ext_resource path="res://skins/skin2/scenes/colours_progress.tscn" type="PackedScene" id=5]
+[ext_resource path="res://skins/skin2/scenes/columns_progress.tscn" type="PackedScene" id=6]
+[ext_resource path="res://skins/skin2/scenes/low_high.tscn" type="PackedScene" id=7]
+[ext_resource path="res://skins/skin2/scenes/history_block.tscn" type="PackedScene" id=8]
+[ext_resource path="res://screens/first_screen/out.anim" type="Animation" id=9]
+[ext_resource path="res://screens/first_screen/in.anim" type="Animation" id=10]
+[ext_resource path="res://scenes/ruletas/small_ruleta/small_ruleta.tscn" type="PackedScene" id=11]
+[ext_resource path="res://assets/sprites/skin2/skin2_fdo1.png" type="Texture" id=12]
+
+[sub_resource type="Animation" id=2]
+length = 0.001
+tracks/0/type = "value"
+tracks/0/path = NodePath("SecondBlock/Ruleta/Needles:rect_scale")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/keys = {
+"times": PoolRealArray( 0 ),
+"transitions": PoolRealArray( 1 ),
+"update": 0,
+"values": [ Vector2( 1e-05, 1e-05 ) ]
+}
+tracks/1/type = "value"
+tracks/1/path = NodePath("SecondBlock/Colores:modulate")
+tracks/1/interp = 1
+tracks/1/loop_wrap = true
+tracks/1/imported = false
+tracks/1/enabled = true
+tracks/1/keys = {
+"times": PoolRealArray( 0 ),
+"transitions": PoolRealArray( 1 ),
+"update": 0,
+"values": [ Color( 1, 1, 1, 0 ) ]
+}
+tracks/2/type = "value"
+tracks/2/path = NodePath("SecondBlock/Columnas:modulate")
+tracks/2/interp = 1
+tracks/2/loop_wrap = true
+tracks/2/imported = false
+tracks/2/enabled = true
+tracks/2/keys = {
+"times": PoolRealArray( 0 ),
+"transitions": PoolRealArray( 1 ),
+"update": 0,
+"values": [ Color( 1, 1, 1, 0 ) ]
+}
+tracks/3/type = "value"
+tracks/3/path = NodePath("SecondBlock/LowHigh:modulate")
+tracks/3/interp = 1
+tracks/3/loop_wrap = true
+tracks/3/imported = false
+tracks/3/enabled = true
+tracks/3/keys = {
+"times": PoolRealArray( 0 ),
+"transitions": PoolRealArray( 1 ),
+"update": 0,
+"values": [ Color( 1, 1, 1, 0 ) ]
+}
+tracks/4/type = "value"
+tracks/4/path = NodePath("SecondBlock/Docenas:modulate")
+tracks/4/interp = 1
+tracks/4/loop_wrap = true
+tracks/4/imported = false
+tracks/4/enabled = true
+tracks/4/keys = {
+"times": PoolRealArray( 0 ),
+"transitions": PoolRealArray( 1 ),
+"update": 0,
+"values": [ Color( 1, 1, 1, 0 ) ]
+}
+tracks/5/type = "value"
+tracks/5/path = NodePath("SecondBlock/ParImpar:modulate")
+tracks/5/interp = 1
+tracks/5/loop_wrap = true
+tracks/5/imported = false
+tracks/5/enabled = true
+tracks/5/keys = {
+"times": PoolRealArray( 0 ),
+"transitions": PoolRealArray( 1 ),
+"update": 0,
+"values": [ Color( 1, 1, 1, 0 ) ]
+}
+tracks/6/type = "value"
+tracks/6/path = NodePath("SecondBlock/Ruleta:modulate")
+tracks/6/interp = 1
+tracks/6/loop_wrap = true
+tracks/6/imported = false
+tracks/6/enabled = true
+tracks/6/keys = {
+"times": PoolRealArray( 0 ),
+"transitions": PoolRealArray( 1 ),
+"update": 0,
+"values": [ Color( 1, 1, 1, 0 ) ]
+}
+tracks/7/type = "value"
+tracks/7/path = NodePath("History:modulate")
+tracks/7/interp = 1
+tracks/7/loop_wrap = true
+tracks/7/imported = false
+tracks/7/enabled = true
+tracks/7/keys = {
+"times": PoolRealArray( 0 ),
+"transitions": PoolRealArray( 1 ),
+"update": 0,
+"values": [ Color( 1, 1, 1, 0 ) ]
+}
+tracks/8/type = "value"
+tracks/8/path = NodePath("Background:modulate")
+tracks/8/interp = 1
+tracks/8/loop_wrap = true
+tracks/8/imported = false
+tracks/8/enabled = true
+tracks/8/keys = {
+"times": PoolRealArray( 0 ),
+"transitions": PoolRealArray( 1 ),
+"update": 0,
+"values": [ Color( 1, 1, 1, 0 ) ]
+}
+tracks/9/type = "value"
+tracks/9/path = NodePath("FirstBlock:modulate")
+tracks/9/interp = 1
+tracks/9/loop_wrap = true
+tracks/9/imported = false
+tracks/9/enabled = true
+tracks/9/keys = {
+"times": PoolRealArray( 0 ),
+"transitions": PoolRealArray( 1 ),
+"update": 0,
+"values": [ Color( 1, 1, 1, 0 ) ]
+}
+
+[node name="FirstScreen" type="Control"]
+anchor_right = 1.0
+anchor_bottom = 1.0
+script = ExtResource( 1 )
+
+[node name="Background" type="TextureRect" parent="."]
+anchor_right = 1.0
+anchor_bottom = 1.0
+texture = ExtResource( 12 )
+
+[node name="FirstBlock" parent="." instance=ExtResource( 3 )]
+anchor_top = 0.00155039
+anchor_bottom = 0.113178
+
+[node name="SecondBlock" type="VBoxContainer" parent="."]
+anchor_left = 0.0833333
+anchor_top = 0.15
+anchor_right = 0.55
+anchor_bottom = 0.983256
+margin_top = -3.05176e-05
+margin_right = 336.0
+margin_bottom = 1433.2
+rect_scale = Vector2( 0.6, 0.6 )
+__meta__ = {
+"_edit_use_anchors_": true
+}
+
+[node name="Colores" parent="SecondBlock" instance=ExtResource( 5 )]
+anchor_right = 0.0
+anchor_bottom = 0.0
+margin_right = 840.0
+margin_bottom = 389.0
+min_value = 50
+red_value = 50
+green_value = 3
+black_value = 47
+tween_duration = 2.0
+tween_delay = 1.0
+
+[node name="Separator" type="Control" parent="SecondBlock"]
+margin_top = 393.0
+margin_right = 840.0
+margin_bottom = 426.0
+size_flags_vertical = 3
+size_flags_stretch_ratio = 0.15
+
+[node name="Columnas" parent="SecondBlock" instance=ExtResource( 6 )]
+anchor_right = 0.0
+anchor_bottom = 0.0
+margin_top = 430.0
+margin_right = 840.0
+margin_bottom = 1097.0
+first_value = 38
+second_value = 29
+third_value = 33
+tween_duration = 2.0
+tween_delay = 1.0
+
+[node name="Separator2" type="Control" parent="SecondBlock"]
+margin_top = 1101.0
+margin_right = 840.0
+margin_bottom = 1134.0
+size_flags_vertical = 3
+size_flags_stretch_ratio = 0.15
+
+[node name="LowHigh" parent="SecondBlock" instance=ExtResource( 7 )]
+anchor_right = 0.0
+anchor_bottom = 0.0
+margin_top = 1138.0
+margin_right = 840.0
+margin_bottom = 1583.0
+min_value = 35
+first_value = 45
+second_value = 55
+tween_duration = 2.0
+tween_delay = 1.0
+
+[node name="Separator3" type="Control" parent="SecondBlock"]
+margin_top = 1587.0
+margin_right = 840.0
+margin_bottom = 1620.0
+size_flags_vertical = 3
+size_flags_stretch_ratio = 0.15
+
+[node name="Docenas" parent="SecondBlock" instance=ExtResource( 2 )]
+anchor_right = 0.0
+anchor_bottom = 0.0
+margin_top = 1624.0
+margin_right = 840.0
+margin_bottom = 2291.0
+size_flags_stretch_ratio = 3.0
+first_value = 39
+second_value = 32
+third_value = 29
+tween_duration = 2.0
+tween_delay = 1.0
+
+[node name="Separator4" type="Control" parent="SecondBlock"]
+margin_top = 2295.0
+margin_right = 840.0
+margin_bottom = 2329.0
+size_flags_vertical = 3
+size_flags_stretch_ratio = 0.15
+
+[node name="ParImpar" parent="SecondBlock" instance=ExtResource( 4 )]
+anchor_right = 0.0
+anchor_bottom = 0.0
+margin_top = 2333.0
+margin_right = 840.0
+margin_bottom = 2636.0
+min_value = 35
+first_value = 43
+second_value = 57
+tween_duration = 2.0
+tween_delay = 1.0
+
+[node name="Separator5" type="Control" parent="SecondBlock"]
+visible = false
+margin_top = 2630.0
+margin_right = 840.0
+margin_bottom = 2682.0
+size_flags_vertical = 3
+size_flags_stretch_ratio = 0.15
+
+[node name="Ruleta" parent="SecondBlock" instance=ExtResource( 11 )]
+anchor_right = 0.0
+anchor_bottom = 0.0
+margin_top = 2640.0
+margin_right = 840.0
+margin_bottom = 3583.0
+size_flags_horizontal = 3
+size_flags_vertical = 3
+size_flags_stretch_ratio = 4.24
+__meta__ = {
+"_editor_description_": ""
+}
+board_type = 2
+hot_values = PoolStringArray( "29", "15", "36", "24" )
+cold_values = PoolStringArray( "28", "34", "30", "0" )
+
+[node name="History" parent="." instance=ExtResource( 8 )]
+
+[node name="AnimationPlayer" type="AnimationPlayer" parent="."]
+reset_on_save = false
+anims/RESET = SubResource( 2 )
+anims/in = ExtResource( 10 )
+anims/out = ExtResource( 9 )

@@ -65,13 +65,12 @@ margin_bottom = 2234.0
 size_flags_horizontal = 3
 size_flags_vertical = 11
 
-[node name="Top" type="TextureRect" parent="ColumnsProgressCeleste/LeftColumn"]
+[node name="Top" type="NinePatchRect" parent="ColumnsProgressCeleste/LeftColumn"]
 margin_top = 2234.0
 margin_right = 357.0
 margin_bottom = 2253.0
 rect_min_size = Vector2( 182, 19 )
 texture = ExtResource( 5 )
-expand = true
 
 [node name="Center" type="TextureRect" parent="ColumnsProgressCeleste/LeftColumn"]
 margin_top = 2253.0
@@ -120,13 +119,12 @@ margin_bottom = 2234.0
 size_flags_horizontal = 3
 size_flags_vertical = 11
 
-[node name="Top" type="TextureRect" parent="ColumnsProgressCeleste/CenterColumn"]
+[node name="Top" type="NinePatchRect" parent="ColumnsProgressCeleste/CenterColumn"]
 margin_top = 2234.0
 margin_right = 357.0
 margin_bottom = 2253.0
 rect_min_size = Vector2( 182, 19 )
 texture = ExtResource( 5 )
-expand = true
 
 [node name="Center" type="TextureRect" parent="ColumnsProgressCeleste/CenterColumn"]
 margin_top = 2253.0
@@ -175,13 +173,12 @@ margin_bottom = 2234.0
 size_flags_horizontal = 3
 size_flags_vertical = 11
 
-[node name="Top" type="TextureRect" parent="ColumnsProgressCeleste/RightColumn"]
+[node name="Top" type="NinePatchRect" parent="ColumnsProgressCeleste/RightColumn"]
 margin_top = 2234.0
 margin_right = 358.0
 margin_bottom = 2253.0
 rect_min_size = Vector2( 182, 19 )
 texture = ExtResource( 1 )
-expand = true
 
 [node name="Center" type="TextureRect" parent="ColumnsProgressCeleste/RightColumn"]
 margin_top = 2253.0
