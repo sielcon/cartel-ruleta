@@ -14,8 +14,9 @@ var current: Node
 
 func _ready():
 	if not Engine.editor_hint:
+		VisualServer.set_default_clear_color(Color.black)
 
-	# Auto-enter first state
+		# Auto-enter first state
 		if states.size() > 0:
 			next = states.keys()[0]
 			enter_state()

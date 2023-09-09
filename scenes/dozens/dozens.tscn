@@ -72,7 +72,7 @@ margin_bottom = 2253.0
 rect_min_size = Vector2( 182, 19 )
 texture = ExtResource( 5 )
 
-[node name="Center" type="TextureRect" parent="ColumnsProgressCeleste/LeftColumn"]
+[node name="Center" type="NinePatchRect" parent="ColumnsProgressCeleste/LeftColumn"]
 margin_top = 2253.0
 margin_right = 357.0
 margin_bottom = 2353.0
@@ -80,7 +80,6 @@ rect_min_size = Vector2( 182, 100 )
 size_flags_vertical = 3
 size_flags_stretch_ratio = 0.0
 texture = ExtResource( 6 )
-expand = true
 
 [node name="Label" type="Label" parent="ColumnsProgressCeleste/LeftColumn/Center"]
 anchor_right = 1.0
@@ -126,7 +125,7 @@ margin_bottom = 2253.0
 rect_min_size = Vector2( 182, 19 )
 texture = ExtResource( 5 )
 
-[node name="Center" type="TextureRect" parent="ColumnsProgressCeleste/CenterColumn"]
+[node name="Center" type="NinePatchRect" parent="ColumnsProgressCeleste/CenterColumn"]
 margin_top = 2253.0
 margin_right = 357.0
 margin_bottom = 2353.0
@@ -134,7 +133,6 @@ rect_min_size = Vector2( 182, 100 )
 size_flags_vertical = 3
 size_flags_stretch_ratio = 0.0
 texture = ExtResource( 6 )
-expand = true
 
 [node name="Label" type="Label" parent="ColumnsProgressCeleste/CenterColumn/Center"]
 anchor_right = 1.0
@@ -180,7 +178,7 @@ margin_bottom = 2253.0
 rect_min_size = Vector2( 182, 19 )
 texture = ExtResource( 1 )
 
-[node name="Center" type="TextureRect" parent="ColumnsProgressCeleste/RightColumn"]
+[node name="Center" type="NinePatchRect" parent="ColumnsProgressCeleste/RightColumn"]
 margin_top = 2253.0
 margin_right = 358.0
 margin_bottom = 2353.0
@@ -188,7 +186,6 @@ rect_min_size = Vector2( 182, 100 )
 size_flags_vertical = 3
 size_flags_stretch_ratio = 0.0
 texture = ExtResource( 9 )
-expand = true
 
 [node name="Label" type="Label" parent="ColumnsProgressCeleste/RightColumn/Center"]
 anchor_right = 1.0

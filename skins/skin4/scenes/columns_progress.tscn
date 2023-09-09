@@ -1,0 +1,178 @@
+[gd_scene load_steps=8 format=2]
+
+[ext_resource path="res://scenes/columns_progress/columns_progress.tscn" type="PackedScene" id=1]
+[ext_resource path="res://assets/sprites/skin4/BITMAP FONTS/ArialRoundedMTBold 137 gold/ArialRoundedMTBold 137 gold.fnt" type="BitmapFont" id=2]
+[ext_resource path="res://assets/sprites/skin4/skin4_col2_b.png" type="Texture" id=3]
+[ext_resource path="res://assets/sprites/skin4/skin4_col3_b.png" type="Texture" id=4]
+[ext_resource path="res://assets/sprites/skin4/skin4_col1_b.png" type="Texture" id=5]
+[ext_resource path="res://assets/sprites/skin4/skin4_col1_c.png" type="Texture" id=6]
+[ext_resource path="res://assets/sprites/skin4/skin4_col1_t.png" type="Texture" id=7]
+
+[node name="Columnas" instance=ExtResource( 1 )]
+anchor_right = 0.777778
+anchor_bottom = 0.216279
+__meta__ = {
+"_edit_use_anchors_": true
+}
+
+[node name="Columns" parent="." index="0"]
+margin_right = 840.0
+margin_bottom = 163.0
+rect_min_size = Vector2( 0, 163 )
+custom_fonts/font = ExtResource( 2 )
+valign = 0
+
+[node name="ColumnsProgressYellow" parent="." index="1"]
+margin_top = 167.0
+margin_right = 840.0
+margin_bottom = 557.0
+custom_constants/separation = -27
+
+[node name="LeftColumn" parent="ColumnsProgressYellow" index="0"]
+margin_right = 298.0
+margin_bottom = 390.0
+
+[node name="Control" parent="ColumnsProgressYellow/LeftColumn" index="0"]
+margin_right = 298.0
+margin_bottom = 60.0
+size_flags_stretch_ratio = 0.216279
+
+[node name="Top" parent="ColumnsProgressYellow/LeftColumn" index="1"]
+margin_top = 60.0
+margin_right = 298.0
+margin_bottom = 140.0
+rect_min_size = Vector2( 182, 80 )
+texture = ExtResource( 7 )
+
+[node name="Center" parent="ColumnsProgressYellow/LeftColumn" index="2"]
+margin_top = 140.0
+margin_right = 298.0
+margin_bottom = 240.0
+mouse_filter = 1
+texture = ExtResource( 6 )
+region_rect = Rect2( 0, 1, 200, 56 )
+patch_margin_left = 2
+patch_margin_top = 1
+patch_margin_right = 5
+__meta__ = {
+"_editor_description_": ""
+}
+
+[node name="Bottom" parent="ColumnsProgressYellow/LeftColumn" index="3"]
+margin_top = 240.0
+margin_right = 298.0
+margin_bottom = 390.0
+rect_min_size = Vector2( 182, 150 )
+texture = ExtResource( 5 )
+region_rect = Rect2( 0, 0, 197.58, 124 )
+
+[node name="Label" parent="ColumnsProgressYellow/LeftColumn/Bottom" index="0"]
+anchor_top = 0.293333
+__meta__ = {
+"_edit_use_anchors_": true
+}
+
+[node name="CenterColumn" parent="ColumnsProgressYellow" index="1"]
+margin_left = 271.0
+margin_right = 569.0
+margin_bottom = 390.0
+
+[node name="Control" parent="ColumnsProgressYellow/CenterColumn" index="0"]
+margin_right = 298.0
+margin_bottom = 60.0
+size_flags_stretch_ratio = 0.216279
+
+[node name="Top" parent="ColumnsProgressYellow/CenterColumn" index="1"]
+margin_top = 60.0
+margin_right = 298.0
+margin_bottom = 140.0
+rect_min_size = Vector2( 182, 80 )
+texture = ExtResource( 7 )
+__meta__ = {
+"_editor_description_": ""
+}
+
+[node name="Center" parent="ColumnsProgressYellow/CenterColumn" index="2"]
+margin_top = 140.0
+margin_right = 298.0
+margin_bottom = 240.0
+mouse_filter = 1
+texture = ExtResource( 6 )
+region_rect = Rect2( 0.727, 1, 200, 53 )
+patch_margin_left = 2
+patch_margin_top = 1
+patch_margin_right = 5
+__meta__ = {
+"_editor_description_": ""
+}
+
+[node name="Bottom" parent="ColumnsProgressYellow/CenterColumn" index="3"]
+margin_top = 240.0
+margin_right = 298.0
+margin_bottom = 390.0
+rect_min_size = Vector2( 182, 150 )
+texture = ExtResource( 3 )
+region_rect = Rect2( -4.553, 0, 197.098, 124 )
+__meta__ = {
+"_editor_description_": ""
+}
+
+[node name="Label" parent="ColumnsProgressYellow/CenterColumn/Bottom" index="0"]
+anchor_top = 0.293333
+__meta__ = {
+"_edit_use_anchors_": true,
+"_editor_description_": ""
+}
+
+[node name="RightColumn" parent="ColumnsProgressYellow" index="2"]
+margin_left = 542.0
+margin_right = 840.0
+margin_bottom = 390.0
+
+[node name="Control" parent="ColumnsProgressYellow/RightColumn" index="0"]
+margin_right = 298.0
+margin_bottom = 60.0
+size_flags_stretch_ratio = 0.216279
+
+[node name="Top" parent="ColumnsProgressYellow/RightColumn" index="1"]
+margin_top = 60.0
+margin_right = 298.0
+margin_bottom = 140.0
+rect_min_size = Vector2( 182, 80 )
+texture = ExtResource( 7 )
+__meta__ = {
+"_editor_description_": ""
+}
+
+[node name="Center" parent="ColumnsProgressYellow/RightColumn" index="2"]
+margin_top = 140.0
+margin_right = 298.0
+margin_bottom = 240.0
+mouse_filter = 1
+texture = ExtResource( 6 )
+region_rect = Rect2( 0, 1, 199.082, 56 )
+patch_margin_left = 2
+patch_margin_top = 1
+patch_margin_right = 5
+__meta__ = {
+"_editor_description_": ""
+}
+
+[node name="Bottom" parent="ColumnsProgressYellow/RightColumn" index="3"]
+margin_top = 240.0
+margin_right = 298.0
+margin_bottom = 390.0
+rect_min_size = Vector2( 182, 150 )
+texture = ExtResource( 4 )
+region_rect = Rect2( -5.311, 0, 196.501, 124 )
+__meta__ = {
+"_editor_description_": ""
+}
+
+[node name="Label" parent="ColumnsProgressYellow/RightColumn/Bottom" index="0"]
+anchor_top = 0.293333
+anchor_right = 0.996403
+__meta__ = {
+"_edit_use_anchors_": true,
+"_editor_description_": ""
+}

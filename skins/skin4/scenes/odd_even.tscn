@@ -1,0 +1,101 @@
+[gd_scene load_steps=8 format=2]
+
+[ext_resource path="res://scenes/odd_even/odd_even.tscn" type="PackedScene" id=1]
+[ext_resource path="res://assets/sprites/skin4/BITMAP FONTS/ArialRoundedMTBold 137 gold/ArialRoundedMTBold 137 gold.fnt" type="BitmapFont" id=2]
+[ext_resource path="res://assets/sprites/skin4/skin4_par_left.png" type="Texture" id=3]
+[ext_resource path="res://assets/sprites/skin4/skin4_impar_right.png" type="Texture" id=4]
+[ext_resource path="res://assets/sprites/skin4/skin4_impar_left.png" type="Texture" id=5]
+[ext_resource path="res://assets/sprites/skin4/skin4_par_right.png" type="Texture" id=6]
+[ext_resource path="res://assets/sprites/skin4/skin4_par-impar_center.png" type="Texture" id=7]
+
+[node name="ParImpar" instance=ExtResource( 1 )]
+anchor_right = 0.777778
+anchor_bottom = 0.134496
+margin_bottom = -72.0004
+__meta__ = {
+"_edit_use_anchors_": true
+}
+
+[node name="HBoxContainer" parent="." index="0"]
+margin_right = 840.0
+margin_bottom = 163.0
+
+[node name="Even" parent="HBoxContainer" index="0"]
+margin_right = 393.0
+margin_bottom = 163.0
+rect_min_size = Vector2( 0, 163 )
+size_flags_vertical = 1
+custom_fonts/font = ExtResource( 2 )
+__meta__ = {
+"_editor_description_": ""
+}
+
+[node name="OddEven" parent="HBoxContainer" index="1"]
+margin_left = 397.0
+margin_right = 840.0
+margin_bottom = 163.0
+rect_min_size = Vector2( 0, 163 )
+size_flags_vertical = 1
+custom_fonts/font = ExtResource( 2 )
+align = 0
+__meta__ = {
+"_editor_description_": ""
+}
+
+[node name="OddEvenGreen" parent="." index="1"]
+margin_top = 167.0
+margin_right = 840.0
+margin_bottom = 337.0
+
+[node name="OddLeft" parent="OddEvenGreen" index="0"]
+margin_right = 90.0
+margin_bottom = 170.0
+rect_min_size = Vector2( 90, 170 )
+texture = ExtResource( 3 )
+
+[node name="OddCenter" parent="OddEvenGreen" index="1"]
+margin_left = 90.0
+margin_right = 402.0
+margin_bottom = 170.0
+rect_min_size = Vector2( 0, 170 )
+texture = ExtResource( 7 )
+
+[node name="Label" parent="OddEvenGreen/OddCenter" index="0"]
+anchor_bottom = 0.947059
+__meta__ = {
+"_edit_use_anchors_": true
+}
+
+[node name="OddRight" parent="OddEvenGreen" index="2"]
+margin_left = 402.0
+margin_right = 424.0
+margin_bottom = 170.0
+rect_min_size = Vector2( 22, 170 )
+texture = ExtResource( 6 )
+
+[node name="EvenLeft" parent="OddEvenGreen" index="3"]
+margin_left = 424.0
+margin_right = 438.0
+margin_bottom = 170.0
+rect_min_size = Vector2( 14, 170 )
+texture = ExtResource( 5 )
+
+[node name="EvenCenter" parent="OddEvenGreen" index="4"]
+margin_left = 438.0
+margin_right = 750.0
+margin_bottom = 170.0
+rect_min_size = Vector2( 0, 170 )
+texture = ExtResource( 7 )
+
+[node name="Label" parent="OddEvenGreen/EvenCenter" index="0"]
+anchor_bottom = 0.947059
+__meta__ = {
+"_edit_use_anchors_": true
+}
+
+[node name="EvenRight" parent="OddEvenGreen" index="5"]
+margin_left = 750.0
+margin_right = 840.0
+margin_bottom = 170.0
+rect_min_size = Vector2( 90, 170 )
+texture = ExtResource( 4 )
