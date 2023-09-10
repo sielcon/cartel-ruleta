@@ -2,7 +2,7 @@
 
 [ext_resource path="res://skins/skin2/scenes/number_frames.tres" type="SpriteFrames" id=1]
 [ext_resource path="res://scenes/history_block/history_block.tscn" type="PackedScene" id=2]
-[ext_resource path="res://assets/sprites/skin2/skin2 vista1/skin2_num_22.png" type="Texture" id=3]
+[ext_resource path="res://assets/sprites/skin2/skin2 vista1/skin2_num_17.png" type="Texture" id=3]
 
 [node name="History" instance=ExtResource( 2 )]
 numbers = ExtResource( 1 )
@@ -10,9 +10,9 @@ numbers = ExtResource( 1 )
 [node name="Number" parent="." index="0"]
 texture = ExtResource( 3 )
 
-[node name="VBoxContainer" parent="MarginContainer" index="0"]
-margin_top = -164.0
-margin_bottom = 1862.0
+[node name="MarginContainer" parent="." index="1"]
+custom_constants/margin_top = 0
+custom_constants/margin_bottom = -164
 
 [node name="NumberControl12" parent="MarginContainer/VBoxContainer" index="0"]
 custom_constants/separation = -150

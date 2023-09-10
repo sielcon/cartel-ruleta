@@ -95,9 +95,18 @@ __meta__ = {
 "_edit_use_anchors_": true
 }
 
-[node name="Chip" type="TextureRect" parent="HBoxContainer"]
+[node name="MarginContainer" type="MarginContainer" parent="HBoxContainer"]
 margin_left = 349.0
 margin_right = 694.0
+margin_bottom = 265.0
+mouse_filter = 1
+size_flags_horizontal = 3
+__meta__ = {
+"_editor_description_": ""
+}
+
+[node name="Chip" type="TextureRect" parent="HBoxContainer/MarginContainer"]
+margin_right = 345.0
 margin_bottom = 265.0
 size_flags_horizontal = 3
 texture = ExtResource( 2 )
@@ -107,7 +116,7 @@ __meta__ = {
 "_edit_use_anchors_": true
 }
 
-[node name="Price" type="Label" parent="HBoxContainer/Chip"]
+[node name="Price" type="Label" parent="HBoxContainer/MarginContainer/Chip"]
 anchor_left = 0.24058
 anchor_top = 0.339623
 anchor_right = 0.710145
@@ -128,7 +137,7 @@ __meta__ = {
 }
 fonts = [ SubResource( 1 ), SubResource( 6 ), SubResource( 5 ), SubResource( 7 ), SubResource( 8 ), SubResource( 9 ), SubResource( 10 ) ]
 
-[node name="Money" type="Label" parent="HBoxContainer/Chip"]
+[node name="Money" type="Label" parent="HBoxContainer/MarginContainer/Chip"]
 anchor_left = 0.291353
 anchor_top = 0.656604
 anchor_right = 0.708647

@@ -1,0 +1,281 @@
+[gd_scene load_steps=20 format=2]
+
+[ext_resource path="res://scenes/timed_swapper.gd" type="Script" id=1]
+[ext_resource path="res://skins/skin2/scenes/history_horizontal.tscn" type="PackedScene" id=2]
+[ext_resource path="res://screens/second_screen/second_screen.gd" type="Script" id=3]
+[ext_resource path="res://scenes/video_control/video_control.tscn" type="PackedScene" id=4]
+[ext_resource path="res://skins/skin2/scenes/colours_progress.tscn" type="PackedScene" id=5]
+[ext_resource path="res://assets/sprites/skin2/skin2 vista1/marco_central.png" type="Texture" id=6]
+[ext_resource path="res://skins/skin2/scenes/dozens.tscn" type="PackedScene" id=7]
+[ext_resource path="res://assets/sprites/skin2/skin2_fdo2-3.png" type="Texture" id=8]
+[ext_resource path="res://assets/fonts/bitmap/hevetica denom num/hevetica denom num.fnt" type="BitmapFont" id=9]
+[ext_resource path="res://videos/video2.ogv" type="VideoStream" id=10]
+[ext_resource path="res://skins/skin2/scenes/low_high.tscn" type="PackedScene" id=11]
+[ext_resource path="res://skins/skin2/scenes/information_scored.tscn" type="PackedScene" id=12]
+[ext_resource path="res://skins/skin2/scenes/header.tscn" type="PackedScene" id=13]
+[ext_resource path="res://assets/sprites/logo.png" type="Texture" id=14]
+[ext_resource path="res://screens/second_screen/in.anim" type="Animation" id=16]
+[ext_resource path="res://screens/second_screen/out.anim" type="Animation" id=17]
+[ext_resource path="res://screens/second_screen/show_msg.anim" type="Animation" id=18]
+[ext_resource path="res://videos/video1.ogv" type="VideoStream" id=19]
+
+[sub_resource type="Animation" id=1]
+length = 0.001
+tracks/0/type = "value"
+tracks/0/path = NodePath("Background:modulate")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/keys = {
+"times": PoolRealArray( 0 ),
+"transitions": PoolRealArray( 1 ),
+"update": 0,
+"values": [ Color( 1, 1, 1, 0 ) ]
+}
+tracks/1/type = "value"
+tracks/1/path = NodePath("FirstVideo:modulate")
+tracks/1/interp = 1
+tracks/1/loop_wrap = true
+tracks/1/imported = false
+tracks/1/enabled = true
+tracks/1/keys = {
+"times": PoolRealArray( 0 ),
+"transitions": PoolRealArray( 1 ),
+"update": 0,
+"values": [ Color( 1, 1, 1, 0 ) ]
+}
+tracks/2/type = "value"
+tracks/2/path = NodePath("SecondVideo:modulate")
+tracks/2/interp = 1
+tracks/2/loop_wrap = true
+tracks/2/imported = false
+tracks/2/enabled = true
+tracks/2/keys = {
+"times": PoolRealArray( 0 ),
+"transitions": PoolRealArray( 1 ),
+"update": 0,
+"values": [ Color( 1, 1, 1, 0 ) ]
+}
+tracks/3/type = "value"
+tracks/3/path = NodePath("CentralFrame:modulate")
+tracks/3/interp = 1
+tracks/3/loop_wrap = true
+tracks/3/imported = false
+tracks/3/enabled = true
+tracks/3/keys = {
+"times": PoolRealArray( 0 ),
+"transitions": PoolRealArray( 1 ),
+"update": 0,
+"values": [ Color( 1, 1, 1, 0 ) ]
+}
+tracks/4/type = "value"
+tracks/4/path = NodePath("Message:percent_visible")
+tracks/4/interp = 1
+tracks/4/loop_wrap = true
+tracks/4/imported = false
+tracks/4/enabled = true
+tracks/4/keys = {
+"times": PoolRealArray( 0 ),
+"transitions": PoolRealArray( 1 ),
+"update": 0,
+"values": [ 0.0 ]
+}
+tracks/5/type = "value"
+tracks/5/path = NodePath("Message:modulate")
+tracks/5/interp = 1
+tracks/5/loop_wrap = true
+tracks/5/imported = false
+tracks/5/enabled = true
+tracks/5/keys = {
+"times": PoolRealArray( 0 ),
+"transitions": PoolRealArray( 1 ),
+"update": 0,
+"values": [ Color( 1, 1, 1, 1 ) ]
+}
+tracks/6/type = "value"
+tracks/6/path = NodePath("Header:modulate")
+tracks/6/interp = 1
+tracks/6/loop_wrap = true
+tracks/6/imported = false
+tracks/6/enabled = true
+tracks/6/keys = {
+"times": PoolRealArray( 0 ),
+"transitions": PoolRealArray( 1 ),
+"update": 0,
+"values": [ Color( 1, 1, 1, 0 ) ]
+}
+
+[node name="SecondScreen" type="Control"]
+anchor_right = 1.0
+anchor_bottom = 1.0
+script = ExtResource( 3 )
+
+[node name="Background" type="TextureRect" parent="."]
+anchor_right = 1.0
+anchor_bottom = 1.0
+texture = ExtResource( 8 )
+
+[node name="Header" parent="." instance=ExtResource( 13 )]
+
+[node name="FirstVideo" parent="." instance=ExtResource( 4 )]
+anchor_top = 0.130233
+anchor_bottom = 0.378295
+margin_bottom = -6.10352e-05
+stream = ExtResource( 19 )
+__meta__ = {
+"_edit_use_anchors_": true
+}
+
+[node name="CentralFrame" type="Control" parent="."]
+anchor_top = 0.376357
+anchor_right = 1.0
+anchor_bottom = 0.622093
+script = ExtResource( 1 )
+__meta__ = {
+"_edit_use_anchors_": true,
+"_editor_description_": ""
+}
+time_per_item = 5.0
+items = [ NodePath("NumberHorizontal"), NodePath("LogoInformation"), NodePath("Colores"), NodePath("LowHigh"), NodePath("Docenas"), NodePath("InformationScored") ]
+
+[node name="TextureRect" type="TextureRect" parent="CentralFrame"]
+anchor_right = 1.0
+anchor_bottom = 1.0
+margin_left = -1.0
+margin_right = -1.0
+margin_bottom = 6.10352e-05
+texture = ExtResource( 6 )
+expand = true
+stretch_mode = 6
+__meta__ = {
+"_editor_description_": ""
+}
+
+[node name="NumberHorizontal" parent="CentralFrame" instance=ExtResource( 2 )]
+anchor_left = 0.05
+anchor_top = 0.0205048
+anchor_right = 0.95
+anchor_bottom = 0.990538
+margin_right = -0.00012207
+__meta__ = {
+"_edit_use_anchors_": true,
+"_editor_description_": ""
+}
+history = [ "10", "0", "2", "18", "5" ]
+
+[node name="LogoInformation" type="Control" parent="CentralFrame"]
+visible = false
+modulate = Color( 1, 1, 1, 0 )
+anchor_right = 1.0
+anchor_bottom = 1.0
+margin_left = 20.0
+margin_right = 20.0
+__meta__ = {
+"_edit_use_anchors_": true
+}
+
+[node name="Logo" type="TextureRect" parent="CentralFrame/LogoInformation"]
+anchor_right = 1.0
+anchor_bottom = 1.0
+texture = ExtResource( 14 )
+expand = true
+
+[node name="Colores" parent="CentralFrame" instance=ExtResource( 5 )]
+visible = false
+modulate = Color( 1, 1, 1, 0 )
+anchor_left = 0.075
+anchor_top = 0.177446
+anchor_right = 0.925
+anchor_bottom = 0.822554
+margin_left = 20.0
+margin_right = 20.0
+__meta__ = {
+"_edit_use_anchors_": true
+}
+min_value = 35
+red_value = 50
+green_value = 3
+black_value = 47
+
+[node name="LowHigh" parent="CentralFrame" instance=ExtResource( 11 )]
+visible = false
+modulate = Color( 1, 1, 1, 0 )
+anchor_left = 0.0833333
+anchor_top = 0.181388
+anchor_right = 0.916667
+anchor_bottom = 0.818612
+margin_left = 20.0
+margin_right = 20.0002
+first_value = 55
+second_value = 45
+
+[node name="Docenas" parent="CentralFrame" instance=ExtResource( 7 )]
+visible = false
+modulate = Color( 1, 1, 1, 0 )
+anchor_left = 0.0833333
+anchor_top = 0.0878941
+anchor_right = 0.916667
+anchor_bottom = 0.912106
+margin_left = 20.0
+margin_right = 20.0001
+margin_bottom = 0.0
+__meta__ = {
+"_edit_use_anchors_": true
+}
+first_value = 39
+second_value = 32
+third_value = 29
+
+[node name="InformationScored" parent="CentralFrame" instance=ExtResource( 12 )]
+visible = false
+modulate = Color( 1, 1, 1, 0 )
+anchor_left = 0.0263889
+anchor_top = 0.205047
+anchor_right = 0.973611
+anchor_bottom = 0.794953
+margin_left = 20.0
+margin_right = 20.0017
+margin_bottom = -3.05176e-05
+rect_scale = Vector2( 0.9, 0.9 )
+rect_pivot_offset = Vector2( 511, 187 )
+__meta__ = {
+"_edit_use_anchors_": true
+}
+
+[node name="SecondVideo" parent="." instance=ExtResource( 4 )]
+anchor_top = 0.623256
+anchor_bottom = 0.883721
+margin_top = 0.00012207
+margin_bottom = 0.0
+stream = ExtResource( 10 )
+__meta__ = {
+"_edit_use_anchors_": true
+}
+
+[node name="Message" type="Label" parent="."]
+anchor_top = 0.889922
+anchor_right = 1.0
+anchor_bottom = 1.0
+custom_fonts/font = ExtResource( 9 )
+text = "No mas apuestas!"
+align = 1
+valign = 1
+uppercase = true
+percent_visible = 0.0
+__meta__ = {
+"_edit_use_anchors_": true
+}
+
+[node name="AnimationPlayer" type="AnimationPlayer" parent="."]
+reset_on_save = false
+anims/RESET = SubResource( 1 )
+anims/in = ExtResource( 16 )
+anims/out = ExtResource( 17 )
+anims/show_msg = ExtResource( 18 )
+
+[node name="Timer" type="Timer" parent="."]
+wait_time = 13.0
+one_shot = true
+
+[connection signal="timeout" from="Timer" to="AnimationPlayer" method="play" binds= [ "show_msg" ]]

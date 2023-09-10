@@ -18,7 +18,12 @@ margin_bottom = 270.0
 [node name="Logo" parent="HBoxContainer" index="0"]
 margin_bottom = 252.0
 
-[node name="Chip" parent="HBoxContainer" index="1"]
+[node name="MarginContainer" parent="HBoxContainer" index="1"]
+margin_bottom = 252.0
+custom_constants/margin_top = 3
+
+[node name="Chip" parent="HBoxContainer/MarginContainer" index="0"]
+margin_top = 3.0
 margin_bottom = 252.0
 
 [node name="VBoxContainer" parent="HBoxContainer" index="2"]
