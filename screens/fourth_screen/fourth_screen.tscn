@@ -124,7 +124,6 @@ rect_pivot_offset = Vector2( -1720, -720 )
 script = ExtResource( 7 )
 
 [node name="Background" type="TextureRect" parent="."]
-modulate = Color( 1, 1, 1, 0 )
 anchor_right = 1.0
 anchor_bottom = 1.0
 texture = ExtResource( 2 )
@@ -196,14 +195,14 @@ text = "008"
 align = 1
 
 [node name="BigRuleta" parent="." instance=ExtResource( 5 )]
-modulate = Color( 1, 1, 1, 0 )
-margin_bottom = -0.00610352
+margin_bottom = -0.00634766
 __meta__ = {
 "_edit_group_": true
 }
 winner = "14"
 
 [node name="AnimationPlayer" type="AnimationPlayer" parent="."]
+reset_on_save = false
 anims/RESET = SubResource( 2 )
 anims/in = ExtResource( 9 )
 anims/out = ExtResource( 8 )
