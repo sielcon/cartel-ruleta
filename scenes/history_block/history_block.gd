@@ -19,25 +19,35 @@ func _ready():
 
 
 func set_history(v):
-	history = v
-	update_history_numbers()
+	if has_node("MarginContainer/VBoxContainer"):
+		v.resize($MarginContainer/VBoxContainer.get_child_count())
+		history = v
+		update_history_numbers()
 
 
 func update_big_number():
-	var anim_name = numbers.get_animation_names()[0]
-	var number_index = 0 if current == "00" else min(numbers.get_frame_count(anim_name), max(1, int(current) + 1))
-	$Number.texture = numbers.get_frame(anim_name, number_index)
+	if has_node("Number"):
+		var anim_name = numbers.get_animation_names()[0]
+		var number_index = 0 if current == "00" else min(numbers.get_frame_count(anim_name), max(1, int(current) + 1))
+		$Number.texture = numbers.get_frame(anim_name, number_index)
 
 
 func update_history_numbers():
 	if has_node("MarginContainer/VBoxContainer"):
+		var h = history.duplicate()
+		h.invert()
 		for i in range(history.size()):
-			$MarginContainer/VBoxContainer.get_child(i).value = history[history.size() - i - 1]
+			$MarginContainer/VBoxContainer.get_child(i).value = h[i]
 
 
 # Called every frame. 'delta' is the elapsed time since the previous frame.
 func animate_next_number(_v):
+	if not has_node("AnimationPlayer"):
+		return
+
+	current = history[-1]
 	update_history_numbers()
+	update_big_number()
 	$AnimationPlayer.play("RESET")
 
 	yield(get_tree().create_timer(2), "timeout")
@@ -50,7 +60,7 @@ func animate_next_number(_v):
 
 func set_numbers(v):
 	numbers = v
-	
+
 	if has_node("MarginContainer/VBoxContainer"):
 		for child in $MarginContainer/VBoxContainer.get_children():
 			child.numbers = numbers

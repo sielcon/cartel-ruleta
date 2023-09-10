@@ -1,10 +1,10 @@
 [gd_scene load_steps=6 format=2]
 
-[ext_resource path="res://scenes/history_block/number_frames.tres" type="SpriteFrames" id=1]
-[ext_resource path="res://assets/sprites/texture_number/green_number/number_0.png" type="Texture" id=3]
-[ext_resource path="res://scenes/history_block/number_control_vertical/number_control_vertical.gd" type="Script" id=4]
-[ext_resource path="res://assets/sprites/texture_number/red_number/number_5.png" type="Texture" id=10]
-[ext_resource path="res://assets/sprites/texture_number/black_number/number_4.png" type="Texture" id=17]
+[ext_resource path="res://scenes/history_horizontal/number_control/number_control_vertical.gd" type="Script" id=1]
+[ext_resource path="res://assets/sprites/texture_number/green_number/number_0.png" type="Texture" id=2]
+[ext_resource path="res://scenes/history_block/number_frames.tres" type="SpriteFrames" id=3]
+[ext_resource path="res://assets/sprites/texture_number/red_number/number_5.png" type="Texture" id=4]
+[ext_resource path="res://assets/sprites/texture_number/black_number/number_4.png" type="Texture" id=5]
 
 [node name="NumberControlVertical" type="VBoxContainer"]
 anchor_right = 1.0
@@ -12,8 +12,8 @@ anchor_bottom = 1.0
 size_flags_horizontal = 3
 size_flags_vertical = 3
 custom_constants/separation = -100
-script = ExtResource( 4 )
-numbers = ExtResource( 1 )
+script = ExtResource( 1 )
+numbers = ExtResource( 3 )
 
 [node name="RedNumber" type="Control" parent="."]
 margin_right = 1080.0
@@ -25,7 +25,7 @@ size_flags_vertical = 3
 visible = false
 anchor_right = 1.0
 anchor_bottom = 1.0
-texture = ExtResource( 10 )
+texture = ExtResource( 4 )
 expand = true
 stretch_mode = 6
 
@@ -39,7 +39,7 @@ size_flags_vertical = 3
 [node name="TextureRect" type="TextureRect" parent="GreenNumber"]
 anchor_right = 1.0
 anchor_bottom = 1.0
-texture = ExtResource( 3 )
+texture = ExtResource( 2 )
 expand = true
 stretch_mode = 6
 
@@ -54,6 +54,6 @@ size_flags_vertical = 3
 visible = false
 anchor_right = 1.0
 anchor_bottom = 1.0
-texture = ExtResource( 17 )
+texture = ExtResource( 5 )
 expand = true
 stretch_mode = 6

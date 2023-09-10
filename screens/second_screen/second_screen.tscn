@@ -1,7 +1,7 @@
-[gd_scene load_steps=21 format=2]
+[gd_scene load_steps=20 format=2]
 
 [ext_resource path="res://scenes/timed_swapper.gd" type="Script" id=1]
-[ext_resource path="res://assets/sprites/texture_number/red_number/number_23.png" type="Texture" id=2]
+[ext_resource path="res://scenes/history_horizontal/history_horizontal.tscn" type="PackedScene" id=2]
 [ext_resource path="res://screens/second_screen/second_screen.gd" type="Script" id=3]
 [ext_resource path="res://scenes/video_control/video_control.tscn" type="PackedScene" id=4]
 [ext_resource path="res://scenes/colours_progress/colours_progress.tscn" type="PackedScene" id=5]
@@ -14,7 +14,6 @@
 [ext_resource path="res://scenes/information_scored/information_scored.tscn" type="PackedScene" id=12]
 [ext_resource path="res://scenes/header/header.tscn" type="PackedScene" id=13]
 [ext_resource path="res://assets/sprites/logo.png" type="Texture" id=14]
-[ext_resource path="res://scenes/history_block/number_control_vertical/number_control_vertical.tscn" type="PackedScene" id=15]
 [ext_resource path="res://screens/second_screen/in.anim" type="Animation" id=16]
 [ext_resource path="res://screens/second_screen/out.anim" type="Animation" id=17]
 [ext_resource path="res://screens/second_screen/show_msg.anim" type="Animation" id=18]
@@ -142,67 +141,10 @@ __meta__ = {
 }
 items = [ NodePath("NumberHorizontal"), NodePath("LogoInformation"), NodePath("Colores"), NodePath("LowHigh"), NodePath("Docenas"), NodePath("InformationScored") ]
 
-[node name="NumberHorizontal" type="Control" parent="CentralFrame"]
-anchor_left = -0.0314815
-anchor_right = 1.0037
-anchor_bottom = 1.0
-margin_right = 0.00012207
-__meta__ = {
-"_edit_use_anchors_": true
-}
-
-[node name="Number" type="TextureRect" parent="CentralFrame/NumberHorizontal"]
-anchor_left = 0.047
-anchor_top = 0.249
-anchor_right = 0.294
-anchor_bottom = 0.716
-margin_left = -0.00800323
-margin_top = -0.147003
-margin_right = 0.18399
-margin_bottom = 0.251984
-texture = ExtResource( 2 )
-
-[node name="InformationNumber" type="HBoxContainer" parent="CentralFrame/NumberHorizontal"]
-anchor_left = 0.293
-anchor_top = 0.058
-anchor_right = 0.962
-anchor_bottom = 0.934
-margin_left = 0.247986
-margin_top = 0.0259972
-margin_right = 0.431946
-margin_bottom = 7.79797
-custom_constants/separation = 40
-
-[node name="NumberControlVertical" parent="CentralFrame/NumberHorizontal/InformationNumber" instance=ExtResource( 15 )]
-anchor_right = 0.0
-anchor_bottom = 0.0
-margin_right = 157.0
-margin_bottom = 536.0
-value = "16"
-
-[node name="NumberControlVertical2" parent="CentralFrame/NumberHorizontal/InformationNumber" instance=ExtResource( 15 )]
-anchor_right = 0.0
-anchor_bottom = 0.0
-margin_left = 197.0
-margin_right = 354.0
-margin_bottom = 536.0
-value = "0"
-
-[node name="NumberControlVertical3" parent="CentralFrame/NumberHorizontal/InformationNumber" instance=ExtResource( 15 )]
-anchor_right = 0.0
-anchor_bottom = 0.0
-margin_left = 394.0
-margin_right = 551.0
-margin_bottom = 536.0
-value = "26"
-
-[node name="NumberControlVertical4" parent="CentralFrame/NumberHorizontal/InformationNumber" instance=ExtResource( 15 )]
-anchor_right = 0.0
-anchor_bottom = 0.0
-margin_left = 591.0
-margin_right = 748.0
-margin_bottom = 536.0
-value = "14"
+[node name="NumberHorizontal" parent="CentralFrame" instance=ExtResource( 2 )]
+anchor_left = -0.00185185
+anchor_right = 0.964815
+anchor_bottom = 0.998341
 
 [node name="LogoInformation" type="Control" parent="CentralFrame"]
 visible = false
