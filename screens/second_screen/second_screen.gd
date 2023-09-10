@@ -5,7 +5,7 @@ extends "res://screens/screens.gd"
 func transition_in(v):
 	$AnimationPlayer.play("in")
 	yield($AnimationPlayer, "animation_finished")
-	
+
 	$CentralFrame.is_on = true
 	$FirstVideo.play()
 	$SecondVideo.play()
@@ -15,5 +15,5 @@ func transition_in(v):
 func transition_out(v):
 	$AnimationPlayer.play("out")
 	yield($AnimationPlayer, "animation_finished")
-	
+
 	emit_signal("exited")
