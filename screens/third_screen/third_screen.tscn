@@ -116,17 +116,11 @@ margin_right = -0.0800781
 margin_bottom = 0.659912
 stream = ExtResource( 7 )
 
-[node name="CentralFrame" type="TextureRect" parent="."]
+[node name="CentralFrame" type="Control" parent="."]
 anchor_left = 0.0166667
 anchor_top = 0.633333
 anchor_right = 0.983333
 anchor_bottom = 0.866667
-texture = ExtResource( 10 )
-expand = true
-stretch_mode = 6
-__meta__ = {
-"_edit_use_anchors_": true
-}
 
 [node name="HotCold" parent="CentralFrame" instance=ExtResource( 11 )]
 anchor_top = 0.0714286
@@ -137,6 +131,16 @@ __meta__ = {
 "_editor_description_": ""
 }
 hot_numbers = PoolStringArray( "16", "28", "14" )
+
+[node name="TextureRect" type="TextureRect" parent="CentralFrame"]
+anchor_right = 1.0
+anchor_bottom = 1.0
+texture = ExtResource( 10 )
+expand = true
+stretch_mode = 6
+__meta__ = {
+"_editor_description_": ""
+}
 
 [node name="Message" type="Label" parent="."]
 anchor_top = 0.9
