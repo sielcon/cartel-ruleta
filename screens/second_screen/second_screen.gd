@@ -14,6 +14,7 @@ func transition_in(v):
 
 func transition_out(v):
 	$AnimationPlayer.play("out")
+	$CentralFrame.is_on = false
 	yield($AnimationPlayer, "animation_finished")
 
 	emit_signal("exited")
