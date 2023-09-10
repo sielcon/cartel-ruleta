@@ -1,0 +1,224 @@
+[gd_scene load_steps=7 format=2]
+
+[ext_resource path="res://skins/skin1/scenes/number_frames.tres" type="SpriteFrames" id=1]
+[ext_resource path="res://assets/sprites/skin1/number_16.png" type="Texture" id=2]
+[ext_resource path="res://src/history/vertical/number_control/number_control.tscn" type="PackedScene" id=32]
+[ext_resource path="res://src/history/vertical/history_vertical.gd" type="Script" id=38]
+
+[sub_resource type="Animation" id=1]
+length = 0.001
+tracks/0/type = "value"
+tracks/0/path = NodePath("MarginContainer:custom_constants/margin_top")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/keys = {
+"times": PoolRealArray( 0 ),
+"transitions": PoolRealArray( 1 ),
+"update": 0,
+"values": [ -164 ]
+}
+tracks/1/type = "value"
+tracks/1/path = NodePath("MarginContainer:custom_constants/margin_bottom")
+tracks/1/interp = 1
+tracks/1/loop_wrap = true
+tracks/1/imported = false
+tracks/1/enabled = true
+tracks/1/keys = {
+"times": PoolRealArray( 0 ),
+"transitions": PoolRealArray( 1 ),
+"update": 0,
+"values": [ 0 ]
+}
+tracks/2/type = "value"
+tracks/2/path = NodePath("Number:modulate")
+tracks/2/interp = 1
+tracks/2/loop_wrap = true
+tracks/2/imported = false
+tracks/2/enabled = true
+tracks/2/keys = {
+"times": PoolRealArray( 0 ),
+"transitions": PoolRealArray( 1 ),
+"update": 0,
+"values": [ Color( 1, 1, 1, 1 ) ]
+}
+
+[sub_resource type="Animation" id=2]
+resource_name = "new_number"
+length = 2.0
+tracks/0/type = "value"
+tracks/0/path = NodePath("MarginContainer:custom_constants/margin_top")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/keys = {
+"times": PoolRealArray( 0, 1, 2 ),
+"transitions": PoolRealArray( 1, 1, 1 ),
+"update": 0,
+"values": [ -164, -164, 0 ]
+}
+tracks/1/type = "value"
+tracks/1/path = NodePath("MarginContainer:custom_constants/margin_bottom")
+tracks/1/interp = 1
+tracks/1/loop_wrap = true
+tracks/1/imported = false
+tracks/1/enabled = true
+tracks/1/keys = {
+"times": PoolRealArray( 0, 1, 2 ),
+"transitions": PoolRealArray( 1, 1, 1 ),
+"update": 0,
+"values": [ 0, 0, -164 ]
+}
+tracks/2/type = "value"
+tracks/2/path = NodePath("Number:modulate")
+tracks/2/interp = 1
+tracks/2/loop_wrap = true
+tracks/2/imported = false
+tracks/2/enabled = true
+tracks/2/keys = {
+"times": PoolRealArray( 0, 1, 2 ),
+"transitions": PoolRealArray( 1, 1, 1 ),
+"update": 0,
+"values": [ Color( 1, 1, 1, 1 ), Color( 1, 1, 1, 0 ), Color( 1, 1, 1, 1 ) ]
+}
+
+[node name="History" type="VBoxContainer"]
+anchor_left = 0.666667
+anchor_top = 0.15
+anchor_right = 0.983333
+anchor_bottom = 0.983333
+margin_top = -3.05176e-05
+margin_right = 18.0
+rect_scale = Vector2( 0.95, 1 )
+custom_constants/separation = 5
+script = ExtResource( 38 )
+__meta__ = {
+"_edit_use_anchors_": true,
+"_editor_description_": ""
+}
+next_number = "17"
+numbers = ExtResource( 1 )
+history = [ "10", "9", "2", "18", "31", "30", "8", "14", "0", "26", "16" ]
+
+[node name="Number" type="TextureRect" parent="."]
+margin_right = 359.0
+margin_bottom = 282.0
+texture = ExtResource( 2 )
+stretch_mode = 6
+
+[node name="MarginContainer" type="MarginContainer" parent="."]
+margin_top = 287.0
+margin_right = 359.0
+margin_bottom = 2149.0
+rect_clip_content = true
+size_flags_horizontal = 3
+size_flags_vertical = 3
+custom_constants/margin_top = -164
+custom_constants/margin_bottom = 0
+
+[node name="VBoxContainer" type="VBoxContainer" parent="MarginContainer"]
+margin_top = -164.0
+margin_right = 359.0
+margin_bottom = 1862.0
+
+[node name="NumberControl12" parent="MarginContainer/VBoxContainer" instance=ExtResource( 32 )]
+anchor_right = 0.0
+anchor_bottom = 0.0
+margin_right = 359.0
+margin_bottom = 165.0
+value = "16"
+
+[node name="NumberControl" parent="MarginContainer/VBoxContainer" instance=ExtResource( 32 )]
+anchor_right = 0.0
+anchor_bottom = 0.0
+margin_top = 169.0
+margin_right = 359.0
+margin_bottom = 334.0
+value = "26"
+
+[node name="NumberControl2" parent="MarginContainer/VBoxContainer" instance=ExtResource( 32 )]
+anchor_right = 0.0
+anchor_bottom = 0.0
+margin_top = 338.0
+margin_right = 359.0
+margin_bottom = 503.0
+value = "0"
+
+[node name="NumberControl3" parent="MarginContainer/VBoxContainer" instance=ExtResource( 32 )]
+anchor_right = 0.0
+anchor_bottom = 0.0
+margin_top = 507.0
+margin_right = 359.0
+margin_bottom = 672.0
+value = "14"
+
+[node name="NumberControl4" parent="MarginContainer/VBoxContainer" instance=ExtResource( 32 )]
+anchor_right = 0.0
+anchor_bottom = 0.0
+margin_top = 676.0
+margin_right = 359.0
+margin_bottom = 841.0
+value = "8"
+
+[node name="NumberControl5" parent="MarginContainer/VBoxContainer" instance=ExtResource( 32 )]
+anchor_right = 0.0
+anchor_bottom = 0.0
+margin_top = 845.0
+margin_right = 359.0
+margin_bottom = 1011.0
+value = "30"
+
+[node name="NumberControl6" parent="MarginContainer/VBoxContainer" instance=ExtResource( 32 )]
+anchor_right = 0.0
+anchor_bottom = 0.0
+margin_top = 1015.0
+margin_right = 359.0
+margin_bottom = 1180.0
+value = "31"
+
+[node name="NumberControl7" parent="MarginContainer/VBoxContainer" instance=ExtResource( 32 )]
+anchor_right = 0.0
+anchor_bottom = 0.0
+margin_top = 1184.0
+margin_right = 359.0
+margin_bottom = 1349.0
+value = "18"
+
+[node name="NumberControl8" parent="MarginContainer/VBoxContainer" instance=ExtResource( 32 )]
+anchor_right = 0.0
+anchor_bottom = 0.0
+margin_top = 1353.0
+margin_right = 359.0
+margin_bottom = 1518.0
+value = "2"
+
+[node name="NumberControl9" parent="MarginContainer/VBoxContainer" instance=ExtResource( 32 )]
+anchor_right = 0.0
+anchor_bottom = 0.0
+margin_top = 1522.0
+margin_right = 359.0
+margin_bottom = 1687.0
+value = "9"
+
+[node name="NumberControl10" parent="MarginContainer/VBoxContainer" instance=ExtResource( 32 )]
+anchor_right = 0.0
+anchor_bottom = 0.0
+margin_top = 1691.0
+margin_right = 359.0
+margin_bottom = 1856.0
+value = "10"
+
+[node name="NumberControl11" parent="MarginContainer/VBoxContainer" instance=ExtResource( 32 )]
+anchor_right = 0.0
+anchor_bottom = 0.0
+margin_top = 1860.0
+margin_right = 359.0
+margin_bottom = 2026.0
+value = "10"
+
+[node name="AnimationPlayer" type="AnimationPlayer" parent="."]
+method_call_mode = 1
+anims/RESET = SubResource( 1 )
+anims/new_number = SubResource( 2 )

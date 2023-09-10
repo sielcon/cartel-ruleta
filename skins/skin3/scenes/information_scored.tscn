@@ -1,6 +1,6 @@
 [gd_scene load_steps=5 format=2]
 
-[ext_resource path="res://scenes/information_scored/information_scored.tscn" type="PackedScene" id=1]
+[ext_resource path="res://skins/skin1/scenes/information_scored.tscn" type="PackedScene" id=1]
 [ext_resource path="res://assets/sprites/skin3/BITMAPS FONTS/HelveticaNeueLTStd-XBlkCnO_neon_227/HelveticaNeueLTStd-XBlkCnO_neon_227.fnt" type="BitmapFont" id=2]
 [ext_resource path="res://assets/sprites/skin3/BITMAPS FONTS/MyriadPro-Black_neon 162/MyriadPro-Black_neon 162.fnt" type="BitmapFont" id=3]
 [ext_resource path="res://assets/sprites/skin3/BITMAPS FONTS/MyriadPro-Regular_neon_150/MyriadPro-Regular_neon_150.fnt" type="BitmapFont" id=4]

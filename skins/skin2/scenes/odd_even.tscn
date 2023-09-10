@@ -1,12 +1,12 @@
 [gd_scene load_steps=8 format=2]
 
-[ext_resource path="res://scenes/odd_even/odd_even.tscn" type="PackedScene" id=1]
+[ext_resource path="res://skins/skin1/scenes/odd_even.tscn" type="PackedScene" id=1]
 [ext_resource path="res://assets/sprites/skin2/SKIN 2 FONTS/round120/round120.fnt" type="BitmapFont" id=2]
-[ext_resource path="res://assets/sprites/skin2/skin2 vista1/skin2_impar_left.png" type="Texture" id=3]
-[ext_resource path="res://assets/sprites/skin2/skin2 vista1/skin2_par_right.png" type="Texture" id=4]
-[ext_resource path="res://assets/sprites/skin2/skin2 vista1/skin2_par-impar_center.png" type="Texture" id=5]
-[ext_resource path="res://assets/sprites/skin2/skin2 vista1/skin2_par_left.png" type="Texture" id=6]
-[ext_resource path="res://assets/sprites/skin2/skin2 vista1/skin2_impar_right.png" type="Texture" id=7]
+[ext_resource path="res://assets/sprites/skin2/skin2_impar_left.png" type="Texture" id=3]
+[ext_resource path="res://assets/sprites/skin2/skin2_par_right.png" type="Texture" id=4]
+[ext_resource path="res://assets/sprites/skin2/skin2_par-impar_center.png" type="Texture" id=5]
+[ext_resource path="res://assets/sprites/skin2/skin2_par_left.png" type="Texture" id=6]
+[ext_resource path="res://assets/sprites/skin2/skin2_impar_right.png" type="Texture" id=7]
 
 [node name="ParImpar" instance=ExtResource( 1 )]
 anchor_right = 0.777778

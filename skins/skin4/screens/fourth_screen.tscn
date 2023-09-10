@@ -5,10 +5,10 @@
 [ext_resource path="res://assets/sprites/skin4/BITMAP FONTS/ArialRoundedMTBold_gold_244/ArialRoundedMTBold_gold_244.fnt" type="BitmapFont" id=3]
 [ext_resource path="res://assets/sprites/skin4/BITMAP FONTS/ArialRoundedMTBold_gold_156/ArialRoundedMTBold_gold_156.fnt" type="BitmapFont" id=4]
 [ext_resource path="res://skins/skin4/scenes/big_ruleta.tscn" type="PackedScene" id=5]
-[ext_resource path="res://scenes/header/header.gd" type="Script" id=6]
-[ext_resource path="res://screens/fourth_screen/fourth_screen.gd" type="Script" id=7]
-[ext_resource path="res://screens/fourth_screen/out.anim" type="Animation" id=8]
-[ext_resource path="res://screens/fourth_screen/in.anim" type="Animation" id=9]
+[ext_resource path="res://src/header.gd" type="Script" id=6]
+[ext_resource path="res://src/screens/fourth_screen/fourth_screen.gd" type="Script" id=7]
+[ext_resource path="res://src/screens/fourth_screen/out.anim" type="Animation" id=8]
+[ext_resource path="res://src/screens/fourth_screen/in.anim" type="Animation" id=9]
 
 [sub_resource type="Animation" id=2]
 length = 0.001

@@ -1,6 +1,6 @@
 [gd_scene load_steps=3 format=2]
 
-[ext_resource path="res://scenes/dozens/dozens.tscn" type="PackedScene" id=1]
+[ext_resource path="res://skins/skin1/scenes/dozens.tscn" type="PackedScene" id=1]
 [ext_resource path="res://assets/sprites/skin3/BITMAPS FONTS/MyriadPro-Black_neon_135/MyriadPro-Black_neon_135.fnt" type="BitmapFont" id=2]
 
 [node name="Docenas" instance=ExtResource( 1 )]

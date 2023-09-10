@@ -1,6 +1,6 @@
 [gd_scene load_steps=4 format=2]
 
-[ext_resource path="res://scenes/header/header.tscn" type="PackedScene" id=1]
+[ext_resource path="res://skins/skin1/scenes/header.tscn" type="PackedScene" id=1]
 [ext_resource path="res://assets/sprites/skin3/BITMAPS FONTS/MyriadPro-BoldSemiCn_neon_84/MyriadPro-BoldSemiCn_neon_84.fnt" type="BitmapFont" id=2]
 [ext_resource path="res://assets/sprites/skin3/BITMAPS FONTS/MyriadPro-BoldSemiCn_neon_137/MyriadPro-BoldSemiCn_neon_137.fnt" type="BitmapFont" id=3]
 

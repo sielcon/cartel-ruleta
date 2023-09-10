@@ -1,6 +1,6 @@
 [gd_scene load_steps=14 format=2]
 
-[ext_resource path="res://screens/first_screen/first_screen.gd" type="Script" id=1]
+[ext_resource path="res://src/screens/first_screen/first_screen.gd" type="Script" id=1]
 [ext_resource path="res://skins/skin2/scenes/dozens.tscn" type="PackedScene" id=2]
 [ext_resource path="res://skins/skin2/scenes/header.tscn" type="PackedScene" id=3]
 [ext_resource path="res://skins/skin2/scenes/odd_even.tscn" type="PackedScene" id=4]
@@ -8,9 +8,9 @@
 [ext_resource path="res://skins/skin2/scenes/columns_progress.tscn" type="PackedScene" id=6]
 [ext_resource path="res://skins/skin2/scenes/low_high.tscn" type="PackedScene" id=7]
 [ext_resource path="res://skins/skin2/scenes/history_block.tscn" type="PackedScene" id=8]
-[ext_resource path="res://screens/first_screen/out.anim" type="Animation" id=9]
-[ext_resource path="res://screens/first_screen/in.anim" type="Animation" id=10]
-[ext_resource path="res://scenes/ruletas/small_ruleta/small_ruleta.tscn" type="PackedScene" id=11]
+[ext_resource path="res://src/screens/first_screen/out.anim" type="Animation" id=9]
+[ext_resource path="res://src/screens/first_screen/in.anim" type="Animation" id=10]
+[ext_resource path="res://skins/skin1/scenes/small_ruleta.tscn" type="PackedScene" id=11]
 [ext_resource path="res://assets/sprites/skin2/skin2_fdo1.png" type="Texture" id=12]
 
 [sub_resource type="Animation" id=2]

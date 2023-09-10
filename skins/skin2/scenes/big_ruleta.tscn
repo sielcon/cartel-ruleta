@@ -1,6 +1,6 @@
 [gd_scene load_steps=3 format=2]
 
-[ext_resource path="res://scenes/ruletas/big_ruleta/big_ruleta.tscn" type="PackedScene" id=1]
+[ext_resource path="res://skins/skin1/scenes/big_ruleta.tscn" type="PackedScene" id=1]
 [ext_resource path="res://assets/sprites/skin2/SKIN 2 FONTS/round160/round160.fnt" type="BitmapFont" id=2]
 
 [node name="BigRuleta" instance=ExtResource( 1 )]
