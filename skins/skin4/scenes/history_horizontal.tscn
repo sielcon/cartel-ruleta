@@ -6,7 +6,6 @@
 
 [node name="NumberHorizontal" instance=ExtResource( 1 )]
 numbers = ExtResource( 2 )
-history = [ "10", "9", "2", "18", "31" ]
 
 [node name="Number" parent="." index="0"]
 texture = ExtResource( 3 )
@@ -22,7 +21,7 @@ numbers = ExtResource( 2 )
 [node name="NumberControlVertical2" parent="InformationNumber" index="1"]
 margin_left = 198.0
 margin_right = 401.0
-value = "2"
+value = "00"
 numbers = ExtResource( 2 )
 
 [node name="NumberControlVertical3" parent="InformationNumber" index="2"]

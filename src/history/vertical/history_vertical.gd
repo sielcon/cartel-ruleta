@@ -6,7 +6,7 @@ export (bool) var animate_next_number setget _animate_next_number
 export (SpriteFrames) var numbers setget set_numbers
 
 
-export (PoolStringArray) var history = PoolStringArray(["10", "9", "2", "18", "31", "30", "8", "14", "0", "26", "16"]) setget set_history
+export (PoolStringArray) var history = PoolStringArray(["00", "10", "9", "2", "18", "31", "30", "8", "14", "0", "26", "16"]) setget set_history
 
 var current = "23"
 
@@ -35,7 +35,7 @@ func update_big_number():
 
 func update_history_numbers():
 	if has_node("MarginContainer/VBoxContainer"):
-		var h = history
+		var h = PoolStringArray(history)
 		h.invert()
 		for i in range(history.size()):
 			$MarginContainer/VBoxContainer.get_child(i).value = h[i]
