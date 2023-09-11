@@ -57,7 +57,7 @@ func _ready():
 		# configurable arguments
 		var cmdline_args = get_cmdline_arguments()
 
-		set_process_input(cmdline_args.has("use_spacebar"))
+		set_meta("use_spacebar", cmdline_args.has("use_spacebar"))
 
 		if cmdline_args.has("skin"):
 			skin = int(cmdline_args["skin"])
@@ -77,9 +77,12 @@ func _ready():
 
 
 func _input(event):
-	if event is InputEventKey and event.pressed:
-		if event.scancode == KEY_SPACE:
-			goto_next_scene()
+	if not Engine.editor_hint:
+		if event is InputEventKey and event.pressed:
+			if event.scancode == KEY_ESCAPE:
+				get_tree().quit(0)
+			if event.scancode == KEY_SPACE and get_meta("use_spacebar", false):
+				goto_next_scene()
 
 
 func load_next_scene():
