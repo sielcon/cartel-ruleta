@@ -21,7 +21,7 @@ func set_value(v: String):
 		return
 
 	var anim_name = numbers.get_animation_names()[0]
-	var number_index = 0 if v == "00" else min(numbers.get_frame_count(anim_name), max(1, int(v) + 1))
+	var number_index = 0 if v == "00" else int(min(numbers.get_frame_count(anim_name), max(1, int(v) + 1)))
 	if number_index < 2:
 		$GreenNumber.get_node("TextureRect").texture = numbers.get_frame(anim_name, number_index)
 		show_number($GreenNumber)

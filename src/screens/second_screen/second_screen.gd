@@ -2,7 +2,7 @@ tool
 extends "res://src/fsm/state.gd"
 
 
-func _transition_in(v):
+func _transition_in(_v):
 	$AnimationPlayer.play("in")
 	yield($AnimationPlayer, "animation_finished")
 
@@ -12,7 +12,7 @@ func _transition_in(v):
 	$Timer.start()
 
 
-func _transition_out(v):
+func _transition_out(_v):
 	$FirstVideo.stop()
 	$SecondVideo.stop()
 	$AnimationPlayer.play("out")

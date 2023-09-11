@@ -285,7 +285,7 @@ __meta__ = {
 [node name="Colores" parent="SecondBlock" instance=ExtResource( 8 )]
 anchor_right = 0.0
 anchor_bottom = 0.0
-margin_right = 930.0
+margin_right = 929.0
 margin_bottom = 389.0
 min_value = 50
 red_value = 50
@@ -296,7 +296,7 @@ tween_delay = 1.0
 
 [node name="Separator" type="Control" parent="SecondBlock"]
 margin_top = 393.0
-margin_right = 930.0
+margin_right = 929.0
 margin_bottom = 430.0
 size_flags_vertical = 3
 size_flags_stretch_ratio = 0.1
@@ -305,7 +305,7 @@ size_flags_stretch_ratio = 0.1
 anchor_right = 0.0
 anchor_bottom = 0.0
 margin_top = 434.0
-margin_right = 930.0
+margin_right = 929.0
 margin_bottom = 999.0
 size_flags_stretch_ratio = 1.5
 first_value = 38
@@ -316,7 +316,7 @@ tween_delay = 1.0
 
 [node name="Separator2" type="Control" parent="SecondBlock"]
 margin_top = 1003.0
-margin_right = 930.0
+margin_right = 929.0
 margin_bottom = 1041.0
 size_flags_vertical = 3
 size_flags_stretch_ratio = 0.1
@@ -325,7 +325,7 @@ size_flags_stretch_ratio = 0.1
 anchor_right = 0.0
 anchor_bottom = 0.0
 margin_top = 1045.0
-margin_right = 930.0
+margin_right = 929.0
 margin_bottom = 1534.0
 size_flags_stretch_ratio = 1.3
 min_value = 35
@@ -336,7 +336,7 @@ tween_delay = 1.0
 
 [node name="Separator3" type="Control" parent="SecondBlock"]
 margin_top = 1538.0
-margin_right = 930.0
+margin_right = 929.0
 margin_bottom = 1576.0
 size_flags_vertical = 3
 size_flags_stretch_ratio = 0.1
@@ -345,7 +345,7 @@ size_flags_stretch_ratio = 0.1
 anchor_right = 0.0
 anchor_bottom = 0.0
 margin_top = 1580.0
-margin_right = 930.0
+margin_right = 929.0
 margin_bottom = 2145.0
 size_flags_stretch_ratio = 1.5
 first_value = 39
@@ -356,17 +356,17 @@ tween_delay = 1.0
 
 [node name="Separator4" type="Control" parent="SecondBlock"]
 margin_top = 2149.0
-margin_right = 930.0
-margin_bottom = 2187.0
+margin_right = 929.0
+margin_bottom = 2186.0
 size_flags_vertical = 3
 size_flags_stretch_ratio = 0.1
 
 [node name="ParImpar" parent="SecondBlock" instance=ExtResource( 11 )]
 anchor_right = 0.0
 anchor_bottom = 0.0
-margin_top = 2191.0
-margin_right = 930.0
-margin_bottom = 2568.0
+margin_top = 2190.0
+margin_right = 929.0
+margin_bottom = 2567.0
 min_value = 35
 first_value = 43
 second_value = 57
@@ -374,18 +374,18 @@ tween_duration = 2.0
 tween_delay = 1.0
 
 [node name="Separator5" type="Control" parent="SecondBlock"]
-margin_top = 2572.0
-margin_right = 930.0
-margin_bottom = 2609.0
+margin_top = 2571.0
+margin_right = 929.0
+margin_bottom = 2608.0
 size_flags_vertical = 3
 size_flags_stretch_ratio = 0.1
 
 [node name="Ruleta" parent="SecondBlock" instance=ExtResource( 3 )]
 anchor_right = 0.0
 anchor_bottom = 0.0
-margin_top = 2613.0
-margin_right = 930.0
-margin_bottom = 3593.0
+margin_top = 2612.0
+margin_right = 929.0
+margin_bottom = 3592.0
 size_flags_horizontal = 3
 size_flags_vertical = 3
 size_flags_stretch_ratio = 2.6
@@ -400,15 +400,14 @@ cold_values = PoolStringArray( "28", "34", "30", "0" )
 anchor_left = 0.633333
 anchor_top = 0.286046
 anchor_right = 0.967549
-anchor_bottom = 0.964341
-margin_right = 18.9973
-margin_bottom = -2.0
+anchor_bottom = 0.949999
+margin_right = 18.9976
 
 [node name="AnimatedSprite" type="AnimatedSprite" parent="History"]
 position = Vector2( 188, -205 )
 scale = Vector2( 1.05263, 1 )
 frames = SubResource( 3 )
-frame = 85
+frame = 46
 speed_scale = 12.0
 playing = true
 

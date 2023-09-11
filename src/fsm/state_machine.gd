@@ -1,6 +1,7 @@
 tool
 extends Node
 
+
 const states = [
 	{
 		"1": "res://skins/skin1/screens/first_screen.tscn",
@@ -35,6 +36,7 @@ enum Skin {
 	skin_4,
 }
 
+
 export (Skin) var skin
 export var next: String
 
@@ -43,28 +45,33 @@ export var switch_to_next: bool setget debug_switch_to_next
 
 
 var current: Node
+var old: Node
 var thread: Thread
+var next_scene: PackedScene
 
 
 func _ready():
 	if not Engine.editor_hint:
 		VisualServer.set_default_clear_color(Color.black)
 
+		# configurable arguments
+		var cmdline_args = get_cmdline_arguments()
+
+		set_process_input(cmdline_args.has("use_spacebar"))
+
+		if cmdline_args.has("skin"):
+			skin = int(cmdline_args["skin"])
+
+		if cmdline_args.has("loop_time"):
+			var t = Timer.new()
+			t.wait_time = int(cmdline_args["loop_time"])
+			t.one_shot = false
+			t.connect("timeout", self, "goto_next_scene")
+			add_child(t)
+			t.start()
+
 		# Auto-enter first state
 		if states[skin].size() > 0:
-			var cmdline_args = get_cmdline_arguments()
-			if cmdline_args.has("skin"):
-				skin = int(cmdline_args["skin"])
-
-			if cmdline_args.has("loop_time"):
-				var t = Timer.new()
-				t.wait_time = int(cmdline_args["loop_time"])
-				t.one_shot = false
-				t.connect("timeout", self, "goto_next_scene")
-				add_child(t)
-				t.start()
-
-			set_process_input(cmdline_args.has("use_spacebar"))
 			next = states[skin].keys()[0]
 			load_next_scene()
 
@@ -86,8 +93,7 @@ func scene_load(path):
 	while true:
 		var err = ril.poll()
 		if err == ERR_FILE_EOF:
-			var next_scene = ril.get_resource()
-			current = next_scene.instance()
+			next_scene = ril.get_resource()
 			break
 		elif err != OK:
 			printerr("error loading ", path)
@@ -99,20 +105,24 @@ func enter_state():
 	# Always wait for threads to finish, this is required on Windows.
 	thread.wait_to_finish()
 
-	add_child(current)
+	current = next_scene.instance()
+	if old:
+		add_child_below_node(old, current)
+	else:
+		add_child(current)
+
 	current.call_deferred("_transition_in", true)
+	if old:
+		old._transition_out(true)
+		yield(old, "exited")
+		old.queue_free()
 
 
 func exit_state():
 	if next != null and states[skin].has(next):
 		if not is_instance_valid(thread) or not thread.is_alive():
-			var old = current
+			old = current
 			load_next_scene()
-
-			if old:
-				old._transition_out(true)
-				yield(old, "exited")
-				old.queue_free()
 
 
 func switch_state(state):

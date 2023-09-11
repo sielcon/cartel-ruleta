@@ -5,7 +5,7 @@ extends HBoxContainer
 export (SpriteFrames) var numbers setget set_numbers
 
 
-export (PoolStringArray) var history = ["10", "9", "00", "18", "31"] setget set_history
+export (PoolStringArray) var history = PoolStringArray(["10", "9", "00", "18", "31"]) setget set_history
 
 
 # Called when the node enters the scene tree for the first time.
@@ -40,5 +40,5 @@ func update_history_numbers():
 func update_big_number():
 	if has_node("Number") and numbers:
 		var anim_name = numbers.get_animation_names()[0]
-		var number_index = 0 if history[-1] == "00" else min(numbers.get_frame_count(anim_name), max(1, int(history[-1]) + 1))
+		var number_index = 0 if history[-1] == "00" else int(min(numbers.get_frame_count(anim_name), max(1, int(history[-1]) + 1)))
 		$Number.texture = numbers.get_frame(anim_name, number_index)
