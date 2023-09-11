@@ -100,7 +100,7 @@ __meta__ = {
 }
 next_number = "17"
 numbers = ExtResource( 1 )
-history = [ "10", "9", "2", "18", "31", "30", "8", "14", "0", "26", "16" ]
+history = [ "10", "9", "2", "18", "31", "30", "8", "14", "0", "26", "16", "23" ]
 
 [node name="Number" type="TextureRect" parent="."]
 margin_right = 359.0
@@ -128,7 +128,7 @@ anchor_right = 0.0
 anchor_bottom = 0.0
 margin_right = 359.0
 margin_bottom = 165.0
-value = "16"
+value = "23"
 
 [node name="NumberControl" parent="MarginContainer/VBoxContainer" instance=ExtResource( 32 )]
 anchor_right = 0.0
@@ -136,7 +136,7 @@ anchor_bottom = 0.0
 margin_top = 169.0
 margin_right = 359.0
 margin_bottom = 334.0
-value = "26"
+value = "16"
 
 [node name="NumberControl2" parent="MarginContainer/VBoxContainer" instance=ExtResource( 32 )]
 anchor_right = 0.0
@@ -144,7 +144,7 @@ anchor_bottom = 0.0
 margin_top = 338.0
 margin_right = 359.0
 margin_bottom = 503.0
-value = "0"
+value = "26"
 
 [node name="NumberControl3" parent="MarginContainer/VBoxContainer" instance=ExtResource( 32 )]
 anchor_right = 0.0
@@ -152,7 +152,7 @@ anchor_bottom = 0.0
 margin_top = 507.0
 margin_right = 359.0
 margin_bottom = 672.0
-value = "14"
+value = "0"
 
 [node name="NumberControl4" parent="MarginContainer/VBoxContainer" instance=ExtResource( 32 )]
 anchor_right = 0.0
@@ -160,7 +160,7 @@ anchor_bottom = 0.0
 margin_top = 676.0
 margin_right = 359.0
 margin_bottom = 841.0
-value = "8"
+value = "14"
 
 [node name="NumberControl5" parent="MarginContainer/VBoxContainer" instance=ExtResource( 32 )]
 anchor_right = 0.0
@@ -168,7 +168,7 @@ anchor_bottom = 0.0
 margin_top = 845.0
 margin_right = 359.0
 margin_bottom = 1011.0
-value = "30"
+value = "8"
 
 [node name="NumberControl6" parent="MarginContainer/VBoxContainer" instance=ExtResource( 32 )]
 anchor_right = 0.0
@@ -176,7 +176,7 @@ anchor_bottom = 0.0
 margin_top = 1015.0
 margin_right = 359.0
 margin_bottom = 1180.0
-value = "31"
+value = "30"
 
 [node name="NumberControl7" parent="MarginContainer/VBoxContainer" instance=ExtResource( 32 )]
 anchor_right = 0.0
@@ -184,7 +184,7 @@ anchor_bottom = 0.0
 margin_top = 1184.0
 margin_right = 359.0
 margin_bottom = 1349.0
-value = "18"
+value = "31"
 
 [node name="NumberControl8" parent="MarginContainer/VBoxContainer" instance=ExtResource( 32 )]
 anchor_right = 0.0
@@ -192,7 +192,7 @@ anchor_bottom = 0.0
 margin_top = 1353.0
 margin_right = 359.0
 margin_bottom = 1518.0
-value = "2"
+value = "18"
 
 [node name="NumberControl9" parent="MarginContainer/VBoxContainer" instance=ExtResource( 32 )]
 anchor_right = 0.0
@@ -200,7 +200,7 @@ anchor_bottom = 0.0
 margin_top = 1522.0
 margin_right = 359.0
 margin_bottom = 1687.0
-value = "9"
+value = "2"
 
 [node name="NumberControl10" parent="MarginContainer/VBoxContainer" instance=ExtResource( 32 )]
 anchor_right = 0.0
@@ -208,7 +208,7 @@ anchor_bottom = 0.0
 margin_top = 1691.0
 margin_right = 359.0
 margin_bottom = 1856.0
-value = "10"
+value = "9"
 
 [node name="NumberControl11" parent="MarginContainer/VBoxContainer" instance=ExtResource( 32 )]
 anchor_right = 0.0
