@@ -1,19 +1,9 @@
-[gd_scene load_steps=6 format=2]
+[gd_scene load_steps=2 format=2]
 
 [ext_resource path="res://src/fsm/state_machine.gd" type="Script" id=1]
-[ext_resource path="res://skins/skin1/screens/first_screen.tscn" type="PackedScene" id=2]
-[ext_resource path="res://skins/skin1/screens/second_screen.tscn" type="PackedScene" id=3]
-[ext_resource path="res://skins/skin1/screens/fourth_screen.tscn" type="PackedScene" id=4]
-[ext_resource path="res://skins/skin1/screens/third_screen.tscn" type="PackedScene" id=5]
 
 [node name="Control" type="Control"]
 anchor_right = 1.0
 anchor_bottom = 1.0
 script = ExtResource( 1 )
-states = {
-"1": ExtResource( 2 ),
-"2": ExtResource( 3 ),
-"3": ExtResource( 5 ),
-"4": ExtResource( 4 )
-}
 next = "1"
