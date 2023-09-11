@@ -1,4 +1,4 @@
-[gd_scene load_steps=20 format=2]
+[gd_scene load_steps=21 format=2]
 
 [ext_resource path="res://src/timed_swapper.gd" type="Script" id=1]
 [ext_resource path="res://skins/skin4/scenes/history_horizontal.tscn" type="PackedScene" id=2]
@@ -8,7 +8,7 @@
 [ext_resource path="res://assets/sprites/skin4/marco_central.png" type="Texture" id=6]
 [ext_resource path="res://skins/skin4/scenes/dozens.tscn" type="PackedScene" id=7]
 [ext_resource path="res://assets/sprites/skin4/skin4_fdo2-3.png" type="Texture" id=8]
-[ext_resource path="res://assets/sprites/skin1/bitmap/hevetica denom num/hevetica denom num.fnt" type="BitmapFont" id=9]
+[ext_resource path="res://assets/fonts/myriadpro/MyriadPro-Cond.otf" type="DynamicFontData" id=9]
 [ext_resource path="res://videos/video2.ogv" type="VideoStream" id=10]
 [ext_resource path="res://skins/skin4/scenes/low_high.tscn" type="PackedScene" id=11]
 [ext_resource path="res://skins/skin4/scenes/information_scored.tscn" type="PackedScene" id=12]
@@ -18,6 +18,11 @@
 [ext_resource path="res://src/screens/second_screen/out.anim" type="Animation" id=17]
 [ext_resource path="res://src/screens/second_screen/show_msg.anim" type="Animation" id=18]
 [ext_resource path="res://videos/video1.ogv" type="VideoStream" id=19]
+
+[sub_resource type="DynamicFont" id=5]
+size = 94
+use_filter = true
+font_data = ExtResource( 9 )
 
 [sub_resource type="Animation" id=1]
 length = 0.001
@@ -141,6 +146,7 @@ items = [ NodePath("NumberHorizontal"), NodePath("LogoInformation"), NodePath("C
 
 [node name="TextureRect" type="TextureRect" parent="CentralFrame"]
 anchor_left = 1.0
+anchor_top = -0.00165837
 anchor_right = 1.00093
 anchor_bottom = -0.00165837
 margin_left = -1080.0
@@ -251,7 +257,7 @@ __meta__ = {
 anchor_top = 0.9
 anchor_right = 1.0
 anchor_bottom = 1.0
-custom_fonts/font = ExtResource( 9 )
+custom_fonts/font = SubResource( 5 )
 text = "No mas apuestas!"
 align = 1
 valign = 1
