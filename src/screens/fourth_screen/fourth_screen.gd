@@ -2,11 +2,11 @@ tool
 extends "res://src/fsm/state.gd"
 
 
-func transition_in(v):
+func _transition_in(_v):
 	$AnimationPlayer.play("in")
 
 
-func transition_out(v):
+func _transition_out(_v):
 	$AnimationPlayer.play("out")
 	yield($AnimationPlayer, "animation_finished")
 

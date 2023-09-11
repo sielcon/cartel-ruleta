@@ -10,7 +10,7 @@ export (int, 0, 100) var black_value setget set_black_value
 
 export (float, 0, 120) var tween_duration
 export (float, 0, 120) var tween_delay
-export (bool) var tween_values setget tween_values
+export (bool) var tween_values setget _tween_values
 
 
 # Called when the node enters the scene tree for the first time.
@@ -38,7 +38,7 @@ func set_black_value(v: int):
 		$ColoursProgress/Black/BlackCenter/Label.text = String(v) + "%"
 
 
-func tween_values(v):
+func _tween_values(_v):
 	if has_node("ColoursProgress/Red"):
 		$ColoursProgress/Red.size_flags_stretch_ratio = min_value / 100.0
 		$ColoursProgress/Red/RedCenter/Label.text = "0%"

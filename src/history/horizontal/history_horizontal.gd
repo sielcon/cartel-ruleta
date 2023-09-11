@@ -37,6 +37,7 @@ func update_history_numbers():
 
 
 func update_big_number():
-	var anim_name = numbers.get_animation_names()[0]
-	var number_index = 0 if history[-1] == "00" else min(numbers.get_frame_count(anim_name), max(1, int(history[-1]) + 1))
-	$Number.texture = numbers.get_frame(anim_name, number_index)
+	if has_node("Number") and numbers:
+		var anim_name = numbers.get_animation_names()[0]
+		var number_index = 0 if history[-1] == "00" else min(numbers.get_frame_count(anim_name), max(1, int(history[-1]) + 1))
+		$Number.texture = numbers.get_frame(anim_name, number_index)

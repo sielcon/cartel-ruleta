@@ -12,7 +12,7 @@ export (NodePath) var second_group
 
 export (float, 0, 120) var tween_duration
 export (float, 0, 120) var tween_delay
-export (bool) var tween_values setget tween_values
+export (bool) var tween_values setget _tween_values
 
 
 # Called when the node enters the scene tree for the first time.
@@ -37,7 +37,7 @@ func update_value(group, value):
 		group_node.get_node("Label").text = String(value) + "%"
 
 
-func tween_values(v):
+func _tween_values(_v):
 	if has_node("Tween"):
 		update_value(first_group, 0)
 		update_value(second_group, 0)

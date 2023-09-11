@@ -2,11 +2,11 @@ tool
 extends VBoxContainer
 
 export (String) var next_number
-export (bool) var animate_next_number setget animate_next_number
+export (bool) var animate_next_number setget _animate_next_number
 export (SpriteFrames) var numbers setget set_numbers
 
 
-export (PoolStringArray) var history = ["10", "9", "2", "18", "31", "30", "8", "14", "0", "26", "16"] setget set_history
+export (PoolStringArray) var history = PoolStringArray(["10", "9", "2", "18", "31", "30", "8", "14", "0", "26", "16"]) setget set_history
 
 var current = "23"
 
@@ -23,25 +23,26 @@ func set_history(v):
 		v.resize($MarginContainer/VBoxContainer.get_child_count())
 		history = v
 		update_history_numbers()
+		update_big_number()
 
 
 func update_big_number():
 	if has_node("Number"):
 		var anim_name = numbers.get_animation_names()[0]
-		var number_index = 0 if current == "00" else min(numbers.get_frame_count(anim_name), max(1, int(current) + 1))
+		var number_index = 0 if current == "00" else int(min(numbers.get_frame_count(anim_name), max(1, int(current) + 1)))
 		$Number.texture = numbers.get_frame(anim_name, number_index)
 
 
 func update_history_numbers():
 	if has_node("MarginContainer/VBoxContainer"):
-		var h = history.duplicate()
+		var h = history
 		h.invert()
 		for i in range(history.size()):
 			$MarginContainer/VBoxContainer.get_child(i).value = h[i]
 
 
 # Called every frame. 'delta' is the elapsed time since the previous frame.
-func animate_next_number(_v):
+func _animate_next_number(_v):
 	if not has_node("AnimationPlayer"):
 		return
 

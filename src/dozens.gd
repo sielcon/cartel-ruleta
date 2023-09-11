@@ -11,7 +11,7 @@ export (NodePath) var third_column
 
 export (float, 0, 120) var tween_duration
 export (float, 0, 120) var tween_delay
-export (bool) var tween_values setget tween_values
+export (bool) var tween_values setget _tween_values
 
 # Called when the node enters the scene tree for the first time.
 func _ready():
@@ -50,7 +50,7 @@ func on_item_rect_changed():
 	update_value(third_column, third_value)
 
 
-func tween_values(v):
+func _tween_values(_v):
 	if has_node("Tween"):
 		# weird issue on screen 1 skin 4, didn't reset the values before tweening
 		yield(get_tree(), "idle_frame")
