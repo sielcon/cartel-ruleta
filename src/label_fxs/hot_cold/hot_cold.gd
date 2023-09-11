@@ -12,6 +12,9 @@ func _ready():
 	set_cold_numbers(cold_numbers)
 	$Hot/LabelFX/AnimationPlayer.play("heat_beat")
 	$Cold/AnimationPlayer.play("cold_beat")
+	$Hot/LabelFX.material.set_shader_param("screen_texture", $Hot/LabelFX/Viewport.get_texture())
+	$Cold/LabelFX.material.set_shader_param("screen_texture", $Cold/LabelFX/Viewport.get_texture())
+	$Cold/LabelFX/Glow.texture = $Cold/LabelFX/Glow/Viewport.get_texture()
 
 	#$Hot/LabelFX/Label.connect("resized", $Hot/LabelFX/Viewport, "set_size", [$Hot/LabelFX/Label.get_rect_size()])
 
