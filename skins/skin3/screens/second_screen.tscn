@@ -136,6 +136,7 @@ __meta__ = {
 "_edit_use_anchors_": true,
 "_editor_description_": ""
 }
+time_per_item = 5.0
 items = [ NodePath("NumberHorizontal"), NodePath("LogoInformation"), NodePath("Colores"), NodePath("LowHigh"), NodePath("Docenas"), NodePath("InformationScored") ]
 
 [node name="TextureRect" type="TextureRect" parent="CentralFrame"]

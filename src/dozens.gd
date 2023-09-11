@@ -52,6 +52,8 @@ func on_item_rect_changed():
 
 func tween_values(v):
 	if has_node("Tween"):
+		# weird issue on screen 1 skin 4, didn't reset the values before tweening
+		yield(get_tree(), "idle_frame")
 		update_value(first_column, 0)
 		update_value(second_column, 0)
 		update_value(third_column, 0)

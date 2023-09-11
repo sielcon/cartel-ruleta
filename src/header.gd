@@ -14,14 +14,14 @@ enum ChipColor {
 }
 
 var chip_textures = [
-	preload("res://assets/sprites/texture_number/chips/denom_mon_am.png"),
-	preload("res://assets/sprites/texture_number/chips/denom_mon_cy.png"),
-	preload("res://assets/sprites/texture_number/chips/denom_mon_fu.png"),
-	preload("res://assets/sprites/texture_number/chips/denom_mon_na.png"),
-	preload("res://assets/sprites/texture_number/chips/denom_mon_raz.png"),
-	preload("res://assets/sprites/texture_number/chips/denom_mon_rgr.png"),
-	preload("res://assets/sprites/texture_number/chips/denom_mon_ro.png"),
-	preload("res://assets/sprites/texture_number/chips/denom_mon_rve.png"),
+	preload("res://assets/sprites/chips/denom_mon_am.png"),
+	preload("res://assets/sprites/chips/denom_mon_cy.png"),
+	preload("res://assets/sprites/chips/denom_mon_fu.png"),
+	preload("res://assets/sprites/chips/denom_mon_na.png"),
+	preload("res://assets/sprites/chips/denom_mon_raz.png"),
+	preload("res://assets/sprites/chips/denom_mon_rgr.png"),
+	preload("res://assets/sprites/chips/denom_mon_ro.png"),
+	preload("res://assets/sprites/chips/denom_mon_rve.png"),
 ]
 
 export(ChipColor) var chip_color setget set_chip_color

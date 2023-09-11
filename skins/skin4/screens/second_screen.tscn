@@ -136,6 +136,7 @@ __meta__ = {
 "_edit_use_anchors_": true,
 "_editor_description_": ""
 }
+time_per_item = 5.0
 items = [ NodePath("NumberHorizontal"), NodePath("LogoInformation"), NodePath("Colores"), NodePath("LowHigh"), NodePath("Docenas"), NodePath("InformationScored") ]
 
 [node name="TextureRect" type="TextureRect" parent="CentralFrame"]
@@ -267,7 +268,7 @@ anims/out = ExtResource( 17 )
 anims/show_msg = ExtResource( 18 )
 
 [node name="Timer" type="Timer" parent="."]
-wait_time = 5.0
+wait_time = 12.0
 one_shot = true
 
 [connection signal="timeout" from="Timer" to="AnimationPlayer" method="play" binds= [ "show_msg" ]]
