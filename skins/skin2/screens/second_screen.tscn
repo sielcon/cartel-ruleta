@@ -13,7 +13,7 @@
 [ext_resource path="res://skins/skin2/scenes/low_high.tscn" type="PackedScene" id=11]
 [ext_resource path="res://skins/skin2/scenes/information_scored.tscn" type="PackedScene" id=12]
 [ext_resource path="res://skins/skin2/scenes/header.tscn" type="PackedScene" id=13]
-[ext_resource path="res://assets/sprites/logo.png" type="Texture" id=14]
+[ext_resource path="res://assets/sprites/logo_melicue.png" type="Texture" id=14]
 [ext_resource path="res://src/screens/second_screen/in.anim" type="Animation" id=16]
 [ext_resource path="res://src/screens/second_screen/out.anim" type="Animation" id=17]
 [ext_resource path="res://src/screens/second_screen/show_msg.anim" type="Animation" id=18]
@@ -132,6 +132,16 @@ __meta__ = {
 "_edit_use_anchors_": true
 }
 
+[node name="SecondVideo" parent="." instance=ExtResource( 4 )]
+anchor_top = 0.623256
+anchor_bottom = 0.883721
+margin_top = 0.00012207
+margin_bottom = 0.0
+stream = ExtResource( 10 )
+__meta__ = {
+"_edit_use_anchors_": true
+}
+
 [node name="CentralFrame" type="Control" parent="."]
 anchor_top = 0.376357
 anchor_right = 1.0
@@ -185,6 +195,7 @@ anchor_right = 1.0
 anchor_bottom = 1.0
 texture = ExtResource( 14 )
 expand = true
+stretch_mode = 6
 
 [node name="Colores" parent="CentralFrame" instance=ExtResource( 5 )]
 visible = false
@@ -244,16 +255,6 @@ margin_right = 20.0017
 margin_bottom = -3.05176e-05
 rect_scale = Vector2( 0.9, 0.9 )
 rect_pivot_offset = Vector2( 511, 187 )
-__meta__ = {
-"_edit_use_anchors_": true
-}
-
-[node name="SecondVideo" parent="." instance=ExtResource( 4 )]
-anchor_top = 0.623256
-anchor_bottom = 0.883721
-margin_top = 0.00012207
-margin_bottom = 0.0
-stream = ExtResource( 10 )
 __meta__ = {
 "_edit_use_anchors_": true
 }

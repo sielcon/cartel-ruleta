@@ -13,7 +13,7 @@
 [ext_resource path="res://skins/skin3/scenes/low_high.tscn" type="PackedScene" id=11]
 [ext_resource path="res://skins/skin3/scenes/information_scored.tscn" type="PackedScene" id=12]
 [ext_resource path="res://skins/skin3/scenes/header.tscn" type="PackedScene" id=13]
-[ext_resource path="res://assets/sprites/logo.png" type="Texture" id=14]
+[ext_resource path="res://assets/sprites/logo_melicue.png" type="Texture" id=14]
 [ext_resource path="res://src/screens/second_screen/in.anim" type="Animation" id=16]
 [ext_resource path="res://src/screens/second_screen/out.anim" type="Animation" id=17]
 [ext_resource path="res://src/screens/second_screen/show_msg.anim" type="Animation" id=18]
@@ -177,6 +177,7 @@ anchor_right = 1.0
 anchor_bottom = 1.0
 texture = ExtResource( 14 )
 expand = true
+stretch_mode = 6
 
 [node name="Colores" parent="CentralFrame" instance=ExtResource( 5 )]
 visible = false

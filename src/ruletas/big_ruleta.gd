@@ -8,8 +8,9 @@ enum BoardType {
 	FRANCES_0,
 }
 
-export(BoardType) var board_type setget set_board_type
+export (BoardType) var board_type setget set_board_type
 export (String) var winner setget set_winner
+export (Array, Texture) var board_textures setget set_board_textures
 
 var numbers := [
 	# AMERICANO_00
@@ -20,12 +21,6 @@ var numbers := [
 
 	# FRANCES_0
 	["0","32","15","19","4","21","2","25","17","34","6","27","13","36","11","30","8","23","10","5","24","16","33","1","20","14","31","9","22","18","29","7","28","12","35","3","26"],
-]
-
-var board_textures = [
-	preload("res://assets/sprites/ruleta_two/cil_00_am_big.png"),
-	preload("res://assets/sprites/ruleta_two/cil_00_fr_big.png"),
-	preload("res://assets/sprites/ruleta_two/cil_0.png")
 ]
 
 var black_numbers = [2,4,6,8,10,11,13,15,17,20,22,24,26,28,29,31,33,35]
@@ -42,6 +37,11 @@ func set_winner(v):
 	if not has_node("Numbers"):
 		return
 	update_winner()
+	
+	
+func set_board_textures(v):
+	v.resize(3)
+	board_textures = v
 
 
 func update_winner():
@@ -54,6 +54,6 @@ func update_winner():
 			$Information/Color.text = "Cero" if winner == "0" else "Doble\nCero"
 			$Information/OddEven.visible = false
 		else:
-			$Information/Color.text = "Negro" if w in black_numbers else "Rojo"
+			$Information/Color.text = "Negro" if w in black_numbers else "Colorado"
 			$Information/OddEven.text = "Par" if w % 2 == 0 else "Impar"
 			$Information/OddEven.visible = true

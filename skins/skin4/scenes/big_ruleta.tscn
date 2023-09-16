@@ -1,13 +1,27 @@
-[gd_scene load_steps=3 format=2]
+[gd_scene load_steps=7 format=2]
 
 [ext_resource path="res://skins/skin1/scenes/big_ruleta.tscn" type="PackedScene" id=1]
 [ext_resource path="res://assets/sprites/skin4/BITMAP FONTS/round160/round160.fnt" type="BitmapFont" id=2]
+[ext_resource path="res://assets/sprites/skin4/coat_cil.png" type="Texture" id=3]
+[ext_resource path="res://assets/sprites/skin4/skin2_cil_00_fr_big.png" type="Texture" id=4]
+[ext_resource path="res://assets/sprites/skin4/skin2_cil_00_am_big.png" type="Texture" id=5]
+[ext_resource path="res://assets/sprites/skin4/skin2_cil_0_fr_big.png" type="Texture" id=6]
 
 [node name="BigRuleta" instance=ExtResource( 1 )]
+winner = "7"
+board_textures = [ ExtResource( 5 ), ExtResource( 4 ), ExtResource( 6 ) ]
+
+[node name="TextureRect" parent="Numbers" index="0"]
+rect_rotation = -56.8421
+texture = ExtResource( 5 )
+
+[node name="CoatCil" parent="." index="2"]
+texture = ExtResource( 3 )
 
 [node name="Color" parent="Information" index="0"]
 custom_fonts/font = ExtResource( 2 )
+text = "Rojo"
 
 [node name="OddEven" parent="Information" index="1"]
-margin_bottom = 730.0
 custom_fonts/font = ExtResource( 2 )
+text = "Impar"

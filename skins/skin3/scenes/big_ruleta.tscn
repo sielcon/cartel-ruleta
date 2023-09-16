@@ -4,10 +4,17 @@
 [ext_resource path="res://assets/sprites/skin3/BITMAPS FONTS/MyriadPro-BoldSemiCn 257/MyriadPro-BoldSemiCn 257.fnt" type="BitmapFont" id=2]
 
 [node name="BigRuleta" instance=ExtResource( 1 )]
+winner = "7"
+
+[node name="TextureRect" parent="Numbers" index="0"]
+rect_rotation = -56.8421
 
 [node name="Color" parent="Information" index="0"]
+margin_right = 1216.0
 custom_fonts/font = ExtResource( 2 )
+text = "Colorado"
 
 [node name="OddEven" parent="Information" index="1"]
-margin_bottom = 730.0
+margin_right = 1216.0
 custom_fonts/font = ExtResource( 2 )
+text = "Impar"
