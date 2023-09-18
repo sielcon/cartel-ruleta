@@ -196,7 +196,7 @@ text = "008"
 align = 1
 
 [node name="BigRuleta" parent="." instance=ExtResource( 5 )]
-margin_bottom = -0.00634766
+margin_bottom = -0.00585938
 __meta__ = {
 "_edit_group_": true
 }

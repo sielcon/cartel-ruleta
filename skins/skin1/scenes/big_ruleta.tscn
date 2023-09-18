@@ -4,7 +4,7 @@
 [ext_resource path="res://assets/sprites/ruleta_two/coat_cil.png" type="Texture" id=2]
 [ext_resource path="res://assets/sprites/ruleta_two/cil_00_am_big.png" type="Texture" id=3]
 [ext_resource path="res://assets/sprites/ruleta_two/ball.png" type="Texture" id=4]
-[ext_resource path="res://assets/sprites/skin1/bitmap/MyriadPro-BoldSemiCn 257/MyriadPro-BoldSemiCn 257.fnt" type="BitmapFont" id=5]
+[ext_resource path="res://assets/sprites/skin1/bitmap/MyriadPro-BoldSemiCn 155/MyriadPro-BoldSemiCn 155.fnt" type="BitmapFont" id=5]
 [ext_resource path="res://src/ruletas/big_ruleta.gd" type="Script" id=6]
 [ext_resource path="res://assets/sprites/ruleta_two/cil_00_fr_big.png" type="Texture" id=7]
 [ext_resource path="res://assets/sprites/ruleta_two/cil_0.png" type="Texture" id=8]
@@ -24,41 +24,51 @@ winner = "7"
 board_textures = [ ExtResource( 3 ), ExtResource( 7 ), ExtResource( 8 ) ]
 
 [node name="Gray" type="TextureRect" parent="."]
-anchor_left = -2.08148
-anchor_right = 3.08148
-anchor_bottom = 2.96854
+anchor_left = 0.5
+anchor_top = 1.0
+anchor_right = 0.5
+anchor_bottom = 1.0
+margin_left = -3378.0
+margin_top = -1794.0
+margin_right = 3378.0
+margin_bottom = 4962.0
 texture = ExtResource( 1 )
-expand = true
-stretch_mode = 6
-__meta__ = {
-"_edit_use_anchors_": true
-}
 
 [node name="Numbers" type="Control" parent="."]
-anchor_left = -2.08148
-anchor_right = 3.08148
-anchor_bottom = 2.96854
-rect_pivot_offset = Vector2( 2788, 2772 )
+anchor_left = 0.5
+anchor_top = 1.0
+anchor_right = 0.5
+anchor_bottom = 1.0
+margin_left = -3378.0
+margin_top = -1794.0
+margin_right = 3378.0
+margin_bottom = 4962.0
+rect_rotation = -360.0
+rect_pivot_offset = Vector2( 3372, 3372 )
 mouse_filter = 1
 __meta__ = {
+"_edit_use_anchors_": true,
 "_editor_description_": ""
 }
 
 [node name="TextureRect" type="TextureRect" parent="Numbers"]
-anchor_right = 1.0
-anchor_bottom = 1.0
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+margin_left = -3378.0
+margin_top = -3378.0
+margin_right = 3378.0
+margin_bottom = 3378.0
 rect_rotation = -56.8421
-rect_pivot_offset = Vector2( 2788, 2772 )
+rect_pivot_offset = Vector2( 3378, 3378 )
 texture = ExtResource( 3 )
-expand = true
-stretch_mode = 6
 
 [node name="Ball" type="TextureRect" parent="Numbers"]
-anchor_left = 0.478121
-anchor_top = 0.121732
-anchor_right = 0.5217
-anchor_bottom = 0.165555
-rect_pivot_offset = Vector2( 110, 2086 )
+anchor_left = 0.475789
+anchor_top = 0.108747
+anchor_right = 0.523673
+anchor_bottom = 0.175654
 texture = ExtResource( 4 )
 expand = true
 stretch_mode = 6
@@ -67,29 +77,27 @@ __meta__ = {
 }
 
 [node name="CoatCil" type="TextureRect" parent="."]
-anchor_left = -1.15868
-anchor_top = 0.525911
-anchor_right = 2.15868
-anchor_bottom = 2.44263
-margin_top = -6.10352e-05
+anchor_left = 0.5
+anchor_top = 1.0
+anchor_right = 0.5
+anchor_bottom = 1.0
+margin_left = -2174.0
+margin_top = -595.5
+margin_right = 2174.0
+margin_bottom = 3749.5
 texture = ExtResource( 2 )
-expand = true
-stretch_mode = 6
-__meta__ = {
-"_edit_use_anchors_": true
-}
 
 [node name="Information" type="VBoxContainer" parent="."]
-anchor_top = 0.608698
-anchor_right = 1.12593
+anchor_top = 0.74682
+anchor_right = 1.0
 anchor_bottom = 1.00004
 __meta__ = {
 "_edit_use_anchors_": true
 }
 
 [node name="Color" type="Label" parent="Information"]
-margin_right = 1216.0
-margin_bottom = 363.0
+margin_right = 1080.0
+margin_bottom = 234.0
 size_flags_horizontal = 3
 size_flags_vertical = 7
 custom_fonts/font = ExtResource( 5 )
@@ -99,9 +107,9 @@ valign = 1
 uppercase = true
 
 [node name="OddEven" type="Label" parent="Information"]
-margin_top = 367.0
-margin_right = 1216.0
-margin_bottom = 731.0
+margin_top = 238.0
+margin_right = 1080.0
+margin_bottom = 472.0
 size_flags_horizontal = 3
 size_flags_vertical = 7
 custom_fonts/font = ExtResource( 5 )
