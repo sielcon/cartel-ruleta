@@ -1,9 +1,18 @@
-[gd_scene load_steps=2 format=2]
+[gd_scene load_steps=3 format=2]
 
 [ext_resource path="res://src/fsm/state_machine.gd" type="Script" id=1]
+[ext_resource path="res://addons/GDPaho/PahoClient.gd" type="Script" id=2]
 
 [node name="Control" type="Control"]
 anchor_right = 1.0
 anchor_bottom = 1.0
 script = ExtResource( 1 )
 next = "1"
+
+[node name="PahoClient" type="Node" parent="."]
+script = ExtResource( 2 )
+clean_session = false
+broker_port = 9000
+
+[connection signal="connected" from="PahoClient" to="." method="_on_PahoClient_connected"]
+[connection signal="received" from="PahoClient" to="." method="_on_PahoClient_received"]

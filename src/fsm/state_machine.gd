@@ -49,31 +49,43 @@ var old: Node
 var thread: Thread
 var next_scene: PackedScene
 
+# MQTT
+const MQTT_TOPIC = "test"
+const MQTT_QOS = 0
+var mqtt_data: Array = []
+
 
 func _ready():
 	if not Engine.editor_hint:
+		$PahoClient.initialise()
 		VisualServer.set_default_clear_color(Color.black)
 
 		# configurable arguments
 		var cmdline_args = get_cmdline_arguments()
+		if not cmdline_args.empty():
+			set_meta("use_spacebar", cmdline_args.has("use_spacebar"))
 
-		set_meta("use_spacebar", cmdline_args.has("use_spacebar"))
+			# Auto-enter first state of the selected skin
+			skin = int(cmdline_args.get("skin", 0))
+			if states[skin].size() > 0:
+				next = states[skin].keys()[0]
+				load_next_scene()
 
-		if cmdline_args.has("skin"):
-			skin = int(cmdline_args["skin"])
+			if cmdline_args.has("loop_time"):
+				var t = Timer.new()
+				t.wait_time = int(cmdline_args["loop_time"])
+				t.one_shot = false
+				t.connect("timeout", self, "goto_next_scene")
+				add_child(t)
+				t.start()
 
-		if cmdline_args.has("loop_time"):
-			var t = Timer.new()
-			t.wait_time = int(cmdline_args["loop_time"])
-			t.one_shot = false
-			t.connect("timeout", self, "goto_next_scene")
-			add_child(t)
-			t.start()
 
-		# Auto-enter first state
-		if states[skin].size() > 0:
-			next = states[skin].keys()[0]
-			load_next_scene()
+func _process(_delta):
+	if not mqtt_data.empty():
+		for d in mqtt_data:
+			skin = d.skin
+			switch_state(d.screen)
+		mqtt_data.clear()
 
 
 func _input(event):
@@ -155,3 +167,13 @@ func get_cmdline_arguments() -> Dictionary:
 func goto_next_scene():
 	var current_index = states[skin].keys().find(next)
 	switch_state(states[skin].keys()[(current_index + 1) % states[skin].size()])
+
+
+func _on_PahoClient_received(_topic, payload):
+	var json = JSON.parse(payload)
+	if json.error == OK:
+		mqtt_data.push_back(json.result)
+
+
+func _on_PahoClient_connected(_reason_code):
+	$PahoClient.subscribe(MQTT_TOPIC, MQTT_QOS)

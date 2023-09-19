@@ -8,11 +8,25 @@
 
 config_version=4
 
+_global_script_classes=[ {
+"base": "Node",
+"class": "PahoClient",
+"language": "GDScript",
+"path": "res://addons/GDPaho/PahoClient.gd"
+} ]
+_global_script_class_icons={
+"PahoClient": "res://addons/GDPaho/icon.png"
+}
+
 [application]
 
 config/name="sielcon-cartel"
 run/main_scene="res://main.tscn"
 config/icon="res://icon.png"
+
+[autoload]
+
+GDPaho="*res://addons/GDPaho/GDPahoUtils.gd"
 
 [debug]
 
@@ -27,9 +41,9 @@ window/size/fullscreen=true
 window/stretch/mode="viewport"
 window/stretch/aspect="keep"
 
-[editor]
+[editor_plugins]
 
-main_run_args="--use_spacebar --skin=2"
+enabled=PoolStringArray( "res://addons/GDPaho/plugin.cfg" )
 
 [gui]
 
