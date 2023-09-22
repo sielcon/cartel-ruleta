@@ -3,6 +3,8 @@ extends Node
 
 const ENV_FILE = "res://.env"
 
+var APP_ID
+var HEALTH_TIMEOUT
 var HOST
 var PORT
 
@@ -28,5 +30,7 @@ func _ready():
 			printerr("Config file not setup correctly. Check .env.example file")
 			return
 
+	APP_ID = config.get_value("app", "ID", "")
+	HEALTH_TIMEOUT = config.get_value("app", "HEALTH_TIMEOUT", 5.0)
 	HOST = config.get_value("connection", "HOST")
 	PORT = config.get_value("connection", "PORT")

@@ -52,7 +52,7 @@ var next_scene: PackedScene
 
 func _ready():
 	if not Engine.editor_hint:
-		Broker.connect("data_updated", self, "_on_app_data_updated")
+		Broker.connect("data_updated", self, "_on_broker_data_updated")
 		VisualServer.set_default_clear_color(Color.black)
 
 		# configurable arguments
@@ -156,6 +156,6 @@ func goto_next_scene():
 	switch_state(states[skin].keys()[(current_index + 1) % states[skin].size()])
 
 
-func _on_app_data_updated():
+func _on_broker_data_updated():
 	skin = Broker.data["skin"]
 	switch_state(Broker.data["table_state"])
