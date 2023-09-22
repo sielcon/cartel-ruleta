@@ -8,6 +8,12 @@ export (PoolStringArray) var cold_numbers setget set_cold_numbers
 
 # Called when the node enters the scene tree for the first time.
 func _ready():
+	if not Engine.editor_hint and Broker.is_connected_to_broker():
+		for i in range(3):
+			cold_numbers[i] = String(Broker.data["statistics"][i][0])
+			hot_numbers[i] = String(Broker.data["statistics"] \
+				[Broker.data["statistics"].size() - i - 1][0])
+
 	set_hot_numbers(hot_numbers)
 	set_cold_numbers(cold_numbers)
 	$Hot/LabelFX/AnimationPlayer.play("heat_beat")
