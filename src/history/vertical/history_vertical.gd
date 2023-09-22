@@ -8,7 +8,7 @@ export (SpriteFrames) var numbers setget set_numbers
 
 export (PoolStringArray) var history = PoolStringArray(["11", "00", "10", "9", "2", "18", "31", "30", "8", "14", "0", "26", "16"]) setget set_history
 
-var current
+var current = "23"
 
 
 # Called when the node enters the scene tree for the first time.

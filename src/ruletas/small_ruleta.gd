@@ -2,6 +2,8 @@ tool
 extends Control
 
 
+const MQTT_SAMPLES_LENGTH = 3
+
 enum BoardType {
 	AMERICANO_00,
 	FRANCES_00,
@@ -32,6 +34,15 @@ var board_textures = [
 
 # Called when the node enters the scene tree for the first time.
 func _ready():
+	if not Engine.editor_hint and Broker.is_connected_to_broker():
+		cold_values.resize(MQTT_SAMPLES_LENGTH)
+		hot_values.resize(MQTT_SAMPLES_LENGTH)
+		for i in range(MQTT_SAMPLES_LENGTH):
+			cold_values[i] = String(Broker.data["statistics"][i][0])
+			hot_values[i] = String(Broker.data["statistics"] \
+				[Broker.data["statistics"].size() - i - 1][0])
+		set_board_type(Broker.data["roulette_type"])
+
 	# Just in case
 	$HotNeedle.set_visible(false)
 	$ColdNeedle.set_visible(false)

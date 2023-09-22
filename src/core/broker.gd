@@ -25,9 +25,22 @@ func _ready():
 func _process(_delta):
 	if not _mqtt_data.empty():
 		for d in _mqtt_data:
-			data.merge(d.values()[0], true)
+			data.merge(_process_data(d.values()[0]), true)
 		_mqtt_data.clear()
 		emit_signal("data_updated")
+
+
+func _process_data(data: Dictionary):
+	if data.has("statistics"):
+		var statistics: Array
+		var statistics_size = data["statistics"].size()
+		for i in range(statistics_size):
+			statistics.push_back([i, data["statistics"][i]])
+
+		statistics.sort_custom(self, "sort_array_by_value")
+		data["statistics"] = statistics
+
+	return data
 
 
 func _on_PahoClient_received(topic, payload):
@@ -53,3 +66,10 @@ func _healthcheck_timeout():
 			"status": "OK",
 			"ts": OS.get_system_time_msecs(),
 		}))
+
+
+func sort_array_by_value(a, b):
+	if a[1] < b[1]:
+		return true
+	return false
+
