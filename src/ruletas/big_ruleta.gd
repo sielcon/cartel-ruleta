@@ -26,6 +26,13 @@ var numbers := [
 var black_numbers = [2,4,6,8,10,11,13,15,17,20,22,24,26,28,29,31,33,35]
 
 
+# Called when the node enters the scene tree for the first time.
+func _ready():
+	if not Engine.editor_hint and Broker.is_connected_to_broker():
+		set_board_type(Broker.data["roulette_type"])
+		set_winner(String(Broker.data["last_numbers"][0]))
+
+
 func set_board_type(v):
 	board_type = v
 	$Numbers/TextureRect.set_texture(board_textures[v])
@@ -37,8 +44,8 @@ func set_winner(v):
 	if not has_node("Numbers"):
 		return
 	update_winner()
-	
-	
+
+
 func set_board_textures(v):
 	v.resize(3)
 	board_textures = v
