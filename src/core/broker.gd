@@ -50,7 +50,7 @@ func _on_PahoClient_received(topic, payload):
 
 
 func _on_PahoClient_connected(_reason_code):
-	print("connected to broker!")
+	print("Connected to the broker!")
 	subscribe(MQTT_TOPIC, MQTT_QOS)
 
 	var healthcheck = Timer.new()
