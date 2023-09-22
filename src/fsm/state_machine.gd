@@ -49,15 +49,10 @@ var old: Node
 var thread: Thread
 var next_scene: PackedScene
 
-# MQTT
-const MQTT_TOPIC = "test"
-const MQTT_QOS = 0
-var mqtt_data: Array = []
-
 
 func _ready():
 	if not Engine.editor_hint:
-		$PahoClient.initialise()
+		Broker.connect("data_updated", self, "_on_app_data_updated")
 		VisualServer.set_default_clear_color(Color.black)
 
 		# configurable arguments
@@ -78,14 +73,6 @@ func _ready():
 				t.connect("timeout", self, "goto_next_scene")
 				add_child(t)
 				t.start()
-
-
-func _process(_delta):
-	if not mqtt_data.empty():
-		for d in mqtt_data:
-			skin = d.skin
-			switch_state(d.screen)
-		mqtt_data.clear()
 
 
 func _input(event):
@@ -169,11 +156,6 @@ func goto_next_scene():
 	switch_state(states[skin].keys()[(current_index + 1) % states[skin].size()])
 
 
-func _on_PahoClient_received(_topic, payload):
-	var json = JSON.parse(payload)
-	if json.error == OK:
-		mqtt_data.push_back(json.result)
-
-
-func _on_PahoClient_connected(_reason_code):
-	$PahoClient.subscribe(MQTT_TOPIC, MQTT_QOS)
+func _on_app_data_updated():
+	skin = Broker.data["skin"]
+	switch_state(Broker.data["table_state"])

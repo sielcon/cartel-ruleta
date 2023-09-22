@@ -14,8 +14,10 @@ signal error_received(message, reason_code)
 
 export var client_id: String = "MQTTClient" 
 export var clean_session: bool = true 
-export var broker_address: String = "localhost"
-export var broker_port: int = 1883
+#export var broker_address: String = "localhost"
+#export var broker_port: int = 1883
+var broker_address: String
+var broker_port: int
 export var broker_keep_alive: int = 60
 export var username: String = ""
 export var password: String = ""
@@ -25,7 +27,7 @@ onready var _mqtt_client_class = preload("GDPaho.gdns")
 onready var _mqtt_client: Object = null
 
 
-func initialise() -> void:
+func initialize() -> void:
 	if not _mqtt_client_class:
 		return
 	_mqtt_client = _mqtt_client_class.new()
@@ -66,13 +68,13 @@ func broker_reconnect() -> int:
 	return _mqtt_client.broker_reconnect()
 
 
-func reinitialise() -> void:
+func reinitialize() -> void:
 	if _mqtt_client:
 		if is_connected_to_broker():
 			_mqtt_client.broker_disconnect()
 			while is_connected_to_broker(): pass
 		_mqtt_client = null
-	initialise()
+	initialize()
 
 
 func is_connected_to_broker() -> int:
