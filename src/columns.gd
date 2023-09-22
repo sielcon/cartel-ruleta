@@ -1,16 +1,24 @@
-extends Node
-
-
-# Declare member variables here. Examples:
-# var a = 2
-# var b = "text"
+extends "res://src/3_column_progress.gd"
 
 
 # Called when the node enters the scene tree for the first time.
 func _ready():
-	pass # Replace with function body.
+	if not Engine.editor_hint and Broker.is_connected_to_broker():
+		var col1_value := 0
+		var col2_value := 0
+		var col3_value := 0
+		var t_value := 0.0
+		for i in range(Broker.data["statistics"].size()):
+			if i in [0, 37]: # 0 or 00
+				continue
+			elif i % 3 == 1:
+				col1_value += Broker.data["statistics"][i][1]
+			elif i % 3 == 2:
+				col2_value += Broker.data["statistics"][i][1]
+			else:
+				col3_value += Broker.data["statistics"][i][1]
+			t_value += Broker.data["statistics"][i][1]
 
-
-# Called every frame. 'delta' is the elapsed time since the previous frame.
-#func _process(delta):
-#	pass
+		set_first_value( col1_value / t_value * 100)
+		set_second_value(col2_value / t_value * 100)
+		set_third_value( col3_value / t_value * 100)

@@ -1,13 +1,13 @@
 [gd_scene load_steps=11 format=2]
 
 [ext_resource path="res://assets/sprites/skin1/center_top_yellow.png" type="Texture" id=1]
+[ext_resource path="res://src/columns.gd" type="Script" id=2]
 [ext_resource path="res://assets/sprites/skin1/center_bottom_yellow.png" type="Texture" id=5]
 [ext_resource path="res://assets/sprites/skin1/center_center_yellow.png" type="Texture" id=6]
 [ext_resource path="res://assets/sprites/skin1/left_bottom_yellow.png" type="Texture" id=7]
 [ext_resource path="res://assets/sprites/skin1/right_bottom_yellow.png" type="Texture" id=8]
 [ext_resource path="res://assets/sprites/skin1/bitmap/myriad_135 titulos grandes/myriad_135.fnt" type="BitmapFont" id=10]
 [ext_resource path="res://assets/fonts/myriadpro/MyriadPro-BoldCond.otf" type="DynamicFontData" id=11]
-[ext_resource path="res://src/3_column_progress.gd" type="Script" id=12]
 
 [sub_resource type="DynamicFont" id=1]
 size = 96
@@ -25,7 +25,7 @@ anchor_bottom = 1.0
 size_flags_horizontal = 3
 size_flags_vertical = 3
 size_flags_stretch_ratio = 3.0
-script = ExtResource( 12 )
+script = ExtResource( 2 )
 first_column = NodePath("ColumnsProgressYellow/LeftColumn")
 second_column = NodePath("ColumnsProgressYellow/CenterColumn")
 third_column = NodePath("ColumnsProgressYellow/RightColumn")
