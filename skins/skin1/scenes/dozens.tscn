@@ -7,7 +7,7 @@
 [ext_resource path="res://assets/sprites/skin1/bitmap/myriad_135 titulos grandes/myriad_135.fnt" type="BitmapFont" id=7]
 [ext_resource path="res://assets/sprites/skin1/center_bottom_celeste.png" type="Texture" id=10]
 [ext_resource path="res://assets/fonts/myriadpro/MyriadPro-BoldCond.otf" type="DynamicFontData" id=11]
-[ext_resource path="res://src/dozens.gd" type="Script" id=12]
+[ext_resource path="res://src/3_column_progress.gd" type="Script" id=12]
 
 [sub_resource type="DynamicFont" id=1]
 size = 96
