@@ -15,7 +15,7 @@ func _ready():
 	printt("Device id", OS.get_unique_id())
 	connect("connected", self, "_on_PahoClient_connected")
 	connect("received", self, "_on_PahoClient_received")
-	
+
 	broker_address = Config.HOST
 	broker_port = Config.PORT
 	initialize()
@@ -38,7 +38,7 @@ func _on_PahoClient_received(topic, payload):
 
 func _on_PahoClient_connected(_reason_code):
 	subscribe(MQTT_TOPIC, MQTT_QOS)
-	
+
 	var healthcheck = Timer.new()
 	add_child(healthcheck)
 	healthcheck.connect("timeout", self, "_healthcheck_timeout")
@@ -49,4 +49,7 @@ func _on_PahoClient_connected(_reason_code):
 
 func _healthcheck_timeout():
 	publish("%s/c/alive/%s" % [Config.APP_ID, OS.get_unique_id()], \
-		JSON.print({"ts": OS.get_system_time_msecs()}))
+		JSON.print({
+			"status": "OK",
+			"ts": OS.get_system_time_msecs(),
+		}))

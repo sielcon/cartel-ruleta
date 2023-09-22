@@ -6,13 +6,25 @@ export (bool) var animate_next_number setget _animate_next_number
 export (SpriteFrames) var numbers setget set_numbers
 
 
-export (PoolStringArray) var history = PoolStringArray(["00", "10", "9", "2", "18", "31", "30", "8", "14", "0", "26", "16"]) setget set_history
+export (PoolStringArray) var history = PoolStringArray(["11", "00", "10", "9", "2", "18", "31", "30", "8", "14", "0", "26", "16"]) setget set_history
 
-var current = "23"
+var current
 
 
 # Called when the node enters the scene tree for the first time.
 func _ready():
+	if not Engine.editor_hint and Broker.is_connected_to_broker():
+		var updated_history: PoolStringArray
+		updated_history.resize(13)
+		updated_history.fill("")
+
+		for i in range(updated_history.size()):
+			if Broker.data["last_numbers"].size() > i:
+				updated_history[i] = String(Broker.data["last_numbers"][i])
+
+		history = updated_history
+		next_number = updated_history[0]
+
 	update_history_numbers()
 	current = history[-1]
 	update_big_number()
@@ -35,10 +47,8 @@ func update_big_number():
 
 func update_history_numbers():
 	if has_node("MarginContainer/VBoxContainer"):
-		var h = PoolStringArray(history)
-		h.invert()
-		for i in range(history.size()):
-			$MarginContainer/VBoxContainer.get_child(i).value = h[i]
+		for i in range(1, history.size()):
+			$MarginContainer/VBoxContainer.get_child(i - 1).value = history[i]
 
 
 # Called every frame. 'delta' is the elapsed time since the previous frame.
@@ -46,7 +56,7 @@ func _animate_next_number(_v):
 	if not has_node("AnimationPlayer"):
 		return
 
-	current = history[-1]
+	current = history[1]
 	update_history_numbers()
 	update_big_number()
 	$AnimationPlayer.play("RESET")

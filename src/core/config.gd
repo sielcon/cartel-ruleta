@@ -23,7 +23,7 @@ func _ready():
 	if config.load(ENV_FILE) != OK:
 		printerr("Unable to load .env file.")
 		return
-	
+
 	if config.has_section("connection"):
 		var section_keys = config.get_section_keys("connection")
 		if not section_keys.has("HOST") or not section_keys.has("PORT"):

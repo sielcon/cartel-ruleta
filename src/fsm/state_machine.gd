@@ -122,19 +122,21 @@ func enter_state():
 
 func exit_state():
 	if next != null and states[skin].has(next):
-		if not is_instance_valid(thread) or not thread.is_alive():
-			old = current
-			load_next_scene()
+		if is_instance_valid(thread) and thread.is_alive():
+			thread.wait_to_finish()
+		old = current
+		load_next_scene()
 
 
 func switch_state(state):
-	next = state
-	exit_state()
+	if next != state:
+		next = state
+		exit_state()
 
 
 func debug_switch_to_next(_v: bool):
 	if not next.empty():
-		switch_state(next)
+		exit_state()
 
 
 func get_cmdline_arguments() -> Dictionary:

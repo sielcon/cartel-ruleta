@@ -12,8 +12,8 @@ signal log_received(level, message)
 signal error_received(message, reason_code)
 
 
-export var client_id: String = "MQTTClient" 
-export var clean_session: bool = true 
+export var client_id: String = "MQTTClient"
+export var clean_session: bool = true
 #export var broker_address: String = "localhost"
 #export var broker_port: int = 1883
 var broker_address: String
