@@ -1,7 +1,7 @@
-[gd_scene load_steps=21 format=2]
+[gd_scene load_steps=22 format=2]
 
 [ext_resource path="res://src/timed_swapper.gd" type="Script" id=1]
-[ext_resource path="res://skins/skin4/scenes/history_horizontal.tscn" type="PackedScene" id=2]
+[ext_resource path="res://src/history/extended_history/extended_history.tscn" type="PackedScene" id=2]
 [ext_resource path="res://src/screens/second_screen/second_screen.gd" type="Script" id=3]
 [ext_resource path="res://src/video_control/video_control.tscn" type="PackedScene" id=4]
 [ext_resource path="res://skins/skin4/scenes/colours_progress.tscn" type="PackedScene" id=5]
@@ -14,6 +14,7 @@
 [ext_resource path="res://skins/skin4/scenes/information_scored.tscn" type="PackedScene" id=12]
 [ext_resource path="res://skins/skin4/scenes/header.tscn" type="PackedScene" id=13]
 [ext_resource path="res://assets/sprites/logo_melicue.png" type="Texture" id=14]
+[ext_resource path="res://skins/skin2/scenes/number_frames.tres" type="SpriteFrames" id=15]
 [ext_resource path="res://src/screens/second_screen/in.anim" type="Animation" id=16]
 [ext_resource path="res://src/screens/second_screen/out.anim" type="Animation" id=17]
 [ext_resource path="res://src/screens/second_screen/show_msg.anim" type="Animation" id=18]
@@ -156,15 +157,17 @@ __meta__ = {
 }
 
 [node name="NumberHorizontal" parent="CentralFrame" instance=ExtResource( 2 )]
-anchor_left = 0.0333333
-anchor_top = 0.0232172
-anchor_right = 0.966667
-anchor_bottom = 0.950249
-margin_right = -0.00012207
+anchor_left = 0.0314815
+anchor_top = 0.0414594
+anchor_right = 0.968518
+anchor_bottom = 0.935323
+margin_right = 0.000854492
+margin_bottom = 0.00012207
 __meta__ = {
 "_edit_use_anchors_": true,
 "_editor_description_": ""
 }
+numbers = ExtResource( 15 )
 
 [node name="LogoInformation" type="Control" parent="CentralFrame"]
 visible = false
@@ -176,8 +179,9 @@ margin_right = 20.0
 
 [node name="Logo" type="TextureRect" parent="CentralFrame/LogoInformation"]
 anchor_left = 0.0166667
+anchor_top = 0.0248757
 anchor_right = 0.983333
-anchor_bottom = 1.0
+anchor_bottom = 0.951907
 texture = ExtResource( 14 )
 expand = true
 stretch_mode = 6
@@ -193,7 +197,8 @@ anchor_top = 0.177446
 anchor_right = 0.95
 anchor_bottom = 0.822554
 margin_left = 20.0
-margin_right = 20.0009
+margin_right = 20.0005
+margin_bottom = -3.05176e-05
 __meta__ = {
 "_edit_use_anchors_": true
 }
@@ -210,7 +215,8 @@ anchor_top = 0.170813
 anchor_right = 0.95
 anchor_bottom = 0.829187
 margin_left = 20.0
-margin_right = 20.0005
+margin_right = 20.0007
+margin_bottom = -3.05176e-05
 first_value = 55
 second_value = 45
 
@@ -222,7 +228,7 @@ anchor_top = 0.0713101
 anchor_right = 0.933333
 anchor_bottom = 0.927031
 margin_left = 20.0
-margin_right = 20.0
+margin_right = 19.9998
 margin_bottom = 0.0
 first_value = 39
 second_value = 32
@@ -234,7 +240,7 @@ modulate = Color( 1, 1, 1, 0 )
 anchor_left = 0.0263889
 anchor_right = 0.973611
 margin_left = 20.0
-margin_right = 20.0012
+margin_right = 20.0002
 __meta__ = {
 "_edit_use_anchors_": true
 }

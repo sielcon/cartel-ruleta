@@ -1,7 +1,7 @@
 [gd_scene load_steps=21 format=2]
 
 [ext_resource path="res://src/timed_swapper.gd" type="Script" id=1]
-[ext_resource path="res://skins/skin1/scenes/history_horizontal.tscn" type="PackedScene" id=2]
+[ext_resource path="res://src/history/extended_history/extended_history.tscn" type="PackedScene" id=2]
 [ext_resource path="res://src/screens/second_screen/second_screen.gd" type="Script" id=3]
 [ext_resource path="res://src/video_control/video_control.tscn" type="PackedScene" id=4]
 [ext_resource path="res://skins/skin1/scenes/colours_progress.tscn" type="PackedScene" id=5]
@@ -145,14 +145,14 @@ time_per_item = 5.0
 items = [ NodePath("NumberHorizontal"), NodePath("LogoInformation"), NodePath("Colores"), NodePath("LowHigh"), NodePath("Docenas"), NodePath("InformationScored") ]
 
 [node name="NumberHorizontal" parent="CentralFrame" instance=ExtResource( 2 )]
-anchor_left = 0.0166667
-anchor_right = 0.983334
-anchor_bottom = 0.998341
+anchor_left = 0.0296296
+anchor_top = 0.0597015
+anchor_right = 0.966667
+anchor_bottom = 0.953565
 __meta__ = {
 "_edit_use_anchors_": true,
 "_editor_description_": ""
 }
-history = [ "10", "9", "2", "18", "31" ]
 
 [node name="LogoInformation" type="Control" parent="CentralFrame"]
 visible = false

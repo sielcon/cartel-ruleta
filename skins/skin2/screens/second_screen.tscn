@@ -1,7 +1,7 @@
-[gd_scene load_steps=21 format=2]
+[gd_scene load_steps=22 format=2]
 
 [ext_resource path="res://src/timed_swapper.gd" type="Script" id=1]
-[ext_resource path="res://skins/skin2/scenes/history_horizontal.tscn" type="PackedScene" id=2]
+[ext_resource path="res://src/history/extended_history/extended_history.tscn" type="PackedScene" id=2]
 [ext_resource path="res://src/screens/second_screen/second_screen.gd" type="Script" id=3]
 [ext_resource path="res://src/video_control/video_control.tscn" type="PackedScene" id=4]
 [ext_resource path="res://skins/skin2/scenes/colours_progress.tscn" type="PackedScene" id=5]
@@ -14,6 +14,7 @@
 [ext_resource path="res://skins/skin2/scenes/information_scored.tscn" type="PackedScene" id=12]
 [ext_resource path="res://skins/skin2/scenes/header.tscn" type="PackedScene" id=13]
 [ext_resource path="res://assets/sprites/logo_melicue.png" type="Texture" id=14]
+[ext_resource path="res://skins/skin2/scenes/number_frames.tres" type="SpriteFrames" id=15]
 [ext_resource path="res://src/screens/second_screen/in.anim" type="Animation" id=16]
 [ext_resource path="res://src/screens/second_screen/out.anim" type="Animation" id=17]
 [ext_resource path="res://src/screens/second_screen/show_msg.anim" type="Animation" id=18]
@@ -151,7 +152,6 @@ __meta__ = {
 "_edit_use_anchors_": true,
 "_editor_description_": ""
 }
-time_per_item = 5.0
 items = [ NodePath("NumberHorizontal"), NodePath("LogoInformation"), NodePath("Colores"), NodePath("LowHigh"), NodePath("Docenas"), NodePath("InformationScored") ]
 
 [node name="TextureRect" type="TextureRect" parent="CentralFrame"]
@@ -168,34 +168,39 @@ __meta__ = {
 }
 
 [node name="NumberHorizontal" parent="CentralFrame" instance=ExtResource( 2 )]
-anchor_left = 0.05
-anchor_top = 0.0205048
-anchor_right = 0.95
-anchor_bottom = 0.990538
-margin_right = -0.00012207
+visible = false
+modulate = Color( 1, 1, 1, 0 )
+anchor_left = 0.0416667
+anchor_top = 0.0536278
+anchor_right = 0.978704
+anchor_bottom = 0.987383
+margin_left = 20.0
+margin_right = 20.0001
+margin_bottom = 6.10352e-05
 __meta__ = {
 "_edit_use_anchors_": true,
 "_editor_description_": ""
 }
-history = [ "10", "0", "2", "18", "5" ]
+numbers = ExtResource( 15 )
 
 [node name="LogoInformation" type="Control" parent="CentralFrame"]
-visible = false
-modulate = Color( 1, 1, 1, 0 )
 anchor_right = 1.0
 anchor_bottom = 1.0
-margin_left = 20.0
-margin_right = 20.0
 __meta__ = {
 "_edit_use_anchors_": true
 }
 
 [node name="Logo" type="TextureRect" parent="CentralFrame/LogoInformation"]
-anchor_right = 1.0
-anchor_bottom = 1.0
+anchor_left = 0.0166667
+anchor_top = 0.0205048
+anchor_right = 0.983333
+anchor_bottom = 0.990538
 texture = ExtResource( 14 )
 expand = true
 stretch_mode = 6
+__meta__ = {
+"_edit_use_anchors_": true
+}
 
 [node name="Colores" parent="CentralFrame" instance=ExtResource( 5 )]
 visible = false

@@ -1,0 +1,234 @@
+[gd_scene load_steps=10 format=2]
+
+[ext_resource path="res://assets/sprites/skin1/number_00.png" type="Texture" id=1]
+[ext_resource path="res://src/history/extended_history/extended_history.gd" type="Script" id=2]
+[ext_resource path="res://skins/skin1/scenes/number_frames.tres" type="SpriteFrames" id=3]
+[ext_resource path="res://assets/sprites/skin1/number_13.png" type="Texture" id=4]
+[ext_resource path="res://assets/sprites/skin1/number_32.png" type="Texture" id=5]
+[ext_resource path="res://assets/sprites/skin1/number_29.png" type="Texture" id=6]
+[ext_resource path="res://assets/sprites/skin1/number_31.png" type="Texture" id=7]
+[ext_resource path="res://assets/sprites/skin1/number_1.png" type="Texture" id=8]
+[ext_resource path="res://assets/sprites/skin1/number_16.png" type="Texture" id=9]
+
+[node name="VBoxContainer" type="VBoxContainer"]
+anchor_right = 0.937037
+anchor_bottom = 0.208915
+script = ExtResource( 2 )
+__meta__ = {
+"_edit_use_anchors_": true
+}
+numbers = ExtResource( 3 )
+history = PoolStringArray( "32", "13", "29", "1", "00", "13", "29", "1", "16", "31", "16", "1", "13", "29" )
+
+[node name="HBoxContainer" type="HBoxContainer" parent="."]
+margin_right = 1012.0
+margin_bottom = 358.0
+size_flags_horizontal = 3
+size_flags_vertical = 3
+
+[node name="Control" type="Control" parent="HBoxContainer"]
+margin_right = 330.0
+margin_bottom = 358.0
+size_flags_horizontal = 3
+size_flags_vertical = 3
+size_flags_stretch_ratio = 0.6
+
+[node name="TextureRect" type="TextureRect" parent="HBoxContainer/Control"]
+anchor_right = 1.10909
+anchor_bottom = 1.0
+margin_bottom = 3.05176e-05
+texture = ExtResource( 5 )
+expand = true
+stretch_mode = 6
+__meta__ = {
+"_edit_use_anchors_": true,
+"_editor_description_": ""
+}
+
+[node name="VBoxContainer" type="VBoxContainer" parent="HBoxContainer"]
+margin_left = 334.0
+margin_right = 1012.0
+margin_bottom = 358.0
+size_flags_horizontal = 3
+size_flags_vertical = 3
+
+[node name="HBoxContainer" type="HBoxContainer" parent="HBoxContainer/VBoxContainer"]
+margin_right = 678.0
+margin_bottom = 177.0
+size_flags_horizontal = 3
+size_flags_vertical = 3
+custom_constants/separation = -10
+alignment = 2
+
+[node name="TextureRect" type="TextureRect" parent="HBoxContainer/VBoxContainer/HBoxContainer"]
+margin_right = 177.0
+margin_bottom = 177.0
+rect_min_size = Vector2( 177, 177 )
+size_flags_horizontal = 0
+size_flags_vertical = 0
+size_flags_stretch_ratio = 0.6
+texture = ExtResource( 4 )
+expand = true
+stretch_mode = 6
+
+[node name="TextureRect2" type="TextureRect" parent="HBoxContainer/VBoxContainer/HBoxContainer"]
+margin_left = 167.0
+margin_right = 344.0
+margin_bottom = 177.0
+rect_min_size = Vector2( 177, 177 )
+size_flags_horizontal = 0
+size_flags_vertical = 0
+size_flags_stretch_ratio = 0.6
+texture = ExtResource( 6 )
+expand = true
+stretch_mode = 6
+
+[node name="TextureRect3" type="TextureRect" parent="HBoxContainer/VBoxContainer/HBoxContainer"]
+margin_left = 334.0
+margin_right = 511.0
+margin_bottom = 177.0
+rect_min_size = Vector2( 177, 177 )
+size_flags_horizontal = 0
+size_flags_vertical = 0
+size_flags_stretch_ratio = 0.6
+texture = ExtResource( 8 )
+expand = true
+stretch_mode = 6
+
+[node name="TextureRect4" type="TextureRect" parent="HBoxContainer/VBoxContainer/HBoxContainer"]
+margin_left = 501.0
+margin_right = 678.0
+margin_bottom = 177.0
+rect_min_size = Vector2( 177, 177 )
+size_flags_horizontal = 0
+size_flags_vertical = 0
+size_flags_stretch_ratio = 0.6
+texture = ExtResource( 1 )
+expand = true
+stretch_mode = 6
+
+[node name="HBoxContainer2" type="HBoxContainer" parent="HBoxContainer/VBoxContainer"]
+margin_top = 181.0
+margin_right = 678.0
+margin_bottom = 358.0
+size_flags_horizontal = 3
+size_flags_vertical = 3
+custom_constants/separation = -10
+alignment = 1
+
+[node name="TextureRect" type="TextureRect" parent="HBoxContainer/VBoxContainer/HBoxContainer2"]
+margin_left = 83.0
+margin_right = 260.0
+margin_bottom = 177.0
+rect_min_size = Vector2( 177, 177 )
+size_flags_horizontal = 0
+size_flags_vertical = 0
+size_flags_stretch_ratio = 0.6
+texture = ExtResource( 4 )
+expand = true
+stretch_mode = 6
+
+[node name="TextureRect2" type="TextureRect" parent="HBoxContainer/VBoxContainer/HBoxContainer2"]
+margin_left = 250.0
+margin_right = 427.0
+margin_bottom = 177.0
+rect_min_size = Vector2( 177, 177 )
+size_flags_horizontal = 0
+size_flags_vertical = 0
+size_flags_stretch_ratio = 0.6
+texture = ExtResource( 6 )
+expand = true
+stretch_mode = 6
+
+[node name="TextureRect3" type="TextureRect" parent="HBoxContainer/VBoxContainer/HBoxContainer2"]
+margin_left = 417.0
+margin_right = 594.0
+margin_bottom = 177.0
+rect_min_size = Vector2( 177, 177 )
+size_flags_horizontal = 0
+size_flags_vertical = 0
+size_flags_stretch_ratio = 0.6
+texture = ExtResource( 8 )
+expand = true
+stretch_mode = 6
+
+[node name="HBoxContainer2" type="HBoxContainer" parent="."]
+margin_top = 362.0
+margin_right = 1012.0
+margin_bottom = 539.0
+size_flags_horizontal = 3
+size_flags_vertical = 3
+size_flags_stretch_ratio = 0.5
+custom_constants/separation = -10
+alignment = 1
+
+[node name="TextureRect" type="TextureRect" parent="HBoxContainer2"]
+margin_right = 177.0
+margin_bottom = 177.0
+rect_min_size = Vector2( 177, 177 )
+size_flags_horizontal = 0
+size_flags_vertical = 0
+size_flags_stretch_ratio = 0.6
+texture = ExtResource( 9 )
+expand = true
+stretch_mode = 6
+
+[node name="TextureRect2" type="TextureRect" parent="HBoxContainer2"]
+margin_left = 167.0
+margin_right = 344.0
+margin_bottom = 177.0
+rect_min_size = Vector2( 177, 177 )
+size_flags_horizontal = 0
+size_flags_vertical = 0
+size_flags_stretch_ratio = 0.6
+texture = ExtResource( 7 )
+expand = true
+stretch_mode = 6
+
+[node name="TextureRect3" type="TextureRect" parent="HBoxContainer2"]
+margin_left = 334.0
+margin_right = 511.0
+margin_bottom = 177.0
+rect_min_size = Vector2( 177, 177 )
+size_flags_horizontal = 0
+size_flags_vertical = 0
+size_flags_stretch_ratio = 0.6
+texture = ExtResource( 9 )
+expand = true
+stretch_mode = 6
+
+[node name="TextureRect4" type="TextureRect" parent="HBoxContainer2"]
+margin_left = 501.0
+margin_right = 678.0
+margin_bottom = 177.0
+rect_min_size = Vector2( 177, 177 )
+size_flags_horizontal = 0
+size_flags_vertical = 0
+size_flags_stretch_ratio = 0.6
+texture = ExtResource( 8 )
+expand = true
+stretch_mode = 6
+
+[node name="TextureRect5" type="TextureRect" parent="HBoxContainer2"]
+margin_left = 668.0
+margin_right = 845.0
+margin_bottom = 177.0
+rect_min_size = Vector2( 177, 177 )
+size_flags_horizontal = 0
+size_flags_vertical = 0
+size_flags_stretch_ratio = 0.6
+texture = ExtResource( 4 )
+expand = true
+stretch_mode = 6
+
+[node name="TextureRect6" type="TextureRect" parent="HBoxContainer2"]
+margin_left = 835.0
+margin_right = 1012.0
+margin_bottom = 177.0
+rect_min_size = Vector2( 177, 177 )
+size_flags_horizontal = 0
+size_flags_vertical = 0
+size_flags_stretch_ratio = 0.6
+texture = ExtResource( 6 )
+expand = true
+stretch_mode = 6
