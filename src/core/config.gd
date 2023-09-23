@@ -1,7 +1,8 @@
 extends Node
 
 
-const ENV_FILE = "res://.env"
+#const ENV_FILE = "res://.env"
+var ENV_FILE = OS.get_executable_path().get_base_dir().plus_file(".env")
 
 var APP_ID
 var HEALTH_TIMEOUT
