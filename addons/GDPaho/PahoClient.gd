@@ -78,7 +78,9 @@ func reinitialize() -> void:
 
 
 func is_connected_to_broker() -> int:
-	return _mqtt_client.is_connected_to_broker()
+	if _mqtt_client != null:
+		return _mqtt_client.is_connected_to_broker()
+	return 0
 
 
 func broker_disconnect() -> int:

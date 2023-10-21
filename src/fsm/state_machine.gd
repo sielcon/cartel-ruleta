@@ -56,23 +56,24 @@ func _ready():
 		VisualServer.set_default_clear_color(Color.black)
 
 		# configurable arguments
-		var cmdline_args = get_cmdline_arguments()
-		if not cmdline_args.empty():
-			set_meta("use_spacebar", cmdline_args.has("use_spacebar"))
+		if OS.is_debug_build():
+			var cmdline_args = get_cmdline_arguments()
+			if not cmdline_args.empty():
+				set_meta("use_spacebar", cmdline_args.has("use_spacebar"))
 
-			# Auto-enter first state of the selected skin
-			skin = int(cmdline_args.get("skin", 0))
-			if states[skin].size() > 0:
-				next = states[skin].keys()[0]
-				load_next_scene()
+				# Auto-enter first state of the selected skin
+				skin = int(cmdline_args.get("skin", 0))
+				if states[skin].size() > 0:
+					next = states[skin].keys()[0]
+					load_next_scene()
 
-			if cmdline_args.has("loop_time"):
-				var t = Timer.new()
-				t.wait_time = int(cmdline_args["loop_time"])
-				t.one_shot = false
-				t.connect("timeout", self, "goto_next_scene")
-				add_child(t)
-				t.start()
+				if cmdline_args.has("loop_time"):
+					var t = Timer.new()
+					t.wait_time = int(cmdline_args["loop_time"])
+					t.one_shot = false
+					t.connect("timeout", self, "goto_next_scene")
+					add_child(t)
+					t.start()
 
 
 func _input(event):
@@ -80,8 +81,10 @@ func _input(event):
 		if event is InputEventKey and event.pressed:
 			if event.scancode == KEY_ESCAPE:
 				get_tree().quit(0)
-			if event.scancode == KEY_SPACE and get_meta("use_spacebar", false):
-				goto_next_scene()
+
+			if get_meta("use_spacebar", false):
+				if event.scancode == KEY_SPACE and not event.echo:
+					goto_next_scene()
 
 
 func load_next_scene():
@@ -105,7 +108,8 @@ func scene_load(path):
 
 func enter_state():
 	# Always wait for threads to finish, this is required on Windows.
-	thread.wait_to_finish()
+	if thread.is_active():
+		thread.wait_to_finish()
 
 	current = next_scene.instance()
 	if old:
@@ -161,4 +165,4 @@ func goto_next_scene():
 func _on_broker_data_updated():
 	skin = Broker.data.get("skin", 0)
 	if Broker.data.has("table_state"):
-		switch_state(Broker.data["table_state"])
+		switch_state(String(Broker.data["table_state"]))

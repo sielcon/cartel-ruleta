@@ -13,12 +13,14 @@ var data: Dictionary
 # Called when the node enters the scene tree for the first time.
 func _ready():
 	printt("Device id", OS.get_unique_id())
-	connect("connected", self, "_on_PahoClient_connected")
-	connect("received", self, "_on_PahoClient_received")
 
-	broker_address = Config.HOST
-	broker_port = Config.PORT
-	initialize()
+	if Config.HOST != null and Config.PORT != null:
+		connect("connected", self, "_on_PahoClient_connected")
+		connect("received", self, "_on_PahoClient_received")
+
+		broker_address = Config.HOST
+		broker_port = Config.PORT
+		initialize()
 
 
 # Called every frame. 'delta' is the elapsed time since the previous frame.

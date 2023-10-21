@@ -51,7 +51,14 @@ func update_history_numbers():
 			$MarginContainer/VBoxContainer.get_child(i - 1).value = history[i]
 
 
-# Called every frame. 'delta' is the elapsed time since the previous frame.
+func set_numbers(v):
+	numbers = v
+
+	if has_node("MarginContainer/VBoxContainer"):
+		for child in $MarginContainer/VBoxContainer.get_children():
+			child.numbers = numbers
+
+
 func _animate_next_number(_v):
 	if not has_node("AnimationPlayer"):
 		return
@@ -61,17 +68,6 @@ func _animate_next_number(_v):
 	update_big_number()
 	$AnimationPlayer.play("RESET")
 
-	yield(get_tree().create_timer(2), "timeout")
-	$AnimationPlayer.play("new_number")
-
-	yield(get_tree().create_timer(1), "timeout")
+func _on_update_big_number_timeout():
 	current = next_number
 	update_big_number()
-
-
-func set_numbers(v):
-	numbers = v
-
-	if has_node("MarginContainer/VBoxContainer"):
-		for child in $MarginContainer/VBoxContainer.get_children():
-			child.numbers = numbers

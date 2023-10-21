@@ -21,17 +21,15 @@ func _ready():
 
 		file.close()
 
-	if config.load(ENV_FILE) != OK:
-		printerr("Unable to load .env file.")
-		return
-
-	if config.has_section("connection"):
-		var section_keys = config.get_section_keys("connection")
-		if not section_keys.has("HOST") or not section_keys.has("PORT"):
-			printerr("Config file not setup correctly. Check .env.example file")
+	if config.load(ENV_FILE) == OK:
+		if config.has_section("connection"):
+			var section_keys = config.get_section_keys("connection")
+			if section_keys.has("HOST") and section_keys.has("PORT"):
+				APP_ID = config.get_value("app", "ID", "")
+				HEALTH_TIMEOUT = config.get_value("app", "HEALTH_TIMEOUT", 5.0)
+				HOST = config.get_value("connection", "HOST")
+				PORT = config.get_value("connection", "PORT")
 			return
 
-	APP_ID = config.get_value("app", "ID", "")
-	HEALTH_TIMEOUT = config.get_value("app", "HEALTH_TIMEOUT", 5.0)
-	HOST = config.get_value("connection", "HOST")
-	PORT = config.get_value("connection", "PORT")
+	printerr("Config file not setup correctly. Check .env.example file")
+	return
