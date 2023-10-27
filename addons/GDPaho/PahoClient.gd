@@ -51,13 +51,14 @@ func initialize() -> void:
 	else:
 		printerr("[" + client_id + "] error during initialise, " + _mqtt_client.reason_code_string(rc_initialise))
 
-	if rc == 0:
-		var loop_timer = Timer.new()
-		loop_timer.set_wait_time(0.01)
-		loop_timer.set_one_shot(false)
-		loop_timer.connect("timeout", _mqtt_client, "loop")
-		add_child(loop_timer)
-		loop_timer.start()
+	if OS.get_name() == "Windows":
+		if rc == 0:
+			var loop_timer = Timer.new()
+			loop_timer.set_wait_time(0.01)
+			loop_timer.set_one_shot(false)
+			loop_timer.connect("timeout", _mqtt_client, "loop")
+			add_child(loop_timer)
+			loop_timer.start()
 
 
 func reason_code_string(rc: int) -> String:
