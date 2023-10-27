@@ -7,11 +7,12 @@ reloadable=true
 
 [entry]
 
+OSX.64="res://addons/GDPaho/osx/libgdpaho.dylib"
 Windows.64="res://addons/GDPaho/windows/libgdpaho.dll"
 X11.64="res://addons/GDPaho/linux/libgdpaho.so"
-OSX.64="res://addons/GDPaho/osx/libgdpaho.dylib"
 
 [dependencies]
 
-Windows.64=[ "res://addons/GDPaho/windows/libcrypto-1_1-x64.dll", "res://addons/GDPaho/windows/libssl-1_1-x64.dll", "res://addons/GDPaho/windows/paho-mqtt3as.dll" ]
+OSX.64=[  ]
+Windows.64=[  ]
 X11.64=[  ]

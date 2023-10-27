@@ -46,6 +46,9 @@ func _process_data(data: Dictionary):
 
 
 func _on_PahoClient_received(topic, payload):
+	if payload.empty():
+		return
+
 	var json = JSON.parse(payload)
 	if json.error == OK:
 		_mqtt_data.push_back({topic: json.result})
