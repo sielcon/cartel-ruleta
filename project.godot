@@ -21,7 +21,10 @@ _global_script_class_icons={
 [application]
 
 config/name="sielcon-cartel"
-run/main_scene="res://main.tscn"
+run/main_scene="res://src/splash_screen/splash_screen.tscn"
+boot_splash/image="res://assets/sprites/logo sielcon inicio.png"
+boot_splash/fullsize=false
+boot_splash/bg_color=Color( 0, 0, 0, 1 )
 config/icon="res://icon.png"
 
 [autoload]
@@ -42,6 +45,10 @@ window/size/height=2580
 window/size/fullscreen=true
 window/stretch/mode="viewport"
 window/stretch/aspect="keep"
+
+[editor]
+
+main_run_args="--use_windowed"
 
 [editor_plugins]
 
