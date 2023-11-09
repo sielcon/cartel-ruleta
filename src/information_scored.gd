@@ -36,9 +36,11 @@ func set_chip_value(v):
 
 func set_max_bet(v):
 	max_bet = v
-	$VBoxContainer/Max/Value.text = String(v)
+	if has_node("VBoxContainer/Max/Value"):
+		$VBoxContainer/Max/Value.text = String(v)
 
 
 func set_min_bet(v):
 	min_bet = v
-	$VBoxContainer/Min/Value.text = String(v)
+	if has_node("VBoxContainer/Min/Value"):
+		$VBoxContainer/Min/Value.text = String(v)
