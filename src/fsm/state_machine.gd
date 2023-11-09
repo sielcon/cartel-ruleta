@@ -3,30 +3,30 @@ extends Node
 
 
 const states = [
-	{
-		"1": "res://skins/skin1/screens/first_screen.tscn",
-		"2": "res://skins/skin1/screens/second_screen.tscn",
-		"3": "res://skins/skin1/screens/third_screen.tscn",
-		"4": "res://skins/skin1/screens/fourth_screen.tscn",
-	},
-	{
-		"1": "res://skins/skin2/screens/first_screen.tscn",
-		"2": "res://skins/skin2/screens/second_screen.tscn",
-		"3": "res://skins/skin2/screens/third_screen.tscn",
-		"4": "res://skins/skin2/screens/fourth_screen.tscn",
-	},
-	{
-		"1": "res://skins/skin3/screens/first_screen.tscn",
-		"2": "res://skins/skin3/screens/second_screen.tscn",
-		"3": "res://skins/skin3/screens/third_screen.tscn",
-		"4": "res://skins/skin3/screens/fourth_screen.tscn",
-	},
-	{
-		"1": "res://skins/skin4/screens/first_screen.tscn",
-		"2": "res://skins/skin4/screens/second_screen.tscn",
-		"3": "res://skins/skin4/screens/third_screen.tscn",
-		"4": "res://skins/skin4/screens/fourth_screen.tscn",
-	},
+	[
+		"res://skins/skin1/screens/first_screen.tscn",
+		"res://skins/skin1/screens/second_screen.tscn",
+		"res://skins/skin1/screens/third_screen.tscn",
+		"res://skins/skin1/screens/fourth_screen.tscn",
+	],
+	[
+		"res://skins/skin2/screens/first_screen.tscn",
+		"res://skins/skin2/screens/second_screen.tscn",
+		"res://skins/skin2/screens/third_screen.tscn",
+		"res://skins/skin2/screens/fourth_screen.tscn",
+	],
+	[
+		"res://skins/skin3/screens/first_screen.tscn",
+		"res://skins/skin3/screens/second_screen.tscn",
+		"res://skins/skin3/screens/third_screen.tscn",
+		"res://skins/skin3/screens/fourth_screen.tscn",
+	],
+	[
+		"res://skins/skin4/screens/first_screen.tscn",
+		"res://skins/skin4/screens/second_screen.tscn",
+		"res://skins/skin4/screens/third_screen.tscn",
+		"res://skins/skin4/screens/fourth_screen.tscn",
+	],
 ]
 
 enum Skin {
@@ -38,7 +38,7 @@ enum Skin {
 
 
 export (Skin) var skin
-export var next: String
+export var next := -1
 
 # Debug controls
 export var switch_to_next: bool setget debug_switch_to_next
@@ -61,10 +61,12 @@ func _ready():
 			if not cmdline_args.empty():
 				set_meta("use_spacebar", cmdline_args.has("use_spacebar"))
 
+				OS.window_fullscreen = cmdline_args.has("use_windowed")
+
 				# Auto-enter first state of the selected skin
 				skin = int(cmdline_args.get("skin", 0))
 				if states[skin].size() > 0:
-					next = states[skin].keys()[0]
+					next = 0
 					load_next_scene()
 
 				if cmdline_args.has("loop_time"):
@@ -125,7 +127,7 @@ func enter_state():
 
 
 func exit_state():
-	if next != null and states[skin].has(next):
+	if next != null and states[skin].size() > next:
 		if is_instance_valid(thread) and thread.is_alive():
 			thread.wait_to_finish()
 		old = current
@@ -139,7 +141,7 @@ func switch_state(state):
 
 
 func debug_switch_to_next(_v: bool):
-	if not next.empty():
+	if not next != null:
 		exit_state()
 
 
@@ -158,11 +160,10 @@ func get_cmdline_arguments() -> Dictionary:
 
 
 func goto_next_scene():
-	var current_index = states[skin].keys().find(next)
-	switch_state(states[skin].keys()[(current_index + 1) % states[skin].size()])
+	switch_state(states[skin][(next + 1) % states[skin].size()])
 
 
 func _on_broker_data_updated():
 	skin = Broker.data.get("skin", 0)
 	if Broker.data.has("table_state"):
-		switch_state(String(Broker.data["table_state"]))
+		switch_state(Broker.data["table_state"])
