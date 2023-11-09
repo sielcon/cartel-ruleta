@@ -2,7 +2,7 @@ tool
 extends Label
 
 
-export (Array, DynamicFont) var fonts setget set_font
+export (Array, Font) var fonts setget set_fonts
 
 
 func _ready():
@@ -10,7 +10,7 @@ func _ready():
 	update_size()
 
 
-func set_font(f : Array):
+func set_fonts(f : Array):
 	fonts = f
 	update_size()
 

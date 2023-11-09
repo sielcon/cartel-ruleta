@@ -51,7 +51,7 @@ func set_mesa_id(v):
 func set_chip_value(v):
 	chip_value = v
 
-	if has_node("HBoxContainer/Chip/Price"):
+	if has_node("HBoxContainer/MarginContainer/Chip/Price"):
 		var new_v = float(v)
 		var suffix = ""
 
@@ -63,10 +63,10 @@ func set_chip_value(v):
 			suffix = " K"
 
 		if new_v > 10:
-			$HBoxContainer/Chip/Price.text = "$%d" % new_v
+			$HBoxContainer/MarginContainer/Chip/Price.text = "$%d" % new_v
 		else:
 			var formatted_value = "$%.1f" % new_v
-			$HBoxContainer/Chip/Price.text = "%s" % formatted_value.trim_suffix(".0")
-		$HBoxContainer/Chip/Price.text += suffix
+			$HBoxContainer/MarginContainer/Chip/Price.text = "%s" % formatted_value.trim_suffix(".0")
+		$HBoxContainer/MarginContainer/Chip/Price.text += suffix
 
-		$HBoxContainer/Chip/Price.update_size()
+		$HBoxContainer/MarginContainer/Chip/Price.update_size()
