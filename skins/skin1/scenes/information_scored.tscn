@@ -1,81 +1,86 @@
-[gd_scene load_steps=4 format=2]
+[gd_scene load_steps=5 format=2]
 
 [ext_resource path="res://assets/sprites/skin1/bitmap/myriad162 valor max min/myriad162.fnt" type="BitmapFont" id=1]
 [ext_resource path="res://assets/sprites/skin1/bitmap/myriad 150 titulos valor max min/myriad 150.fnt" type="BitmapFont" id=2]
 [ext_resource path="res://assets/sprites/skin1/bitmap/helvetica 227-valor denominacion/helvetica 227.fnt" type="BitmapFont" id=3]
+[ext_resource path="res://src/information_scored.gd" type="Script" id=4]
 
 [node name="InformationScored" type="HBoxContainer"]
 anchor_right = 1.0
 anchor_bottom = 1.0
 custom_constants/separation = 50
+script = ExtResource( 4 )
+chip_value = 2
+max_bet = 10000
+min_bet = 500
 
-[node name="Money" type="Label" parent="."]
+[node name="Chip" type="Label" parent="."]
 margin_top = 1176.0
 margin_right = 257.0
 margin_bottom = 1403.0
 size_flags_horizontal = 3
 custom_fonts/font = ExtResource( 3 )
-text = "$1"
+text = "$2"
 align = 1
 valign = 1
 
 [node name="VBoxContainer" type="VBoxContainer" parent="."]
 margin_left = 307.0
-margin_top = 1103.0
+margin_top = 949.0
 margin_right = 1080.0
-margin_bottom = 1477.0
+margin_bottom = 1631.0
 size_flags_horizontal = 3
 size_flags_vertical = 6
 size_flags_stretch_ratio = 3.0
 custom_constants/separation = 50
 
-[node name="Max" type="HBoxContainer" parent="VBoxContainer"]
+[node name="Max" type="VBoxContainer" parent="VBoxContainer"]
 margin_right = 773.0
-margin_bottom = 162.0
+margin_bottom = 316.0
 
 [node name="Label" type="Label" parent="VBoxContainer/Max"]
-margin_top = 6.0
-margin_right = 332.0
-margin_bottom = 156.0
+margin_right = 773.0
+margin_bottom = 150.0
 size_flags_horizontal = 3
 custom_fonts/font = ExtResource( 2 )
 text = "Max."
+align = 1
 uppercase = true
 
 [node name="Value" type="Label" parent="VBoxContainer/Max"]
-margin_left = 336.0
+margin_top = 154.0
 margin_right = 773.0
-margin_bottom = 162.0
+margin_bottom = 316.0
 size_flags_horizontal = 3
 size_flags_vertical = 6
 size_flags_stretch_ratio = 1.4
 custom_fonts/font = ExtResource( 1 )
-text = "1000"
+text = "10000"
 align = 1
 valign = 1
 
-[node name="Min" type="HBoxContainer" parent="VBoxContainer"]
-margin_top = 212.0
+[node name="Min" type="VBoxContainer" parent="VBoxContainer"]
+margin_top = 366.0
 margin_right = 773.0
-margin_bottom = 374.0
+margin_bottom = 682.0
 
 [node name="Label" type="Label" parent="VBoxContainer/Min"]
-margin_top = 6.0
-margin_right = 320.0
-margin_bottom = 156.0
+margin_right = 773.0
+margin_bottom = 150.0
 size_flags_horizontal = 3
 custom_fonts/font = ExtResource( 2 )
 text = "Min."
+align = 1
 uppercase = true
 
 [node name="Value" type="Label" parent="VBoxContainer/Min"]
-margin_left = 324.0
+margin_top = 154.0
 margin_right = 773.0
-margin_bottom = 162.0
+margin_bottom = 316.0
 size_flags_horizontal = 3
 size_flags_vertical = 6
 size_flags_stretch_ratio = 1.4
 custom_fonts/font = ExtResource( 1 )
-text = "1"
+text = "500"
 align = 1
 valign = 1
