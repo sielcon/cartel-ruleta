@@ -8,7 +8,7 @@
 [ext_resource path="res://src/screens/third_screen/show_msg.anim" type="Animation" id=6]
 [ext_resource path="res://videos/video3.ogv" type="VideoStream" id=7]
 [ext_resource path="res://src/video_control/video_control.tscn" type="PackedScene" id=8]
-[ext_resource path="res://assets/fonts/myriadpro/MyriadPro-Cond.otf" type="DynamicFontData" id=9]
+[ext_resource path="res://assets/fonts/vector/myriadpro/MyriadPro-Cond.otf" type="DynamicFontData" id=9]
 [ext_resource path="res://assets/sprites/skin2/marco_central.png" type="Texture" id=10]
 [ext_resource path="res://src/label_fxs/hot_cold/hot_cold.tscn" type="PackedScene" id=11]
 

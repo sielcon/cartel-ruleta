@@ -6,8 +6,8 @@
 [ext_resource path="res://assets/sprites/skin1/odd_center_green.png" type="Texture" id=4]
 [ext_resource path="res://assets/sprites/skin1/even_left_green.png" type="Texture" id=5]
 [ext_resource path="res://assets/sprites/skin1/odd_left_green.png" type="Texture" id=6]
-[ext_resource path="res://assets/sprites/skin1/bitmap/myriad_135 titulos grandes/myriad_135.fnt" type="BitmapFont" id=7]
-[ext_resource path="res://assets/fonts/myriadpro/MyriadPro-BoldCond.otf" type="DynamicFontData" id=8]
+[ext_resource path="res://assets/fonts/bitmap/skin1/myriad_135 titulos grandes/myriad_135.fnt" type="BitmapFont" id=7]
+[ext_resource path="res://assets/fonts/vector/myriadpro/MyriadPro-BoldCond.otf" type="DynamicFontData" id=8]
 [ext_resource path="res://src/odd_even.gd" type="Script" id=9]
 
 [sub_resource type="DynamicFont" id=1]

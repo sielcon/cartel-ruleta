@@ -1,11 +1,11 @@
 [gd_scene load_steps=19 format=2]
 
-[ext_resource path="res://assets/fonts/myriadpro/MyriadPro-SemiboldSemiCn.otf" type="DynamicFontData" id=1]
+[ext_resource path="res://assets/fonts/vector/myriadpro/MyriadPro-SemiboldSemiCn.otf" type="DynamicFontData" id=1]
 [ext_resource path="res://assets/sprites/chips/denom_mon_am.png" type="Texture" id=2]
-[ext_resource path="res://assets/fonts/myriadpro/MyriadPro-BoldCond.otf" type="DynamicFontData" id=3]
+[ext_resource path="res://assets/fonts/vector/myriadpro/MyriadPro-BoldCond.otf" type="DynamicFontData" id=3]
 [ext_resource path="res://assets/sprites/LOGO superior melicue.png" type="Texture" id=4]
-[ext_resource path="res://assets/fonts/myriadpro/MyriadPro-BlackIt.otf" type="DynamicFontData" id=5]
-[ext_resource path="res://assets/fonts/myriadpro/MyriadPro-BlackSemiCnIt.otf" type="DynamicFontData" id=6]
+[ext_resource path="res://assets/fonts/vector/myriadpro/MyriadPro-BlackIt.otf" type="DynamicFontData" id=5]
+[ext_resource path="res://assets/fonts/vector/myriadpro/MyriadPro-BlackSemiCnIt.otf" type="DynamicFontData" id=6]
 [ext_resource path="res://src/header.gd" type="Script" id=7]
 [ext_resource path="res://src/autoresize_font.gd" type="Script" id=8]
 

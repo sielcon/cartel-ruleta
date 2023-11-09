@@ -7,9 +7,9 @@
 [ext_resource path="res://assets/sprites/skin1/red_right.png" type="Texture" id=5]
 [ext_resource path="res://assets/sprites/skin1/red_center.png" type="Texture" id=6]
 [ext_resource path="res://assets/sprites/skin1/black_left.png" type="Texture" id=7]
-[ext_resource path="res://assets/sprites/skin1/bitmap/myriad_135 titulos grandes/myriad_135.fnt" type="BitmapFont" id=8]
+[ext_resource path="res://assets/fonts/bitmap/skin1/myriad_135 titulos grandes/myriad_135.fnt" type="BitmapFont" id=8]
 [ext_resource path="res://src/colours_progress.gd" type="Script" id=9]
-[ext_resource path="res://assets/fonts/myriadpro/MyriadPro-BoldCond.otf" type="DynamicFontData" id=10]
+[ext_resource path="res://assets/fonts/vector/myriadpro/MyriadPro-BoldCond.otf" type="DynamicFontData" id=10]
 
 [sub_resource type="DynamicFont" id=1]
 size = 96

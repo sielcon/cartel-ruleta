@@ -4,9 +4,9 @@
 [ext_resource path="res://assets/sprites/skin1/left_bottom_celeste.png" type="Texture" id=4]
 [ext_resource path="res://assets/sprites/skin1/center_top_celeste.png" type="Texture" id=5]
 [ext_resource path="res://assets/sprites/skin1/center_center_celeste.png" type="Texture" id=6]
-[ext_resource path="res://assets/sprites/skin1/bitmap/myriad_135 titulos grandes/myriad_135.fnt" type="BitmapFont" id=7]
+[ext_resource path="res://assets/fonts/bitmap/skin1/myriad_135 titulos grandes/myriad_135.fnt" type="BitmapFont" id=7]
 [ext_resource path="res://assets/sprites/skin1/center_bottom_celeste.png" type="Texture" id=10]
-[ext_resource path="res://assets/fonts/myriadpro/MyriadPro-BoldCond.otf" type="DynamicFontData" id=11]
+[ext_resource path="res://assets/fonts/vector/myriadpro/MyriadPro-BoldCond.otf" type="DynamicFontData" id=11]
 [ext_resource path="res://src/dozens.gd" type="Script" id=12]
 
 [sub_resource type="DynamicFont" id=1]

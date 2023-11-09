@@ -1,8 +1,8 @@
 [gd_scene load_steps=5 format=2]
 
-[ext_resource path="res://assets/sprites/skin1/bitmap/myriad162 valor max min/myriad162.fnt" type="BitmapFont" id=1]
-[ext_resource path="res://assets/sprites/skin1/bitmap/myriad 150 titulos valor max min/myriad 150.fnt" type="BitmapFont" id=2]
-[ext_resource path="res://assets/sprites/skin1/bitmap/helvetica 227-valor denominacion/helvetica 227.fnt" type="BitmapFont" id=3]
+[ext_resource path="res://assets/fonts/bitmap/skin1/myriad162 valor max min/myriad162.fnt" type="BitmapFont" id=1]
+[ext_resource path="res://assets/fonts/bitmap/skin1/myriad 150 titulos valor max min/myriad 150.fnt" type="BitmapFont" id=2]
+[ext_resource path="res://assets/fonts/bitmap/skin1/helvetica 227-valor denominacion/helvetica 227.fnt" type="BitmapFont" id=3]
 [ext_resource path="res://src/information_scored.gd" type="Script" id=4]
 
 [node name="InformationScored" type="HBoxContainer"]
