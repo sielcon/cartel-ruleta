@@ -1,45 +1,52 @@
-[gd_scene load_steps=5 format=2]
+[gd_scene load_steps=8 format=2]
 
 [ext_resource path="res://assets/fonts/bitmap/skin1/myriad162 valor max min/myriad162.fnt" type="BitmapFont" id=1]
 [ext_resource path="res://assets/fonts/bitmap/skin1/myriad 150 titulos valor max min/myriad 150.fnt" type="BitmapFont" id=2]
-[ext_resource path="res://assets/fonts/bitmap/skin1/helvetica 227-valor denominacion/helvetica 227.fnt" type="BitmapFont" id=3]
+[ext_resource path="res://assets/fonts/bitmap/skin1/HelveticaNeueLTStd-XBlkCnO-100/HelveticaNeueLTStd-XBlkCnO-100.fnt" type="BitmapFont" id=3]
 [ext_resource path="res://src/information_scored.gd" type="Script" id=4]
+[ext_resource path="res://src/autoresize_font.gd" type="Script" id=5]
+[ext_resource path="res://assets/fonts/bitmap/skin1/helvetica 227-valor denominacion/helvetica 227.fnt" type="BitmapFont" id=6]
+[ext_resource path="res://assets/fonts/bitmap/skin1/HelveticaNeueLTStd-XBlkCnO-150/HelveticaNeueLTStd-XBlkCnO-15.fnt" type="BitmapFont" id=7]
 
 [node name="InformationScored" type="HBoxContainer"]
 anchor_right = 1.0
 anchor_bottom = 1.0
-custom_constants/separation = 50
+custom_constants/separation = 80
+alignment = 1
 script = ExtResource( 4 )
-chip_value = 2
+chip_value = 500
 max_bet = 10000
 min_bet = 500
 
 [node name="Chip" type="Label" parent="."]
 margin_top = 1176.0
-margin_right = 257.0
+margin_right = 535.0
 margin_bottom = 1403.0
 size_flags_horizontal = 3
-custom_fonts/font = ExtResource( 3 )
-text = "$2"
+size_flags_stretch_ratio = 1.48
+custom_fonts/font = ExtResource( 6 )
+text = "$500"
 align = 1
 valign = 1
+autowrap = true
+script = ExtResource( 5 )
+fonts = [ ExtResource( 6 ), ExtResource( 7 ), ExtResource( 3 ) ]
 
 [node name="VBoxContainer" type="VBoxContainer" parent="."]
-margin_left = 307.0
-margin_top = 949.0
+margin_left = 615.0
+margin_top = 954.0
 margin_right = 1080.0
-margin_bottom = 1631.0
+margin_bottom = 1626.0
 size_flags_horizontal = 3
 size_flags_vertical = 6
-size_flags_stretch_ratio = 3.0
-custom_constants/separation = 50
+custom_constants/separation = 40
 
 [node name="Max" type="VBoxContainer" parent="VBoxContainer"]
-margin_right = 773.0
+margin_right = 465.0
 margin_bottom = 316.0
 
 [node name="Label" type="Label" parent="VBoxContainer/Max"]
-margin_right = 773.0
+margin_right = 465.0
 margin_bottom = 150.0
 size_flags_horizontal = 3
 custom_fonts/font = ExtResource( 2 )
@@ -49,7 +56,7 @@ uppercase = true
 
 [node name="Value" type="Label" parent="VBoxContainer/Max"]
 margin_top = 154.0
-margin_right = 773.0
+margin_right = 465.0
 margin_bottom = 316.0
 size_flags_horizontal = 3
 size_flags_vertical = 6
@@ -60,12 +67,12 @@ align = 1
 valign = 1
 
 [node name="Min" type="VBoxContainer" parent="VBoxContainer"]
-margin_top = 366.0
-margin_right = 773.0
-margin_bottom = 682.0
+margin_top = 356.0
+margin_right = 465.0
+margin_bottom = 672.0
 
 [node name="Label" type="Label" parent="VBoxContainer/Min"]
-margin_right = 773.0
+margin_right = 465.0
 margin_bottom = 150.0
 size_flags_horizontal = 3
 custom_fonts/font = ExtResource( 2 )
@@ -75,7 +82,7 @@ uppercase = true
 
 [node name="Value" type="Label" parent="VBoxContainer/Min"]
 margin_top = 154.0
-margin_right = 773.0
+margin_right = 465.0
 margin_bottom = 316.0
 size_flags_horizontal = 3
 size_flags_vertical = 6
