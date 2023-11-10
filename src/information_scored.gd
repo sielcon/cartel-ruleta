@@ -9,7 +9,10 @@ export(int, 1, 999999999) var min_bet setget set_min_bet
 
 # Called when the node enters the scene tree for the first time.
 func _ready():
-	pass # Replace with function body.
+	if not Engine.editor_hint and Broker.is_connected_to_broker():
+		set_chip_value(Broker.data["betConfig"]["chip"])
+		set_max_bet(Broker.data["betConfig"]["max"])
+		set_min_bet(Broker.data["betConfig"]["min"])
 
 
 func set_chip_value(v):
