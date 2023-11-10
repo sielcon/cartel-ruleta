@@ -64,10 +64,11 @@ func _ready():
 				OS.window_fullscreen = cmdline_args.has("use_windowed")
 
 				# Auto-enter first state of the selected skin
-				skin = int(cmdline_args.get("skin", 0))
-				if states[skin].size() > 0:
-					next = 0
-					load_next_scene()
+				if cmdline_args.has("skin"):
+					skin = int(cmdline_args.get("skin", 0))
+					if states[skin].size() > 0:
+						next = 0
+						load_next_scene()
 
 				if cmdline_args.has("loop_time"):
 					var t = Timer.new()
