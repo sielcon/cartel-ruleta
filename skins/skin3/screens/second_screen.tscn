@@ -156,6 +156,7 @@ __meta__ = {
 }
 
 [node name="NumberHorizontal" parent="CentralFrame" instance=ExtResource( 2 )]
+visible = false
 anchor_left = 0.0277778
 anchor_top = 0.053068
 anchor_right = 0.964815
@@ -230,14 +231,8 @@ second_value = 32
 third_value = 29
 
 [node name="InformationScored" parent="CentralFrame" instance=ExtResource( 12 )]
-visible = false
-modulate = Color( 1, 1, 1, 0 )
-anchor_left = 0.0333333
-anchor_top = 0.0597015
-anchor_right = 0.974074
-anchor_bottom = 0.943615
-margin_left = 20.0
-margin_right = 20.0029
+anchor_top = 0.00165837
+anchor_bottom = 1.02156
 __meta__ = {
 "_edit_use_anchors_": true
 }
