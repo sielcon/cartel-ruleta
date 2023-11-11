@@ -41,7 +41,7 @@ font_data = ExtResource( 2 )
 [sub_resource type="DynamicFont" id=3]
 size = 94
 outline_size = 2
-outline_color = Color( 1, 1, 1, 0.5 )
+outline_color = Color( 1, 1, 1, 0.85 )
 use_filter = true
 font_data = ExtResource( 2 )
 

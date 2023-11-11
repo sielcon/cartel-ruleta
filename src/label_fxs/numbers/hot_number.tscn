@@ -13,8 +13,8 @@ colors = PoolColorArray( 1, 0.941176, 0.380392, 1, 1, 0.0392157, 0, 1, 1, 0, 0, 
 gradient = SubResource( 13 )
 
 [sub_resource type="OpenSimplexNoise" id=15]
-octaves = 4
-period = 118.0
+octaves = 6
+period = 196.4
 persistence = 1.0
 lacunarity = 2.53
 
@@ -24,10 +24,10 @@ noise = SubResource( 15 )
 
 [sub_resource type="ShaderMaterial" id=8]
 shader = ExtResource( 1 )
-shader_param/speed = 0.15
+shader_param/speed = 0.178
 shader_param/aperture = -20.0
-shader_param/power = 1.5
-shader_param/y_offset = 0.0
+shader_param/power = 1.602
+shader_param/y_offset = -0.02
 shader_param/noise_texture = SubResource( 16 )
 shader_param/color_texture = SubResource( 14 )
 
@@ -39,7 +39,7 @@ font_data = ExtResource( 2 )
 [sub_resource type="DynamicFont" id=3]
 size = 94
 outline_size = 2
-outline_color = Color( 1, 1, 0.94902, 0.709804 )
+outline_color = Color( 1, 1, 0.95, 0.85 )
 use_filter = true
 font_data = ExtResource( 2 )
 

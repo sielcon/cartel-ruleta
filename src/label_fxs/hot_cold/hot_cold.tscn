@@ -1,4 +1,4 @@
-[gd_scene load_steps=28 format=2]
+[gd_scene load_steps=31 format=2]
 
 [ext_resource path="res://shaders/hot.shader" type="Shader" id=1]
 [ext_resource path="res://shaders/cold.shader" type="Shader" id=2]
@@ -17,11 +17,14 @@ lacunarity = 3.0
 seamless = true
 noise = SubResource( 6 )
 
+[sub_resource type="ViewportTexture" id=32]
+
 [sub_resource type="ShaderMaterial" id=9]
 resource_local_to_scene = true
 shader = ExtResource( 1 )
-shader_param/speed = 0.05
-shader_param/displacement = 0.05
+shader_param/speed = 0.06
+shader_param/displacement = 0.1
+shader_param/screen_texture = SubResource( 32 )
 shader_param/noise_texture = SubResource( 7 )
 
 [sub_resource type="Environment" id=11]
@@ -38,7 +41,7 @@ environment = SubResource( 11 )
 [sub_resource type="DynamicFont" id=12]
 size = 125
 outline_size = 3
-outline_color = Color( 0.93, 0.49, 0.14, 0.5 )
+outline_color = Color( 0.93, 0.49, 0.14, 0.75 )
 use_filter = true
 font_data = ExtResource( 3 )
 
@@ -78,7 +81,7 @@ tracks/0/keys = {
 "times": PoolRealArray( 0, 1.5, 3 ),
 "transitions": PoolRealArray( 1, 1, 1 ),
 "update": 0,
-"values": [ 3.0, 2.0, 3.0 ]
+"values": [ 4.0, 3.0, 4.0 ]
 }
 
 [sub_resource type="OpenSimplexNoise" id=22]
@@ -90,13 +93,16 @@ persistence = 0.4
 seamless = true
 noise = SubResource( 22 )
 
+[sub_resource type="ViewportTexture" id=33]
+
 [sub_resource type="ShaderMaterial" id=19]
 resource_local_to_scene = true
 shader = ExtResource( 2 )
 shader_param/speed = 0.05
-shader_param/power = 1.25
-shader_param/min_threshold = 0.3
+shader_param/power = 1.0
+shader_param/min_threshold = 0.4
 shader_param/max_threshold = 0.8
+shader_param/screen_texture = SubResource( 33 )
 shader_param/noise_texture = SubResource( 23 )
 
 [sub_resource type="Environment" id=20]
@@ -104,9 +110,9 @@ background_mode = 4
 glow_enabled = true
 glow_levels/1 = true
 glow_levels/7 = true
-glow_intensity = 4.0
-glow_strength = 0.8
-glow_bloom = 0.5
+glow_intensity = 5.0
+glow_strength = 0.85
+glow_bloom = 0.6
 glow_blend_mode = 0
 glow_hdr_scale = 1.17
 
@@ -115,10 +121,12 @@ environment = SubResource( 20 )
 
 [sub_resource type="DynamicFont" id=2]
 size = 125
-outline_size = 4
+outline_size = 10
 outline_color = Color( 0, 0.870588, 1, 1 )
 use_filter = true
 font_data = ExtResource( 3 )
+
+[sub_resource type="ViewportTexture" id=34]
 
 [sub_resource type="Environment" id=26]
 background_mode = 4
@@ -135,15 +143,14 @@ environment = SubResource( 26 )
 
 [sub_resource type="DynamicFont" id=28]
 size = 125
-outline_size = 2
+outline_size = 4
 outline_color = Color( 0, 0.866667, 1, 1 )
 use_filter = true
 font_data = ExtResource( 3 )
 
 [sub_resource type="DynamicFont" id=29]
 size = 125
-outline_size = 1
-outline_color = Color( 1, 1, 1, 0.8 )
+outline_size = 2
 use_filter = true
 font_data = ExtResource( 3 )
 
@@ -188,7 +195,7 @@ tracks/0/keys = {
 "times": PoolRealArray( 0, 3.5, 7 ),
 "transitions": PoolRealArray( 1, 1, 1 ),
 "update": 0,
-"values": [ 3.12, 4.06, 3.12 ]
+"values": [ 2.5, 3.0, 2.5 ]
 }
 tracks/1/type = "value"
 tracks/1/path = NodePath("LabelFX/Glow/Viewport:world:environment:glow_bloom")
@@ -200,7 +207,7 @@ tracks/1/keys = {
 "times": PoolRealArray( 0, 3.5, 7 ),
 "transitions": PoolRealArray( 1, 1, 1 ),
 "update": 0,
-"values": [ 0.31, 0.4, 0.31 ]
+"values": [ 0.25, 0.31, 0.25 ]
 }
 
 [node name="HotCold" type="HBoxContainer"]
@@ -349,6 +356,7 @@ __meta__ = {
 [node name="Glow" type="TextureRect" parent="Cold/LabelFX"]
 anchor_right = 1.0
 anchor_bottom = 1.0
+texture = SubResource( 34 )
 stretch_mode = 6
 
 [node name="Viewport" type="Viewport" parent="Cold/LabelFX/Glow"]
