@@ -165,6 +165,6 @@ func goto_next_scene():
 
 
 func _on_broker_data_updated():
-	skin = Broker.data.get("skin", 0)
-	if Broker.data.has("table_state"):
+	if Broker.data.has("table_state") and Broker.data.has("skin"):
+		skin = Broker.data.get("skin", 0)
 		switch_state(Broker.data["table_state"])
