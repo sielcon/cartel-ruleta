@@ -157,7 +157,6 @@ __meta__ = {
 }
 
 [node name="NumberHorizontal" parent="CentralFrame" instance=ExtResource( 2 )]
-visible = false
 anchor_left = 0.0314815
 anchor_top = 0.0414594
 anchor_right = 0.968518
@@ -236,14 +235,16 @@ second_value = 32
 third_value = 29
 
 [node name="InformationScored" parent="CentralFrame" instance=ExtResource( 12 )]
-anchor_left = 0.5
-anchor_top = 0.5
-anchor_right = 0.5
-anchor_bottom = 0.5
-margin_left = -522.0
-margin_top = -292.5
-margin_right = 522.0
-margin_bottom = 300.5
+visible = false
+modulate = Color( 1, 1, 1, 0 )
+anchor_left = 0.0166667
+anchor_top = 0.0447762
+anchor_right = 0.983333
+anchor_bottom = 1.01327
+__meta__ = {
+"_edit_use_anchors_": true,
+"_editor_description_": ""
+}
 
 [node name="SecondVideo" parent="." instance=ExtResource( 4 )]
 anchor_top = 0.623256

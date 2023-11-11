@@ -231,8 +231,8 @@ second_value = 32
 third_value = 29
 
 [node name="InformationScored" parent="CentralFrame" instance=ExtResource( 12 )]
-anchor_top = 0.00165837
-anchor_bottom = 1.02156
+anchor_top = 0.0165837
+anchor_bottom = 1.00497
 __meta__ = {
 "_edit_use_anchors_": true
 }
