@@ -61,7 +61,7 @@ func _ready():
 			if not cmdline_args.empty():
 				set_meta("use_spacebar", cmdline_args.has("use_spacebar"))
 
-				OS.window_fullscreen = cmdline_args.has("use_windowed")
+				OS.window_fullscreen = not cmdline_args.has("use_windowed")
 
 				# Auto-enter first state of the selected skin
 				if cmdline_args.has("skin"):
