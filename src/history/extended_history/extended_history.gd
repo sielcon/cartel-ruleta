@@ -19,6 +19,7 @@ var number_nodes = [
 	"HBoxContainer/VBoxContainer/HBoxContainer2/TextureRect",
 	"HBoxContainer/VBoxContainer/HBoxContainer2/TextureRect2",
 	"HBoxContainer/VBoxContainer/HBoxContainer2/TextureRect3",
+	"HBoxContainer/VBoxContainer/HBoxContainer2/TextureRect4",
 
 	# bottom row numbers
 	"HBoxContainer2/TextureRect",
