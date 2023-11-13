@@ -115,11 +115,14 @@ func enter_state():
 		thread.wait_to_finish()
 
 	current = next_scene.instance()
+	add_child(current)
 	if old:
-		add_child_below_node(old, current)
-	else:
-		add_child(current)
+		old.raise()
 
+	# Always have this node on top
+	$Overlay.raise()
+
+	# Transition new and old screens simultaneusly
 	current.call_deferred("_transition_in", true)
 	if old:
 		old._transition_out(true)
@@ -168,3 +171,13 @@ func _on_broker_data_updated():
 	if Broker.data.has("table_state") and Broker.data.has("skin"):
 		skin = Broker.data.get("skin", 0)
 		switch_state(Broker.data["table_state"])
+
+	if Broker.data.has("openTime") and Broker.data["openTime"]["left"] > 0:
+		var hours_left = floor(Broker.data["openTime"]["left"] / 3600.0)
+		var minutes_left = floor(Broker.data["openTime"]["left"] / 60.0)
+		var seconds_left = Broker.data["openTime"]["left"] - (minutes_left * 60)
+		$Overlay/Time.text = "%02d:%02d:%02d" % [hours_left, minutes_left, seconds_left]
+		$Overlay.visible = true
+		$Overlay.modulate = Color.white
+	else:
+		$Overlay.visible = false
