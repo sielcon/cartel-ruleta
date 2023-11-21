@@ -25,7 +25,7 @@ La aplicación de Ruleta MQTT interactúa con el broker MQTT para publicar su es
 La aplicación publicará su estado en el siguiente tópico del broker MQTT:
 
 ```
-$ID/c/ALIVE/$DEVICE_ID
+sts/c/$ID/$DEVICE_ID/alive
 ```
 
 Donde `$ID` es el nombre del producto configurado en el archivo `.env` y `$DEVICE_ID` es el identificador único de la aplicación que se muestra en la consola al ejecutarla.
@@ -37,7 +37,7 @@ La aplicación se suscribirá a los siguientes tópicos del broker MQTT para rec
 #### Tópico de Configuración
 
 ```
-$ID/s/$DEVICE_ID/config
+sts/s/$ID/config
 ```
 
 Este tópico contiene los siguientes parámetros de configuración de la pantalla/mesa:
@@ -46,10 +46,12 @@ Este tópico contiene los siguientes parámetros de configuración de la pantall
 
 - **skin**: Un entero que puede estar en el rango [0, 3] para identificar el skin que se utilizará.
 
+- **openTime**: Un diccionario con informacion sobre la apertura de la mesa, en caso de estar cerrada.
+
 #### Tópico de Estado
 
 ```
-$ID/s/$DEVICE_ID/status
+sts/s/$ID/status
 ```
 
 Este tópico contiene información sobre el estado actual de la mesa, incluyendo los siguientes parámetros:
@@ -59,6 +61,8 @@ Este tópico contiene información sobre el estado actual de la mesa, incluyendo
 - **last_numbers**: Un array de enteros que contiene los últimos 30 números en orden descendente en los que ha salido la ruleta.
 
 - **statistics**: Un array de enteros que indica cuántas veces ha salido cada número desde la apertura de la mesa.
+
+- **betConfig**: Un diccionario con la configuracion de las apuestas de la mesa.
 
 La aplicación utilizará esta información para actualizar su estado y presentar la información correspondiente en la pantalla.
 
@@ -73,6 +77,8 @@ La aplicación de Ruleta MQTT admite la utilización de argumentos de línea de 
 - `--use_spacebar`: Habilita la opción de ciclar entre los estados de la aplicación con el skin seleccionado al presionar la tecla SPACE.
 
 - `--loop_time number`: Establece el tiempo, en segundos, para ciclar entre los estados de la aplicación con el skin seleccionado. El argumento `number` debe ser un valor numérico que indique el tiempo de ciclo en segundos.
+
+- `--use_windowed`: Inicia la aplicacion en modo ventana, en vez de pantalla completa.
 
 Ejemplo de uso de argumentos de línea de comandos:
 
