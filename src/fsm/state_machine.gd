@@ -52,6 +52,7 @@ var next_scene: PackedScene
 
 func _ready():
 	if not Engine.editor_hint:
+		Broker.connect("connected", self, "_on_broker_connected")
 		Broker.connect("data_updated", self, "_on_broker_data_updated")
 		VisualServer.set_default_clear_color(Color.black)
 
@@ -167,17 +168,35 @@ func goto_next_scene():
 	switch_state(states[skin][(next + 1) % states[skin].size()])
 
 
+func _on_broker_connected(_reason_code):
+	$Overlay/NoConnection.hide()
+	$Overlay/NoInfo.visible = true
+
+
 func _on_broker_data_updated():
-	if Broker.data.has("table_state") and Broker.data.has("skin"):
+	var has_info = Broker.data.has("table_state") and Broker.data.has("skin")
+	if has_info:
 		skin = Broker.data.get("skin", 0)
 		switch_state(Broker.data["table_state"])
+	$Overlay/NoInfo.visible = !has_info
 
+	var show_overlay = false
 	if Broker.data.has("openTime") and Broker.data["openTime"]["left"] > 0:
-		var hours_left = floor(Broker.data["openTime"]["left"] / 3600.0)
-		var minutes_left = floor(Broker.data["openTime"]["left"] / 60.0)
-		var seconds_left = Broker.data["openTime"]["left"] - (minutes_left * 60)
-		$Overlay/Time.text = "%02d:%02d:%02d" % [hours_left, minutes_left, seconds_left]
-		$Overlay.visible = true
-		$Overlay.modulate = Color.white
-	else:
-		$Overlay.visible = false
+		if Broker.data["openTime"]["limit"] < Broker.data["openTime"]["left"]:
+			var hours_left = floor(Broker.data["openTime"]["left"] / 3600.0)
+			var minutes_left = floor(Broker.data["openTime"]["left"] / 60.0)
+			var seconds_left = Broker.data["openTime"]["left"] - (minutes_left * 60)
+			$Overlay/ClosedTable/Time.text = "%02d:%02d:%02d" % [hours_left, minutes_left, seconds_left]
+			$Overlay/ClosedTable/Label.text = """La mesa
+comenzará
+en breve"""
+		else:
+			$Overlay/ClosedTable/Time.hide()
+			$Overlay/ClosedTable/Label.text = """La mesa
+comenzará
+proximamente"""
+
+		$Overlay/ClosedTable.show()
+		show_overlay = true
+
+	$Overlay.visible = show_overlay
