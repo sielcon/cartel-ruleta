@@ -16,5 +16,5 @@ func _ready():
 				h_value += Broker.data["statistics"][i][1]
 			t_value += Broker.data["statistics"][i][1]
 
-		set_first_value( l_value / t_value * 100)
-		set_second_value(h_value / t_value * 100)
+		set_first_value( round(l_value / t_value * 100))
+		set_second_value(round(h_value / t_value * 100))

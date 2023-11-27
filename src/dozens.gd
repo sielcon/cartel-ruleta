@@ -19,6 +19,6 @@ func _ready():
 				col3_value += Broker.data["statistics"][i][1]
 			t_value += Broker.data["statistics"][i][1]
 
-		set_first_value( col1_value / t_value * 100)
-		set_second_value(col2_value / t_value * 100)
-		set_third_value( col3_value / t_value * 100)
+		set_first_value( round(col1_value / t_value * 100))
+		set_second_value(round(col2_value / t_value * 100))
+		set_third_value( round(col3_value / t_value * 100))
