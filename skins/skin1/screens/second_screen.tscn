@@ -117,13 +117,16 @@ anchor_bottom = 1.0
 script = ExtResource( 3 )
 
 [node name="Background" type="TextureRect" parent="."]
+modulate = Color( 1, 1, 1, 0 )
 anchor_right = 1.0
 anchor_bottom = 1.0
 texture = ExtResource( 8 )
 
 [node name="Header" parent="." instance=ExtResource( 13 )]
+modulate = Color( 1, 1, 1, 0 )
 
 [node name="FirstVideo" parent="." instance=ExtResource( 4 )]
+modulate = Color( 1, 1, 1, 0 )
 anchor_top = 0.130233
 anchor_bottom = 0.378295
 margin_bottom = -6.10352e-05
@@ -133,6 +136,7 @@ __meta__ = {
 }
 
 [node name="CentralFrame" type="Control" parent="."]
+modulate = Color( 1, 1, 1, 0 )
 anchor_top = 0.383333
 anchor_right = 1.0
 anchor_bottom = 0.617054
@@ -142,10 +146,10 @@ __meta__ = {
 "_editor_description_": ""
 }
 time_per_item = 5.0
+is_on = true
 items = [ NodePath("NumberHorizontal"), NodePath("LogoInformation"), NodePath("Colores"), NodePath("LowHigh"), NodePath("Docenas"), NodePath("InformationScored") ]
 
 [node name="NumberHorizontal" parent="CentralFrame" instance=ExtResource( 2 )]
-visible = false
 anchor_left = 0.0296296
 anchor_top = 0.0597015
 anchor_right = 0.966667
@@ -226,6 +230,8 @@ second_value = 32
 third_value = 29
 
 [node name="InformationScored" parent="CentralFrame" instance=ExtResource( 12 )]
+visible = false
+modulate = Color( 1, 1, 1, 0 )
 anchor_left = 0.00833333
 anchor_top = -0.00829187
 anchor_right = 0.991667
@@ -248,6 +254,7 @@ __meta__ = {
 }
 
 [node name="SecondVideo" parent="." instance=ExtResource( 4 )]
+modulate = Color( 1, 1, 1, 0 )
 anchor_top = 0.623256
 anchor_bottom = 0.883721
 margin_top = 0.00012207
@@ -266,6 +273,7 @@ text = "No mas apuestas!"
 align = 1
 valign = 1
 uppercase = true
+percent_visible = 0.0
 __meta__ = {
 "_edit_use_anchors_": true
 }
@@ -276,10 +284,3 @@ anims/RESET = SubResource( 1 )
 anims/in = ExtResource( 16 )
 anims/out = ExtResource( 17 )
 anims/show_msg = ExtResource( 18 )
-
-[node name="Timer" type="Timer" parent="."]
-wait_time = 5.0
-one_shot = true
-autostart = true
-
-[connection signal="timeout" from="Timer" to="AnimationPlayer" method="play" binds= [ "show_msg" ]]

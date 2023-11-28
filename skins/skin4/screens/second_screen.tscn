@@ -118,13 +118,16 @@ anchor_bottom = 1.0
 script = ExtResource( 3 )
 
 [node name="Background" type="TextureRect" parent="."]
+modulate = Color( 1, 1, 1, 0 )
 anchor_right = 1.0
 anchor_bottom = 1.0
 texture = ExtResource( 8 )
 
 [node name="Header" parent="." instance=ExtResource( 13 )]
+modulate = Color( 1, 1, 1, 0 )
 
 [node name="FirstVideo" parent="." instance=ExtResource( 4 )]
+modulate = Color( 1, 1, 1, 0 )
 anchor_top = 0.130233
 anchor_bottom = 0.378295
 margin_bottom = -6.10352e-05
@@ -134,6 +137,7 @@ __meta__ = {
 }
 
 [node name="CentralFrame" type="Control" parent="."]
+modulate = Color( 1, 1, 1, 0 )
 anchor_top = 0.383333
 anchor_right = 1.0
 anchor_bottom = 0.617054
@@ -143,6 +147,7 @@ __meta__ = {
 "_editor_description_": ""
 }
 time_per_item = 5.0
+is_on = true
 items = [ NodePath("NumberHorizontal"), NodePath("LogoInformation"), NodePath("Colores"), NodePath("LowHigh"), NodePath("Docenas"), NodePath("InformationScored") ]
 
 [node name="TextureRect" type="TextureRect" parent="CentralFrame"]
@@ -161,7 +166,7 @@ anchor_left = 0.0314815
 anchor_top = 0.0414594
 anchor_right = 0.968518
 anchor_bottom = 0.935323
-margin_right = 0.000854492
+margin_right = 0.0020752
 margin_bottom = 0.00012207
 __meta__ = {
 "_edit_use_anchors_": true,
@@ -197,7 +202,7 @@ anchor_top = 0.177446
 anchor_right = 0.95
 anchor_bottom = 0.822554
 margin_left = 20.0
-margin_right = 20.0005
+margin_right = 19.999
 margin_bottom = -3.05176e-05
 __meta__ = {
 "_edit_use_anchors_": true
@@ -215,7 +220,7 @@ anchor_top = 0.170813
 anchor_right = 0.95
 anchor_bottom = 0.829187
 margin_left = 20.0
-margin_right = 20.0007
+margin_right = 20.001
 margin_bottom = -3.05176e-05
 first_value = 55
 second_value = 45
@@ -228,7 +233,7 @@ anchor_top = 0.0713101
 anchor_right = 0.933333
 anchor_bottom = 0.927031
 margin_left = 20.0
-margin_right = 19.9998
+margin_right = 19.9991
 margin_bottom = 0.0
 first_value = 39
 second_value = 32
@@ -241,12 +246,14 @@ anchor_left = 0.0166667
 anchor_top = 0.0447762
 anchor_right = 0.983333
 anchor_bottom = 1.01327
+margin_right = 0.00012207
 __meta__ = {
 "_edit_use_anchors_": true,
 "_editor_description_": ""
 }
 
 [node name="SecondVideo" parent="." instance=ExtResource( 4 )]
+modulate = Color( 1, 1, 1, 0 )
 anchor_top = 0.623256
 anchor_bottom = 0.883721
 margin_top = 0.00012207
@@ -257,6 +264,7 @@ __meta__ = {
 }
 
 [node name="Message" type="Label" parent="."]
+modulate = Color( 1, 1, 1, 0 )
 anchor_top = 0.9
 anchor_right = 1.0
 anchor_bottom = 1.0
@@ -275,9 +283,3 @@ anims/RESET = SubResource( 1 )
 anims/in = ExtResource( 16 )
 anims/out = ExtResource( 17 )
 anims/show_msg = ExtResource( 18 )
-
-[node name="Timer" type="Timer" parent="."]
-wait_time = 12.0
-one_shot = true
-
-[connection signal="timeout" from="Timer" to="AnimationPlayer" method="play" binds= [ "show_msg" ]]

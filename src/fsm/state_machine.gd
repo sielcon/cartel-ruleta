@@ -48,6 +48,7 @@ var current: Node
 var old: Node
 var thread: Thread
 var next_scene: PackedScene
+var bets_closed := false
 
 
 func _ready():
@@ -176,7 +177,10 @@ func _on_broker_connected(_reason_code):
 func _on_broker_data_updated():
 	var has_info = Broker.data.has("table_state") and Broker.data.has("skin")
 	if has_info:
+		var previous_state = bets_closed
 		skin = Broker.data.get("skin", 0)
+		bets_closed = Broker.data["table_state"] != "0"
+
 		switch_state(Broker.data["table_state"])
 	$Overlay/NoInfo.visible = !has_info
 
