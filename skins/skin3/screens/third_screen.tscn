@@ -161,9 +161,3 @@ anims/RESET = SubResource( 29 )
 anims/in = ExtResource( 5 )
 anims/out = ExtResource( 4 )
 anims/show_msg = ExtResource( 6 )
-
-[node name="Timer" type="Timer" parent="."]
-wait_time = 5.0
-one_shot = true
-
-[connection signal="timeout" from="Timer" to="AnimationPlayer" method="play" binds= [ "show_msg" ]]
