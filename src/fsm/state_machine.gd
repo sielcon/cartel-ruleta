@@ -56,6 +56,7 @@ func _ready():
 		Broker.connect("connected", self, "_on_broker_connected")
 		Broker.connect("data_updated", self, "_on_broker_data_updated")
 		VisualServer.set_default_clear_color(Color.black)
+		$Timer.wait_time = Config.SCREEN_TIMEOUT
 
 		# configurable arguments
 		if OS.is_debug_build():
@@ -71,14 +72,6 @@ func _ready():
 					if states[skin].size() > 0:
 						next = 0
 						load_next_scene()
-
-				if cmdline_args.has("loop_time"):
-					var t = Timer.new()
-					t.wait_time = int(cmdline_args["loop_time"])
-					t.one_shot = false
-					t.connect("timeout", self, "goto_next_scene")
-					add_child(t)
-					t.start()
 
 
 func _input(event):
@@ -131,9 +124,11 @@ func enter_state():
 		yield(old, "exited")
 		old.queue_free()
 
+	$Timer.start()
+
 
 func exit_state():
-	if next != null and states[skin].size() > next:
+	if next != null and states.size() > skin and states[skin].size() > next:
 		if is_instance_valid(thread) and thread.is_alive():
 			thread.wait_to_finish()
 		old = current
@@ -166,7 +161,7 @@ func get_cmdline_arguments() -> Dictionary:
 
 
 func goto_next_scene():
-	switch_state(states[skin][(next + 1) % states[skin].size()])
+	switch_state((next + 1) % 3)
 
 
 func _on_broker_connected(_reason_code):
@@ -180,8 +175,15 @@ func _on_broker_data_updated():
 		var previous_state = bets_closed
 		skin = Broker.data.get("skin", 0)
 		bets_closed = Broker.data["table_state"] != 0
+		if previous_state and !bets_closed:
+			switch_state(3)
+			$Timer.stop()
+			next = -1 # reset screen counter
 
-		switch_state(Broker.data["table_state"])
+		if not is_instance_valid(current):
+			next = 0
+			load_next_scene()
+
 	$Overlay/NoInfo.visible = !has_info
 
 	var show_overlay = false

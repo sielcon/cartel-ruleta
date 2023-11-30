@@ -8,6 +8,7 @@ var APP_ID
 var HEALTH_TIMEOUT
 var HOST
 var PORT
+var SCREEN_TIMEOUT
 
 
 # Called when the node enters the scene tree for the first time.
@@ -29,4 +30,5 @@ func _ready():
 	PORT = config.get_value("connection", "PORT")
 	APP_ID = config.get_value("app", "ID", "")
 	HEALTH_TIMEOUT = config.get_value("app", "HEALTH_TIMEOUT", 5.0)
+	SCREEN_TIMEOUT = config.get_value("app", "SCREEN_TIMEOUT", 5.0)
 

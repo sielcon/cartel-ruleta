@@ -117,16 +117,13 @@ anchor_bottom = 1.0
 script = ExtResource( 3 )
 
 [node name="Background" type="TextureRect" parent="."]
-modulate = Color( 1, 1, 1, 0 )
 anchor_right = 1.0
 anchor_bottom = 1.0
 texture = ExtResource( 8 )
 
 [node name="Header" parent="." instance=ExtResource( 13 )]
-modulate = Color( 1, 1, 1, 0 )
 
 [node name="FirstVideo" parent="." instance=ExtResource( 4 )]
-modulate = Color( 1, 1, 1, 0 )
 anchor_top = 0.130233
 anchor_bottom = 0.378295
 margin_bottom = -6.10352e-05
@@ -136,7 +133,6 @@ __meta__ = {
 }
 
 [node name="CentralFrame" type="Control" parent="."]
-modulate = Color( 1, 1, 1, 0 )
 anchor_top = 0.383333
 anchor_right = 1.0
 anchor_bottom = 0.617054
@@ -154,10 +150,14 @@ anchor_left = 0.0296296
 anchor_top = 0.0597015
 anchor_right = 0.966667
 anchor_bottom = 0.953565
+margin_left = 20.0
+margin_right = 19.9998
+margin_bottom = 0.000183105
 __meta__ = {
 "_edit_use_anchors_": true,
 "_editor_description_": ""
 }
+history = PoolStringArray( "32", "13", "29", "1", "00", "13", "29", "1", "16", "31", "16", "1", "13", "29", "5" )
 
 [node name="LogoInformation" type="Control" parent="CentralFrame"]
 visible = false
@@ -188,7 +188,7 @@ anchor_top = 0.21393
 anchor_right = 0.95
 anchor_bottom = 0.855721
 margin_left = 20.0
-margin_right = 20.0002
+margin_right = 19.9998
 __meta__ = {
 "_edit_use_anchors_": true
 }
@@ -200,13 +200,12 @@ black_value = 47
 [node name="LowHigh" parent="CentralFrame" instance=ExtResource( 11 )]
 visible = false
 modulate = Color( 1, 1, 1, 0 )
-anchor_left = 0.05
-anchor_top = 0.21393
+anchor_left = 0.0500001
+anchor_top = 0.214759
 anchor_right = 0.95
-anchor_bottom = 0.784411
+anchor_bottom = 0.785241
 margin_left = 20.0
-margin_right = 19.9999
-margin_bottom = 3.05176e-05
+margin_right = 20.0002
 __meta__ = {
 "_edit_use_anchors_": true
 }
@@ -221,7 +220,7 @@ anchor_top = 0.0713101
 anchor_right = 0.966667
 anchor_bottom = 0.927031
 margin_left = 20.0
-margin_right = 20.0002
+margin_right = 20.001
 __meta__ = {
 "_edit_use_anchors_": true
 }
@@ -232,10 +231,12 @@ third_value = 29
 [node name="InformationScored" parent="CentralFrame" instance=ExtResource( 12 )]
 visible = false
 modulate = Color( 1, 1, 1, 0 )
-anchor_left = 0.00833333
-anchor_top = -0.00829187
+anchor_left = 0.00833322
+anchor_top = -0.00995096
 anchor_right = 0.991667
-anchor_bottom = 1.01161
+anchor_bottom = 1.00995
+margin_left = 20.0
+margin_right = 20.0
 __meta__ = {
 "_edit_use_anchors_": true
 }
@@ -254,7 +255,6 @@ __meta__ = {
 }
 
 [node name="SecondVideo" parent="." instance=ExtResource( 4 )]
-modulate = Color( 1, 1, 1, 0 )
 anchor_top = 0.623256
 anchor_bottom = 0.883721
 margin_top = 0.00012207
