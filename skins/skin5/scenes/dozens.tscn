@@ -1,7 +1,7 @@
 [gd_scene load_steps=6 format=2]
 
 [ext_resource path="res://assets/sprites/skin5/skin5_vista1_colores_centroaguja.png" type="Texture" id=1]
-[ext_resource path="res://assets/fonts/bitmap/skin5/font vista1-Matamata - Bold-58/Matamata-Bold-58.fnt" type="BitmapFont" id=2]
+[ext_resource path="res://assets/fonts/bitmap/skin5/vista 2 titulos tacometros 76/vista 2 titulos tacometros 76.fnt" type="BitmapFont" id=2]
 [ext_resource path="res://assets/sprites/skin5/skin5_vista1_docenas_aguja.png" type="Texture" id=3]
 [ext_resource path="res://assets/sprites/skin5/skin5_vista1_docenas_fdo.png" type="Texture" id=4]
 [ext_resource path="res://skins/skin5/src/dozens.gd" type="Script" id=7]
@@ -73,7 +73,7 @@ anchor_left = -0.0208333
 anchor_top = 0.5
 anchor_right = 0.979167
 anchor_bottom = 3.0
-rect_pivot_offset = Vector2( 24, 0 )
+rect_pivot_offset = Vector2( 23.9998, 0 )
 texture = ExtResource( 3 )
 expand = true
 __meta__ = {
@@ -98,7 +98,7 @@ anchor_left = -0.0208334
 anchor_top = 0.5
 anchor_right = 0.979168
 anchor_bottom = 3.0
-rect_pivot_offset = Vector2( 24, 0 )
+rect_pivot_offset = Vector2( 23.9998, 0 )
 texture = ExtResource( 3 )
 expand = true
 __meta__ = {
@@ -124,7 +124,7 @@ anchor_left = -0.0208333
 anchor_top = 0.5
 anchor_right = 0.979165
 anchor_bottom = 3.0
-rect_pivot_offset = Vector2( 24, 0 )
+rect_pivot_offset = Vector2( 24.0003, 0 )
 texture = ExtResource( 3 )
 expand = true
 __meta__ = {

@@ -27,5 +27,27 @@ func _ready():
 
 func _on_Gauges_resized(column):
 	var gauge = get_node("VBoxContainer/Gauges/%s/TextureRect" % column) as TextureRect
-	var offset = gauge.rect_size.x / 2.0
-	gauge.rect_pivot_offset = Vector2(offset, 0.0)
+	gauge.rect_pivot_offset = Vector2(gauge.rect_size.x / 2.0, 0.0)
+
+
+# COPIED CODE TO USE WITH EASING (ONLY FOR COLUMNS)
+func set_first_value(v: int):
+	first_value = v
+	if has_node("VBoxContainer/Gauges/First"):
+		var d = max_angle - min_angle
+		$VBoxContainer/Gauges/First/TextureRect.rect_rotation = min_angle + ease(v / 100.0, -1.5) * d
+
+
+func set_second_value(v: int):
+	second_value = v
+	if has_node("VBoxContainer/Gauges/Second"):
+		var d = max_angle - min_angle
+		$VBoxContainer/Gauges/Second/TextureRect.rect_rotation = min_angle + ease(v / 100.0, -1.5) * d
+
+
+func set_third_value(v: int):
+	third_value = v
+	if has_node("VBoxContainer/Gauges/Third"):
+		var d = max_angle - min_angle
+		$VBoxContainer/Gauges/Third/TextureRect.rect_rotation = min_angle + ease(v / 100.0, -1.5) * d
+

@@ -86,5 +86,4 @@ func _tween_values(_v):
 
 func _on_Gauges_resized(column):
 	var gauge = get_node("VBoxContainer/Gauges/%s/TextureRect" % column) as TextureRect
-	var offset = gauge.rect_size.x / 2.0
-	gauge.rect_pivot_offset = Vector2(offset, -offset * 2.0)
+	gauge.rect_pivot_offset = Vector2(gauge.rect_size.x / 2.0, -gauge.rect_size.x)

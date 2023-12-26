@@ -40,19 +40,19 @@ func _ready():
 func set_red_value(v: int):
 	red_value = v
 	if has_node("VBoxContainer/Gauges/Red"):
-		$VBoxContainer/Gauges/Red/TextureRect.rect_rotation = (v / 100.0) * max_angle
+		$VBoxContainer/Gauges/Red/TextureRect.rect_rotation = ease(v / 100.0, -1.4) * max_angle
 
 
 func set_green_value(v: int):
 	green_value = v
 	if has_node("VBoxContainer/Gauges/Green"):
-		$VBoxContainer/Gauges/Green/TextureRect.rect_rotation = (v / 100.0) * max_angle
+		$VBoxContainer/Gauges/Green/TextureRect.rect_rotation = ease(v / 100.0, -1.4) * max_angle
 
 
 func set_black_value(v: int):
 	black_value = v
 	if has_node("VBoxContainer/Gauges/Black"):
-		$VBoxContainer/Gauges/Black/TextureRect.rect_rotation = (v / 100.0) * max_angle
+		$VBoxContainer/Gauges/Black/TextureRect.rect_rotation = ease(v / 100.0, -1.4) * max_angle
 
 
 func set_max_angle(v: int):
