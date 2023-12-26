@@ -1,9 +1,137 @@
-[gd_scene load_steps=3 format=2]
+[gd_scene load_steps=6 format=2]
 
-[ext_resource path="res://skins/skin1/scenes/dozens.tscn" type="PackedScene" id=1]
-[ext_resource path="res://assets/fonts/bitmap/skin3/MyriadPro-Black_neon_135/MyriadPro-Black_neon_135.fnt" type="BitmapFont" id=2]
+[ext_resource path="res://assets/sprites/skin5/skin5_vista1_colores_centroaguja.png" type="Texture" id=1]
+[ext_resource path="res://assets/fonts/bitmap/skin5/font vista1-Matamata - Bold-58/Matamata-Bold-58.fnt" type="BitmapFont" id=2]
+[ext_resource path="res://assets/sprites/skin5/skin5_vista1_docenas_aguja.png" type="Texture" id=3]
+[ext_resource path="res://assets/sprites/skin5/skin5_vista1_docenas_fdo.png" type="Texture" id=4]
+[ext_resource path="res://skins/skin5/src/dozens.gd" type="Script" id=7]
 
-[node name="Docenas" instance=ExtResource( 1 )]
+[node name="Control" type="AspectRatioContainer"]
+anchor_right = 1.0
+anchor_bottom = 1.0
+rect_min_size = Vector2( 603, 259 )
+ratio = 2.3281
+alignment_vertical = 0
+script = ExtResource( 7 )
+__meta__ = {
+"_edit_horizontal_guides_": [ 278.0 ],
+"_edit_vertical_guides_": [ 185.0, 540.0, 895.0 ],
+"_editor_description_": ""
+}
+max_angle = 208
 
-[node name="Dozens" parent="." index="0"]
+[node name="Tween" type="Tween" parent="."]
+
+[node name="Background" type="TextureRect" parent="."]
+margin_right = 1080.0
+margin_bottom = 463.898
+texture = ExtResource( 4 )
+expand = true
+stretch_mode = 5
+__meta__ = {
+"_edit_horizontal_guides_": [ 335.0, 166.0 ],
+"_edit_vertical_guides_": [ 176.0, 210.0, 522.0, 556.0, 872.0, 906.0 ]
+}
+
+[node name="VBoxContainer" type="VBoxContainer" parent="."]
+margin_right = 1080.0
+margin_bottom = 463.898
+size_flags_horizontal = 3
+size_flags_vertical = 3
+
+[node name="Label" type="Label" parent="VBoxContainer"]
+margin_right = 1080.0
+margin_bottom = 101.0
+size_flags_vertical = 3
 custom_fonts/font = ExtResource( 2 )
+text = "Docenas"
+align = 1
+valign = 2
+uppercase = true
+
+[node name="Gauges" type="Control" parent="VBoxContainer"]
+margin_top = 105.0
+margin_right = 1080.0
+margin_bottom = 463.0
+size_flags_vertical = 3
+size_flags_stretch_ratio = 3.54
+
+[node name="First" type="TextureRect" parent="VBoxContainer/Gauges"]
+anchor_left = 0.150926
+anchor_top = 0.416201
+anchor_right = 0.19537
+anchor_bottom = 0.550279
+texture = ExtResource( 1 )
+expand = true
+__meta__ = {
+"_edit_use_anchors_": true
+}
+
+[node name="TextureRect" type="TextureRect" parent="VBoxContainer/Gauges/First"]
+show_behind_parent = true
+anchor_left = -0.0208333
+anchor_top = 0.5
+anchor_right = 0.979167
+anchor_bottom = 3.0
+rect_pivot_offset = Vector2( 24, 0 )
+texture = ExtResource( 3 )
+expand = true
+__meta__ = {
+"_edit_use_anchors_": true
+}
+
+[node name="Second" type="TextureRect" parent="VBoxContainer/Gauges"]
+anchor_left = 0.478704
+anchor_top = 0.416201
+anchor_right = 0.523148
+anchor_bottom = 0.550279
+texture = ExtResource( 1 )
+expand = true
+__meta__ = {
+"_edit_use_anchors_": true,
+"_editor_description_": ""
+}
+
+[node name="TextureRect" type="TextureRect" parent="VBoxContainer/Gauges/Second"]
+show_behind_parent = true
+anchor_left = -0.0208334
+anchor_top = 0.5
+anchor_right = 0.979168
+anchor_bottom = 3.0
+rect_pivot_offset = Vector2( 24, 0 )
+texture = ExtResource( 3 )
+expand = true
+__meta__ = {
+"_edit_use_anchors_": true,
+"_editor_description_": ""
+}
+
+[node name="Third" type="TextureRect" parent="VBoxContainer/Gauges"]
+anchor_left = 0.807407
+anchor_top = 0.416201
+anchor_right = 0.851852
+anchor_bottom = 0.550279
+texture = ExtResource( 1 )
+expand = true
+__meta__ = {
+"_edit_use_anchors_": true,
+"_editor_description_": ""
+}
+
+[node name="TextureRect" type="TextureRect" parent="VBoxContainer/Gauges/Third"]
+show_behind_parent = true
+anchor_left = -0.0208333
+anchor_top = 0.5
+anchor_right = 0.979165
+anchor_bottom = 3.0
+rect_pivot_offset = Vector2( 24, 0 )
+texture = ExtResource( 3 )
+expand = true
+__meta__ = {
+"_edit_use_anchors_": true,
+"_editor_description_": ""
+}
+
+[connection signal="resized" from="VBoxContainer/Gauges/First/TextureRect" to="." method="_on_Gauges_resized" binds= [ "First" ]]
+[connection signal="resized" from="VBoxContainer/Gauges/Second/TextureRect" to="." method="_on_Gauges_resized" binds= [ "Second" ]]
+[connection signal="resized" from="VBoxContainer/Gauges/Third/TextureRect" to="." method="_on_Gauges_resized" binds= [ "Third" ]]

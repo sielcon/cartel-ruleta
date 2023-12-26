@@ -1,4 +1,4 @@
-extends "res://src/3_column_progress.gd"
+extends "res://skins/skin5/src/3_column_progress.gd"
 
 
 # Called when the node enters the scene tree for the first time.
