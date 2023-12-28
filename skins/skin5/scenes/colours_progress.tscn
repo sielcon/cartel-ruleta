@@ -1,0 +1,139 @@
+[gd_scene load_steps=6 format=2]
+
+[ext_resource path="res://skins/skin5/src/colours_progress.gd" type="Script" id=1]
+[ext_resource path="res://assets/sprites/skin5/skin5_vista1_colores_fdo.png" type="Texture" id=2]
+[ext_resource path="res://assets/fonts/bitmap/skin5/vista 2 titulos tacometros 76/vista 2 titulos tacometros 76.fnt" type="BitmapFont" id=3]
+[ext_resource path="res://assets/sprites/skin5/skin5_vista1_colores_centroaguja.png" type="Texture" id=4]
+[ext_resource path="res://assets/sprites/skin5/skin5_vista1_colores_aguja.png" type="Texture" id=5]
+
+[node name="Control" type="AspectRatioContainer"]
+anchor_right = 1.0
+anchor_bottom = 1.0
+rect_min_size = Vector2( 596, 291 )
+ratio = 2.0481
+alignment_vertical = 0
+script = ExtResource( 1 )
+__meta__ = {
+"_edit_horizontal_guides_": [ 337.0 ],
+"_edit_vertical_guides_": [ 176.0, 210.0, 521.0, 556.0, 872.0, 907.0 ],
+"_editor_description_": ""
+}
+red_value = 38
+green_value = 35
+black_value = 35
+max_angle = 270
+
+[node name="Tween" type="Tween" parent="."]
+
+[node name="Background" type="TextureRect" parent="."]
+margin_right = 1080.0
+margin_bottom = 527.318
+texture = ExtResource( 2 )
+expand = true
+stretch_mode = 5
+__meta__ = {
+"_edit_horizontal_guides_": [ 335.0, 166.0 ],
+"_edit_vertical_guides_": [ 176.0, 210.0, 522.0, 556.0, 872.0, 906.0 ]
+}
+
+[node name="VBoxContainer" type="VBoxContainer" parent="."]
+margin_right = 1080.0
+margin_bottom = 527.318
+size_flags_horizontal = 3
+size_flags_vertical = 3
+
+[node name="Label" type="Label" parent="VBoxContainer"]
+margin_right = 1080.0
+margin_bottom = 143.0
+size_flags_vertical = 3
+custom_fonts/font = ExtResource( 3 )
+text = "Colores"
+align = 1
+valign = 2
+uppercase = true
+
+[node name="Gauges" type="Control" parent="VBoxContainer"]
+margin_top = 147.0
+margin_right = 1080.0
+margin_bottom = 527.0
+size_flags_vertical = 3
+size_flags_stretch_ratio = 2.65
+
+[node name="Red" type="TextureRect" parent="VBoxContainer/Gauges"]
+anchor_left = 0.160416
+anchor_top = 0.448086
+anchor_right = 0.197391
+anchor_bottom = 0.55335
+texture = ExtResource( 4 )
+expand = true
+__meta__ = {
+"_edit_use_anchors_": true
+}
+
+[node name="TextureRect" type="TextureRect" parent="VBoxContainer/Gauges/Red"]
+show_behind_parent = true
+anchor_left = 0.272727
+anchor_top = 0.772727
+anchor_right = 0.772727
+anchor_bottom = 3.09091
+rect_rotation = 102.6
+rect_pivot_offset = Vector2( 9.98325, -9.98325 )
+texture = ExtResource( 5 )
+expand = true
+__meta__ = {
+"_edit_use_anchors_": true
+}
+
+[node name="Green" type="TextureRect" parent="VBoxContainer/Gauges"]
+anchor_left = 0.48067
+anchor_top = 0.448086
+anchor_right = 0.517645
+anchor_bottom = 0.55335
+texture = ExtResource( 4 )
+expand = true
+__meta__ = {
+"_edit_use_anchors_": true
+}
+
+[node name="TextureRect" type="TextureRect" parent="VBoxContainer/Gauges/Green"]
+show_behind_parent = true
+anchor_left = 0.272727
+anchor_top = 0.772727
+anchor_right = 0.772727
+anchor_bottom = 3.09091
+rect_rotation = 94.5
+rect_pivot_offset = Vector2( 9.98325, -9.98325 )
+texture = ExtResource( 5 )
+expand = true
+__meta__ = {
+"_edit_use_anchors_": true
+}
+
+[node name="Black" type="TextureRect" parent="VBoxContainer/Gauges"]
+anchor_left = 0.80504
+anchor_top = 0.448086
+anchor_right = 0.842014
+anchor_bottom = 0.55335
+texture = ExtResource( 4 )
+expand = true
+__meta__ = {
+"_edit_use_anchors_": true
+}
+
+[node name="TextureRect" type="TextureRect" parent="VBoxContainer/Gauges/Black"]
+show_behind_parent = true
+anchor_left = 0.272727
+anchor_top = 0.772727
+anchor_right = 0.772727
+anchor_bottom = 3.09091
+rect_rotation = 94.5
+rect_pivot_offset = Vector2( 9.98299, -9.98299 )
+texture = ExtResource( 5 )
+expand = true
+__meta__ = {
+"_edit_use_anchors_": true
+}
+
+[connection signal="resized" from="VBoxContainer/Gauges/Red/TextureRect" to="." method="_on_Gauges_resized" binds= [ "Red" ]]
+[connection signal="resized" from="VBoxContainer/Gauges/Green/TextureRect" to="." method="_on_Gauges_resized" binds= [ "Green" ]]
+[connection signal="resized" from="VBoxContainer/Gauges/Black/TextureRect" to="." method="_on_Gauges_resized" binds= [ "Black" ]]

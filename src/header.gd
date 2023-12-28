@@ -31,7 +31,8 @@ export(int, 0, 999) var mesa_id setget set_mesa_id
 
 # Called when the node enters the scene tree for the first time.
 func _ready():
-	set_chip_value(Broker.data["betConfig"]["chip"])
+	if not Engine.editor_hint and Broker.is_connected_to_broker():
+		set_chip_value(Broker.data["betConfig"]["chip"])
 
 
 func set_chip_color(v):

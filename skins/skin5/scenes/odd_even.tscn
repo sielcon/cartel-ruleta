@@ -1,0 +1,109 @@
+[gd_scene load_steps=7 format=2]
+
+[ext_resource path="res://assets/fonts/bitmap/skin5/vista 2 titulos tacometros 76/vista 2 titulos tacometros 76.fnt" type="BitmapFont" id=1]
+[ext_resource path="res://assets/sprites/skin5/skin5_vista1_docenas_aguja.png" type="Texture" id=2]
+[ext_resource path="res://assets/sprites/skin5/skin5_vista1_par_impar_centropar.png" type="Texture" id=3]
+[ext_resource path="res://skins/skin5/src/odd_even.gd" type="Script" id=4]
+[ext_resource path="res://assets/sprites/skin5/skin5_vista1_par_impar_fdo.png" type="Texture" id=5]
+[ext_resource path="res://assets/sprites/skin5/skin5_vista1_par_impar_centroimpar.png" type="Texture" id=6]
+
+[node name="OddEven" type="AspectRatioContainer"]
+anchor_right = 1.0
+anchor_bottom = 1.0
+rect_min_size = Vector2( 513, 297 )
+size_flags_horizontal = 3
+size_flags_vertical = 3
+size_flags_stretch_ratio = 2.0
+ratio = 1.7272
+alignment_vertical = 0
+script = ExtResource( 4 )
+__meta__ = {
+"_edit_horizontal_guides_": [ 1439.0 ],
+"_edit_vertical_guides_": [ 308.0, 781.0 ]
+}
+
+[node name="Tween" type="Tween" parent="."]
+
+[node name="TextureRect" type="TextureRect" parent="."]
+margin_right = 1080.0
+margin_bottom = 625.289
+texture = ExtResource( 6 )
+expand = true
+
+[node name="VBoxContainer" type="VBoxContainer" parent="."]
+margin_right = 1080.0
+margin_bottom = 625.289
+
+[node name="Label" type="Label" parent="VBoxContainer"]
+margin_right = 1080.0
+margin_bottom = 130.0
+mouse_filter = 0
+size_flags_horizontal = 3
+size_flags_vertical = 3
+custom_fonts/font = ExtResource( 1 )
+text = "Par - Impar"
+align = 1
+valign = 2
+uppercase = true
+__meta__ = {
+"_editor_description_": ""
+}
+
+[node name="Gauges" type="Control" parent="VBoxContainer"]
+margin_top = 134.0
+margin_right = 1080.0
+margin_bottom = 625.0
+rect_pivot_offset = Vector2( -3635, -1391.36 )
+size_flags_vertical = 3
+size_flags_stretch_ratio = 3.75
+
+[node name="First" type="TextureRect" parent="VBoxContainer/Gauges"]
+anchor_left = 0.213889
+anchor_top = 0.510478
+anchor_right = 0.352778
+anchor_bottom = 0.815977
+texture = ExtResource( 3 )
+expand = true
+__meta__ = {
+"_edit_use_anchors_": true
+}
+
+[node name="TextureRect" type="TextureRect" parent="VBoxContainer/Gauges/First"]
+show_behind_parent = true
+anchor_left = 0.268518
+anchor_top = 0.962963
+anchor_right = 0.712963
+anchor_bottom = 2.07407
+rect_pivot_offset = Vector2( 33.3334, -66.6668 )
+texture = ExtResource( 2 )
+expand = true
+__meta__ = {
+"_edit_use_anchors_": true
+}
+
+[node name="Second" type="TextureRect" parent="VBoxContainer/Gauges"]
+anchor_left = 0.652778
+anchor_top = 0.510478
+anchor_right = 0.791667
+anchor_bottom = 0.815977
+texture = ExtResource( 5 )
+expand = true
+__meta__ = {
+"_edit_use_anchors_": true
+}
+
+[node name="TextureRect" type="TextureRect" parent="VBoxContainer/Gauges/Second"]
+show_behind_parent = true
+anchor_left = 0.268518
+anchor_top = 0.962963
+anchor_right = 0.712963
+anchor_bottom = 2.07407
+rect_pivot_offset = Vector2( 33.3334, -66.6668 )
+texture = ExtResource( 2 )
+expand = true
+__meta__ = {
+"_edit_use_anchors_": true
+}
+
+[connection signal="resized" from="VBoxContainer/Gauges/First/TextureRect" to="." method="_on_Gauges_resized" binds= [ "First" ]]
+[connection signal="resized" from="VBoxContainer/Gauges/Second/TextureRect" to="." method="_on_Gauges_resized" binds= [ "Second" ]]
