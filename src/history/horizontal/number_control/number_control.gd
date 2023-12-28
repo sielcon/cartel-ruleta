@@ -17,7 +17,7 @@ func _ready():
 func set_value(v: String):
 	value = v
 
-	if not has_node("RedNumber") and v.is_valid_integer() or not is_instance_valid(numbers):
+	if not has_node("RedNumber") and v.is_valid_integer() or numbers == null:
 		return
 
 	var anim_name = numbers.get_animation_names()[0]
