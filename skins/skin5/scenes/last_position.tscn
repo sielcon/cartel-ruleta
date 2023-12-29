@@ -1,0 +1,618 @@
+[gd_scene load_steps=12 format=2]
+
+[ext_resource path="res://assets/fonts/bitmap/skin5/font- pole last position/font-vista1-58.fnt" type="BitmapFont" id=1]
+[ext_resource path="res://assets/sprites/skin5/skin5_vista1_car_position_red.png" type="Texture" id=2]
+[ext_resource path="res://assets/sprites/skin5/skin5_vista1_last_position_fdo.png" type="Texture" id=3]
+[ext_resource path="res://assets/fonts/vector/conthrax/conthrax-sb.ttf" type="DynamicFontData" id=4]
+[ext_resource path="res://assets/sprites/skin5/skin5_vista1_car_position_black.png" type="Texture" id=5]
+[ext_resource path="res://assets/sprites/skin5/skin5_vista1_car_position_green.png" type="Texture" id=6]
+[ext_resource path="res://skins/skin5/scenes/last_position.gd" type="Script" id=7]
+
+[sub_resource type="DynamicFont" id=1]
+size = 52
+use_filter = true
+font_data = ExtResource( 4 )
+
+[sub_resource type="DynamicFont" id=2]
+size = 22
+use_filter = true
+font_data = ExtResource( 4 )
+
+[sub_resource type="DynamicFont" id=3]
+size = 54
+use_filter = true
+font_data = ExtResource( 4 )
+
+[sub_resource type="DynamicFont" id=4]
+size = 32
+use_filter = true
+font_data = ExtResource( 4 )
+
+[node name="LastPosition" type="Control"]
+anchor_right = 1.0037
+anchor_bottom = 0.266279
+margin_right = -4.0
+size_flags_horizontal = 3
+size_flags_vertical = 3
+size_flags_stretch_ratio = 3.0
+script = ExtResource( 7 )
+__meta__ = {
+"_edit_use_anchors_": true
+}
+last_positions = {
+"1": 7,
+"10": 5,
+"22": 3,
+"27": 7,
+"33": 200,
+"9": 2
+}
+row_nodes = [ NodePath("VBoxContainer/AspectRatioContainer/VBoxContainer/Control/HBoxContainer"), NodePath("VBoxContainer/AspectRatioContainer/VBoxContainer/Control2/HBoxContainer"), NodePath("VBoxContainer/AspectRatioContainer/VBoxContainer/Control3/HBoxContainer"), NodePath("VBoxContainer/AspectRatioContainer/VBoxContainer/Control4/HBoxContainer"), NodePath("VBoxContainer/AspectRatioContainer/VBoxContainer/Control5/HBoxContainer"), NodePath("VBoxContainer/AspectRatioContainer/VBoxContainer/Control6/HBoxContainer") ]
+car_nodes = [ NodePath("VBoxContainer/AspectRatioContainer/Control/CarPosition"), NodePath("VBoxContainer/AspectRatioContainer/Control/CarPosition2"), NodePath("VBoxContainer/AspectRatioContainer/Control/CarPosition3"), NodePath("VBoxContainer/AspectRatioContainer/Control/CarPosition4"), NodePath("VBoxContainer/AspectRatioContainer/Control/CarPosition5"), NodePath("VBoxContainer/AspectRatioContainer/Control/CarPosition6") ]
+car_icons = [ ExtResource( 2 ), ExtResource( 6 ), ExtResource( 5 ) ]
+
+[node name="VBoxContainer" type="VBoxContainer" parent="."]
+anchor_right = 1.0
+anchor_bottom = 1.0
+custom_constants/separation = 32
+
+[node name="Label" type="Label" parent="VBoxContainer"]
+margin_right = 1079.0
+margin_bottom = 58.0
+size_flags_vertical = 1
+custom_fonts/font = ExtResource( 1 )
+text = "last position"
+align = 1
+clip_text = true
+uppercase = true
+
+[node name="AspectRatioContainer" type="AspectRatioContainer" parent="VBoxContainer"]
+margin_top = 90.0
+margin_right = 1079.0
+margin_bottom = 686.0
+size_flags_vertical = 3
+ratio = 1.3127
+alignment_horizontal = 0
+alignment_vertical = 0
+
+[node name="TextureRect" type="TextureRect" parent="VBoxContainer/AspectRatioContainer"]
+margin_right = 782.369
+margin_bottom = 596.0
+texture = ExtResource( 3 )
+expand = true
+
+[node name="VBoxContainer" type="VBoxContainer" parent="VBoxContainer/AspectRatioContainer"]
+margin_right = 782.369
+margin_bottom = 596.0
+custom_constants/separation = 0
+
+[node name="Control" type="Control" parent="VBoxContainer/AspectRatioContainer/VBoxContainer"]
+margin_right = 782.0
+margin_bottom = 82.0
+size_flags_vertical = 3
+
+[node name="HBoxContainer" type="HBoxContainer" parent="VBoxContainer/AspectRatioContainer/VBoxContainer/Control"]
+anchor_top = 0.0487805
+anchor_right = 0.754476
+anchor_bottom = 1.0
+custom_constants/separation = 0
+__meta__ = {
+"_edit_use_anchors_": true
+}
+
+[node name="Separator" type="Control" parent="VBoxContainer/AspectRatioContainer/VBoxContainer/Control/HBoxContainer"]
+margin_right = 12.0
+margin_bottom = 78.0
+size_flags_horizontal = 3
+size_flags_stretch_ratio = 0.08
+
+[node name="Number" type="Label" parent="VBoxContainer/AspectRatioContainer/VBoxContainer/Control/HBoxContainer"]
+margin_left = 12.0
+margin_right = 166.0
+margin_bottom = 78.0
+size_flags_horizontal = 3
+size_flags_vertical = 7
+custom_fonts/font = SubResource( 1 )
+text = "38"
+align = 1
+valign = 1
+clip_text = true
+
+[node name="Text" type="Label" parent="VBoxContainer/AspectRatioContainer/VBoxContainer/Control/HBoxContainer"]
+margin_left = 166.0
+margin_right = 397.0
+margin_bottom = 78.0
+size_flags_horizontal = 3
+size_flags_vertical = 7
+size_flags_stretch_ratio = 1.5
+custom_fonts/font = SubResource( 2 )
+text = "treintaitres"
+valign = 1
+uppercase = true
+
+[node name="Bonus" type="Label" parent="VBoxContainer/AspectRatioContainer/VBoxContainer/Control/HBoxContainer"]
+margin_left = 397.0
+margin_right = 590.0
+margin_bottom = 78.0
+size_flags_horizontal = 3
+size_flags_vertical = 7
+size_flags_stretch_ratio = 1.2
+custom_fonts/font = SubResource( 3 )
+text = "200X"
+align = 1
+valign = 1
+
+[node name="Separator" type="Control" parent="VBoxContainer/AspectRatioContainer/VBoxContainer"]
+margin_top = 82.0
+margin_right = 782.0
+margin_bottom = 102.0
+size_flags_vertical = 3
+size_flags_stretch_ratio = 0.25
+
+[node name="Control2" type="Control" parent="VBoxContainer/AspectRatioContainer/VBoxContainer"]
+margin_top = 102.0
+margin_right = 782.0
+margin_bottom = 184.0
+size_flags_vertical = 3
+
+[node name="HBoxContainer" type="HBoxContainer" parent="VBoxContainer/AspectRatioContainer/VBoxContainer/Control2"]
+anchor_top = 0.0487805
+anchor_right = 0.754476
+anchor_bottom = 1.0
+custom_constants/separation = 0
+__meta__ = {
+"_edit_use_anchors_": true
+}
+
+[node name="Separator" type="Control" parent="VBoxContainer/AspectRatioContainer/VBoxContainer/Control2/HBoxContainer"]
+margin_right = 12.0
+margin_bottom = 78.0
+size_flags_horizontal = 3
+size_flags_stretch_ratio = 0.08
+
+[node name="Number" type="Label" parent="VBoxContainer/AspectRatioContainer/VBoxContainer/Control2/HBoxContainer"]
+margin_left = 12.0
+margin_right = 168.0
+margin_bottom = 78.0
+size_flags_horizontal = 3
+size_flags_vertical = 7
+custom_fonts/font = SubResource( 1 )
+text = "37"
+align = 1
+valign = 1
+clip_text = true
+
+[node name="Text" type="Label" parent="VBoxContainer/AspectRatioContainer/VBoxContainer/Control2/HBoxContainer"]
+margin_left = 168.0
+margin_right = 402.0
+margin_bottom = 78.0
+size_flags_horizontal = 3
+size_flags_vertical = 7
+size_flags_stretch_ratio = 1.5
+custom_colors/font_color = Color( 0, 0, 0, 1 )
+custom_fonts/font = SubResource( 2 )
+text = "veintisiete"
+valign = 1
+uppercase = true
+
+[node name="Bonus" type="Label" parent="VBoxContainer/AspectRatioContainer/VBoxContainer/Control2/HBoxContainer"]
+margin_left = 402.0
+margin_right = 590.0
+margin_bottom = 78.0
+size_flags_horizontal = 3
+size_flags_vertical = 7
+size_flags_stretch_ratio = 1.2
+custom_colors/font_color = Color( 0, 0, 0, 1 )
+custom_fonts/font = SubResource( 3 )
+text = "7X"
+align = 1
+valign = 1
+
+[node name="Separator2" type="Control" parent="VBoxContainer/AspectRatioContainer/VBoxContainer"]
+margin_top = 184.0
+margin_right = 782.0
+margin_bottom = 205.0
+size_flags_vertical = 3
+size_flags_stretch_ratio = 0.25
+
+[node name="Control3" type="Control" parent="VBoxContainer/AspectRatioContainer/VBoxContainer"]
+margin_top = 205.0
+margin_right = 782.0
+margin_bottom = 287.0
+rect_pivot_offset = Vector2( 807, 0 )
+size_flags_vertical = 3
+
+[node name="HBoxContainer" type="HBoxContainer" parent="VBoxContainer/AspectRatioContainer/VBoxContainer/Control3"]
+anchor_top = 0.0487805
+anchor_right = 0.754476
+anchor_bottom = 1.0
+custom_constants/separation = 0
+__meta__ = {
+"_edit_use_anchors_": true
+}
+
+[node name="Separator" type="Control" parent="VBoxContainer/AspectRatioContainer/VBoxContainer/Control3/HBoxContainer"]
+margin_right = 12.0
+margin_bottom = 78.0
+size_flags_horizontal = 3
+size_flags_stretch_ratio = 0.08
+
+[node name="Number" type="Label" parent="VBoxContainer/AspectRatioContainer/VBoxContainer/Control3/HBoxContainer"]
+margin_left = 12.0
+margin_right = 168.0
+margin_bottom = 78.0
+size_flags_horizontal = 3
+size_flags_vertical = 7
+custom_fonts/font = SubResource( 1 )
+text = "36"
+align = 1
+valign = 1
+clip_text = true
+
+[node name="Text" type="Label" parent="VBoxContainer/AspectRatioContainer/VBoxContainer/Control3/HBoxContainer"]
+margin_left = 168.0
+margin_right = 402.0
+margin_bottom = 78.0
+size_flags_horizontal = 3
+size_flags_vertical = 7
+size_flags_stretch_ratio = 1.5
+custom_fonts/font = SubResource( 2 )
+text = "uno"
+valign = 1
+uppercase = true
+
+[node name="Bonus" type="Label" parent="VBoxContainer/AspectRatioContainer/VBoxContainer/Control3/HBoxContainer"]
+margin_left = 402.0
+margin_right = 590.0
+margin_bottom = 78.0
+size_flags_horizontal = 3
+size_flags_vertical = 7
+size_flags_stretch_ratio = 1.2
+custom_fonts/font = SubResource( 3 )
+text = "7X"
+align = 1
+valign = 1
+
+[node name="Separator3" type="Control" parent="VBoxContainer/AspectRatioContainer/VBoxContainer"]
+margin_top = 287.0
+margin_right = 782.0
+margin_bottom = 308.0
+size_flags_vertical = 3
+size_flags_stretch_ratio = 0.25
+
+[node name="Control4" type="Control" parent="VBoxContainer/AspectRatioContainer/VBoxContainer"]
+margin_top = 308.0
+margin_right = 782.0
+margin_bottom = 390.0
+size_flags_vertical = 3
+
+[node name="HBoxContainer" type="HBoxContainer" parent="VBoxContainer/AspectRatioContainer/VBoxContainer/Control4"]
+anchor_top = 0.0487805
+anchor_right = 0.754476
+anchor_bottom = 1.0
+custom_constants/separation = 0
+__meta__ = {
+"_edit_use_anchors_": true
+}
+
+[node name="Separator" type="Control" parent="VBoxContainer/AspectRatioContainer/VBoxContainer/Control4/HBoxContainer"]
+margin_right = 12.0
+margin_bottom = 78.0
+size_flags_horizontal = 3
+size_flags_stretch_ratio = 0.08
+
+[node name="Number" type="Label" parent="VBoxContainer/AspectRatioContainer/VBoxContainer/Control4/HBoxContainer"]
+margin_left = 12.0
+margin_right = 168.0
+margin_bottom = 78.0
+size_flags_horizontal = 3
+size_flags_vertical = 7
+custom_fonts/font = SubResource( 1 )
+text = "35"
+align = 1
+valign = 1
+clip_text = true
+
+[node name="Text" type="Label" parent="VBoxContainer/AspectRatioContainer/VBoxContainer/Control4/HBoxContainer"]
+margin_left = 168.0
+margin_right = 402.0
+margin_bottom = 78.0
+size_flags_horizontal = 3
+size_flags_vertical = 7
+size_flags_stretch_ratio = 1.5
+custom_colors/font_color = Color( 0, 0, 0, 1 )
+custom_fonts/font = SubResource( 2 )
+text = "diez"
+valign = 1
+uppercase = true
+
+[node name="Bonus" type="Label" parent="VBoxContainer/AspectRatioContainer/VBoxContainer/Control4/HBoxContainer"]
+margin_left = 402.0
+margin_right = 590.0
+margin_bottom = 78.0
+size_flags_horizontal = 3
+size_flags_vertical = 7
+size_flags_stretch_ratio = 1.2
+custom_colors/font_color = Color( 0, 0, 0, 1 )
+custom_fonts/font = SubResource( 3 )
+text = "5X"
+align = 1
+valign = 1
+
+[node name="Separator4" type="Control" parent="VBoxContainer/AspectRatioContainer/VBoxContainer"]
+margin_top = 390.0
+margin_right = 782.0
+margin_bottom = 411.0
+size_flags_vertical = 3
+size_flags_stretch_ratio = 0.25
+
+[node name="Control5" type="Control" parent="VBoxContainer/AspectRatioContainer/VBoxContainer"]
+margin_top = 411.0
+margin_right = 782.0
+margin_bottom = 493.0
+size_flags_vertical = 3
+
+[node name="HBoxContainer" type="HBoxContainer" parent="VBoxContainer/AspectRatioContainer/VBoxContainer/Control5"]
+anchor_top = 0.0487805
+anchor_right = 0.753197
+anchor_bottom = 1.0
+custom_constants/separation = 0
+__meta__ = {
+"_edit_use_anchors_": true
+}
+
+[node name="Separator" type="Control" parent="VBoxContainer/AspectRatioContainer/VBoxContainer/Control5/HBoxContainer"]
+margin_right = 12.0
+margin_bottom = 78.0
+size_flags_horizontal = 3
+size_flags_stretch_ratio = 0.08
+
+[node name="Number" type="Label" parent="VBoxContainer/AspectRatioContainer/VBoxContainer/Control5/HBoxContainer"]
+margin_left = 12.0
+margin_right = 168.0
+margin_bottom = 78.0
+size_flags_horizontal = 3
+size_flags_vertical = 7
+custom_fonts/font = SubResource( 1 )
+text = "34"
+align = 1
+valign = 1
+clip_text = true
+
+[node name="Text" type="Label" parent="VBoxContainer/AspectRatioContainer/VBoxContainer/Control5/HBoxContainer"]
+margin_left = 168.0
+margin_right = 402.0
+margin_bottom = 78.0
+size_flags_horizontal = 3
+size_flags_vertical = 7
+size_flags_stretch_ratio = 1.5
+custom_fonts/font = SubResource( 2 )
+text = "veintidos"
+valign = 1
+uppercase = true
+
+[node name="Bonus" type="Label" parent="VBoxContainer/AspectRatioContainer/VBoxContainer/Control5/HBoxContainer"]
+margin_left = 402.0
+margin_right = 589.0
+margin_bottom = 78.0
+size_flags_horizontal = 3
+size_flags_vertical = 7
+size_flags_stretch_ratio = 1.2
+custom_fonts/font = SubResource( 3 )
+text = "3X"
+align = 1
+valign = 1
+
+[node name="Separator5" type="Control" parent="VBoxContainer/AspectRatioContainer/VBoxContainer"]
+margin_top = 493.0
+margin_right = 782.0
+margin_bottom = 513.0
+size_flags_vertical = 3
+size_flags_stretch_ratio = 0.25
+
+[node name="Control6" type="Control" parent="VBoxContainer/AspectRatioContainer/VBoxContainer"]
+margin_top = 513.0
+margin_right = 782.0
+margin_bottom = 596.0
+size_flags_vertical = 3
+
+[node name="HBoxContainer" type="HBoxContainer" parent="VBoxContainer/AspectRatioContainer/VBoxContainer/Control6"]
+anchor_top = 0.0481928
+anchor_right = 0.754476
+anchor_bottom = 1.0
+custom_constants/separation = 0
+__meta__ = {
+"_edit_use_anchors_": true
+}
+
+[node name="Separator" type="Control" parent="VBoxContainer/AspectRatioContainer/VBoxContainer/Control6/HBoxContainer"]
+margin_right = 12.0
+margin_bottom = 79.0
+size_flags_horizontal = 3
+size_flags_stretch_ratio = 0.08
+
+[node name="Number" type="Label" parent="VBoxContainer/AspectRatioContainer/VBoxContainer/Control6/HBoxContainer"]
+margin_left = 12.0
+margin_right = 168.0
+margin_bottom = 79.0
+size_flags_horizontal = 3
+size_flags_vertical = 7
+custom_fonts/font = SubResource( 1 )
+text = "33"
+align = 1
+valign = 1
+clip_text = true
+
+[node name="Text" type="Label" parent="VBoxContainer/AspectRatioContainer/VBoxContainer/Control6/HBoxContainer"]
+margin_left = 168.0
+margin_right = 402.0
+margin_bottom = 79.0
+size_flags_horizontal = 3
+size_flags_vertical = 7
+size_flags_stretch_ratio = 1.5
+custom_colors/font_color = Color( 0, 0, 0, 1 )
+custom_fonts/font = SubResource( 2 )
+text = "nueve"
+valign = 1
+uppercase = true
+
+[node name="Bonus" type="Label" parent="VBoxContainer/AspectRatioContainer/VBoxContainer/Control6/HBoxContainer"]
+margin_left = 402.0
+margin_right = 590.0
+margin_bottom = 79.0
+size_flags_horizontal = 3
+size_flags_vertical = 7
+size_flags_stretch_ratio = 1.2
+custom_colors/font_color = Color( 0, 0, 0, 1 )
+custom_fonts/font = SubResource( 3 )
+text = "2X"
+align = 1
+valign = 1
+
+[node name="Control" type="Control" parent="VBoxContainer/AspectRatioContainer"]
+margin_right = 782.369
+margin_bottom = 596.0
+
+[node name="CarPosition" type="TextureRect" parent="VBoxContainer/AspectRatioContainer/Control"]
+anchor_left = 0.767155
+anchor_top = -0.0378926
+anchor_right = 1.25625
+anchor_bottom = 0.14061
+texture = ExtResource( 5 )
+expand = true
+__meta__ = {
+"_edit_use_anchors_": true
+}
+
+[node name="Label" type="Label" parent="VBoxContainer/AspectRatioContainer/Control/CarPosition"]
+anchor_left = 0.0328849
+anchor_right = 0.310912
+anchor_bottom = 1.0
+custom_fonts/font = SubResource( 4 )
+text = "33"
+align = 1
+valign = 1
+clip_text = true
+__meta__ = {
+"_edit_use_anchors_": true
+}
+
+[node name="CarPosition2" type="TextureRect" parent="VBoxContainer/AspectRatioContainer/Control"]
+anchor_left = 0.834414
+anchor_top = 0.136276
+anchor_right = 1.32351
+anchor_bottom = 0.314779
+texture = ExtResource( 2 )
+expand = true
+__meta__ = {
+"_edit_use_anchors_": true
+}
+
+[node name="Label" type="Label" parent="VBoxContainer/AspectRatioContainer/Control/CarPosition2"]
+anchor_left = 0.0328849
+anchor_right = 0.310912
+anchor_bottom = 1.0
+custom_fonts/font = SubResource( 4 )
+text = "27"
+align = 1
+valign = 1
+clip_text = true
+__meta__ = {
+"_edit_use_anchors_": true
+}
+
+[node name="CarPosition3" type="TextureRect" parent="VBoxContainer/AspectRatioContainer/Control"]
+anchor_left = 0.767155
+anchor_top = 0.305182
+anchor_right = 1.25625
+anchor_bottom = 0.483685
+texture = ExtResource( 2 )
+expand = true
+__meta__ = {
+"_edit_use_anchors_": true
+}
+
+[node name="Label" type="Label" parent="VBoxContainer/AspectRatioContainer/Control/CarPosition3"]
+anchor_left = 0.0328849
+anchor_right = 0.310912
+anchor_bottom = 1.0
+custom_fonts/font = SubResource( 4 )
+text = "1"
+align = 1
+valign = 1
+clip_text = true
+__meta__ = {
+"_edit_use_anchors_": true
+}
+
+[node name="CarPosition4" type="TextureRect" parent="VBoxContainer/AspectRatioContainer/Control"]
+anchor_left = 0.834414
+anchor_top = 0.481766
+anchor_right = 1.32351
+anchor_bottom = 0.660269
+texture = ExtResource( 5 )
+expand = true
+__meta__ = {
+"_edit_use_anchors_": true
+}
+
+[node name="Label" type="Label" parent="VBoxContainer/AspectRatioContainer/Control/CarPosition4"]
+anchor_left = 0.0328849
+anchor_right = 0.310912
+anchor_bottom = 1.0
+custom_fonts/font = SubResource( 4 )
+text = "10"
+align = 1
+valign = 1
+clip_text = true
+__meta__ = {
+"_edit_use_anchors_": true
+}
+
+[node name="CarPosition5" type="TextureRect" parent="VBoxContainer/AspectRatioContainer/Control"]
+anchor_left = 0.767155
+anchor_top = 0.650672
+anchor_right = 1.25625
+anchor_bottom = 0.829175
+texture = ExtResource( 5 )
+expand = true
+__meta__ = {
+"_edit_use_anchors_": true
+}
+
+[node name="Label" type="Label" parent="VBoxContainer/AspectRatioContainer/Control/CarPosition5"]
+anchor_left = 0.0328849
+anchor_right = 0.310912
+anchor_bottom = 1.0
+custom_fonts/font = SubResource( 4 )
+text = "22"
+align = 1
+valign = 1
+clip_text = true
+__meta__ = {
+"_edit_use_anchors_": true
+}
+
+[node name="CarPosition6" type="TextureRect" parent="VBoxContainer/AspectRatioContainer/Control"]
+anchor_left = 0.834414
+anchor_top = 0.823417
+anchor_right = 1.32351
+anchor_bottom = 1.00192
+texture = ExtResource( 2 )
+expand = true
+__meta__ = {
+"_edit_use_anchors_": true
+}
+
+[node name="Label" type="Label" parent="VBoxContainer/AspectRatioContainer/Control/CarPosition6"]
+anchor_left = 0.0328849
+anchor_right = 0.310912
+anchor_bottom = 1.0
+custom_fonts/font = SubResource( 4 )
+text = "9"
+align = 1
+valign = 1
+clip_text = true
+__meta__ = {
+"_edit_use_anchors_": true
+}

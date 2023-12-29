@@ -2,13 +2,12 @@
 
 [ext_resource path="res://src/screens/first_screen/first_screen.gd" type="Script" id=1]
 [ext_resource path="res://skins/skin5/scenes/columns_progress.tscn" type="PackedScene" id=2]
-[ext_resource path="res://src/screens/first_screen/in.anim" type="Animation" id=3]
+[ext_resource path="res://skins/skin5/scenes/in.anim" type="Animation" id=3]
 [ext_resource path="res://skins/skin5/scenes/low_high.tscn" type="PackedScene" id=4]
 [ext_resource path="res://skins/skin5/scenes/header.tscn" type="PackedScene" id=5]
 [ext_resource path="res://skins/skin5/scenes/odd_even.tscn" type="PackedScene" id=6]
-[ext_resource path="res://src/screens/first_screen/out.anim" type="Animation" id=7]
+[ext_resource path="res://skins/skin5/scenes/out.anim" type="Animation" id=7]
 [ext_resource path="res://skins/skin5/scenes/dozens.tscn" type="PackedScene" id=8]
-[ext_resource path="res://skins/skin3/scenes/small_ruleta.tscn" type="PackedScene" id=9]
 [ext_resource path="res://assets/sprites/skin5/last_numbers/win_frame and number/win_frame/win_frame22.png" type="Texture" id=10]
 [ext_resource path="res://assets/sprites/skin5/skin5_fdo1.png" type="Texture" id=11]
 [ext_resource path="res://skins/skin5/scenes/colours_progress.tscn" type="PackedScene" id=12]
@@ -227,6 +226,7 @@
 [ext_resource path="res://assets/fonts/vector/Planetium-X Bold Italic Demo.otf" type="DynamicFontData" id=225]
 [ext_resource path="res://assets/sprites/skin5/last_numbers/win_frame and number/win_frame/win_frame25.png" type="Texture" id=226]
 [ext_resource path="res://assets/sprites/skin5/last_numbers/win_frame and number/win_frame/win_frame12.png" type="Texture" id=227]
+[ext_resource path="res://skins/skin5/scenes/last_position.tscn" type="PackedScene" id=228]
 
 [sub_resource type="DynamicFont" id=5]
 size = 96
@@ -626,7 +626,7 @@ tracks/0/keys = {
 [sub_resource type="Animation" id=3]
 length = 0.001
 tracks/0/type = "value"
-tracks/0/path = NodePath("SecondBlock/Ruleta/Needles:rect_scale")
+tracks/0/path = NodePath("SecondBlock/Colores:modulate")
 tracks/0/interp = 1
 tracks/0/loop_wrap = true
 tracks/0/imported = false
@@ -635,10 +635,10 @@ tracks/0/keys = {
 "times": PoolRealArray( 0 ),
 "transitions": PoolRealArray( 1 ),
 "update": 0,
-"values": [ Vector2( 1e-05, 1e-05 ) ]
+"values": [ Color( 1, 1, 1, 0 ) ]
 }
 tracks/1/type = "value"
-tracks/1/path = NodePath("SecondBlock/Colores:modulate")
+tracks/1/path = NodePath("SecondBlock/Columnas:modulate")
 tracks/1/interp = 1
 tracks/1/loop_wrap = true
 tracks/1/imported = false
@@ -650,7 +650,7 @@ tracks/1/keys = {
 "values": [ Color( 1, 1, 1, 0 ) ]
 }
 tracks/2/type = "value"
-tracks/2/path = NodePath("SecondBlock/Columnas:modulate")
+tracks/2/path = NodePath("SecondBlock/LowHigh:modulate")
 tracks/2/interp = 1
 tracks/2/loop_wrap = true
 tracks/2/imported = false
@@ -662,7 +662,7 @@ tracks/2/keys = {
 "values": [ Color( 1, 1, 1, 0 ) ]
 }
 tracks/3/type = "value"
-tracks/3/path = NodePath("SecondBlock/LowHigh:modulate")
+tracks/3/path = NodePath("SecondBlock/Docenas:modulate")
 tracks/3/interp = 1
 tracks/3/loop_wrap = true
 tracks/3/imported = false
@@ -674,7 +674,7 @@ tracks/3/keys = {
 "values": [ Color( 1, 1, 1, 0 ) ]
 }
 tracks/4/type = "value"
-tracks/4/path = NodePath("SecondBlock/Docenas:modulate")
+tracks/4/path = NodePath("SecondBlock/ParImpar:modulate")
 tracks/4/interp = 1
 tracks/4/loop_wrap = true
 tracks/4/imported = false
@@ -686,7 +686,7 @@ tracks/4/keys = {
 "values": [ Color( 1, 1, 1, 0 ) ]
 }
 tracks/5/type = "value"
-tracks/5/path = NodePath("SecondBlock/ParImpar:modulate")
+tracks/5/path = NodePath("Background:modulate")
 tracks/5/interp = 1
 tracks/5/loop_wrap = true
 tracks/5/imported = false
@@ -698,7 +698,7 @@ tracks/5/keys = {
 "values": [ Color( 1, 1, 1, 0 ) ]
 }
 tracks/6/type = "value"
-tracks/6/path = NodePath("SecondBlock/Ruleta:modulate")
+tracks/6/path = NodePath("FirstBlock:modulate")
 tracks/6/interp = 1
 tracks/6/loop_wrap = true
 tracks/6/imported = false
@@ -710,7 +710,7 @@ tracks/6/keys = {
 "values": [ Color( 1, 1, 1, 0 ) ]
 }
 tracks/7/type = "value"
-tracks/7/path = NodePath("Background:modulate")
+tracks/7/path = NodePath("History:modulate")
 tracks/7/interp = 1
 tracks/7/loop_wrap = true
 tracks/7/imported = false
@@ -722,24 +722,12 @@ tracks/7/keys = {
 "values": [ Color( 1, 1, 1, 0 ) ]
 }
 tracks/8/type = "value"
-tracks/8/path = NodePath("FirstBlock:modulate")
+tracks/8/path = NodePath("SecondBlock/LastPosition:modulate")
 tracks/8/interp = 1
 tracks/8/loop_wrap = true
 tracks/8/imported = false
 tracks/8/enabled = true
 tracks/8/keys = {
-"times": PoolRealArray( 0 ),
-"transitions": PoolRealArray( 1 ),
-"update": 0,
-"values": [ Color( 1, 1, 1, 0 ) ]
-}
-tracks/9/type = "value"
-tracks/9/path = NodePath("History:modulate")
-tracks/9/interp = 1
-tracks/9/loop_wrap = true
-tracks/9/imported = false
-tracks/9/enabled = true
-tracks/9/keys = {
 "times": PoolRealArray( 0 ),
 "transitions": PoolRealArray( 1 ),
 "update": 0,
@@ -772,11 +760,11 @@ __meta__ = {
 [node name="SecondBlock" type="VBoxContainer" parent="."]
 anchor_left = 0.05
 anchor_top = 0.162791
-anchor_right = 0.594444
-anchor_bottom = 0.963101
+anchor_right = 0.583333
+anchor_bottom = 0.923178
 margin_top = -3.05176e-05
-margin_right = 372.0
-margin_bottom = 1433.2
+margin_right = 384.0
+margin_bottom = 1333.2
 rect_scale = Vector2( 0.6, 0.6 )
 __meta__ = {
 "_edit_use_anchors_": true
@@ -786,7 +774,7 @@ __meta__ = {
 anchor_right = 0.0
 anchor_bottom = 0.0
 margin_right = 959.0
-margin_bottom = 432.0
+margin_bottom = 435.0
 size_flags_vertical = 3
 size_flags_stretch_ratio = 2.0
 max_angle = 260
@@ -794,18 +782,18 @@ tween_duration = 2.0
 tween_delay = 1.0
 
 [node name="Separator" type="Control" parent="SecondBlock"]
-margin_top = 436.0
+margin_top = 439.0
 margin_right = 959.0
-margin_bottom = 479.0
+margin_bottom = 482.0
 size_flags_vertical = 3
 size_flags_stretch_ratio = 0.2
 
 [node name="Columnas" parent="SecondBlock" instance=ExtResource( 2 )]
 anchor_right = 0.0
 anchor_bottom = 0.0
-margin_top = 483.0
+margin_top = 486.0
 margin_right = 959.0
-margin_bottom = 915.0
+margin_bottom = 922.0
 size_flags_vertical = 3
 size_flags_stretch_ratio = 2.0
 first_value = 32
@@ -815,18 +803,18 @@ tween_duration = 2.0
 tween_delay = 1.0
 
 [node name="Separator2" type="Control" parent="SecondBlock"]
-margin_top = 919.0
+margin_top = 926.0
 margin_right = 959.0
-margin_bottom = 962.0
+margin_bottom = 969.0
 size_flags_vertical = 3
 size_flags_stretch_ratio = 0.2
 
 [node name="LowHigh" parent="SecondBlock" instance=ExtResource( 4 )]
 anchor_right = 0.0
 anchor_bottom = 0.0
-margin_top = 966.0
+margin_top = 973.0
 margin_right = 959.0
-margin_bottom = 1506.0
+margin_bottom = 1517.0
 size_flags_stretch_ratio = 2.5
 first_value = 55
 second_value = 45
@@ -836,18 +824,18 @@ tween_duration = 2.0
 tween_delay = 1.0
 
 [node name="Separator3" type="Control" parent="SecondBlock"]
-margin_top = 1510.0
+margin_top = 1521.0
 margin_right = 959.0
-margin_bottom = 1554.0
+margin_bottom = 1565.0
 size_flags_vertical = 3
 size_flags_stretch_ratio = 0.2
 
 [node name="Docenas" parent="SecondBlock" instance=ExtResource( 8 )]
 anchor_right = 0.0
 anchor_bottom = 0.0
-margin_top = 1558.0
+margin_top = 1569.0
 margin_right = 959.0
-margin_bottom = 1990.0
+margin_bottom = 2004.0
 size_flags_vertical = 3
 size_flags_stretch_ratio = 2.0
 __meta__ = {
@@ -863,18 +851,18 @@ tween_duration = 2.0
 tween_delay = 1.0
 
 [node name="Separator4" type="Control" parent="SecondBlock"]
-margin_top = 1994.0
+margin_top = 2008.0
 margin_right = 959.0
-margin_bottom = 2037.0
+margin_bottom = 2052.0
 size_flags_vertical = 3
 size_flags_stretch_ratio = 0.2
 
 [node name="ParImpar" parent="SecondBlock" instance=ExtResource( 6 )]
 anchor_right = 0.0
 anchor_bottom = 0.0
-margin_top = 2041.0
+margin_top = 2056.0
 margin_right = 959.0
-margin_bottom = 2581.0
+margin_bottom = 2600.0
 size_flags_stretch_ratio = 2.5
 first_value = 55
 second_value = 45
@@ -884,27 +872,19 @@ tween_duration = 2.0
 tween_delay = 1.0
 
 [node name="Separator5" type="Control" parent="SecondBlock"]
-margin_top = 2585.0
+margin_top = 2604.0
 margin_right = 959.0
-margin_bottom = 2628.0
+margin_bottom = 2647.0
 size_flags_vertical = 3
 size_flags_stretch_ratio = 0.2
 
-[node name="Ruleta" parent="SecondBlock" instance=ExtResource( 9 )]
+[node name="LastPosition" parent="SecondBlock" instance=ExtResource( 228 )]
 anchor_right = 0.0
 anchor_bottom = 0.0
-margin_top = 2632.0
+margin_top = 2651.0
 margin_right = 959.0
-margin_bottom = 3497.0
-size_flags_horizontal = 3
-size_flags_vertical = 3
-size_flags_stretch_ratio = 4.0
-__meta__ = {
-"_editor_description_": ""
-}
-board_type = 2
-hot_values = PoolStringArray( "29", "15", "36", "24" )
-cold_values = PoolStringArray( "28", "34", "30", "0" )
+margin_bottom = 3294.0
+size_flags_stretch_ratio = 2.95
 
 [node name="History" type="VBoxContainer" parent="."]
 anchor_left = 0.635185
@@ -924,15 +904,15 @@ numbers = ExtResource( 202 )
 history = PoolStringArray( "11", "00", "10", "9", "1", "18", "31", "30", "8", "14" )
 
 [node name="CenterContainer" type="CenterContainer" parent="History"]
-margin_right = 388.0
+margin_right = 387.0
 margin_bottom = 351.0
 size_flags_horizontal = 3
 size_flags_vertical = 3
 
 [node name="Base" type="Control" parent="History/CenterContainer"]
-margin_left = 194.0
+margin_left = 193.0
 margin_top = 175.0
-margin_right = 194.0
+margin_right = 193.0
 margin_bottom = 175.0
 
 [node name="Red" type="TextureRect" parent="History/CenterContainer/Base"]
@@ -944,7 +924,6 @@ margin_bottom = 195.0
 texture = ExtResource( 216 )
 
 [node name="Black" type="TextureRect" parent="History/CenterContainer/Base"]
-modulate = Color( 1, 1, 1, 0 )
 margin_left = -195.0
 margin_top = -195.0
 margin_right = 195.0
@@ -952,6 +931,7 @@ margin_bottom = 195.0
 texture = ExtResource( 203 )
 
 [node name="Green" type="TextureRect" parent="History/CenterContainer/Base"]
+modulate = Color( 1, 1, 1, 0 )
 margin_left = -195.0
 margin_top = -195.0
 margin_right = 195.0
@@ -959,20 +939,20 @@ margin_bottom = 195.0
 texture = ExtResource( 199 )
 
 [node name="Number" type="Label" parent="History/CenterContainer"]
-margin_left = 105.0
+margin_left = 139.0
 margin_top = 114.0
-margin_right = 283.0
+margin_right = 247.0
 margin_bottom = 237.0
-rect_pivot_offset = Vector2( 89, 76.5 )
+rect_pivot_offset = Vector2( 54, 76.5 )
 custom_fonts/font = SubResource( 5 )
-text = "00 "
+text = "11 "
 align = 1
 valign = 1
 
 [node name="Frame" type="Control" parent="History/CenterContainer"]
-margin_left = 194.0
+margin_left = 193.0
 margin_top = 175.0
-margin_right = 194.0
+margin_right = 193.0
 margin_bottom = 175.0
 
 [node name="AnimatedSprite" type="AnimatedSprite" parent="History/CenterContainer/Frame"]
@@ -981,8 +961,8 @@ frame = 26
 
 [node name="MarginContainer" type="MarginContainer" parent="History"]
 margin_top = 356.0
-margin_right = 388.0
-margin_bottom = 1761.0
+margin_right = 387.0
+margin_bottom = 1760.0
 rect_clip_content = true
 size_flags_horizontal = 3
 size_flags_vertical = 3
@@ -992,14 +972,14 @@ custom_constants/margin_bottom = -40
 
 [node name="VBoxContainer" type="VBoxContainer" parent="History/MarginContainer"]
 margin_top = -220.0
-margin_right = 388.0
-margin_bottom = 1445.0
+margin_right = 387.0
+margin_bottom = 1444.0
 custom_constants/separation = -100
 
 [node name="NumberControl" parent="History/MarginContainer/VBoxContainer" instance=ExtResource( 224 )]
 anchor_right = 0.0
 anchor_bottom = 0.0
-margin_right = 388.0
+margin_right = 387.0
 margin_bottom = 273.0
 value = "00"
 numbers = ExtResource( 202 )
@@ -1008,7 +988,7 @@ numbers = ExtResource( 202 )
 anchor_right = 0.0
 anchor_bottom = 0.0
 margin_top = 173.0
-margin_right = 388.0
+margin_right = 387.0
 margin_bottom = 447.0
 value = "10"
 numbers = ExtResource( 202 )
@@ -1017,7 +997,7 @@ numbers = ExtResource( 202 )
 anchor_right = 0.0
 anchor_bottom = 0.0
 margin_top = 347.0
-margin_right = 388.0
+margin_right = 387.0
 margin_bottom = 621.0
 value = "9"
 numbers = ExtResource( 202 )
@@ -1026,7 +1006,7 @@ numbers = ExtResource( 202 )
 anchor_right = 0.0
 anchor_bottom = 0.0
 margin_top = 521.0
-margin_right = 388.0
+margin_right = 387.0
 margin_bottom = 795.0
 value = "1"
 numbers = ExtResource( 202 )
@@ -1035,44 +1015,44 @@ numbers = ExtResource( 202 )
 anchor_right = 0.0
 anchor_bottom = 0.0
 margin_top = 695.0
-margin_right = 388.0
-margin_bottom = 969.0
+margin_right = 387.0
+margin_bottom = 968.0
 value = "18"
 numbers = ExtResource( 202 )
 
 [node name="NumberControl6" parent="History/MarginContainer/VBoxContainer" instance=ExtResource( 224 )]
 anchor_right = 0.0
 anchor_bottom = 0.0
-margin_top = 869.0
-margin_right = 388.0
-margin_bottom = 1143.0
+margin_top = 868.0
+margin_right = 387.0
+margin_bottom = 1142.0
 value = "31"
 numbers = ExtResource( 202 )
 
 [node name="NumberControl7" parent="History/MarginContainer/VBoxContainer" instance=ExtResource( 224 )]
 anchor_right = 0.0
 anchor_bottom = 0.0
-margin_top = 1043.0
-margin_right = 388.0
-margin_bottom = 1317.0
+margin_top = 1042.0
+margin_right = 387.0
+margin_bottom = 1316.0
 value = "30"
 numbers = ExtResource( 202 )
 
 [node name="NumberControl8" parent="History/MarginContainer/VBoxContainer" instance=ExtResource( 224 )]
 anchor_right = 0.0
 anchor_bottom = 0.0
-margin_top = 1217.0
-margin_right = 388.0
-margin_bottom = 1491.0
+margin_top = 1216.0
+margin_right = 387.0
+margin_bottom = 1490.0
 value = "8"
 numbers = ExtResource( 202 )
 
 [node name="NumberControl9" parent="History/MarginContainer/VBoxContainer" instance=ExtResource( 224 )]
 anchor_right = 0.0
 anchor_bottom = 0.0
-margin_top = 1391.0
-margin_right = 388.0
-margin_bottom = 1665.0
+margin_top = 1390.0
+margin_right = 387.0
+margin_bottom = 1664.0
 value = "14"
 numbers = ExtResource( 202 )
 
@@ -1095,7 +1075,7 @@ position = Vector2( 180, -118 )
 scale = Vector2( 0.8, 0.8 )
 frames = SubResource( 10 )
 animation = "f1"
-frame = 27
+frame = 41
 
 [node name="AnimationPlayer2" type="AnimationPlayer" parent="History"]
 anims/1 = SubResource( 11 )
