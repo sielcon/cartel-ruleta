@@ -4,31 +4,7 @@ extends VBoxContainer
 
 export (SpriteFrames) var numbers setget set_numbers
 export (PoolStringArray) var history setget set_history
-var number_nodes = [
-
-	# main number
-	"HBoxContainer/Control/TextureRect",
-
-	# top row numbers
-	"HBoxContainer/VBoxContainer/HBoxContainer/TextureRect",
-	"HBoxContainer/VBoxContainer/HBoxContainer/TextureRect2",
-	"HBoxContainer/VBoxContainer/HBoxContainer/TextureRect3",
-	"HBoxContainer/VBoxContainer/HBoxContainer/TextureRect4",
-
-	# middle row numbers
-	"HBoxContainer/VBoxContainer/HBoxContainer2/TextureRect",
-	"HBoxContainer/VBoxContainer/HBoxContainer2/TextureRect2",
-	"HBoxContainer/VBoxContainer/HBoxContainer2/TextureRect3",
-	"HBoxContainer/VBoxContainer/HBoxContainer2/TextureRect4",
-
-	# bottom row numbers
-	"HBoxContainer2/TextureRect",
-	"HBoxContainer2/TextureRect2",
-	"HBoxContainer2/TextureRect3",
-	"HBoxContainer2/TextureRect4",
-	"HBoxContainer2/TextureRect5",
-	"HBoxContainer2/TextureRect6",
-]
+export (Array, NodePath) var number_nodes
 
 
 # Called when the node enters the scene tree for the first time.

@@ -1,4 +1,4 @@
-[gd_scene load_steps=12 format=2]
+[gd_scene load_steps=28 format=2]
 
 [ext_resource path="res://assets/fonts/bitmap/skin5/font- pole last position/font-vista1-58.fnt" type="BitmapFont" id=1]
 [ext_resource path="res://assets/sprites/skin5/skin5_vista1_car_position_red.png" type="Texture" id=2]
@@ -7,31 +7,145 @@
 [ext_resource path="res://assets/sprites/skin5/skin5_vista1_car_position_black.png" type="Texture" id=5]
 [ext_resource path="res://assets/sprites/skin5/skin5_vista1_car_position_green.png" type="Texture" id=6]
 [ext_resource path="res://skins/skin5/scenes/last_position.gd" type="Script" id=7]
+[ext_resource path="res://src/autoresize_font.gd" type="Script" id=8]
+
+[sub_resource type="DynamicFont" id=16]
+size = 34
+outline_size = 1
+outline_color = Color( 1, 0.603922, 0, 1 )
+use_filter = true
+font_data = ExtResource( 4 )
 
 [sub_resource type="DynamicFont" id=1]
 size = 52
+outline_size = 1
+outline_color = Color( 0, 1, 0, 1 )
+use_filter = true
+font_data = ExtResource( 4 )
+
+[sub_resource type="DynamicFont" id=14]
+size = 46
+outline_size = 1
+outline_color = Color( 1, 0, 1, 1 )
+use_filter = true
+font_data = ExtResource( 4 )
+
+[sub_resource type="DynamicFont" id=15]
+size = 40
+outline_size = 1
+outline_color = Color( 1, 1, 0, 1 )
+use_filter = true
+font_data = ExtResource( 4 )
+
+[sub_resource type="DynamicFont" id=17]
+size = 28
+outline_size = 1
+outline_color = Color( 1, 0, 0, 1 )
+use_filter = true
+font_data = ExtResource( 4 )
+
+[sub_resource type="DynamicFont" id=11]
+size = 12
+outline_size = 1
+outline_color = Color( 1, 0, 0, 1 )
 use_filter = true
 font_data = ExtResource( 4 )
 
 [sub_resource type="DynamicFont" id=2]
-size = 22
+size = 36
+outline_size = 1
+outline_color = Color( 0, 1, 0, 1 )
+use_filter = true
+font_data = ExtResource( 4 )
+
+[sub_resource type="DynamicFont" id=5]
+size = 30
+outline_size = 1
+outline_color = Color( 1, 0, 1, 1 )
+use_filter = true
+font_data = ExtResource( 4 )
+
+[sub_resource type="DynamicFont" id=6]
+size = 24
+outline_size = 1
+outline_color = Color( 1, 1, 0, 1 )
+use_filter = true
+font_data = ExtResource( 4 )
+
+[sub_resource type="DynamicFont" id=7]
+size = 18
+outline_size = 1
+outline_color = Color( 1, 0.584314, 0, 1 )
+use_filter = true
+font_data = ExtResource( 4 )
+
+[sub_resource type="DynamicFont" id=13]
+size = 24
+outline_size = 1
+outline_color = Color( 1, 0, 0, 1 )
 use_filter = true
 font_data = ExtResource( 4 )
 
 [sub_resource type="DynamicFont" id=3]
-size = 54
+size = 56
+outline_size = 1
+outline_color = Color( 0, 1, 0, 1 )
+use_filter = true
+font_data = ExtResource( 4 )
+
+[sub_resource type="DynamicFont" id=9]
+size = 48
+outline_size = 1
+outline_color = Color( 1, 0, 1, 1 )
+use_filter = true
+font_data = ExtResource( 4 )
+
+[sub_resource type="DynamicFont" id=8]
+size = 40
+outline_size = 1
+outline_color = Color( 1, 1, 0, 1 )
+use_filter = true
+font_data = ExtResource( 4 )
+
+[sub_resource type="DynamicFont" id=12]
+size = 32
+outline_size = 1
+outline_color = Color( 1, 0.423529, 0, 1 )
+use_filter = true
+font_data = ExtResource( 4 )
+
+[sub_resource type="DynamicFont" id=20]
+size = 20
+outline_size = 1
+outline_color = Color( 1, 0, 0, 1 )
+use_filter = true
+font_data = ExtResource( 4 )
+
+[sub_resource type="DynamicFont" id=18]
+size = 38
+outline_size = 1
+outline_color = Color( 0, 1, 0, 1 )
 use_filter = true
 font_data = ExtResource( 4 )
 
 [sub_resource type="DynamicFont" id=4]
 size = 32
+outline_size = 1
+outline_color = Color( 1, 0, 1, 1 )
+use_filter = true
+font_data = ExtResource( 4 )
+
+[sub_resource type="DynamicFont" id=19]
+size = 26
+outline_size = 1
+outline_color = Color( 1, 1, 0, 1 )
 use_filter = true
 font_data = ExtResource( 4 )
 
 [node name="LastPosition" type="Control"]
-anchor_right = 1.0037
-anchor_bottom = 0.266279
-margin_right = -4.0
+anchor_right = 0.541667
+anchor_bottom = 0.164341
+rect_min_size = Vector2( 585, 424 )
 size_flags_horizontal = 3
 size_flags_vertical = 3
 size_flags_stretch_ratio = 3.0
@@ -57,38 +171,37 @@ anchor_bottom = 1.0
 custom_constants/separation = 32
 
 [node name="Label" type="Label" parent="VBoxContainer"]
-margin_right = 1079.0
+margin_right = 585.0
 margin_bottom = 58.0
 size_flags_vertical = 1
 custom_fonts/font = ExtResource( 1 )
 text = "last position"
 align = 1
-clip_text = true
 uppercase = true
 
 [node name="AspectRatioContainer" type="AspectRatioContainer" parent="VBoxContainer"]
 margin_top = 90.0
-margin_right = 1079.0
-margin_bottom = 686.0
+margin_right = 585.0
+margin_bottom = 424.0
 size_flags_vertical = 3
 ratio = 1.3127
 alignment_horizontal = 0
 alignment_vertical = 0
 
 [node name="TextureRect" type="TextureRect" parent="VBoxContainer/AspectRatioContainer"]
-margin_right = 782.369
-margin_bottom = 596.0
+margin_right = 438.442
+margin_bottom = 334.0
 texture = ExtResource( 3 )
 expand = true
 
 [node name="VBoxContainer" type="VBoxContainer" parent="VBoxContainer/AspectRatioContainer"]
-margin_right = 782.369
-margin_bottom = 596.0
+margin_right = 438.442
+margin_bottom = 334.0
 custom_constants/separation = 0
 
 [node name="Control" type="Control" parent="VBoxContainer/AspectRatioContainer/VBoxContainer"]
-margin_right = 782.0
-margin_bottom = 82.0
+margin_right = 438.0
+margin_bottom = 46.0
 size_flags_vertical = 3
 
 [node name="HBoxContainer" type="HBoxContainer" parent="VBoxContainer/AspectRatioContainer/VBoxContainer/Control"]
@@ -101,58 +214,69 @@ __meta__ = {
 }
 
 [node name="Separator" type="Control" parent="VBoxContainer/AspectRatioContainer/VBoxContainer/Control/HBoxContainer"]
-margin_right = 12.0
-margin_bottom = 78.0
+margin_right = 6.0
+margin_bottom = 43.0
 size_flags_horizontal = 3
 size_flags_stretch_ratio = 0.08
 
 [node name="Number" type="Label" parent="VBoxContainer/AspectRatioContainer/VBoxContainer/Control/HBoxContainer"]
-margin_left = 12.0
-margin_right = 166.0
-margin_bottom = 78.0
+margin_left = 6.0
+margin_right = 94.0
+margin_bottom = 43.0
 size_flags_horizontal = 3
 size_flags_vertical = 7
-custom_fonts/font = SubResource( 1 )
+custom_fonts/font = SubResource( 16 )
 text = "38"
 align = 1
 valign = 1
-clip_text = true
+autowrap = true
+max_lines_visible = 1
+script = ExtResource( 8 )
+fonts = [ SubResource( 1 ), SubResource( 14 ), SubResource( 15 ), SubResource( 16 ), SubResource( 17 ) ]
 
 [node name="Text" type="Label" parent="VBoxContainer/AspectRatioContainer/VBoxContainer/Control/HBoxContainer"]
-margin_left = 166.0
-margin_right = 397.0
-margin_bottom = 78.0
+margin_left = 94.0
+margin_right = 225.0
+margin_bottom = 43.0
 size_flags_horizontal = 3
 size_flags_vertical = 7
 size_flags_stretch_ratio = 1.5
-custom_fonts/font = SubResource( 2 )
+custom_fonts/font = SubResource( 11 )
 text = "treintaitres"
 valign = 1
+autowrap = true
 uppercase = true
+max_lines_visible = 1
+script = ExtResource( 8 )
+fonts = [ SubResource( 2 ), SubResource( 5 ), SubResource( 6 ), SubResource( 7 ), SubResource( 11 ) ]
 
 [node name="Bonus" type="Label" parent="VBoxContainer/AspectRatioContainer/VBoxContainer/Control/HBoxContainer"]
-margin_left = 397.0
-margin_right = 590.0
-margin_bottom = 78.0
+margin_left = 225.0
+margin_right = 330.0
+margin_bottom = 43.0
 size_flags_horizontal = 3
 size_flags_vertical = 7
 size_flags_stretch_ratio = 1.2
-custom_fonts/font = SubResource( 3 )
+custom_fonts/font = SubResource( 13 )
 text = "200X"
 align = 1
 valign = 1
+autowrap = true
+max_lines_visible = 1
+script = ExtResource( 8 )
+fonts = [ SubResource( 3 ), SubResource( 9 ), SubResource( 8 ), SubResource( 12 ), SubResource( 13 ) ]
 
 [node name="Separator" type="Control" parent="VBoxContainer/AspectRatioContainer/VBoxContainer"]
-margin_top = 82.0
-margin_right = 782.0
-margin_bottom = 102.0
+margin_top = 46.0
+margin_right = 438.0
+margin_bottom = 57.0
 size_flags_vertical = 3
 size_flags_stretch_ratio = 0.25
 
 [node name="Control2" type="Control" parent="VBoxContainer/AspectRatioContainer/VBoxContainer"]
-margin_top = 102.0
-margin_right = 782.0
-margin_bottom = 184.0
+margin_top = 57.0
+margin_right = 438.0
+margin_bottom = 103.0
 size_flags_vertical = 3
 
 [node name="HBoxContainer" type="HBoxContainer" parent="VBoxContainer/AspectRatioContainer/VBoxContainer/Control2"]
@@ -165,60 +289,71 @@ __meta__ = {
 }
 
 [node name="Separator" type="Control" parent="VBoxContainer/AspectRatioContainer/VBoxContainer/Control2/HBoxContainer"]
-margin_right = 12.0
-margin_bottom = 78.0
+margin_right = 6.0
+margin_bottom = 43.0
 size_flags_horizontal = 3
 size_flags_stretch_ratio = 0.08
 
 [node name="Number" type="Label" parent="VBoxContainer/AspectRatioContainer/VBoxContainer/Control2/HBoxContainer"]
-margin_left = 12.0
-margin_right = 168.0
-margin_bottom = 78.0
+margin_left = 6.0
+margin_right = 94.0
+margin_bottom = 43.0
 size_flags_horizontal = 3
 size_flags_vertical = 7
-custom_fonts/font = SubResource( 1 )
+custom_fonts/font = SubResource( 16 )
 text = "37"
 align = 1
 valign = 1
-clip_text = true
+autowrap = true
+max_lines_visible = 1
+script = ExtResource( 8 )
+fonts = [ SubResource( 1 ), SubResource( 14 ), SubResource( 15 ), SubResource( 16 ), SubResource( 17 ) ]
 
 [node name="Text" type="Label" parent="VBoxContainer/AspectRatioContainer/VBoxContainer/Control2/HBoxContainer"]
-margin_left = 168.0
-margin_right = 402.0
-margin_bottom = 78.0
+margin_left = 94.0
+margin_right = 225.0
+margin_bottom = 43.0
 size_flags_horizontal = 3
 size_flags_vertical = 7
 size_flags_stretch_ratio = 1.5
 custom_colors/font_color = Color( 0, 0, 0, 1 )
-custom_fonts/font = SubResource( 2 )
-text = "veintisiete"
+custom_fonts/font = SubResource( 5 )
+text = "uno"
 valign = 1
+autowrap = true
 uppercase = true
+max_lines_visible = 1
+script = ExtResource( 8 )
+fonts = [ SubResource( 2 ), SubResource( 5 ), SubResource( 6 ), SubResource( 7 ), SubResource( 11 ) ]
 
 [node name="Bonus" type="Label" parent="VBoxContainer/AspectRatioContainer/VBoxContainer/Control2/HBoxContainer"]
-margin_left = 402.0
-margin_right = 590.0
-margin_bottom = 78.0
+margin_left = 225.0
+margin_right = 330.0
+margin_bottom = 43.0
 size_flags_horizontal = 3
 size_flags_vertical = 7
 size_flags_stretch_ratio = 1.2
 custom_colors/font_color = Color( 0, 0, 0, 1 )
-custom_fonts/font = SubResource( 3 )
+custom_fonts/font = SubResource( 12 )
 text = "7X"
 align = 1
 valign = 1
+autowrap = true
+max_lines_visible = 1
+script = ExtResource( 8 )
+fonts = [ SubResource( 3 ), SubResource( 9 ), SubResource( 8 ), SubResource( 12 ), SubResource( 13 ) ]
 
 [node name="Separator2" type="Control" parent="VBoxContainer/AspectRatioContainer/VBoxContainer"]
-margin_top = 184.0
-margin_right = 782.0
-margin_bottom = 205.0
+margin_top = 103.0
+margin_right = 438.0
+margin_bottom = 115.0
 size_flags_vertical = 3
 size_flags_stretch_ratio = 0.25
 
 [node name="Control3" type="Control" parent="VBoxContainer/AspectRatioContainer/VBoxContainer"]
-margin_top = 205.0
-margin_right = 782.0
-margin_bottom = 287.0
+margin_top = 115.0
+margin_right = 438.0
+margin_bottom = 161.0
 rect_pivot_offset = Vector2( 807, 0 )
 size_flags_vertical = 3
 
@@ -232,58 +367,69 @@ __meta__ = {
 }
 
 [node name="Separator" type="Control" parent="VBoxContainer/AspectRatioContainer/VBoxContainer/Control3/HBoxContainer"]
-margin_right = 12.0
-margin_bottom = 78.0
+margin_right = 6.0
+margin_bottom = 43.0
 size_flags_horizontal = 3
 size_flags_stretch_ratio = 0.08
 
 [node name="Number" type="Label" parent="VBoxContainer/AspectRatioContainer/VBoxContainer/Control3/HBoxContainer"]
-margin_left = 12.0
-margin_right = 168.0
-margin_bottom = 78.0
+margin_left = 6.0
+margin_right = 94.0
+margin_bottom = 43.0
 size_flags_horizontal = 3
 size_flags_vertical = 7
-custom_fonts/font = SubResource( 1 )
+custom_fonts/font = SubResource( 16 )
 text = "36"
 align = 1
 valign = 1
-clip_text = true
+autowrap = true
+max_lines_visible = 1
+script = ExtResource( 8 )
+fonts = [ SubResource( 1 ), SubResource( 14 ), SubResource( 15 ), SubResource( 16 ), SubResource( 17 ) ]
 
 [node name="Text" type="Label" parent="VBoxContainer/AspectRatioContainer/VBoxContainer/Control3/HBoxContainer"]
-margin_left = 168.0
-margin_right = 402.0
-margin_bottom = 78.0
+margin_left = 94.0
+margin_right = 225.0
+margin_bottom = 43.0
 size_flags_horizontal = 3
 size_flags_vertical = 7
 size_flags_stretch_ratio = 1.5
-custom_fonts/font = SubResource( 2 )
-text = "uno"
+custom_fonts/font = SubResource( 11 )
+text = "veintisiete"
 valign = 1
+autowrap = true
 uppercase = true
+max_lines_visible = 1
+script = ExtResource( 8 )
+fonts = [ SubResource( 2 ), SubResource( 5 ), SubResource( 6 ), SubResource( 7 ), SubResource( 11 ) ]
 
 [node name="Bonus" type="Label" parent="VBoxContainer/AspectRatioContainer/VBoxContainer/Control3/HBoxContainer"]
-margin_left = 402.0
-margin_right = 590.0
-margin_bottom = 78.0
+margin_left = 225.0
+margin_right = 330.0
+margin_bottom = 43.0
 size_flags_horizontal = 3
 size_flags_vertical = 7
 size_flags_stretch_ratio = 1.2
-custom_fonts/font = SubResource( 3 )
+custom_fonts/font = SubResource( 12 )
 text = "7X"
 align = 1
 valign = 1
+autowrap = true
+max_lines_visible = 1
+script = ExtResource( 8 )
+fonts = [ SubResource( 3 ), SubResource( 9 ), SubResource( 8 ), SubResource( 12 ), SubResource( 13 ) ]
 
 [node name="Separator3" type="Control" parent="VBoxContainer/AspectRatioContainer/VBoxContainer"]
-margin_top = 287.0
-margin_right = 782.0
-margin_bottom = 308.0
+margin_top = 161.0
+margin_right = 438.0
+margin_bottom = 172.0
 size_flags_vertical = 3
 size_flags_stretch_ratio = 0.25
 
 [node name="Control4" type="Control" parent="VBoxContainer/AspectRatioContainer/VBoxContainer"]
-margin_top = 308.0
-margin_right = 782.0
-margin_bottom = 390.0
+margin_top = 172.0
+margin_right = 438.0
+margin_bottom = 218.0
 size_flags_vertical = 3
 
 [node name="HBoxContainer" type="HBoxContainer" parent="VBoxContainer/AspectRatioContainer/VBoxContainer/Control4"]
@@ -296,60 +442,71 @@ __meta__ = {
 }
 
 [node name="Separator" type="Control" parent="VBoxContainer/AspectRatioContainer/VBoxContainer/Control4/HBoxContainer"]
-margin_right = 12.0
-margin_bottom = 78.0
+margin_right = 6.0
+margin_bottom = 43.0
 size_flags_horizontal = 3
 size_flags_stretch_ratio = 0.08
 
 [node name="Number" type="Label" parent="VBoxContainer/AspectRatioContainer/VBoxContainer/Control4/HBoxContainer"]
-margin_left = 12.0
-margin_right = 168.0
-margin_bottom = 78.0
+margin_left = 6.0
+margin_right = 94.0
+margin_bottom = 43.0
 size_flags_horizontal = 3
 size_flags_vertical = 7
-custom_fonts/font = SubResource( 1 )
+custom_fonts/font = SubResource( 16 )
 text = "35"
 align = 1
 valign = 1
-clip_text = true
+autowrap = true
+max_lines_visible = 1
+script = ExtResource( 8 )
+fonts = [ SubResource( 1 ), SubResource( 14 ), SubResource( 15 ), SubResource( 16 ), SubResource( 17 ) ]
 
 [node name="Text" type="Label" parent="VBoxContainer/AspectRatioContainer/VBoxContainer/Control4/HBoxContainer"]
-margin_left = 168.0
-margin_right = 402.0
-margin_bottom = 78.0
+margin_left = 94.0
+margin_right = 225.0
+margin_bottom = 43.0
 size_flags_horizontal = 3
 size_flags_vertical = 7
 size_flags_stretch_ratio = 1.5
 custom_colors/font_color = Color( 0, 0, 0, 1 )
-custom_fonts/font = SubResource( 2 )
+custom_fonts/font = SubResource( 5 )
 text = "diez"
 valign = 1
+autowrap = true
 uppercase = true
+max_lines_visible = 1
+script = ExtResource( 8 )
+fonts = [ SubResource( 2 ), SubResource( 5 ), SubResource( 6 ), SubResource( 7 ), SubResource( 11 ) ]
 
 [node name="Bonus" type="Label" parent="VBoxContainer/AspectRatioContainer/VBoxContainer/Control4/HBoxContainer"]
-margin_left = 402.0
-margin_right = 590.0
-margin_bottom = 78.0
+margin_left = 225.0
+margin_right = 330.0
+margin_bottom = 43.0
 size_flags_horizontal = 3
 size_flags_vertical = 7
 size_flags_stretch_ratio = 1.2
 custom_colors/font_color = Color( 0, 0, 0, 1 )
-custom_fonts/font = SubResource( 3 )
+custom_fonts/font = SubResource( 12 )
 text = "5X"
 align = 1
 valign = 1
+autowrap = true
+max_lines_visible = 1
+script = ExtResource( 8 )
+fonts = [ SubResource( 3 ), SubResource( 9 ), SubResource( 8 ), SubResource( 12 ), SubResource( 13 ) ]
 
 [node name="Separator4" type="Control" parent="VBoxContainer/AspectRatioContainer/VBoxContainer"]
-margin_top = 390.0
-margin_right = 782.0
-margin_bottom = 411.0
+margin_top = 218.0
+margin_right = 438.0
+margin_bottom = 230.0
 size_flags_vertical = 3
 size_flags_stretch_ratio = 0.25
 
 [node name="Control5" type="Control" parent="VBoxContainer/AspectRatioContainer/VBoxContainer"]
-margin_top = 411.0
-margin_right = 782.0
-margin_bottom = 493.0
+margin_top = 230.0
+margin_right = 438.0
+margin_bottom = 276.0
 size_flags_vertical = 3
 
 [node name="HBoxContainer" type="HBoxContainer" parent="VBoxContainer/AspectRatioContainer/VBoxContainer/Control5"]
@@ -362,58 +519,69 @@ __meta__ = {
 }
 
 [node name="Separator" type="Control" parent="VBoxContainer/AspectRatioContainer/VBoxContainer/Control5/HBoxContainer"]
-margin_right = 12.0
-margin_bottom = 78.0
+margin_right = 6.0
+margin_bottom = 43.0
 size_flags_horizontal = 3
 size_flags_stretch_ratio = 0.08
 
 [node name="Number" type="Label" parent="VBoxContainer/AspectRatioContainer/VBoxContainer/Control5/HBoxContainer"]
-margin_left = 12.0
-margin_right = 168.0
-margin_bottom = 78.0
+margin_left = 6.0
+margin_right = 94.0
+margin_bottom = 43.0
 size_flags_horizontal = 3
 size_flags_vertical = 7
-custom_fonts/font = SubResource( 1 )
+custom_fonts/font = SubResource( 16 )
 text = "34"
 align = 1
 valign = 1
-clip_text = true
+autowrap = true
+max_lines_visible = 1
+script = ExtResource( 8 )
+fonts = [ SubResource( 1 ), SubResource( 14 ), SubResource( 15 ), SubResource( 16 ), SubResource( 17 ) ]
 
 [node name="Text" type="Label" parent="VBoxContainer/AspectRatioContainer/VBoxContainer/Control5/HBoxContainer"]
-margin_left = 168.0
-margin_right = 402.0
-margin_bottom = 78.0
+margin_left = 94.0
+margin_right = 224.0
+margin_bottom = 43.0
 size_flags_horizontal = 3
 size_flags_vertical = 7
 size_flags_stretch_ratio = 1.5
-custom_fonts/font = SubResource( 2 )
+custom_fonts/font = SubResource( 7 )
 text = "veintidos"
 valign = 1
+autowrap = true
 uppercase = true
+max_lines_visible = 1
+script = ExtResource( 8 )
+fonts = [ SubResource( 2 ), SubResource( 5 ), SubResource( 6 ), SubResource( 7 ), SubResource( 11 ) ]
 
 [node name="Bonus" type="Label" parent="VBoxContainer/AspectRatioContainer/VBoxContainer/Control5/HBoxContainer"]
-margin_left = 402.0
-margin_right = 589.0
-margin_bottom = 78.0
+margin_left = 224.0
+margin_right = 329.0
+margin_bottom = 43.0
 size_flags_horizontal = 3
 size_flags_vertical = 7
 size_flags_stretch_ratio = 1.2
-custom_fonts/font = SubResource( 3 )
+custom_fonts/font = SubResource( 12 )
 text = "3X"
 align = 1
 valign = 1
+autowrap = true
+max_lines_visible = 1
+script = ExtResource( 8 )
+fonts = [ SubResource( 3 ), SubResource( 9 ), SubResource( 8 ), SubResource( 12 ), SubResource( 13 ) ]
 
 [node name="Separator5" type="Control" parent="VBoxContainer/AspectRatioContainer/VBoxContainer"]
-margin_top = 493.0
-margin_right = 782.0
-margin_bottom = 513.0
+margin_top = 276.0
+margin_right = 438.0
+margin_bottom = 287.0
 size_flags_vertical = 3
 size_flags_stretch_ratio = 0.25
 
 [node name="Control6" type="Control" parent="VBoxContainer/AspectRatioContainer/VBoxContainer"]
-margin_top = 513.0
-margin_right = 782.0
-margin_bottom = 596.0
+margin_top = 287.0
+margin_right = 438.0
+margin_bottom = 334.0
 size_flags_vertical = 3
 
 [node name="HBoxContainer" type="HBoxContainer" parent="VBoxContainer/AspectRatioContainer/VBoxContainer/Control6"]
@@ -426,52 +594,63 @@ __meta__ = {
 }
 
 [node name="Separator" type="Control" parent="VBoxContainer/AspectRatioContainer/VBoxContainer/Control6/HBoxContainer"]
-margin_right = 12.0
-margin_bottom = 79.0
+margin_right = 6.0
+margin_bottom = 44.0
 size_flags_horizontal = 3
 size_flags_stretch_ratio = 0.08
 
 [node name="Number" type="Label" parent="VBoxContainer/AspectRatioContainer/VBoxContainer/Control6/HBoxContainer"]
-margin_left = 12.0
-margin_right = 168.0
-margin_bottom = 79.0
+margin_left = 6.0
+margin_right = 94.0
+margin_bottom = 44.0
 size_flags_horizontal = 3
 size_flags_vertical = 7
-custom_fonts/font = SubResource( 1 )
+custom_fonts/font = SubResource( 16 )
 text = "33"
 align = 1
 valign = 1
-clip_text = true
+autowrap = true
+max_lines_visible = 1
+script = ExtResource( 8 )
+fonts = [ SubResource( 1 ), SubResource( 14 ), SubResource( 15 ), SubResource( 16 ), SubResource( 17 ) ]
 
 [node name="Text" type="Label" parent="VBoxContainer/AspectRatioContainer/VBoxContainer/Control6/HBoxContainer"]
-margin_left = 168.0
-margin_right = 402.0
-margin_bottom = 79.0
+margin_left = 94.0
+margin_right = 225.0
+margin_bottom = 44.0
 size_flags_horizontal = 3
 size_flags_vertical = 7
 size_flags_stretch_ratio = 1.5
 custom_colors/font_color = Color( 0, 0, 0, 1 )
-custom_fonts/font = SubResource( 2 )
+custom_fonts/font = SubResource( 6 )
 text = "nueve"
 valign = 1
+autowrap = true
 uppercase = true
+max_lines_visible = 1
+script = ExtResource( 8 )
+fonts = [ SubResource( 2 ), SubResource( 5 ), SubResource( 6 ), SubResource( 7 ), SubResource( 11 ) ]
 
 [node name="Bonus" type="Label" parent="VBoxContainer/AspectRatioContainer/VBoxContainer/Control6/HBoxContainer"]
-margin_left = 402.0
-margin_right = 590.0
-margin_bottom = 79.0
+margin_left = 225.0
+margin_right = 330.0
+margin_bottom = 44.0
 size_flags_horizontal = 3
 size_flags_vertical = 7
 size_flags_stretch_ratio = 1.2
 custom_colors/font_color = Color( 0, 0, 0, 1 )
-custom_fonts/font = SubResource( 3 )
+custom_fonts/font = SubResource( 12 )
 text = "2X"
 align = 1
 valign = 1
+autowrap = true
+max_lines_visible = 1
+script = ExtResource( 8 )
+fonts = [ SubResource( 3 ), SubResource( 9 ), SubResource( 8 ), SubResource( 12 ), SubResource( 13 ) ]
 
 [node name="Control" type="Control" parent="VBoxContainer/AspectRatioContainer"]
-margin_right = 782.369
-margin_bottom = 596.0
+margin_right = 438.442
+margin_bottom = 334.0
 
 [node name="CarPosition" type="TextureRect" parent="VBoxContainer/AspectRatioContainer/Control"]
 anchor_left = 0.767155
@@ -485,17 +664,26 @@ __meta__ = {
 }
 
 [node name="Label" type="Label" parent="VBoxContainer/AspectRatioContainer/Control/CarPosition"]
-anchor_left = 0.0328849
-anchor_right = 0.310912
-anchor_bottom = 1.0
-custom_fonts/font = SubResource( 4 )
+anchor_left = 0.0862074
+anchor_top = 0.207653
+anchor_right = 0.268443
+anchor_bottom = 0.852875
+margin_left = -0.315868
+margin_top = -0.981293
+margin_right = -0.856888
+margin_bottom = -1.38905
+custom_fonts/font = SubResource( 20 )
 text = "33"
 align = 1
 valign = 1
+autowrap = true
 clip_text = true
+max_lines_visible = 1
+script = ExtResource( 8 )
 __meta__ = {
 "_edit_use_anchors_": true
 }
+fonts = [ SubResource( 18 ), SubResource( 4 ), SubResource( 19 ), SubResource( 20 ) ]
 
 [node name="CarPosition2" type="TextureRect" parent="VBoxContainer/AspectRatioContainer/Control"]
 anchor_left = 0.834414
@@ -509,17 +697,22 @@ __meta__ = {
 }
 
 [node name="Label" type="Label" parent="VBoxContainer/AspectRatioContainer/Control/CarPosition2"]
-anchor_left = 0.0328849
-anchor_right = 0.310912
-anchor_bottom = 1.0
-custom_fonts/font = SubResource( 4 )
-text = "27"
+anchor_left = 0.0854137
+anchor_top = 0.198786
+anchor_right = 0.26629
+anchor_bottom = 0.840322
+custom_fonts/font = SubResource( 19 )
+text = "1"
 align = 1
 valign = 1
+autowrap = true
 clip_text = true
+max_lines_visible = 1
+script = ExtResource( 8 )
 __meta__ = {
 "_edit_use_anchors_": true
 }
+fonts = [ SubResource( 18 ), SubResource( 4 ), SubResource( 19 ), SubResource( 20 ) ]
 
 [node name="CarPosition3" type="TextureRect" parent="VBoxContainer/AspectRatioContainer/Control"]
 anchor_left = 0.767155
@@ -533,17 +726,22 @@ __meta__ = {
 }
 
 [node name="Label" type="Label" parent="VBoxContainer/AspectRatioContainer/Control/CarPosition3"]
-anchor_left = 0.0328849
-anchor_right = 0.310912
-anchor_bottom = 1.0
-custom_fonts/font = SubResource( 4 )
-text = "1"
+anchor_left = 0.0854139
+anchor_top = 0.198786
+anchor_right = 0.26629
+anchor_bottom = 0.840322
+custom_fonts/font = SubResource( 20 )
+text = "27"
 align = 1
 valign = 1
+autowrap = true
 clip_text = true
+max_lines_visible = 1
+script = ExtResource( 8 )
 __meta__ = {
 "_edit_use_anchors_": true
 }
+fonts = [ SubResource( 18 ), SubResource( 4 ), SubResource( 19 ), SubResource( 20 ) ]
 
 [node name="CarPosition4" type="TextureRect" parent="VBoxContainer/AspectRatioContainer/Control"]
 anchor_left = 0.834414
@@ -557,17 +755,22 @@ __meta__ = {
 }
 
 [node name="Label" type="Label" parent="VBoxContainer/AspectRatioContainer/Control/CarPosition4"]
-anchor_left = 0.0328849
-anchor_right = 0.310912
-anchor_bottom = 1.0
-custom_fonts/font = SubResource( 4 )
+anchor_left = 0.0854137
+anchor_top = 0.198786
+anchor_right = 0.26629
+anchor_bottom = 0.840322
+custom_fonts/font = SubResource( 19 )
 text = "10"
 align = 1
 valign = 1
+autowrap = true
 clip_text = true
+max_lines_visible = 1
+script = ExtResource( 8 )
 __meta__ = {
 "_edit_use_anchors_": true
 }
+fonts = [ SubResource( 18 ), SubResource( 4 ), SubResource( 19 ), SubResource( 20 ) ]
 
 [node name="CarPosition5" type="TextureRect" parent="VBoxContainer/AspectRatioContainer/Control"]
 anchor_left = 0.767155
@@ -581,17 +784,22 @@ __meta__ = {
 }
 
 [node name="Label" type="Label" parent="VBoxContainer/AspectRatioContainer/Control/CarPosition5"]
-anchor_left = 0.0328849
-anchor_right = 0.310912
-anchor_bottom = 1.0
-custom_fonts/font = SubResource( 4 )
+anchor_left = 0.0854139
+anchor_top = 0.198786
+anchor_right = 0.26629
+anchor_bottom = 0.840322
+custom_fonts/font = SubResource( 20 )
 text = "22"
 align = 1
 valign = 1
+autowrap = true
 clip_text = true
+max_lines_visible = 1
+script = ExtResource( 8 )
 __meta__ = {
 "_edit_use_anchors_": true
 }
+fonts = [ SubResource( 18 ), SubResource( 4 ), SubResource( 19 ), SubResource( 20 ) ]
 
 [node name="CarPosition6" type="TextureRect" parent="VBoxContainer/AspectRatioContainer/Control"]
 anchor_left = 0.834414
@@ -605,14 +813,19 @@ __meta__ = {
 }
 
 [node name="Label" type="Label" parent="VBoxContainer/AspectRatioContainer/Control/CarPosition6"]
-anchor_left = 0.0328849
-anchor_right = 0.310912
-anchor_bottom = 1.0
-custom_fonts/font = SubResource( 4 )
+anchor_left = 0.0854137
+anchor_top = 0.198786
+anchor_right = 0.26629
+anchor_bottom = 0.840322
+custom_fonts/font = SubResource( 19 )
 text = "9"
 align = 1
 valign = 1
+autowrap = true
 clip_text = true
+max_lines_visible = 1
+script = ExtResource( 8 )
 __meta__ = {
 "_edit_use_anchors_": true
 }
+fonts = [ SubResource( 18 ), SubResource( 4 ), SubResource( 19 ), SubResource( 20 ) ]
