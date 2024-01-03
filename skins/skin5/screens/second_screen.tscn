@@ -7,7 +7,7 @@
 [ext_resource path="res://assets/sprites/logo_melicue.png" type="Texture" id=5]
 [ext_resource path="res://skins/skin5/scenes/extended_history.tscn" type="PackedScene" id=6]
 [ext_resource path="res://skins/skin5/scenes/dozens.tscn" type="PackedScene" id=7]
-[ext_resource path="res://assets/fonts/vector/myriadpro/MyriadPro-Cond.otf" type="DynamicFontData" id=8]
+[ext_resource path="res://assets/fonts/vector/conthrax/conthrax-sb.ttf" type="DynamicFontData" id=8]
 [ext_resource path="res://src/screens/second_screen/in.anim" type="Animation" id=9]
 [ext_resource path="res://skins/skin5/scenes/header.tscn" type="PackedScene" id=10]
 [ext_resource path="res://src/screens/second_screen/show_msg.anim" type="Animation" id=11]
@@ -23,8 +23,10 @@
 [ext_resource path="res://skins/skin5/scenes/last_position.tscn" type="PackedScene" id=21]
 
 [sub_resource type="DynamicFont" id=5]
-size = 94
+size = 76
 use_filter = true
+extra_spacing_char = -6
+extra_spacing_space = -6
 font_data = ExtResource( 8 )
 
 [sub_resource type="Animation" id=1]
@@ -124,19 +126,22 @@ __meta__ = {
 }
 
 [node name="Background" type="TextureRect" parent="."]
+modulate = Color( 1, 1, 1, 0 )
 anchor_right = 1.0
 anchor_bottom = 1.0
 texture = ExtResource( 14 )
 
 [node name="Header" parent="." instance=ExtResource( 10 )]
+modulate = Color( 1, 1, 1, 0 )
 anchor_top = 0.00465116
 anchor_bottom = 0.121318
 margin_bottom = 0.0
 chip_value = 999999999
 
 [node name="FirstVideo" parent="." instance=ExtResource( 18 )]
+modulate = Color( 1, 1, 1, 0 )
 anchor_top = 0.130233
-anchor_bottom = 0.378295
+anchor_bottom = 0.366667
 margin_bottom = -6.10352e-05
 stream = ExtResource( 13 )
 __meta__ = {
@@ -144,7 +149,8 @@ __meta__ = {
 }
 
 [node name="SecondVideo" parent="." instance=ExtResource( 18 )]
-anchor_top = 0.623256
+modulate = Color( 1, 1, 1, 0 )
+anchor_top = 0.633333
 anchor_bottom = 0.883721
 margin_top = 0.00012207
 margin_bottom = 0.0
@@ -154,6 +160,7 @@ __meta__ = {
 }
 
 [node name="CentralFrame" type="Control" parent="."]
+modulate = Color( 1, 1, 1, 0 )
 anchor_top = 0.383333
 anchor_right = 1.0
 anchor_bottom = 0.617054
@@ -161,14 +168,18 @@ script = ExtResource( 17 )
 __meta__ = {
 "_editor_description_": ""
 }
+is_on = true
 items = [ NodePath("NumberHorizontal"), NodePath("LogoInformation"), NodePath("Colores"), NodePath("Docenas"), NodePath("LowHigh"), NodePath("Control"), NodePath("OddEven"), NodePath("LastPosition"), NodePath("PolePosition") ]
 
 [node name="NumberHorizontal" parent="CentralFrame" instance=ExtResource( 6 )]
+visible = false
+modulate = Color( 1, 1, 1, 0 )
 anchor_left = 0.0444444
 anchor_top = -0.00497512
 anchor_right = 0.956481
 anchor_bottom = 1.00497
-margin_right = 0.000244141
+margin_left = 20.0
+margin_right = 19.9999
 __meta__ = {
 "_edit_use_anchors_": true,
 "_editor_description_": ""
@@ -203,7 +214,7 @@ anchor_top = 0.0961857
 anchor_right = 0.937037
 anchor_bottom = 0.854063
 margin_left = 20.0
-margin_right = 19.9993
+margin_right = 19.9995
 __meta__ = {
 "_edit_use_anchors_": true
 }
@@ -233,7 +244,7 @@ anchor_top = 0.0978441
 anchor_right = 0.962963
 anchor_bottom = 0.971807
 margin_left = 20.0
-margin_right = 20.0006
+margin_right = 20.0004
 __meta__ = {
 "_edit_use_anchors_": true
 }
@@ -260,12 +271,8 @@ __meta__ = {
 }
 
 [node name="OddEven" parent="CentralFrame" instance=ExtResource( 15 )]
-visible = false
-modulate = Color( 1, 1, 1, 0 )
 anchor_top = 0.0679935
 anchor_bottom = 0.925373
-margin_left = 20.0
-margin_right = 20.0
 __meta__ = {
 "_edit_horizontal_guides_": [ 1439.0 ],
 "_edit_use_anchors_": true,
@@ -307,15 +314,15 @@ __meta__ = {
 }
 
 [node name="Message" type="Label" parent="."]
+modulate = Color( 1, 1, 1, 0 )
 anchor_top = 0.9
 anchor_right = 1.0
-anchor_bottom = 1.0
+anchor_bottom = 0.983333
 custom_fonts/font = SubResource( 5 )
 text = "No mas apuestas!"
 align = 1
 valign = 1
 uppercase = true
-percent_visible = 0.0
 __meta__ = {
 "_edit_use_anchors_": true
 }

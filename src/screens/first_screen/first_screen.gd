@@ -14,6 +14,8 @@ func _transition_in(_v):
 	$SecondBlock/ParImpar._tween_values(true)
 	$History._animate_next_number(true)
 
+	emit_signal("entered")
+
 
 func _transition_out(_v):
 	$AnimationPlayer.play("out")

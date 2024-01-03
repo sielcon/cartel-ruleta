@@ -36,7 +36,6 @@ func set_hot_numbers(v: PoolStringArray):
 				number_nodes[i].value = v[i]
 
 
-
 func set_cold_numbers(v: PoolStringArray):
 	v.resize(3)
 	cold_numbers = v

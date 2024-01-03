@@ -1,6 +1,8 @@
 tool
 extends Control
 
+
+signal entered
 signal exited
 
 

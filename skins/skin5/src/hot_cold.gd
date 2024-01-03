@@ -1,0 +1,37 @@
+tool
+extends Control
+
+
+export (PoolStringArray) var hot_numbers setget set_hot_numbers
+export (PoolStringArray) var cold_numbers setget set_cold_numbers
+
+export (Array, NodePath) var hot_nodes
+export (Array, NodePath) var cold_nodes
+
+
+# Called when the node enters the scene tree for the first time.
+func _ready():
+	if not Engine.editor_hint and Broker.is_connected_to_broker():
+		for i in range(3):
+			cold_numbers[i] = String(Broker.data["statistics"][i][0])
+			hot_numbers[i] = String(Broker.data["statistics"] \
+				[Broker.data["statistics"].size() - i - 1][0])
+
+	set_hot_numbers(hot_numbers)
+	set_cold_numbers(cold_numbers)
+
+
+func set_hot_numbers(v: PoolStringArray):
+	hot_numbers = v
+
+	if not hot_nodes.empty():
+		for i in range(4):
+			get_node(hot_nodes[i]).text = hot_numbers[i]
+
+
+func set_cold_numbers(v: PoolStringArray):
+	cold_numbers = v
+
+	if not cold_nodes.empty():
+		for i in range(4):
+			get_node(cold_nodes[i]).text = cold_numbers[i]

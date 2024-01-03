@@ -12,12 +12,15 @@ func _on_broker_data_updated():
 
 
 func _transition_in(_v):
-	$Message.percent_visible = 1 if Broker.data["table_state"] != 0 else 0
+	if not Engine.is_editor_hint():
+		$Message.percent_visible = 1 if Broker.data["table_state"] != 0 else 0
 
 	$AnimationPlayer.play("in")
 	yield($AnimationPlayer, "animation_finished")
 
 	$VideoPlayer.play()
+
+	emit_signal("entered")
 
 
 func _transition_out(_v):
