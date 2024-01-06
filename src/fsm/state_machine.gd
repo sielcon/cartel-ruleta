@@ -59,7 +59,11 @@ var bets_closed := false
 
 func _ready():
 	if not Engine.editor_hint:
-		Broker.connect("connected", self, "_on_broker_connected")
+		if Broker.is_connected_to_broker():
+			_on_broker_connected(0)
+			_on_broker_data_updated()
+		else:
+			Broker.connect("connected", self, "_on_broker_connected")
 		Broker.connect("data_updated", self, "_on_broker_data_updated")
 		VisualServer.set_default_clear_color(Color.black)
 		$Timer.wait_time = Config.SCREEN_TIMEOUT
