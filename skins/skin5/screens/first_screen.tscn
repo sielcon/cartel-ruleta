@@ -901,7 +901,7 @@ __meta__ = {
 }
 next_number = "11"
 numbers = ExtResource( 202 )
-history = PoolStringArray( "11", "00", "10", "9", "1", "18", "31", "30", "8", "14" )
+history = PoolStringArray( "11", "00", "10", "9", "1", "18", "31", "30", "8", "" )
 
 [node name="CenterContainer" type="CenterContainer" parent="History"]
 margin_right = 387.0
@@ -1053,7 +1053,6 @@ anchor_bottom = 0.0
 margin_top = 1390.0
 margin_right = 387.0
 margin_bottom = 1664.0
-value = "14"
 numbers = ExtResource( 202 )
 
 [node name="AnimationPlayer" type="AnimationPlayer" parent="History"]

@@ -16,14 +16,24 @@ var current: String
 # Called when the node enters the scene tree for the first time.
 func _ready():
 	update_history_numbers()
-	if not Engine.editor_hint and Broker.is_connected_to_broker():
-		pass
+	if not Engine.editor_hint:
+		var updated_history: PoolStringArray
+		updated_history.resize($MarginContainer/VBoxContainer.get_child_count() + 1)
+		updated_history.fill("")
+
+		for i in range(updated_history.size()):
+			if Broker.data["last_numbers"].size() > i:
+				updated_history[i] = String(Broker.data["last_numbers"][i])
+
+		set_history(updated_history)
+		next_number = updated_history[0]
 
 
 func set_history(v):
-	history = v
 	if has_node("MarginContainer/VBoxContainer"):
 		v.resize($MarginContainer/VBoxContainer.get_child_count() + 1)
+		history = v
+		update_history_numbers()
 
 
 func set_next_number(v):

@@ -1,5 +1,5 @@
 tool
-extends AspectRatioContainer
+extends VBoxContainer
 
 export (int, 0, 100) var first_value setget set_first_value
 export (int, 0, 100) var second_value setget set_second_value

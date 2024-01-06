@@ -19,7 +19,7 @@ __meta__ = {
 "_edit_use_anchors_": true
 }
 numbers = ExtResource( 3 )
-history = PoolStringArray( "32", "13", "29", "1", "00", "13", "29", "1", "16", "31", "16", "1", "13", "29", "" )
+number_nodes = [ NodePath("HBoxContainer/Control/TextureRect"), NodePath("HBoxContainer/VBoxContainer/HBoxContainer/TextureRect"), NodePath("HBoxContainer/VBoxContainer/HBoxContainer/TextureRect2"), NodePath("HBoxContainer/VBoxContainer/HBoxContainer/TextureRect3"), NodePath("HBoxContainer/VBoxContainer/HBoxContainer/TextureRect4"), NodePath("HBoxContainer/VBoxContainer/HBoxContainer2/TextureRect"), NodePath("HBoxContainer/VBoxContainer/HBoxContainer2/TextureRect2"), NodePath("HBoxContainer/VBoxContainer/HBoxContainer2/TextureRect3"), NodePath("HBoxContainer/VBoxContainer/HBoxContainer2/TextureRect4"), NodePath("HBoxContainer2/TextureRect"), NodePath("HBoxContainer2/TextureRect2"), NodePath("HBoxContainer2/TextureRect3"), NodePath("HBoxContainer2/TextureRect4"), NodePath("HBoxContainer2/TextureRect5") ]
 
 [node name="HBoxContainer" type="HBoxContainer" parent="."]
 margin_right = 1011.0

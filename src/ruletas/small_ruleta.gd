@@ -34,7 +34,7 @@ var board_textures = [
 
 # Called when the node enters the scene tree for the first time.
 func _ready():
-	if not Engine.editor_hint and Broker.is_connected_to_broker():
+	if not Engine.editor_hint:
 		cold_values.resize(MQTT_SAMPLES_LENGTH)
 		hot_values.resize(MQTT_SAMPLES_LENGTH)
 		for i in range(MQTT_SAMPLES_LENGTH):

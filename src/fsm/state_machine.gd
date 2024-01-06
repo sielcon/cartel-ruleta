@@ -27,6 +27,12 @@ const states = [
 		"res://skins/skin4/screens/third_screen.tscn",
 		"res://skins/skin4/screens/fourth_screen.tscn",
 	],
+	[
+		"res://skins/skin5/screens/first_screen.tscn",
+		"res://skins/skin5/screens/second_screen.tscn",
+		"res://skins/skin5/screens/third_screen.tscn",
+		"res://skins/skin5/screens/fourth_screen.tscn",
+	],
 ]
 
 enum Skin {

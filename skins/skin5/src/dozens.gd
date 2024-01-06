@@ -4,7 +4,7 @@ extends "res://skins/skin5/src/3_column_progress.gd"
 
 # Called when the node enters the scene tree for the first time.
 func _ready():
-	if not Engine.editor_hint and Broker.is_connected_to_broker():
+	if not Engine.editor_hint:
 		var col1_value := 0
 		var col2_value := 0
 		var col3_value := 0

@@ -8,7 +8,7 @@ export (PoolStringArray) var cold_numbers setget set_cold_numbers
 
 # Called when the node enters the scene tree for the first time.
 func _ready():
-	if not Engine.editor_hint and Broker.is_connected_to_broker():
+	if not Engine.editor_hint:
 		for i in range(3):
 			cold_numbers[i] = String(Broker.data["statistics"][i][0])
 			hot_numbers[i] = String(Broker.data["statistics"] \

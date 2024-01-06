@@ -13,7 +13,7 @@ var current = "23"
 
 # Called when the node enters the scene tree for the first time.
 func _ready():
-	if not Engine.editor_hint and Broker.is_connected_to_broker():
+	if not Engine.editor_hint:
 		var updated_history: PoolStringArray
 		updated_history.resize(13)
 		updated_history.fill("")

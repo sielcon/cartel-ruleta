@@ -3,7 +3,7 @@ extends "res://src/2_column_progress.gd"
 
 # Called when the node enters the scene tree for the first time.
 func _ready():
-	if not Engine.editor_hint and Broker.is_connected_to_broker():
+	if not Engine.editor_hint:
 		var l_value := 0
 		var h_value := 0
 		var t_value := 0.0

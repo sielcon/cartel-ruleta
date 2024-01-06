@@ -11,8 +11,8 @@ export (Array, NodePath) var cold_nodes
 
 # Called when the node enters the scene tree for the first time.
 func _ready():
-	if not Engine.editor_hint and Broker.is_connected_to_broker():
-		for i in range(3):
+	if not Engine.editor_hint:
+		for i in range(4):
 			cold_numbers[i] = String(Broker.data["statistics"][i][0])
 			hot_numbers[i] = String(Broker.data["statistics"] \
 				[Broker.data["statistics"].size() - i - 1][0])
