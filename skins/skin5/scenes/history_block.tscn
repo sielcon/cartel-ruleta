@@ -218,6 +218,7 @@ __meta__ = {
 }
 next_number = "00"
 numbers = ExtResource( 3 )
+history = PoolStringArray( "", "", "", "", "", "", "", "", "", "" )
 
 [node name="CenterContainer" type="CenterContainer" parent="."]
 margin_right = 541.0
@@ -260,6 +261,7 @@ margin_left = 181.0
 margin_top = 153.0
 margin_right = 359.0
 margin_bottom = 276.0
+rect_scale = Vector2( 1e-05, 1e-05 )
 rect_pivot_offset = Vector2( 89, 76.5 )
 custom_fonts/font = SubResource( 5 )
 text = "00 "
@@ -298,7 +300,6 @@ anchor_right = 0.0
 anchor_bottom = 0.0
 margin_right = 541.0
 margin_bottom = 364.0
-value = "00"
 numbers = ExtResource( 3 )
 
 [node name="NumberControl2" parent="MarginContainer/VBoxContainer" instance=ExtResource( 2 )]
@@ -307,7 +308,6 @@ anchor_bottom = 0.0
 margin_top = 264.0
 margin_right = 541.0
 margin_bottom = 628.0
-value = "10"
 numbers = ExtResource( 3 )
 
 [node name="NumberControl3" parent="MarginContainer/VBoxContainer" instance=ExtResource( 2 )]
@@ -316,7 +316,6 @@ anchor_bottom = 0.0
 margin_top = 528.0
 margin_right = 541.0
 margin_bottom = 892.0
-value = "9"
 numbers = ExtResource( 3 )
 
 [node name="NumberControl4" parent="MarginContainer/VBoxContainer" instance=ExtResource( 2 )]
@@ -325,7 +324,6 @@ anchor_bottom = 0.0
 margin_top = 792.0
 margin_right = 541.0
 margin_bottom = 1156.0
-value = "2"
 numbers = ExtResource( 3 )
 
 [node name="NumberControl5" parent="MarginContainer/VBoxContainer" instance=ExtResource( 2 )]
@@ -334,7 +332,6 @@ anchor_bottom = 0.0
 margin_top = 1056.0
 margin_right = 541.0
 margin_bottom = 1420.0
-value = "18"
 numbers = ExtResource( 3 )
 
 [node name="NumberControl6" parent="MarginContainer/VBoxContainer" instance=ExtResource( 2 )]
@@ -343,7 +340,6 @@ anchor_bottom = 0.0
 margin_top = 1320.0
 margin_right = 541.0
 margin_bottom = 1684.0
-value = "31"
 numbers = ExtResource( 3 )
 
 [node name="NumberControl7" parent="MarginContainer/VBoxContainer" instance=ExtResource( 2 )]
@@ -352,7 +348,6 @@ anchor_bottom = 0.0
 margin_top = 1584.0
 margin_right = 541.0
 margin_bottom = 1948.0
-value = "30"
 numbers = ExtResource( 3 )
 
 [node name="NumberControl8" parent="MarginContainer/VBoxContainer" instance=ExtResource( 2 )]
@@ -361,7 +356,6 @@ anchor_bottom = 0.0
 margin_top = 1848.0
 margin_right = 541.0
 margin_bottom = 2212.0
-value = "8"
 numbers = ExtResource( 3 )
 
 [node name="NumberControl9" parent="MarginContainer/VBoxContainer" instance=ExtResource( 2 )]
@@ -370,7 +364,6 @@ anchor_bottom = 0.0
 margin_top = 2112.0
 margin_right = 541.0
 margin_bottom = 2476.0
-value = "14"
 numbers = ExtResource( 3 )
 
 [node name="AnimationPlayer" type="AnimationPlayer" parent="."]

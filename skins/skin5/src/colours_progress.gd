@@ -6,6 +6,7 @@ export (int, 0, 100) var red_value setget set_red_value
 export (int, 0, 100) var green_value setget set_green_value
 export (int, 0, 100) var black_value setget set_black_value
 export (int, 1, 360) var max_angle setget set_max_angle
+export (float, EASE) var ease_curve = 1.0 setget set_ease_curve
 
 export (float, 0, 120) var tween_duration
 export (float, 0, 120) var tween_delay
@@ -40,23 +41,37 @@ func _ready():
 func set_red_value(v: int):
 	red_value = v
 	if has_node("VBoxContainer/Gauges/Red"):
-		$VBoxContainer/Gauges/Red/TextureRect.rect_rotation = ease(v / 100.0, -1.4) * max_angle
+		$VBoxContainer/Gauges/Red/TextureRect.rect_rotation = ease(v / 100.0, ease_curve) * max_angle
+		$VBoxContainer/Gauges/RedLabel.text = str(v) + " %"
 
 
 func set_green_value(v: int):
 	green_value = v
 	if has_node("VBoxContainer/Gauges/Green"):
-		$VBoxContainer/Gauges/Green/TextureRect.rect_rotation = ease(v / 100.0, -1.4) * max_angle
+		$VBoxContainer/Gauges/Green/TextureRect.rect_rotation = ease(v / 100.0, ease_curve) * max_angle
+		$VBoxContainer/Gauges/GreenLabel.text = str(v) + " %"
 
 
 func set_black_value(v: int):
 	black_value = v
 	if has_node("VBoxContainer/Gauges/Black"):
-		$VBoxContainer/Gauges/Black/TextureRect.rect_rotation = ease(v / 100.0, -1.4) * max_angle
+		$VBoxContainer/Gauges/Black/TextureRect.rect_rotation = ease(v / 100.0, ease_curve) * max_angle
+		$VBoxContainer/Gauges/BlackLabel.text = str(v) + " %"
 
 
 func set_max_angle(v: int):
 	max_angle = v
+
+	update_gauges()
+
+
+func set_ease_curve(v: float):
+	ease_curve = v
+
+	update_gauges()
+
+
+func update_gauges():
 	set_red_value(  red_value)
 	set_green_value(green_value)
 	set_black_value(black_value)
@@ -65,12 +80,15 @@ func set_max_angle(v: int):
 func _tween_values(_v):
 	if has_node("VBoxContainer/Gauges/Red"):
 		$VBoxContainer/Gauges/Red/TextureRect.rect_rotation = 0.0
+		$VBoxContainer/Gauges/RedLabel.text = "0 %"
 #
 	if has_node("VBoxContainer/Gauges/Green"):
 		$VBoxContainer/Gauges/Green/TextureRect.rect_rotation = 0.0
+		$VBoxContainer/Gauges/GreenLabel.text = "0 %"
 #
 	if has_node("VBoxContainer/Gauges/Black"):
 		$VBoxContainer/Gauges/Black/TextureRect.rect_rotation = 0.0
+		$VBoxContainer/Gauges/BlackLabel.text = "0 %"
 
 	if has_node("Tween"):
 		var step_duration = tween_duration / 3.0

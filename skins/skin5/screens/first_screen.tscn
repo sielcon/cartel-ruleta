@@ -774,28 +774,30 @@ __meta__ = {
 anchor_right = 0.0
 anchor_bottom = 0.0
 margin_right = 959.0
-margin_bottom = 435.0
+margin_bottom = 482.0
 size_flags_vertical = 3
-size_flags_stretch_ratio = 2.0
-max_angle = 260
+size_flags_stretch_ratio = 2.5
+red_value = 48
+green_value = 2
+black_value = 50
 tween_duration = 2.0
 tween_delay = 1.0
 
 [node name="Separator" type="Control" parent="SecondBlock"]
-margin_top = 439.0
+margin_top = 486.0
 margin_right = 959.0
-margin_bottom = 482.0
+margin_bottom = 525.0
 size_flags_vertical = 3
 size_flags_stretch_ratio = 0.2
 
 [node name="Columnas" parent="SecondBlock" instance=ExtResource( 2 )]
 anchor_right = 0.0
 anchor_bottom = 0.0
-margin_top = 486.0
+margin_top = 529.0
 margin_right = 959.0
-margin_bottom = 922.0
+margin_bottom = 1012.0
 size_flags_vertical = 3
-size_flags_stretch_ratio = 2.0
+size_flags_stretch_ratio = 2.5
 first_value = 32
 second_value = 34
 third_value = 34
@@ -803,41 +805,39 @@ tween_duration = 2.0
 tween_delay = 1.0
 
 [node name="Separator2" type="Control" parent="SecondBlock"]
-margin_top = 926.0
+margin_top = 1016.0
 margin_right = 959.0
-margin_bottom = 969.0
+margin_bottom = 1054.0
 size_flags_vertical = 3
 size_flags_stretch_ratio = 0.2
 
 [node name="LowHigh" parent="SecondBlock" instance=ExtResource( 4 )]
 anchor_right = 0.0
 anchor_bottom = 0.0
-margin_top = 973.0
+margin_top = 1058.0
 margin_right = 959.0
-margin_bottom = 1517.0
+margin_bottom = 1541.0
 size_flags_stretch_ratio = 2.5
 first_value = 55
 second_value = 45
-min_angle = 135
-max_angle = 220
 tween_duration = 2.0
 tween_delay = 1.0
 
 [node name="Separator3" type="Control" parent="SecondBlock"]
-margin_top = 1521.0
+margin_top = 1545.0
 margin_right = 959.0
-margin_bottom = 1565.0
+margin_bottom = 1584.0
 size_flags_vertical = 3
 size_flags_stretch_ratio = 0.2
 
 [node name="Docenas" parent="SecondBlock" instance=ExtResource( 8 )]
 anchor_right = 0.0
 anchor_bottom = 0.0
-margin_top = 1569.0
+margin_top = 1588.0
 margin_right = 959.0
-margin_bottom = 2004.0
+margin_bottom = 2071.0
 size_flags_vertical = 3
-size_flags_stretch_ratio = 2.0
+size_flags_stretch_ratio = 2.5
 __meta__ = {
 "_edit_horizontal_guides_": [ 366.0 ],
 "_edit_vertical_guides_": [ 191.0, 542.0, 893.0 ],
@@ -846,45 +846,42 @@ __meta__ = {
 first_value = 30
 second_value = 28
 third_value = 42
-max_angle = 260
 tween_duration = 2.0
 tween_delay = 1.0
 
 [node name="Separator4" type="Control" parent="SecondBlock"]
-margin_top = 2008.0
+margin_top = 2075.0
 margin_right = 959.0
-margin_bottom = 2052.0
+margin_bottom = 2113.0
 size_flags_vertical = 3
 size_flags_stretch_ratio = 0.2
 
 [node name="ParImpar" parent="SecondBlock" instance=ExtResource( 6 )]
 anchor_right = 0.0
 anchor_bottom = 0.0
-margin_top = 2056.0
+margin_top = 2117.0
 margin_right = 959.0
 margin_bottom = 2600.0
 size_flags_stretch_ratio = 2.5
 first_value = 55
 second_value = 45
-min_angle = 135
-max_angle = 220
 tween_duration = 2.0
 tween_delay = 1.0
 
 [node name="Separator5" type="Control" parent="SecondBlock"]
 margin_top = 2604.0
 margin_right = 959.0
-margin_bottom = 2647.0
+margin_bottom = 2643.0
 size_flags_vertical = 3
 size_flags_stretch_ratio = 0.2
 
 [node name="LastPosition" parent="SecondBlock" instance=ExtResource( 228 )]
 anchor_right = 0.0
 anchor_bottom = 0.0
-margin_top = 2651.0
+margin_top = 2647.0
 margin_right = 959.0
 margin_bottom = 3294.0
-size_flags_stretch_ratio = 2.95
+size_flags_stretch_ratio = 3.35
 
 [node name="History" type="VBoxContainer" parent="."]
 anchor_left = 0.635185
@@ -901,7 +898,6 @@ __meta__ = {
 }
 next_number = "11"
 numbers = ExtResource( 202 )
-history = PoolStringArray( "11", "00", "10", "9", "1", "18", "31", "30", "8", "" )
 
 [node name="CenterContainer" type="CenterContainer" parent="History"]
 margin_right = 387.0

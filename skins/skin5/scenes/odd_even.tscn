@@ -1,4 +1,4 @@
-[gd_scene load_steps=7 format=2]
+[gd_scene load_steps=9 format=2]
 
 [ext_resource path="res://assets/fonts/bitmap/skin5/vista 2 titulos tacometros 76/vista 2 titulos tacometros 76.fnt" type="BitmapFont" id=1]
 [ext_resource path="res://assets/sprites/skin5/skin5_vista1_docenas_aguja.png" type="Texture" id=2]
@@ -6,6 +6,13 @@
 [ext_resource path="res://skins/skin5/src/odd_even.gd" type="Script" id=4]
 [ext_resource path="res://assets/sprites/skin5/skin5_vista1_par_impar_fdo.png" type="Texture" id=5]
 [ext_resource path="res://assets/sprites/skin5/skin5_vista1_par_impar_centroimpar.png" type="Texture" id=6]
+[ext_resource path="res://assets/fonts/vector/ARIAL ROUNDED/ARLRDBD.TTF" type="DynamicFontData" id=7]
+
+[sub_resource type="DynamicFont" id=1]
+size = 42
+use_filter = true
+extra_spacing_space = -5
+font_data = ExtResource( 7 )
 
 [node name="OddEven" type="AspectRatioContainer"]
 anchor_right = 1.0
@@ -14,29 +21,32 @@ rect_min_size = Vector2( 513, 297 )
 size_flags_horizontal = 3
 size_flags_vertical = 3
 size_flags_stretch_ratio = 2.0
-ratio = 1.7272
+ratio = 1.6495
 alignment_vertical = 0
 script = ExtResource( 4 )
 __meta__ = {
 "_edit_horizontal_guides_": [ 1439.0 ],
-"_edit_vertical_guides_": [ 308.0, 781.0 ]
+"_edit_vertical_guides_": [ 310.0, 777.0 ]
 }
+min_angle = 142
+max_angle = 220
+ease_curve = -1.5
 
 [node name="Tween" type="Tween" parent="."]
 
 [node name="TextureRect" type="TextureRect" parent="."]
 margin_right = 1080.0
-margin_bottom = 625.289
+margin_bottom = 654.744
 texture = ExtResource( 6 )
 expand = true
 
 [node name="VBoxContainer" type="VBoxContainer" parent="."]
 margin_right = 1080.0
-margin_bottom = 625.289
+margin_bottom = 654.744
 
 [node name="Label" type="Label" parent="VBoxContainer"]
 margin_right = 1080.0
-margin_bottom = 130.0
+margin_bottom = 136.0
 mouse_filter = 0
 size_flags_horizontal = 3
 size_flags_vertical = 3
@@ -50,17 +60,17 @@ __meta__ = {
 }
 
 [node name="Gauges" type="Control" parent="VBoxContainer"]
-margin_top = 134.0
+margin_top = 140.0
 margin_right = 1080.0
-margin_bottom = 625.0
+margin_bottom = 654.0
 rect_pivot_offset = Vector2( -3635, -1391.36 )
 size_flags_vertical = 3
 size_flags_stretch_ratio = 3.75
 
 [node name="First" type="TextureRect" parent="VBoxContainer/Gauges"]
-anchor_left = 0.213889
+anchor_left = 0.216667
 anchor_top = 0.510478
-anchor_right = 0.352778
+anchor_right = 0.355556
 anchor_bottom = 0.815977
 texture = ExtResource( 3 )
 expand = true
@@ -74,6 +84,7 @@ anchor_left = 0.268518
 anchor_top = 0.962963
 anchor_right = 0.712963
 anchor_bottom = 2.07407
+rect_rotation = 142.0
 rect_pivot_offset = Vector2( 33.3334, -66.6668 )
 texture = ExtResource( 2 )
 expand = true
@@ -82,9 +93,9 @@ __meta__ = {
 }
 
 [node name="Second" type="TextureRect" parent="VBoxContainer/Gauges"]
-anchor_left = 0.652778
+anchor_left = 0.649074
 anchor_top = 0.510478
-anchor_right = 0.791667
+anchor_right = 0.787963
 anchor_bottom = 0.815977
 texture = ExtResource( 5 )
 expand = true
@@ -98,9 +109,38 @@ anchor_left = 0.268518
 anchor_top = 0.962963
 anchor_right = 0.712963
 anchor_bottom = 2.07407
+rect_rotation = 142.0
 rect_pivot_offset = Vector2( 33.3334, -66.6668 )
 texture = ExtResource( 2 )
 expand = true
+__meta__ = {
+"_edit_use_anchors_": true
+}
+
+[node name="FirstLabel" type="Label" parent="VBoxContainer/Gauges"]
+anchor_left = 0.223148
+anchor_top = 0.864722
+anchor_right = 0.347222
+anchor_bottom = 0.969345
+custom_fonts/font = SubResource( 1 )
+text = "0 %"
+align = 1
+valign = 1
+clip_text = true
+__meta__ = {
+"_edit_use_anchors_": true
+}
+
+[node name="SecondLabel" type="Label" parent="VBoxContainer/Gauges"]
+anchor_left = 0.655556
+anchor_top = 0.864722
+anchor_right = 0.77963
+anchor_bottom = 0.969345
+custom_fonts/font = SubResource( 1 )
+text = "0 %"
+align = 1
+valign = 1
+clip_text = true
 __meta__ = {
 "_edit_use_anchors_": true
 }

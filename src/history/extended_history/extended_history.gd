@@ -34,6 +34,6 @@ func set_history(v):
 	if is_inside_tree():
 		for i in range(number_nodes_size):
 			var h = history[i]
-			var number_index = 0 if h == "00" else int(min(numbers.get_frame_count(anim_name), max(1, int(h) + 1)))
+			var number_index = 0 if h == "37" else int(min(numbers.get_frame_count(anim_name), max(1, int(h) + 1)))
 			get_node(number_nodes[i]).visible = not h.empty()
 			get_node(number_nodes[i]).texture = numbers.get_frame(anim_name, number_index)

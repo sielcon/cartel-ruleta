@@ -1,36 +1,40 @@
-[gd_scene load_steps=6 format=2]
+[gd_scene load_steps=8 format=2]
 
 [ext_resource path="res://skins/skin5/src/colours_progress.gd" type="Script" id=1]
 [ext_resource path="res://assets/sprites/skin5/skin5_vista1_colores_fdo.png" type="Texture" id=2]
 [ext_resource path="res://assets/fonts/bitmap/skin5/vista 2 titulos tacometros 76/vista 2 titulos tacometros 76.fnt" type="BitmapFont" id=3]
 [ext_resource path="res://assets/sprites/skin5/skin5_vista1_colores_centroaguja.png" type="Texture" id=4]
 [ext_resource path="res://assets/sprites/skin5/skin5_vista1_colores_aguja.png" type="Texture" id=5]
+[ext_resource path="res://assets/fonts/vector/ARIAL ROUNDED/ARLRDBD.TTF" type="DynamicFontData" id=6]
+
+[sub_resource type="DynamicFont" id=1]
+size = 42
+use_filter = true
+extra_spacing_space = -5
+font_data = ExtResource( 6 )
 
 [node name="Control" type="AspectRatioContainer"]
 anchor_right = 1.0
 anchor_bottom = 1.0
 rect_min_size = Vector2( 596, 291 )
-ratio = 2.0481
+ratio = 1.8921
 alignment_vertical = 0
 script = ExtResource( 1 )
 __meta__ = {
-"_edit_horizontal_guides_": [ 337.0 ],
+"_edit_horizontal_guides_": [ 337.0, 538.0 ],
 "_edit_vertical_guides_": [ 176.0, 210.0, 521.0, 556.0, 872.0, 907.0 ],
 "_editor_description_": ""
 }
-red_value = 38
-green_value = 35
-black_value = 35
-max_angle = 270
+max_angle = 250
+ease_curve = -1.1
 
 [node name="Tween" type="Tween" parent="."]
 
 [node name="Background" type="TextureRect" parent="."]
 margin_right = 1080.0
-margin_bottom = 527.318
+margin_bottom = 570.794
 texture = ExtResource( 2 )
 expand = true
-stretch_mode = 5
 __meta__ = {
 "_edit_horizontal_guides_": [ 335.0, 166.0 ],
 "_edit_vertical_guides_": [ 176.0, 210.0, 522.0, 556.0, 872.0, 906.0 ]
@@ -38,13 +42,13 @@ __meta__ = {
 
 [node name="VBoxContainer" type="VBoxContainer" parent="."]
 margin_right = 1080.0
-margin_bottom = 527.318
+margin_bottom = 570.794
 size_flags_horizontal = 3
 size_flags_vertical = 3
 
 [node name="Label" type="Label" parent="VBoxContainer"]
 margin_right = 1080.0
-margin_bottom = 143.0
+margin_bottom = 155.0
 size_flags_vertical = 3
 custom_fonts/font = ExtResource( 3 )
 text = "Colores"
@@ -53,17 +57,17 @@ valign = 2
 uppercase = true
 
 [node name="Gauges" type="Control" parent="VBoxContainer"]
-margin_top = 147.0
+margin_top = 159.0
 margin_right = 1080.0
-margin_bottom = 527.0
+margin_bottom = 570.0
 size_flags_vertical = 3
 size_flags_stretch_ratio = 2.65
 
 [node name="Red" type="TextureRect" parent="VBoxContainer/Gauges"]
 anchor_left = 0.160416
-anchor_top = 0.448086
+anchor_top = 0.379959
 anchor_right = 0.197391
-anchor_bottom = 0.55335
+anchor_bottom = 0.485223
 texture = ExtResource( 4 )
 expand = true
 __meta__ = {
@@ -76,7 +80,6 @@ anchor_left = 0.272727
 anchor_top = 0.772727
 anchor_right = 0.772727
 anchor_bottom = 3.09091
-rect_rotation = 102.6
 rect_pivot_offset = Vector2( 9.98325, -9.98325 )
 texture = ExtResource( 5 )
 expand = true
@@ -86,9 +89,9 @@ __meta__ = {
 
 [node name="Green" type="TextureRect" parent="VBoxContainer/Gauges"]
 anchor_left = 0.48067
-anchor_top = 0.448086
+anchor_top = 0.379959
 anchor_right = 0.517645
-anchor_bottom = 0.55335
+anchor_bottom = 0.485223
 texture = ExtResource( 4 )
 expand = true
 __meta__ = {
@@ -101,7 +104,6 @@ anchor_left = 0.272727
 anchor_top = 0.772727
 anchor_right = 0.772727
 anchor_bottom = 3.09091
-rect_rotation = 94.5
 rect_pivot_offset = Vector2( 9.98325, -9.98325 )
 texture = ExtResource( 5 )
 expand = true
@@ -111,9 +113,9 @@ __meta__ = {
 
 [node name="Black" type="TextureRect" parent="VBoxContainer/Gauges"]
 anchor_left = 0.80504
-anchor_top = 0.448086
+anchor_top = 0.379959
 anchor_right = 0.842014
-anchor_bottom = 0.55335
+anchor_bottom = 0.485223
 texture = ExtResource( 4 )
 expand = true
 __meta__ = {
@@ -126,10 +128,51 @@ anchor_left = 0.272727
 anchor_top = 0.772727
 anchor_right = 0.772727
 anchor_bottom = 3.09091
-rect_rotation = 94.5
 rect_pivot_offset = Vector2( 9.98299, -9.98299 )
 texture = ExtResource( 5 )
 expand = true
+__meta__ = {
+"_edit_use_anchors_": true
+}
+
+[node name="RedLabel" type="Label" parent="VBoxContainer/Gauges"]
+anchor_left = 0.116667
+anchor_top = 0.841849
+anchor_right = 0.240741
+anchor_bottom = 0.96107
+custom_fonts/font = SubResource( 1 )
+text = "100 %"
+align = 1
+valign = 1
+clip_text = true
+__meta__ = {
+"_edit_use_anchors_": true
+}
+
+[node name="GreenLabel" type="Label" parent="VBoxContainer/Gauges"]
+anchor_left = 0.437037
+anchor_top = 0.841849
+anchor_right = 0.561111
+anchor_bottom = 0.96107
+custom_fonts/font = SubResource( 1 )
+text = "100 %"
+align = 1
+valign = 1
+clip_text = true
+__meta__ = {
+"_edit_use_anchors_": true
+}
+
+[node name="BlackLabel" type="Label" parent="VBoxContainer/Gauges"]
+anchor_left = 0.761111
+anchor_top = 0.841849
+anchor_right = 0.885185
+anchor_bottom = 0.96107
+custom_fonts/font = SubResource( 1 )
+text = "100 %"
+align = 1
+valign = 1
+clip_text = true
 __meta__ = {
 "_edit_use_anchors_": true
 }
