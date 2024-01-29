@@ -121,7 +121,7 @@ func enter_state():
 
 	current = next_scene.instance()
 	add_child(current)
-	if old:
+	if is_instance_valid(old):
 		old.raise()
 
 	# Always have this node on top
@@ -129,7 +129,7 @@ func enter_state():
 
 	# Transition new and old screens simultaneusly
 	current.call_deferred("_transition_in", true)
-	if old:
+	if is_instance_valid(old):
 		old._transition_out(true)
 		yield(old, "exited")
 		old.queue_free()
