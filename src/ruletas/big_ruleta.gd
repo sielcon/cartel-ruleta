@@ -62,5 +62,5 @@ func update_winner():
 			$Information/OddEven.visible = false
 		else:
 			$Information/Color.text = "Negro" if w in black_numbers else "Colorado"
-			$Information/OddEven.text = "Par" if w % 2 == 0 else "Impar"
+			$Information/OddEven.text = tr("number_even") if w % 2 == 0 else tr("number_odd")
 			$Information/OddEven.visible = true

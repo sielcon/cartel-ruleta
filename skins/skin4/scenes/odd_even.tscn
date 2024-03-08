@@ -21,23 +21,11 @@ margin_right = 840.0
 margin_bottom = 163.0
 
 [node name="Even" parent="HBoxContainer" index="0"]
-margin_right = 393.0
-margin_bottom = 163.0
-rect_min_size = Vector2( 0, 163 )
-size_flags_vertical = 1
-custom_fonts/font = ExtResource( 2 )
-__meta__ = {
-"_editor_description_": ""
-}
-
-[node name="OddEven" parent="HBoxContainer" index="1"]
-margin_left = 397.0
 margin_right = 840.0
 margin_bottom = 163.0
 rect_min_size = Vector2( 0, 163 )
 size_flags_vertical = 1
 custom_fonts/font = ExtResource( 2 )
-align = 0
 __meta__ = {
 "_editor_description_": ""
 }
