@@ -5,6 +5,14 @@ extends "res://src/fsm/state.gd"
 func _ready():
 	Broker.connect("data_updated", self, "_on_broker_data_updated")
 
+	var videos := Config.get_video_for(2)
+	var streams = [VideoStreamTheora.new(), VideoStreamTheora.new()]
+	for i in range(streams.size()):
+		streams[i].set_file(videos[i])
+
+	$FirstVideo.stream = streams[0]
+	$SecondVideo.stream = streams[1]
+
 
 func _on_broker_data_updated():
 	if Broker.data["table_state"] != 0 and $AnimationPlayer.assigned_animation != "show_msg":

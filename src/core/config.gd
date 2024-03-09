@@ -1,7 +1,6 @@
 extends Node
 
 
-#const ENV_FILE = "res://.env"
 var ENV_FILE = OS.get_executable_path().get_base_dir().plus_file(".env")
 
 var APP_ID
@@ -9,6 +8,16 @@ var HEALTH_TIMEOUT
 var HOST
 var PORT
 var SCREEN_TIMEOUT
+
+var videos = {
+	"screen2" : [],
+	"screen3" : []
+}
+var number_of_videos = {
+	2: 2,
+	3: 1,
+}
+var show_compiled_videos = true
 
 
 # Called when the node enters the scene tree for the first time.
@@ -32,3 +41,25 @@ func _ready():
 	HEALTH_TIMEOUT = config.get_value("app", "HEALTH_TIMEOUT", 5.0)
 	SCREEN_TIMEOUT = config.get_value("app", "SCREEN_TIMEOUT", 5.0)
 
+	if config.has_section("videos"):
+		videos["screen2"] = config.get_value("videos", "16_9", [])
+		videos["screen3"] = config.get_value("videos", "1_1", [])
+
+
+func get_video_for(screen_id: int) -> PoolStringArray:
+	var k = "screen%d" % screen_id
+	var v := PoolStringArray()
+	if not show_compiled_videos and not videos[k].empty():
+		var possible_videos := PoolStringArray(videos[k])
+		var dir = OS.get_executable_path().get_base_dir()
+		for i in range(number_of_videos[screen_id]):
+			var idx = randi() % possible_videos.size()
+			v.push_back(dir.plus_file(possible_videos[idx]))
+			possible_videos.remove(idx)
+	else:
+		match screen_id:
+			2:
+				v = ["res://videos/video1.ogv", "res://videos/video2.ogv"]
+			3:
+				v = ["res://videos/video3.ogv"]
+	return v
