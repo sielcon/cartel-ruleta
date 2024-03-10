@@ -56,7 +56,6 @@ common/drop_mouse_on_gui_input_disabled=true
 
 [locale]
 
-test="pt"
 translations=PoolStringArray( "res://locales/Sielcon Cartel - Traducciones.en.translation", "res://locales/Sielcon Cartel - Traducciones.es.translation", "res://locales/Sielcon Cartel - Traducciones.pt.translation" )
 
 [physics]

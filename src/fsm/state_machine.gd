@@ -215,4 +215,4 @@ proximamente"""
 		$Overlay/ClosedTable.show()
 		show_overlay = true
 
-	$Overlay.visible = show_overlay
+	$Overlay.visible = show_overlay or not has_info
