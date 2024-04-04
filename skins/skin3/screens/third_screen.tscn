@@ -117,25 +117,30 @@ margin_bottom = 0.659912
 stream = ExtResource( 7 )
 
 [node name="CentralFrame" type="Control" parent="."]
-anchor_left = 0.0166667
-anchor_top = 0.633333
-anchor_right = 0.983333
-anchor_bottom = 0.866667
+anchor_left = 0.0148148
+anchor_top = 0.635659
+anchor_right = 0.977778
+anchor_bottom = 0.871318
+__meta__ = {
+"_edit_use_anchors_": true
+}
 
 [node name="TextureRect" type="TextureRect" parent="CentralFrame"]
 anchor_right = 1.0
 anchor_bottom = 1.0
 texture = ExtResource( 10 )
 expand = true
-stretch_mode = 6
+stretch_mode = 7
 __meta__ = {
 "_editor_description_": ""
 }
 
 [node name="HotCold" parent="CentralFrame" instance=ExtResource( 11 )]
-anchor_top = 0.0714286
-anchor_right = 1.0
-anchor_bottom = 0.928571
+anchor_left = -0.0019229
+anchor_top = 0.0756569
+anchor_right = 1.00192
+anchor_bottom = 0.924343
+margin_right = -0.000488281
 __meta__ = {
 "_edit_use_anchors_": true,
 "_editor_description_": ""

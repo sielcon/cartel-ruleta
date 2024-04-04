@@ -1,10 +1,14 @@
-[gd_scene load_steps=12 format=2]
+[gd_scene load_steps=16 format=2]
 
+[ext_resource path="res://src/autoresize_font.gd" type="Script" id=1]
 [ext_resource path="res://assets/sprites/skin1/right_bottom_celeste.png" type="Texture" id=2]
+[ext_resource path="res://assets/fonts/bitmap/skin1/MyriadPro-BoldSemiCn_105/MyriadPro-BoldSemiCn_105.fnt" type="BitmapFont" id=3]
 [ext_resource path="res://assets/sprites/skin1/left_bottom_celeste.png" type="Texture" id=4]
 [ext_resource path="res://assets/sprites/skin1/center_top_celeste.png" type="Texture" id=5]
 [ext_resource path="res://assets/sprites/skin1/center_center_celeste.png" type="Texture" id=6]
 [ext_resource path="res://assets/fonts/bitmap/skin1/myriad_135 titulos grandes/myriad_135.fnt" type="BitmapFont" id=7]
+[ext_resource path="res://assets/fonts/bitmap/skin1/MyriadPro-BoldSemiCn_125/MyriadPro-BoldSemiCn_125.fnt" type="BitmapFont" id=8]
+[ext_resource path="res://assets/fonts/bitmap/skin1/MyriadPro-BoldSemiCn_115/MyriadPro-BoldSemiCn_115.fnt" type="BitmapFont" id=9]
 [ext_resource path="res://assets/sprites/skin1/center_bottom_celeste.png" type="Texture" id=10]
 [ext_resource path="res://assets/fonts/vector/myriadpro/MyriadPro-BoldCond.otf" type="DynamicFontData" id=11]
 [ext_resource path="res://src/dozens.gd" type="Script" id=12]
@@ -43,7 +47,10 @@ custom_fonts/font = ExtResource( 7 )
 text = "dozens"
 align = 1
 valign = 1
+autowrap = true
 uppercase = true
+script = ExtResource( 1 )
+fonts = [ ExtResource( 7 ), ExtResource( 8 ), ExtResource( 9 ), ExtResource( 3 ) ]
 
 [node name="ColumnsProgressCeleste" type="HBoxContainer" parent="."]
 margin_top = 139.0

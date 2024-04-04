@@ -1,4 +1,4 @@
-[gd_scene load_steps=8 format=2]
+[gd_scene load_steps=12 format=2]
 
 [ext_resource path="res://skins/skin5/src/colours_progress.gd" type="Script" id=1]
 [ext_resource path="res://assets/sprites/skin5/skin5_vista1_colores_fdo.png" type="Texture" id=2]
@@ -6,6 +6,10 @@
 [ext_resource path="res://assets/sprites/skin5/skin5_vista1_colores_centroaguja.png" type="Texture" id=4]
 [ext_resource path="res://assets/sprites/skin5/skin5_vista1_colores_aguja.png" type="Texture" id=5]
 [ext_resource path="res://assets/fonts/vector/ARIAL ROUNDED/ARLRDBD.TTF" type="DynamicFontData" id=6]
+[ext_resource path="res://src/autoresize_font.gd" type="Script" id=7]
+[ext_resource path="res://assets/fonts/bitmap/skin5/Matamata-Bold_71/Matamata-Bold_71.fnt" type="BitmapFont" id=8]
+[ext_resource path="res://assets/fonts/bitmap/skin5/Matamata-Bold_66/Matamata-Bold_66.fnt" type="BitmapFont" id=9]
+[ext_resource path="res://assets/fonts/bitmap/skin5/Matamata-Bold_61/Matamata-Bold_61.fnt" type="BitmapFont" id=10]
 
 [sub_resource type="DynamicFont" id=1]
 size = 42
@@ -46,15 +50,29 @@ margin_bottom = 570.794
 size_flags_horizontal = 3
 size_flags_vertical = 3
 
-[node name="Label" type="Label" parent="VBoxContainer"]
+[node name="MarginContainer" type="MarginContainer" parent="VBoxContainer"]
 margin_right = 1080.0
+margin_bottom = 155.0
+size_flags_vertical = 3
+custom_constants/margin_right = 170
+custom_constants/margin_left = 170
+
+[node name="Label" type="Label" parent="VBoxContainer/MarginContainer"]
+margin_left = 170.0
+margin_right = 910.0
 margin_bottom = 155.0
 size_flags_vertical = 3
 custom_fonts/font = ExtResource( 3 )
 text = "colors"
 align = 1
 valign = 2
+autowrap = true
 uppercase = true
+script = ExtResource( 7 )
+__meta__ = {
+"_editor_description_": ""
+}
+fonts = [ ExtResource( 3 ), ExtResource( 8 ), ExtResource( 9 ), ExtResource( 10 ) ]
 
 [node name="Gauges" type="Control" parent="VBoxContainer"]
 margin_top = 159.0

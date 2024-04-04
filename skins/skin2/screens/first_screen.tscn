@@ -151,9 +151,9 @@ anchor_top = 0.00155039
 anchor_bottom = 0.113178
 
 [node name="SecondBlock" type="VBoxContainer" parent="."]
-anchor_left = 0.0833333
+anchor_left = 0.0592593
 anchor_top = 0.15
-anchor_right = 0.55
+anchor_right = 0.6
 anchor_bottom = 0.983256
 margin_top = -3.05176e-05
 margin_right = 336.0
@@ -166,7 +166,7 @@ __meta__ = {
 [node name="Colores" parent="SecondBlock" instance=ExtResource( 5 )]
 anchor_right = 0.0
 anchor_bottom = 0.0
-margin_right = 840.0
+margin_right = 919.0
 margin_bottom = 389.0
 min_value = 50
 red_value = 50
@@ -177,7 +177,7 @@ tween_delay = 1.0
 
 [node name="Separator" type="Control" parent="SecondBlock"]
 margin_top = 393.0
-margin_right = 840.0
+margin_right = 919.0
 margin_bottom = 426.0
 size_flags_vertical = 3
 size_flags_stretch_ratio = 0.15
@@ -186,7 +186,7 @@ size_flags_stretch_ratio = 0.15
 anchor_right = 0.0
 anchor_bottom = 0.0
 margin_top = 430.0
-margin_right = 840.0
+margin_right = 919.0
 margin_bottom = 1097.0
 first_value = 38
 second_value = 29
@@ -196,7 +196,7 @@ tween_delay = 1.0
 
 [node name="Separator2" type="Control" parent="SecondBlock"]
 margin_top = 1101.0
-margin_right = 840.0
+margin_right = 919.0
 margin_bottom = 1134.0
 size_flags_vertical = 3
 size_flags_stretch_ratio = 0.15
@@ -205,7 +205,7 @@ size_flags_stretch_ratio = 0.15
 anchor_right = 0.0
 anchor_bottom = 0.0
 margin_top = 1138.0
-margin_right = 840.0
+margin_right = 919.0
 margin_bottom = 1583.0
 min_value = 35
 first_value = 45
@@ -215,7 +215,7 @@ tween_delay = 1.0
 
 [node name="Separator3" type="Control" parent="SecondBlock"]
 margin_top = 1587.0
-margin_right = 840.0
+margin_right = 919.0
 margin_bottom = 1620.0
 size_flags_vertical = 3
 size_flags_stretch_ratio = 0.15
@@ -224,7 +224,7 @@ size_flags_stretch_ratio = 0.15
 anchor_right = 0.0
 anchor_bottom = 0.0
 margin_top = 1624.0
-margin_right = 840.0
+margin_right = 919.0
 margin_bottom = 2291.0
 size_flags_stretch_ratio = 3.0
 first_value = 39
@@ -235,7 +235,7 @@ tween_delay = 1.0
 
 [node name="Separator4" type="Control" parent="SecondBlock"]
 margin_top = 2295.0
-margin_right = 840.0
+margin_right = 919.0
 margin_bottom = 2329.0
 size_flags_vertical = 3
 size_flags_stretch_ratio = 0.15
@@ -244,7 +244,7 @@ size_flags_stretch_ratio = 0.15
 anchor_right = 0.0
 anchor_bottom = 0.0
 margin_top = 2333.0
-margin_right = 840.0
+margin_right = 919.0
 margin_bottom = 2636.0
 min_value = 35
 first_value = 43
@@ -264,7 +264,7 @@ size_flags_stretch_ratio = 0.15
 anchor_right = 0.0
 anchor_bottom = 0.0
 margin_top = 2640.0
-margin_right = 840.0
+margin_right = 919.0
 margin_bottom = 3583.0
 size_flags_horizontal = 3
 size_flags_vertical = 3

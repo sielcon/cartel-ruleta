@@ -1,4 +1,4 @@
-[gd_scene load_steps=8 format=2]
+[gd_scene load_steps=11 format=2]
 
 [ext_resource path="res://skins/skin1/scenes/columns_progress.tscn" type="PackedScene" id=1]
 [ext_resource path="res://assets/fonts/bitmap/skin4/ArialRoundedMTBold 137 gold/ArialRoundedMTBold 137 gold.fnt" type="BitmapFont" id=2]
@@ -7,6 +7,9 @@
 [ext_resource path="res://assets/sprites/skin4/skin4_col1_b.png" type="Texture" id=5]
 [ext_resource path="res://assets/sprites/skin4/skin4_col1_c.png" type="Texture" id=6]
 [ext_resource path="res://assets/sprites/skin4/skin4_col1_t.png" type="Texture" id=7]
+[ext_resource path="res://assets/fonts/bitmap/skin4/ArialRoundedMTBold_127/ArialRoundedMTBold_127.fnt" type="BitmapFont" id=8]
+[ext_resource path="res://assets/fonts/bitmap/skin4/ArialRoundedMTBold_117/ArialRoundedMTBold_117.fnt" type="BitmapFont" id=9]
+[ext_resource path="res://assets/fonts/bitmap/skin4/ArialRoundedMTBold_107/ArialRoundedMTBold_107.fnt" type="BitmapFont" id=10]
 
 [node name="Columnas" instance=ExtResource( 1 )]
 anchor_right = 0.777778
@@ -21,6 +24,7 @@ margin_bottom = 163.0
 rect_min_size = Vector2( 0, 163 )
 custom_fonts/font = ExtResource( 2 )
 valign = 0
+fonts = [ ExtResource( 2 ), ExtResource( 8 ), ExtResource( 9 ), ExtResource( 10 ) ]
 
 [node name="ColumnsProgressYellow" parent="." index="1"]
 margin_top = 167.0

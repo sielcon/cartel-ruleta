@@ -1,4 +1,4 @@
-[gd_scene load_steps=9 format=2]
+[gd_scene load_steps=13 format=2]
 
 [ext_resource path="res://assets/fonts/bitmap/skin5/vista 2 titulos tacometros 76/vista 2 titulos tacometros 76.fnt" type="BitmapFont" id=1]
 [ext_resource path="res://assets/sprites/skin5/skin5_vista1_docenas_aguja.png" type="Texture" id=2]
@@ -7,6 +7,10 @@
 [ext_resource path="res://assets/sprites/skin5/skin5_vista1_par_impar_fdo.png" type="Texture" id=5]
 [ext_resource path="res://assets/sprites/skin5/skin5_vista1_par_impar_centroimpar.png" type="Texture" id=6]
 [ext_resource path="res://assets/fonts/vector/ARIAL ROUNDED/ARLRDBD.TTF" type="DynamicFontData" id=7]
+[ext_resource path="res://src/autoresize_font.gd" type="Script" id=8]
+[ext_resource path="res://assets/fonts/bitmap/skin5/Matamata-Bold_71/Matamata-Bold_71.fnt" type="BitmapFont" id=9]
+[ext_resource path="res://assets/fonts/bitmap/skin5/Matamata-Bold_61/Matamata-Bold_61.fnt" type="BitmapFont" id=10]
+[ext_resource path="res://assets/fonts/bitmap/skin5/Matamata-Bold_66/Matamata-Bold_66.fnt" type="BitmapFont" id=11]
 
 [sub_resource type="DynamicFont" id=1]
 size = 42
@@ -54,10 +58,13 @@ custom_fonts/font = ExtResource( 1 )
 text = "even_odd"
 align = 1
 valign = 2
+autowrap = true
 uppercase = true
+script = ExtResource( 8 )
 __meta__ = {
 "_editor_description_": ""
 }
+fonts = [ ExtResource( 1 ), ExtResource( 9 ), ExtResource( 11 ), ExtResource( 10 ) ]
 
 [node name="Gauges" type="Control" parent="VBoxContainer"]
 margin_top = 140.0

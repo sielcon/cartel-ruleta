@@ -1,12 +1,14 @@
-[gd_scene load_steps=8 format=2]
+[gd_scene load_steps=10 format=2]
 
 [ext_resource path="res://skins/skin1/scenes/odd_even.tscn" type="PackedScene" id=1]
-[ext_resource path="res://assets/fonts/bitmap/skin2/round120/round120.fnt" type="BitmapFont" id=2]
+[ext_resource path="res://assets/fonts/bitmap/skin2/ArialRoundedMTBold_120/ArialRoundedMTBold_120.fnt" type="BitmapFont" id=2]
 [ext_resource path="res://assets/sprites/skin2/skin2_impar_left.png" type="Texture" id=3]
 [ext_resource path="res://assets/sprites/skin2/skin2_par_right.png" type="Texture" id=4]
 [ext_resource path="res://assets/sprites/skin2/skin2_par-impar_center.png" type="Texture" id=5]
 [ext_resource path="res://assets/sprites/skin2/skin2_par_left.png" type="Texture" id=6]
 [ext_resource path="res://assets/sprites/skin2/skin2_impar_right.png" type="Texture" id=7]
+[ext_resource path="res://assets/fonts/bitmap/skin2/ArialRoundedMTBold_130/ArialRoundedMTBold_130.fnt" type="BitmapFont" id=8]
+[ext_resource path="res://assets/fonts/bitmap/skin2/ArialRoundedMTBold_110/ArialRoundedMTBold_110.fnt" type="BitmapFont" id=9]
 
 [node name="ParImpar" instance=ExtResource( 1 )]
 anchor_right = 0.777778
@@ -24,10 +26,11 @@ margin_right = 840.0
 margin_bottom = 163.0
 rect_min_size = Vector2( 0, 163 )
 size_flags_vertical = 1
-custom_fonts/font = ExtResource( 2 )
+custom_fonts/font = ExtResource( 8 )
 __meta__ = {
 "_editor_description_": ""
 }
+fonts = [ ExtResource( 8 ), ExtResource( 2 ), ExtResource( 9 ) ]
 
 [node name="OddEvenGreen" parent="." index="1"]
 margin_top = 167.0
