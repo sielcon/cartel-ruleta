@@ -57,6 +57,10 @@ common/drop_mouse_on_gui_input_disabled=true
 [locale]
 
 translations=PoolStringArray( "res://locales/Sielcon Cartel - Traducciones.en.translation", "res://locales/Sielcon Cartel - Traducciones.es.translation", "res://locales/Sielcon Cartel - Traducciones.pt.translation" )
+translation_remaps={
+"res://locales/skin5/hot_cold/en.tres": PoolStringArray( "res://locales/skin5/hot_cold/es.tres:es", "res://locales/skin5/hot_cold/pt.tres:pt" )
+}
+locale_filter=[ 1, [ "en", "es", "pt" ] ]
 
 [physics]
 
