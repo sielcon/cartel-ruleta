@@ -1,3 +1,4 @@
+#!/bin/bash
 for archivo in *.mp4; do
     # Nombre del archivo de salida con extension ogv
     salida="${archivo%.mp4}.ogv"

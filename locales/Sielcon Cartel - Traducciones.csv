@@ -10,3 +10,7 @@ hot,HOT,CALIENTES,QUENTE
 cold,COLD,FRIOS,FRIO
 number_even,EVEN,PAR,PAR
 number_odd,ODD,IMPAR,IMPAR
+number_red,RED,ROJO,VERMELHO
+number_black,BLACK,NEGRO,PRETO
+number_zero,ZERO,CERO,ZERO
+number_double_zero,DOUBLE\nZERO,DOBLE\nCERO,ZERO\nDUPLO

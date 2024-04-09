@@ -58,9 +58,9 @@ func update_winner():
 		var number_space = 360.0 / numbers[board_type].size()
 		$Numbers/TextureRect.set_rotation(-deg2rad(number_position * number_space))
 		if winner in ["0", "37"]:
-			$Information/Color.text = "Cero" if winner == "0" else "Doble\nCero"
+			$Information/Color.text = tr("number_zero") if winner == "0" else tr("number_double_zero")
 			$Information/OddEven.visible = false
 		else:
-			$Information/Color.text = "Negro" if w in black_numbers else "Colorado"
+			$Information/Color.text = tr("number_black") if w in black_numbers else tr("number_red")
 			$Information/OddEven.text = tr("number_even") if w % 2 == 0 else tr("number_odd")
 			$Information/OddEven.visible = true
