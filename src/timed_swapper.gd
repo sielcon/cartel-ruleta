@@ -19,22 +19,23 @@ func _ready():
 	add_child(timer)
 	add_child(tween)
 
-	if items.size() > 0:
-		for item in items:
+	if not Engine.editor_hint:
+		if items.size() > 0:
+			for item in items:
+				if item:
+					get_node(item).visible = false
+					get_node(item).modulate = Color.transparent
+
+			current_item = max(0, min(items.size() - 1, starting_item))
+			var item = items[current_item]
 			if item:
-				get_node(item).visible = false
-				get_node(item).modulate = Color.transparent
+				get_node(item).visible = true
+				get_node(item).modulate = Color.white
 
-		current_item = max(0, min(items.size() - 1, starting_item))
-		var item = items[current_item]
-		if item:
-			get_node(item).visible = true
-			get_node(item).modulate = Color.white
+			set_is_on(is_on)
 
-		set_is_on(is_on)
-
-	else:
-		is_on = false
+		else:
+			is_on = false
 
 
 func set_is_on(v: bool):

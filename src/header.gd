@@ -34,6 +34,13 @@ func _ready():
 	if not Engine.editor_hint:
 		set_chip_value(Broker.data["betConfig"]["chip"])
 
+		var image = Image.new()
+		image.load(Config.logos["header_small"])
+
+		var logo = ImageTexture.new()
+		logo.create_from_image(image)
+		$HBoxContainer/Logo.texture = logo
+
 
 func set_chip_color(v):
 	chip_color = v

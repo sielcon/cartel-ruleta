@@ -2,6 +2,18 @@ tool
 extends "res://src/fsm/state.gd"
 
 
+func _ready():
+	Broker.connect("data_updated", self, "_on_broker_data_updated")
+
+	if not Engine.editor_hint:
+		var image = Image.new()
+		image.load(Config.logos["header_big"])
+
+		var logo = ImageTexture.new()
+		logo.create_from_image(image)
+		$Header/HBoxContainer/Logo.texture = logo
+
+
 func _transition_in(_v):
 	$AnimationPlayer.play("in")
 	Config.show_compiled_videos = false

@@ -9,9 +9,14 @@ var HOST
 var PORT
 var SCREEN_TIMEOUT
 
+var logos = {
+	"header_big"	: "",
+	"header_small"	: "",
+	"screen"		: "",
+}
 var videos = {
 	"screen2" : [],
-	"screen3" : []
+	"screen3" : [],
 }
 var number_of_videos = {
 	2: 2,
@@ -44,6 +49,11 @@ func _ready():
 	if config.has_section("videos"):
 		videos["screen2"] = config.get_value("videos", "16_9", [])
 		videos["screen3"] = config.get_value("videos", "1_1", [])
+
+	if config.has_section("logos"):
+		logos[""]		= config.get_value("videos", "header_big", "res://assets/sprites/LOGO superior melicue_vista sorteo.png")
+		logos["header_small"]	= config.get_value("videos", "header_small", "res://assets/sprites/LOGO superior melicue.png")
+		logos["screen"]			= config.get_value("videos", "screen", "res://assets/sprites/logo_melicue.png")
 
 
 func get_video_for(screen_id: int) -> PoolStringArray:
