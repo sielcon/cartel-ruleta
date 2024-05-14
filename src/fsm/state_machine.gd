@@ -96,6 +96,7 @@ func _input(event):
 
 
 func load_next_scene():
+#	scene_load(states[skin][next])
 	thread = Thread.new()
 	if thread.start(self, "scene_load", states[skin][next]) != OK:
 		printerr("cant create thread")
@@ -116,7 +117,7 @@ func scene_load(path):
 
 func enter_state():
 	# Always wait for threads to finish, this is required on Windows.
-	if thread.is_active():
+	if thread and thread.is_active():
 		thread.wait_to_finish()
 
 	current = next_scene.instance()

@@ -14,12 +14,13 @@ func _ready():
 		$FirstVideo.stream = streams[0]
 		$SecondVideo.stream = streams[1]
 
-		var image = Image.new()
-		image.load(Config.logos["screen"])
+		if not Config.logos["screen"].empty():
+			var image = Image.new()
+			image.load(Config.logos["screen"])
 
-		var logo = ImageTexture.new()
-		logo.create_from_image(image)
-		$CentralFrame/LogoInformation/Logo.texture = logo
+			var logo = ImageTexture.new()
+			logo.create_from_image(image)
+			$CentralFrame/LogoInformation/Logo.texture = logo
 
 
 func _on_broker_data_updated():
