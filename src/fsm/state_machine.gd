@@ -73,6 +73,7 @@ func _ready():
 			var cmdline_args = get_cmdline_arguments()
 			if not cmdline_args.empty():
 				set_meta("use_spacebar", cmdline_args.has("use_spacebar"))
+				set_meta("demo_mode", cmdline_args.has("demo_mode"))
 
 				OS.window_fullscreen = not cmdline_args.has("use_windowed")
 
