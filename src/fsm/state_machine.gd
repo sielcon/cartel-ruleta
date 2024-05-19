@@ -58,6 +58,7 @@ var bets_closed := false
 
 
 func _ready():
+	var cmdline_args = get_cmdline_arguments()
 	if not Engine.editor_hint:
 		if Broker.is_connected_to_broker():
 			_on_broker_connected(0)
@@ -68,12 +69,12 @@ func _ready():
 		VisualServer.set_default_clear_color(Color.black)
 		$Timer.wait_time = Config.SCREEN_TIMEOUT
 
+		set_meta("demo_mode", cmdline_args.has("demo_mode"))
+
 		# configurable arguments
 		if OS.is_debug_build():
-			var cmdline_args = get_cmdline_arguments()
 			if not cmdline_args.empty():
 				set_meta("use_spacebar", cmdline_args.has("use_spacebar"))
-				set_meta("demo_mode", cmdline_args.has("demo_mode"))
 
 				OS.window_fullscreen = not cmdline_args.has("use_windowed")
 

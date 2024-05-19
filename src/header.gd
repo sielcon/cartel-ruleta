@@ -46,8 +46,8 @@ func _ready():
 func set_chip_color(v):
 	chip_color = v
 
-	if has_node("HBoxContainer/Chip"):
-		$HBoxContainer/Chip.texture = chip_textures[v]
+	if has_node("HBoxContainer/MarginContainer/Chip"):
+		$HBoxContainer/MarginContainer/Chip.texture = chip_textures[v]
 
 
 func set_mesa_id(v):
