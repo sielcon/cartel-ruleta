@@ -20,7 +20,7 @@ _global_script_class_icons={
 
 [application]
 
-config/name="sielcon-cartel"
+config/name="cartel-ruleta"
 run/main_scene="res://src/splash_screen/splash_screen.tscn"
 boot_splash/image="res://assets/sprites/logo sielcon inicio.png"
 boot_splash/fullsize=false
