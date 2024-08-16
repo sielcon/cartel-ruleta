@@ -20,6 +20,9 @@ func _ready():
 
 		broker_address = Config.HOST
 		broker_port = Config.PORT
+		username = Config.USERNAME
+		password = Config.PASSWORD
+		
 		initialize()
 
 
