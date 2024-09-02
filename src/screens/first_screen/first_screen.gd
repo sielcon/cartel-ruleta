@@ -12,7 +12,10 @@ func _transition_in(_v):
 	$SecondBlock/LowHigh._tween_values(true)
 	$SecondBlock/Docenas._tween_values(true)
 	$SecondBlock/ParImpar._tween_values(true)
-	$History._animate_next_number(true)
+	
+	if get_tree().current_scene.just_spinned:
+		$History._animate_next_number(true)
+		get_tree().current_scene.just_spinned = false
 
 	emit_signal("entered")
 

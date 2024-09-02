@@ -14,6 +14,7 @@ signal error_received(message, reason_code)
 
 export var client_id: String = "MQTTClient"
 export var clean_session: bool = true
+var broker_protocol: String
 var broker_address: String
 var broker_port: int
 export var broker_keep_alive: int = 60
@@ -37,7 +38,7 @@ func initialize() -> void:
 	_mqtt_client.connect("unsubscribed", self, "_on_MQTTClient_unsubscribed")
 	_mqtt_client.connect("log", self, "_on_MQTTClient_log")
 	_mqtt_client.connect("error", self, "_on_MQTTClient_error")
-	var full_address = "ws://" + broker_address + ":" + String(broker_port)
+	var full_address = broker_protocol + "://" + broker_address + ":" + String(broker_port)
 	var rc_initialise: int = _mqtt_client.initialise_full_address(client_id, full_address)
 	var rc = rc_initialise
 	if not rc_initialise:

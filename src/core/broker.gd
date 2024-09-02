@@ -18,6 +18,7 @@ func _ready():
 		connect("connected", self, "_on_PahoClient_connected")
 		connect("received", self, "_on_PahoClient_received")
 
+		broker_protocol = Config.PROTOCOL
 		broker_address = Config.HOST
 		broker_port = Config.PORT
 		username = Config.USERNAME

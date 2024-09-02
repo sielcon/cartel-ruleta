@@ -13,7 +13,7 @@ func _ready():
 
 
 func _on_broker_data_updated():
-	if Broker.data["table_state"] != 0 and \
+	if Broker.data["table_state"] == 1 and \
 		$AnimationPlayer.assigned_animation != "show_msg" and \
 		not get_tree().current_scene.get_meta("demo_mode", false):
 			$AnimationPlayer.play("show_msg")
@@ -25,7 +25,7 @@ func _transition_in(_v):
 			$Message.text = "Modo de prueba"
 			$Message.percent_visible = 1
 		else:
-			$Message.percent_visible = 1 if Broker.data["table_state"] != 0 else 0
+			$Message.percent_visible = 1 if Broker.data["table_state"] == 1 else 0
 
 	$AnimationPlayer.play("in")
 	yield($AnimationPlayer, "animation_finished")

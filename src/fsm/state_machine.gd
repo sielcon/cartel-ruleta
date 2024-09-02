@@ -35,7 +35,7 @@ const states = [
 	],
 ]
 
-enum Skin {
+enum UISkin {
 	skin_1,
 	skin_2,
 	skin_3,
@@ -43,7 +43,7 @@ enum Skin {
 }
 
 
-export (Skin) var skin
+export (UISkin) var skin
 export var next := -1
 
 # Debug controls
@@ -54,7 +54,7 @@ var current: Node
 var old: Node
 var thread: Thread
 var next_scene: PackedScene
-var bets_closed := false
+var just_spinned := false
 
 
 func _ready():
@@ -185,13 +185,12 @@ func _on_broker_connected(_reason_code):
 func _on_broker_data_updated():
 	var has_info = Broker.data.has("table_state") and Broker.data.has("skin")
 	if has_info:
-		var previous_state = bets_closed
 		skin = Broker.data.get("skin", 0)
-		bets_closed = Broker.data["table_state"] != 0
-		if previous_state and !bets_closed:
+		if Broker.data["table_state"] == 2:
 			switch_state(3)
 			$Timer.stop()
 			next = -1 # reset screen counter
+			just_spinned = true
 
 		if not is_instance_valid(current):
 			next = 0
@@ -200,7 +199,7 @@ func _on_broker_data_updated():
 	$Overlay/NoInfo.visible = !has_info
 
 	var show_overlay = false
-	if Broker.data.has("openTime") and Broker.data["openTime"]["left"] > 0:
+	if Broker.data["table_state"] == 3:
 		if Broker.data["openTime"]["limit"] < Broker.data["openTime"]["left"]:
 			var hours_left = floor(Broker.data["openTime"]["left"] / 3600.0)
 			var minutes_left = floor(Broker.data["openTime"]["left"] / 60.0)
