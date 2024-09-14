@@ -184,7 +184,8 @@ func _on_broker_connected(_reason_code):
 
 func _on_broker_data_updated():
 	var has_info = Broker.data.has("table_state") and Broker.data.has("skin")
-	if has_info:
+	var show_overlay = false
+	if has_info and Broker.data["table_state"] != next:
 		skin = Broker.data.get("skin", 0)
 		if Broker.data["table_state"] == 2:
 			switch_state(3)
@@ -196,25 +197,29 @@ func _on_broker_data_updated():
 			next = 0
 			load_next_scene()
 
+		if Broker.data["table_state"] == 3:
+			if Broker.data["openTime"]["limit"] == 0 and Broker.data["openTime"]["left"] == 0:
+					$Overlay/ClosedTable/Time.hide()
+					$Overlay/ClosedTable/Label.text = """La mesa
+		está cerrada"""
+			else:
+				if Broker.data["openTime"]["limit"] < Broker.data["openTime"]["left"]:
+					var hours_left = floor(Broker.data["openTime"]["left"] / 3600.0)
+					var minutes_left = floor(Broker.data["openTime"]["left"] / 60.0)
+					var seconds_left = Broker.data["openTime"]["left"] - (minutes_left * 60)
+					$Overlay/ClosedTable/Time.text = "%02d:%02d:%02d" % [hours_left, minutes_left, seconds_left]
+					$Overlay/ClosedTable/Label.text = """La mesa
+		comenzará
+		en breve"""
+				else:
+					$Overlay/ClosedTable/Time.hide()
+					$Overlay/ClosedTable/Label.text = """La mesa
+		comenzará
+		proximamente"""
+
+			$Overlay/ClosedTable.show()
+			show_overlay = true
+
 	$Overlay/NoInfo.visible = !has_info
-
-	var show_overlay = false
-	if Broker.data["table_state"] == 3:
-		if Broker.data["openTime"]["limit"] < Broker.data["openTime"]["left"]:
-			var hours_left = floor(Broker.data["openTime"]["left"] / 3600.0)
-			var minutes_left = floor(Broker.data["openTime"]["left"] / 60.0)
-			var seconds_left = Broker.data["openTime"]["left"] - (minutes_left * 60)
-			$Overlay/ClosedTable/Time.text = "%02d:%02d:%02d" % [hours_left, minutes_left, seconds_left]
-			$Overlay/ClosedTable/Label.text = """La mesa
-comenzará
-en breve"""
-		else:
-			$Overlay/ClosedTable/Time.hide()
-			$Overlay/ClosedTable/Label.text = """La mesa
-comenzará
-proximamente"""
-
-		$Overlay/ClosedTable.show()
-		show_overlay = true
 
 	$Overlay.visible = show_overlay or not has_info

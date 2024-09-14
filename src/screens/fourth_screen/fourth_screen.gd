@@ -3,8 +3,6 @@ extends "res://src/fsm/state.gd"
 
 
 func _ready():
-	Broker.connect("data_updated", self, "_on_broker_data_updated")
-
 	if not Engine.editor_hint:
 
 		if not Config.logos["header_big"].empty():

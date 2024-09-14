@@ -1,5 +1,5 @@
 ##
-# Plugin utils 
+# Plugin utils
 ##
 
 extends Node

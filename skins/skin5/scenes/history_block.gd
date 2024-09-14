@@ -15,7 +15,6 @@ var current: String
 
 # Called when the node enters the scene tree for the first time.
 func _ready():
-	update_history_numbers()
 	if not Engine.editor_hint:
 		var updated_history: PoolStringArray
 		updated_history.resize($MarginContainer/VBoxContainer.get_child_count() + 1)
@@ -27,6 +26,11 @@ func _ready():
 
 		set_history(updated_history)
 		next_number = updated_history[0]
+
+		$AnimationPlayer2.play(str(1 + randi() % 3))
+
+	update_history_numbers()
+	set_next_number(history[1])
 
 
 func set_history(v):
@@ -80,7 +84,6 @@ func _animate_next_number(_v):
 			set_next_base("Black")
 
 		$CenterContainer/Number.text = before_last + " "
-		$AnimationPlayer2.play(str(1 + randi() % 3))
 		$AnimationPlayer.play("RESET")
 		$NewNumber.start()
 
@@ -96,4 +99,11 @@ func _on_NewNumber_timeout():
 
 
 func _on_UpdateBigNumber_timeout():
+	set_next_number(history[0])
+
+
+func show_old_number():
+	$MarginContainer.add_constant_override("margin_bottom", -280)
+	$MarginContainer.add_constant_override("margin_top", -50)
+	current = next_number
 	set_next_number(history[0])

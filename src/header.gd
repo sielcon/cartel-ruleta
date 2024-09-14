@@ -79,3 +79,8 @@ func set_chip_value(v):
 		$HBoxContainer/MarginContainer/Chip/Price.text += suffix
 
 		$HBoxContainer/MarginContainer/Chip/Price.update_size()
+
+
+func _on_broker_data_updated():
+	set_mesa_id(Broker.data.get("tableNumber", 8))
+	set_chip_value(Broker.data.get("betConfig", {"chip": 10})["chip"])

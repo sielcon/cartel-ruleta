@@ -26,7 +26,7 @@ func _ready():
 		next_number = updated_history[0]
 
 	update_history_numbers()
-	current = history[-1]
+	current = history[1]
 	update_big_number()
 
 
@@ -69,5 +69,11 @@ func _animate_next_number(_v):
 	$AnimationPlayer.play("RESET")
 
 func _on_update_big_number_timeout():
+	current = next_number
+	update_big_number()
+
+
+func show_old_number():
+	$AnimationPlayer.play("no new number")
 	current = next_number
 	update_big_number()

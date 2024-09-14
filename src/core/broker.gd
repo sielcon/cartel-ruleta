@@ -4,7 +4,7 @@ extends "res://addons/GDPaho/PahoClient.gd"
 signal data_updated
 
 const MQTT_QOS = 0
-onready var MQTT_TOPIC = "sts/s/%s/#" % Config.APP_ID
+onready var MQTT_TOPIC = "sts/%s/s/#" % Config.APP_ID
 
 var _mqtt_data:= []
 var data: Dictionary
@@ -23,7 +23,7 @@ func _ready():
 		broker_port = Config.PORT
 		username = Config.USERNAME
 		password = Config.PASSWORD
-		
+
 		initialize()
 
 
@@ -71,7 +71,7 @@ func _on_PahoClient_connected(_reason_code):
 	_healthcheck_timeout()
 
 func _healthcheck_timeout():
-	publish("sts/c/%s/%s/alive" % [Config.APP_ID, OS.get_unique_id()], \
+	publish("sts/%s/c/%s/alive" % [Config.APP_ID, OS.get_unique_id()], \
 		JSON.print({
 			"status": "OK",
 			"ts": OS.get_system_time_msecs(),
