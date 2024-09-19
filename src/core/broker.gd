@@ -79,7 +79,5 @@ func _healthcheck_timeout():
 
 
 func sort_array_by_value(a, b):
-	if a[1] < b[1]:
-		return true
-	return false
+	return a[1] < b[1]
 

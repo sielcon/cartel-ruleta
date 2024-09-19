@@ -55,6 +55,8 @@ var old: Node
 var thread: Thread
 var next_scene: PackedScene
 var just_spinned := false
+var just_opened := false
+var is_spinning := false
 
 
 func _ready():
@@ -99,6 +101,9 @@ func _input(event):
 
 func load_next_scene():
 #	scene_load(states[skin][next])
+	if thread and thread.is_active():
+		thread.wait_to_finish()
+
 	thread = Thread.new()
 	if thread.start(self, "scene_load", states[skin][next]) != OK:
 		printerr("cant create thread")
@@ -185,40 +190,51 @@ func _on_broker_connected(_reason_code):
 func _on_broker_data_updated():
 	var has_info = Broker.data.has("table_state") and Broker.data.has("skin")
 	var show_overlay = false
-	if has_info and Broker.data["table_state"] != next:
+	if has_info:
 		skin = Broker.data.get("skin", 0)
-		if Broker.data["table_state"] == 2:
-			switch_state(3)
-			$Timer.stop()
-			next = -1 # reset screen counter
-			just_spinned = true
+		match int(Broker.data["table_state"]):
+			0:
+				if just_opened:
+					just_opened = false
+					switch_state(0)
+
+				if is_spinning:
+					just_spinned = true
+					is_spinning = false
+
+			2:
+				if not is_spinning:
+					switch_state(3)
+					$Timer.stop()
+					next = -1 # reset screen counter
+					is_spinning = true
+
+			3:
+				$Timer.stop()
+				next = -1 # reset screen counter
+				just_opened = true
+
+				if Broker.data["openTime"]["limit"] == 0 and Broker.data["openTime"]["left"] == 0:
+						$Overlay/ClosedTable/Time.hide()
+						$Overlay/ClosedTable/Label.text = """La mesa
+			está cerrada"""
+				else:
+					if Broker.data["openTime"]["limit"] < Broker.data["openTime"]["left"]:
+						var hours_left = floor(Broker.data["openTime"]["left"] / 3600.0)
+						var minutes_left = floor(Broker.data["openTime"]["left"] / 60.0)
+						var seconds_left = Broker.data["openTime"]["left"] - (minutes_left * 60)
+						$Overlay/ClosedTable/Time.text = "%02d:%02d:%02d" % [hours_left, minutes_left, seconds_left]
+						$Overlay/ClosedTable/Label.text = "La mesa comenzará en breve"
+					else:
+						$Overlay/ClosedTable/Time.hide()
+						$Overlay/ClosedTable/Label.text = "La mesa comenzará proximamente"
+
+				$Overlay/ClosedTable.show()
+				show_overlay = true
 
 		if not is_instance_valid(current):
 			next = 0
 			load_next_scene()
-
-		if Broker.data["table_state"] == 3:
-			if Broker.data["openTime"]["limit"] == 0 and Broker.data["openTime"]["left"] == 0:
-					$Overlay/ClosedTable/Time.hide()
-					$Overlay/ClosedTable/Label.text = """La mesa
-		está cerrada"""
-			else:
-				if Broker.data["openTime"]["limit"] < Broker.data["openTime"]["left"]:
-					var hours_left = floor(Broker.data["openTime"]["left"] / 3600.0)
-					var minutes_left = floor(Broker.data["openTime"]["left"] / 60.0)
-					var seconds_left = Broker.data["openTime"]["left"] - (minutes_left * 60)
-					$Overlay/ClosedTable/Time.text = "%02d:%02d:%02d" % [hours_left, minutes_left, seconds_left]
-					$Overlay/ClosedTable/Label.text = """La mesa
-		comenzará
-		en breve"""
-				else:
-					$Overlay/ClosedTable/Time.hide()
-					$Overlay/ClosedTable/Label.text = """La mesa
-		comenzará
-		proximamente"""
-
-			$Overlay/ClosedTable.show()
-			show_overlay = true
 
 	$Overlay/NoInfo.visible = !has_info
 
