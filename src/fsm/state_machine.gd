@@ -60,6 +60,7 @@ var is_spinning := false
 
 
 func _ready():
+	$LoadingSpinner.visible = OS.is_debug_build()
 	var cmdline_args = get_cmdline_arguments()
 	if not Engine.editor_hint:
 		if Broker.is_connected_to_broker():
@@ -103,6 +104,8 @@ func load_next_scene():
 #	scene_load(states[skin][next])
 	if thread and thread.is_active():
 		thread.wait_to_finish()
+
+	$LoadingSpinner.raise()
 
 	thread = Thread.new()
 	if thread.start(self, "scene_load", states[skin][next]) != OK:

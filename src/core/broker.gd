@@ -4,7 +4,7 @@ extends "res://addons/GDPaho/PahoClient.gd"
 signal data_updated
 
 const MQTT_QOS = 0
-onready var MQTT_TOPIC = "sts/%s/s/#" % Config.APP_ID
+onready var MQTT_TOPIC = "sts/%s/s/%s/#" % [Config.APP_ID, Config.APP_CLIENT_ID]
 
 var _mqtt_data:= []
 var data: Dictionary
@@ -12,7 +12,7 @@ var data: Dictionary
 
 # Called when the node enters the scene tree for the first time.
 func _ready():
-	printt("Device id", OS.get_unique_id())
+	printt("Device id", Config.APP_CLIENT_ID)
 
 	if Config.HOST != null and Config.PORT != null:
 		connect("connected", self, "_on_PahoClient_connected")
@@ -71,7 +71,7 @@ func _on_PahoClient_connected(_reason_code):
 	_healthcheck_timeout()
 
 func _healthcheck_timeout():
-	publish("sts/%s/c/%s/alive" % [Config.APP_ID, OS.get_unique_id()], \
+	publish("sts/%s/c/%s/alive" % [Config.APP_ID, Config.APP_CLIENT_ID], \
 		JSON.print({
 			"status": "OK",
 			"ts": OS.get_system_time_msecs(),
