@@ -7,31 +7,31 @@ const states = [
 		"res://skins/skin1/screens/first_screen.tscn",
 		"res://skins/skin1/screens/second_screen.tscn",
 		"res://skins/skin1/screens/third_screen.tscn",
-		"res://skins/skin1/screens/fourth_screen.tscn",
+		preload("res://skins/skin1/screens/fourth_screen.tscn"),
 	],
 	[
 		"res://skins/skin2/screens/first_screen.tscn",
 		"res://skins/skin2/screens/second_screen.tscn",
 		"res://skins/skin2/screens/third_screen.tscn",
-		"res://skins/skin2/screens/fourth_screen.tscn",
+		preload("res://skins/skin2/screens/fourth_screen.tscn"),
 	],
 	[
 		"res://skins/skin3/screens/first_screen.tscn",
 		"res://skins/skin3/screens/second_screen.tscn",
 		"res://skins/skin3/screens/third_screen.tscn",
-		"res://skins/skin3/screens/fourth_screen.tscn",
+		preload("res://skins/skin3/screens/fourth_screen.tscn"),
 	],
 	[
 		"res://skins/skin4/screens/first_screen.tscn",
 		"res://skins/skin4/screens/second_screen.tscn",
 		"res://skins/skin4/screens/third_screen.tscn",
-		"res://skins/skin4/screens/fourth_screen.tscn",
+		preload("res://skins/skin4/screens/fourth_screen.tscn"),
 	],
 	[
 		"res://skins/skin5/screens/first_screen.tscn",
 		"res://skins/skin5/screens/second_screen.tscn",
 		"res://skins/skin5/screens/third_screen.tscn",
-		"res://skins/skin5/screens/fourth_screen.tscn",
+		preload("res://skins/skin5/screens/fourth_screen.tscn"),
 	],
 ]
 
@@ -105,11 +105,15 @@ func load_next_scene():
 	if thread and thread.is_active():
 		thread.wait_to_finish()
 
-	$LoadingSpinner.raise()
-
-	thread = Thread.new()
-	if thread.start(self, "scene_load", states[skin][next]) != OK:
-		printerr("cant create thread")
+	match typeof(states[skin][next]):
+		TYPE_STRING:
+			$LoadingSpinner.raise()
+			thread = Thread.new()
+			if thread.start(self, "scene_load", states[skin][next]) != OK:
+				printerr("cant create thread")
+		TYPE_OBJECT:
+			next_scene = states[skin][next]
+			enter_state()
 
 
 func scene_load(path):
