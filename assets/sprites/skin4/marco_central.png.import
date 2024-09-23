@@ -2,19 +2,21 @@
 
 importer="texture"
 type="StreamTexture"
-path="res://.import/marco_central.png-1d426e0a0e492f737458a71a834dfcbc.stex"
+path.s3tc="res://.import/marco_central.png-1d426e0a0e492f737458a71a834dfcbc.s3tc.stex"
+path.etc2="res://.import/marco_central.png-1d426e0a0e492f737458a71a834dfcbc.etc2.stex"
 metadata={
-"vram_texture": false
+"imported_formats": [ "s3tc", "etc2" ],
+"vram_texture": true
 }
 
 [deps]
 
 source_file="res://assets/sprites/skin4/marco_central.png"
-dest_files=[ "res://.import/marco_central.png-1d426e0a0e492f737458a71a834dfcbc.stex" ]
+dest_files=[ "res://.import/marco_central.png-1d426e0a0e492f737458a71a834dfcbc.s3tc.stex", "res://.import/marco_central.png-1d426e0a0e492f737458a71a834dfcbc.etc2.stex" ]
 
 [params]
 
-compress/mode=0
+compress/mode=2
 compress/lossy_quality=0.7
 compress/hdr_mode=0
 compress/bptc_ldr=0
@@ -31,5 +33,5 @@ process/invert_color=false
 process/normal_map_invert_y=false
 stream=false
 size_limit=0
-detect_3d=true
+detect_3d=false
 svg/scale=1.0
