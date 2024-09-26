@@ -35,12 +35,14 @@ var board_textures = [
 # Called when the node enters the scene tree for the first time.
 func _ready():
 	if not Engine.editor_hint:
-		cold_values.resize(MQTT_SAMPLES_LENGTH)
-		hot_values.resize(MQTT_SAMPLES_LENGTH)
-		for i in range(MQTT_SAMPLES_LENGTH):
-			cold_values[i] = String(Broker.data["statistics"][i][0])
-			hot_values[i] = String(Broker.data["statistics"] \
-				[Broker.data["statistics"].size() - i - 1][0])
+		cold_values = Broker.data["historicalStatistics"]["cold"].slice(0, MQTT_SAMPLES_LENGTH)
+		hot_values = Broker.data["historicalStatistics"]["hot"].slice(0, MQTT_SAMPLES_LENGTH)
+#		cold_values.resize(MQTT_SAMPLES_LENGTH)
+#		hot_values.resize(MQTT_SAMPLES_LENGTH)
+#		for i in range(MQTT_SAMPLES_LENGTH):
+#			cold_values[i] = String(Broker.data["statistics"][i][0])
+#			hot_values[i] = String(Broker.data["statistics"] \
+#				[Broker.data["statistics"].size() - i - 1][0])
 		set_board_type(Broker.data["roulette_type"])
 
 	# Just in case
