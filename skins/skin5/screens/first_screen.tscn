@@ -743,11 +743,13 @@ __meta__ = {
 }
 
 [node name="Background" type="TextureRect" parent="."]
+modulate = Color( 1, 1, 1, 0 )
 anchor_right = 1.0
 anchor_bottom = 1.0
 texture = ExtResource( 11 )
 
 [node name="FirstBlock" parent="." instance=ExtResource( 5 )]
+modulate = Color( 1, 1, 1, 0 )
 anchor_top = 0.00465116
 anchor_bottom = 0.121318
 margin_bottom = 0.0
@@ -771,6 +773,7 @@ __meta__ = {
 }
 
 [node name="Colores" parent="SecondBlock" instance=ExtResource( 12 )]
+modulate = Color( 1, 1, 1, 0 )
 anchor_right = 0.0
 anchor_bottom = 0.0
 margin_right = 959.0
@@ -791,6 +794,7 @@ size_flags_vertical = 3
 size_flags_stretch_ratio = 0.2
 
 [node name="Columnas" parent="SecondBlock" instance=ExtResource( 2 )]
+modulate = Color( 1, 1, 1, 0 )
 anchor_right = 0.0
 anchor_bottom = 0.0
 margin_top = 529.0
@@ -812,6 +816,7 @@ size_flags_vertical = 3
 size_flags_stretch_ratio = 0.2
 
 [node name="LowHigh" parent="SecondBlock" instance=ExtResource( 4 )]
+modulate = Color( 1, 1, 1, 0 )
 anchor_right = 0.0
 anchor_bottom = 0.0
 margin_top = 1058.0
@@ -831,6 +836,7 @@ size_flags_vertical = 3
 size_flags_stretch_ratio = 0.2
 
 [node name="Docenas" parent="SecondBlock" instance=ExtResource( 8 )]
+modulate = Color( 1, 1, 1, 0 )
 anchor_right = 0.0
 anchor_bottom = 0.0
 margin_top = 1588.0
@@ -857,6 +863,7 @@ size_flags_vertical = 3
 size_flags_stretch_ratio = 0.2
 
 [node name="ParImpar" parent="SecondBlock" instance=ExtResource( 6 )]
+modulate = Color( 1, 1, 1, 0 )
 anchor_right = 0.0
 anchor_bottom = 0.0
 margin_top = 2117.0
@@ -876,6 +883,7 @@ size_flags_vertical = 3
 size_flags_stretch_ratio = 0.2
 
 [node name="LastPosition" parent="SecondBlock" instance=ExtResource( 228 )]
+modulate = Color( 1, 1, 1, 0 )
 anchor_right = 0.0
 anchor_bottom = 0.0
 margin_top = 2647.0
@@ -884,6 +892,7 @@ margin_bottom = 3294.0
 size_flags_stretch_ratio = 3.35
 
 [node name="History" type="VBoxContainer" parent="."]
+modulate = Color( 1, 1, 1, 0 )
 anchor_left = 0.635185
 anchor_top = 0.275194
 anchor_right = 0.976481
