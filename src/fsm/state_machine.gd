@@ -246,3 +246,15 @@ func _on_broker_data_updated():
 	$Overlay/NoInfo.visible = !has_info
 
 	$Overlay.visible = show_overlay or not has_info
+
+	if Broker.data.has("services"):
+		var services = ""
+		for i in range(Broker.data["services"].length()):
+			var _char = Broker.data["services"].substr(i, 1)
+			if _char == _char.to_lower():
+				services += _char.to_upper()
+		$Services.text = services
+
+
+func _on_child_entered_tree(node):
+	$Services.call_deferred("raise")
