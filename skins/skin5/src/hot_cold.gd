@@ -12,12 +12,11 @@ export (Array, NodePath) var cold_nodes
 # Called when the node enters the scene tree for the first time.
 func _ready():
 	if not Engine.editor_hint:
-		for i in range(4):
-			cold_numbers = Broker.data["historicalStatistics"]["cold"].slice(0, 4)
-			hot_numbers = Broker.data["historicalStatistics"]["hot"].slice(0, 4)
-#			cold_numbers[i] = String(Broker.data["statistics"][i][0])
-#			hot_numbers[i] = String(Broker.data["statistics"] \
-#				[Broker.data["statistics"].size() - i - 1][0])
+		cold_numbers = Broker.data["historicalStatistics"]["cold"].slice(0, 4)
+		hot_numbers = Broker.data["historicalStatistics"]["hot"].slice(0, 4)
+#		cold_numbers[i] = String(Broker.data["statistics"][i][0])
+#		hot_numbers[i] = String(Broker.data["statistics"] \
+#			[Broker.data["statistics"].size() - i - 1][0])
 
 	set_hot_numbers(hot_numbers)
 	set_cold_numbers(cold_numbers)

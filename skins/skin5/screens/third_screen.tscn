@@ -225,8 +225,8 @@ __meta__ = {
 }
 hot_numbers = PoolStringArray( "00", "15", "20", "3" )
 cold_numbers = PoolStringArray( "1", "36", "24", "19" )
-hot_nodes = [ NodePath("Label"), NodePath("Label2"), NodePath("Label3"), NodePath("Label4") ]
-cold_nodes = [ NodePath("Label5"), NodePath("Label6"), NodePath("Label7"), NodePath("Label8") ]
+hot_nodes = [ NodePath("Label5"), NodePath("Label6"), NodePath("Label7"), NodePath("Label8") ]
+cold_nodes = [ NodePath("Label"), NodePath("Label2"), NodePath("Label3"), NodePath("Label4") ]
 
 [node name="Label" type="Label" parent="CentralFrame/Numbers"]
 anchor_left = 0.00220022
