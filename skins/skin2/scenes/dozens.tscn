@@ -1,4 +1,4 @@
-[gd_scene load_steps=10 format=2]
+[gd_scene load_steps=11 format=2]
 
 [ext_resource path="res://skins/skin1/scenes/dozens.tscn" type="PackedScene" id=1]
 [ext_resource path="res://assets/fonts/bitmap/skin2/ArialRoundedMTBold_120/ArialRoundedMTBold_120.fnt" type="BitmapFont" id=2]
@@ -9,6 +9,7 @@
 [ext_resource path="res://assets/sprites/skin2/skin2_doc2_b.png" type="Texture" id=7]
 [ext_resource path="res://assets/fonts/bitmap/skin2/ArialRoundedMTBold_130/ArialRoundedMTBold_130.fnt" type="BitmapFont" id=8]
 [ext_resource path="res://assets/fonts/bitmap/skin2/ArialRoundedMTBold_110/ArialRoundedMTBold_110.fnt" type="BitmapFont" id=9]
+[ext_resource path="res://assets/fonts/bitmap/skin2/ArialRoundedMTBold_92/round 92.fnt" type="BitmapFont" id=10]
 
 [node name="Docenas" instance=ExtResource( 1 )]
 margin_right = -240.0
@@ -23,7 +24,7 @@ valign = 0
 __meta__ = {
 "_editor_description_": ""
 }
-fonts = [ ExtResource( 8 ), ExtResource( 2 ), ExtResource( 9 ) ]
+fonts = [ ExtResource( 8 ), ExtResource( 2 ), ExtResource( 9 ), ExtResource( 10 ) ]
 
 [node name="ColumnsProgressCeleste" parent="." index="1"]
 margin_top = 167.0
