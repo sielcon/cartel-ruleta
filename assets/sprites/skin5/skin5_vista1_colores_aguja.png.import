@@ -3,16 +3,16 @@
 importer="texture"
 type="StreamTexture"
 path.s3tc="res://.import/skin5_vista1_colores_aguja.png-9f2bbf7364a1affcc3ad97ca73286627.s3tc.stex"
-path.etc2="res://.import/skin5_vista1_colores_aguja.png-9f2bbf7364a1affcc3ad97ca73286627.etc2.stex"
+path.etc="res://.import/skin5_vista1_colores_aguja.png-9f2bbf7364a1affcc3ad97ca73286627.etc.stex"
 metadata={
-"imported_formats": [ "s3tc", "etc2" ],
+"imported_formats": [ "s3tc", "etc" ],
 "vram_texture": true
 }
 
 [deps]
 
 source_file="res://assets/sprites/skin5/skin5_vista1_colores_aguja.png"
-dest_files=[ "res://.import/skin5_vista1_colores_aguja.png-9f2bbf7364a1affcc3ad97ca73286627.s3tc.stex", "res://.import/skin5_vista1_colores_aguja.png-9f2bbf7364a1affcc3ad97ca73286627.etc2.stex" ]
+dest_files=[ "res://.import/skin5_vista1_colores_aguja.png-9f2bbf7364a1affcc3ad97ca73286627.s3tc.stex", "res://.import/skin5_vista1_colores_aguja.png-9f2bbf7364a1affcc3ad97ca73286627.etc.stex" ]
 
 [params]
 

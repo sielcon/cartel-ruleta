@@ -3,16 +3,16 @@
 importer="texture"
 type="StreamTexture"
 path.s3tc="res://.import/center_bottom_celeste.png-c4062a2f726a3e14ebf7f9aa8fcfc86b.s3tc.stex"
-path.etc2="res://.import/center_bottom_celeste.png-c4062a2f726a3e14ebf7f9aa8fcfc86b.etc2.stex"
+path.etc="res://.import/center_bottom_celeste.png-c4062a2f726a3e14ebf7f9aa8fcfc86b.etc.stex"
 metadata={
-"imported_formats": [ "s3tc", "etc2" ],
+"imported_formats": [ "s3tc", "etc" ],
 "vram_texture": true
 }
 
 [deps]
 
 source_file="res://assets/sprites/skin1/center_bottom_celeste.png"
-dest_files=[ "res://.import/center_bottom_celeste.png-c4062a2f726a3e14ebf7f9aa8fcfc86b.s3tc.stex", "res://.import/center_bottom_celeste.png-c4062a2f726a3e14ebf7f9aa8fcfc86b.etc2.stex" ]
+dest_files=[ "res://.import/center_bottom_celeste.png-c4062a2f726a3e14ebf7f9aa8fcfc86b.s3tc.stex", "res://.import/center_bottom_celeste.png-c4062a2f726a3e14ebf7f9aa8fcfc86b.etc.stex" ]
 
 [params]
 

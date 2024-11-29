@@ -68,10 +68,10 @@ func set_chip_value(v):
 
 		if v >= pow(10, 6):
 			new_v = v / pow(10, 6)
-			suffix = " M"
+			suffix = " MM"
 		elif v >= pow(10, 3):
 			new_v = v / pow(10, 3)
-			suffix = " K"
+			suffix = " M"
 
 		if new_v > 10:
 			$HBoxContainer/MarginContainer/Chip/Price.text = "$%d" % new_v

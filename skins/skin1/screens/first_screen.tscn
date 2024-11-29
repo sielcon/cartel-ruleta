@@ -166,10 +166,6 @@ anchor_right = 0.0
 anchor_bottom = 0.0
 margin_right = 840.0
 margin_bottom = 361.0
-min_value = 50
-red_value = 50
-green_value = 3
-black_value = 47
 tween_duration = 2.0
 tween_delay = 1.0
 
@@ -186,9 +182,6 @@ anchor_bottom = 0.0
 margin_top = 462.0
 margin_right = 840.0
 margin_bottom = 1025.0
-first_value = 38
-second_value = 29
-third_value = 33
 tween_duration = 2.0
 tween_delay = 1.0
 

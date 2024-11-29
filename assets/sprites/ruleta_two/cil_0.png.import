@@ -3,16 +3,16 @@
 importer="texture"
 type="StreamTexture"
 path.s3tc="res://.import/cil_0.png-3a2fc49f4e083d9eee3f87ead204314d.s3tc.stex"
-path.etc2="res://.import/cil_0.png-3a2fc49f4e083d9eee3f87ead204314d.etc2.stex"
+path.etc="res://.import/cil_0.png-3a2fc49f4e083d9eee3f87ead204314d.etc.stex"
 metadata={
-"imported_formats": [ "s3tc", "etc2" ],
+"imported_formats": [ "s3tc", "etc" ],
 "vram_texture": true
 }
 
 [deps]
 
 source_file="res://assets/sprites/ruleta_two/cil_0.png"
-dest_files=[ "res://.import/cil_0.png-3a2fc49f4e083d9eee3f87ead204314d.s3tc.stex", "res://.import/cil_0.png-3a2fc49f4e083d9eee3f87ead204314d.etc2.stex" ]
+dest_files=[ "res://.import/cil_0.png-3a2fc49f4e083d9eee3f87ead204314d.s3tc.stex", "res://.import/cil_0.png-3a2fc49f4e083d9eee3f87ead204314d.etc.stex" ]
 
 [params]
 

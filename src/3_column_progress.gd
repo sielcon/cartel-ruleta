@@ -13,9 +13,24 @@ export (float, 0, 120) var tween_duration
 export (float, 0, 120) var tween_delay
 export (bool) var tween_values setget _tween_values
 
+export (float, EASE) var ease_curve = 1.0 setget set_ease_curve
+
+
 # Called when the node enters the scene tree for the first time.
 func _ready():
 	connect("item_rect_changed", self, "on_item_rect_changed")
+
+
+func set_ease_curve(v: float):
+	ease_curve = v
+
+	update_values()
+
+
+func update_values():
+	set_first_value(first_value)
+	set_second_value(second_value)
+	set_third_value(third_value)
 
 
 func set_first_value(v: int):
@@ -35,10 +50,10 @@ func set_third_value(v: int):
 
 func update_value(column, value):
 	if has_node(column):
-		var column_node = get_node(column)
 		var height_ratio = rect_size.y / ProjectSettings.get("display/window/size/height")
 		if height_ratio > 0.0:
-			var value01 = value / 100.0
+			var value01 = ease(value / 100.0, ease_curve)
+			var column_node = get_node(column)
 			column_node.get_node("Control").size_flags_stretch_ratio = (1 - value01) * height_ratio
 			column_node.get_node("Center").size_flags_stretch_ratio = value01 / height_ratio
 			column_node.get_node("Center/Label").text = String(value) + "%"

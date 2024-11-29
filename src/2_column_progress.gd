@@ -14,10 +14,23 @@ export (float, 0, 120) var tween_duration
 export (float, 0, 120) var tween_delay
 export (bool) var tween_values setget _tween_values
 
+export (float, EASE) var ease_curve = 1.0 setget set_ease_curve
+
 
 # Called when the node enters the scene tree for the first time.
 func _ready():
 	pass
+
+
+func set_ease_curve(v: float):
+	ease_curve = v
+
+	update_values()
+
+
+func update_values():
+	set_first_value(first_value)
+	set_second_value(second_value)
 
 
 func set_first_value(v: int):
@@ -33,7 +46,7 @@ func set_second_value(v: int):
 func update_value(group, value):
 	if has_node(group):
 		var group_node = get_node(group)
-		group_node.size_flags_stretch_ratio = max(value / 100.0, min_value / 100.0)
+		group_node.size_flags_stretch_ratio = max(ease(value / 100.0, ease_curve), min_value / 100.0)
 		group_node.get_node("Label").text = String(value) + "%"
 
 

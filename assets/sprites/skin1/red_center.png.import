@@ -3,16 +3,16 @@
 importer="texture"
 type="StreamTexture"
 path.s3tc="res://.import/red_center.png-193bf570e975d51b493928ee6e6b6618.s3tc.stex"
-path.etc2="res://.import/red_center.png-193bf570e975d51b493928ee6e6b6618.etc2.stex"
+path.etc="res://.import/red_center.png-193bf570e975d51b493928ee6e6b6618.etc.stex"
 metadata={
-"imported_formats": [ "s3tc", "etc2" ],
+"imported_formats": [ "s3tc", "etc" ],
 "vram_texture": true
 }
 
 [deps]
 
 source_file="res://assets/sprites/skin1/red_center.png"
-dest_files=[ "res://.import/red_center.png-193bf570e975d51b493928ee6e6b6618.s3tc.stex", "res://.import/red_center.png-193bf570e975d51b493928ee6e6b6618.etc2.stex" ]
+dest_files=[ "res://.import/red_center.png-193bf570e975d51b493928ee6e6b6618.s3tc.stex", "res://.import/red_center.png-193bf570e975d51b493928ee6e6b6618.etc.stex" ]
 
 [params]
 

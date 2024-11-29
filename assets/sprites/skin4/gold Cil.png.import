@@ -3,16 +3,16 @@
 importer="texture"
 type="StreamTexture"
 path.s3tc="res://.import/gold Cil.png-bde1349ab54d1a67f30e9fa475db24b0.s3tc.stex"
-path.etc2="res://.import/gold Cil.png-bde1349ab54d1a67f30e9fa475db24b0.etc2.stex"
+path.etc="res://.import/gold Cil.png-bde1349ab54d1a67f30e9fa475db24b0.etc.stex"
 metadata={
-"imported_formats": [ "s3tc", "etc2" ],
+"imported_formats": [ "s3tc", "etc" ],
 "vram_texture": true
 }
 
 [deps]
 
 source_file="res://assets/sprites/skin4/gold Cil.png"
-dest_files=[ "res://.import/gold Cil.png-bde1349ab54d1a67f30e9fa475db24b0.s3tc.stex", "res://.import/gold Cil.png-bde1349ab54d1a67f30e9fa475db24b0.etc2.stex" ]
+dest_files=[ "res://.import/gold Cil.png-bde1349ab54d1a67f30e9fa475db24b0.s3tc.stex", "res://.import/gold Cil.png-bde1349ab54d1a67f30e9fa475db24b0.etc.stex" ]
 
 [params]
 

@@ -3,16 +3,16 @@
 importer="texture"
 type="StreamTexture"
 path.s3tc="res://.import/odd_right_green.png-af591473d695fbac38e4b8a16f95d262.s3tc.stex"
-path.etc2="res://.import/odd_right_green.png-af591473d695fbac38e4b8a16f95d262.etc2.stex"
+path.etc="res://.import/odd_right_green.png-af591473d695fbac38e4b8a16f95d262.etc.stex"
 metadata={
-"imported_formats": [ "s3tc", "etc2" ],
+"imported_formats": [ "s3tc", "etc" ],
 "vram_texture": true
 }
 
 [deps]
 
 source_file="res://assets/sprites/skin1/odd_right_green.png"
-dest_files=[ "res://.import/odd_right_green.png-af591473d695fbac38e4b8a16f95d262.s3tc.stex", "res://.import/odd_right_green.png-af591473d695fbac38e4b8a16f95d262.etc2.stex" ]
+dest_files=[ "res://.import/odd_right_green.png-af591473d695fbac38e4b8a16f95d262.s3tc.stex", "res://.import/odd_right_green.png-af591473d695fbac38e4b8a16f95d262.etc.stex" ]
 
 [params]
 

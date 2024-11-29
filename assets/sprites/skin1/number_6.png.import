@@ -3,16 +3,16 @@
 importer="texture"
 type="StreamTexture"
 path.s3tc="res://.import/number_6.png-bdd885e870cf696631ce9e884c5febaf.s3tc.stex"
-path.etc2="res://.import/number_6.png-bdd885e870cf696631ce9e884c5febaf.etc2.stex"
+path.etc="res://.import/number_6.png-bdd885e870cf696631ce9e884c5febaf.etc.stex"
 metadata={
-"imported_formats": [ "s3tc", "etc2" ],
+"imported_formats": [ "s3tc", "etc" ],
 "vram_texture": true
 }
 
 [deps]
 
 source_file="res://assets/sprites/skin1/number_6.png"
-dest_files=[ "res://.import/number_6.png-bdd885e870cf696631ce9e884c5febaf.s3tc.stex", "res://.import/number_6.png-bdd885e870cf696631ce9e884c5febaf.etc2.stex" ]
+dest_files=[ "res://.import/number_6.png-bdd885e870cf696631ce9e884c5febaf.s3tc.stex", "res://.import/number_6.png-bdd885e870cf696631ce9e884c5febaf.etc.stex" ]
 
 [params]
 

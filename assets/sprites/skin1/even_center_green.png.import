@@ -3,16 +3,16 @@
 importer="texture"
 type="StreamTexture"
 path.s3tc="res://.import/even_center_green.png-0545b0c1d34fca9afb68f8ba01dd3da2.s3tc.stex"
-path.etc2="res://.import/even_center_green.png-0545b0c1d34fca9afb68f8ba01dd3da2.etc2.stex"
+path.etc="res://.import/even_center_green.png-0545b0c1d34fca9afb68f8ba01dd3da2.etc.stex"
 metadata={
-"imported_formats": [ "s3tc", "etc2" ],
+"imported_formats": [ "s3tc", "etc" ],
 "vram_texture": true
 }
 
 [deps]
 
 source_file="res://assets/sprites/skin1/even_center_green.png"
-dest_files=[ "res://.import/even_center_green.png-0545b0c1d34fca9afb68f8ba01dd3da2.s3tc.stex", "res://.import/even_center_green.png-0545b0c1d34fca9afb68f8ba01dd3da2.etc2.stex" ]
+dest_files=[ "res://.import/even_center_green.png-0545b0c1d34fca9afb68f8ba01dd3da2.s3tc.stex", "res://.import/even_center_green.png-0545b0c1d34fca9afb68f8ba01dd3da2.etc.stex" ]
 
 [params]
 

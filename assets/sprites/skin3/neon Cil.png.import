@@ -3,16 +3,16 @@
 importer="texture"
 type="StreamTexture"
 path.s3tc="res://.import/neon Cil.png-c4ba14ff27244d1b85b01e199c3e8b16.s3tc.stex"
-path.etc2="res://.import/neon Cil.png-c4ba14ff27244d1b85b01e199c3e8b16.etc2.stex"
+path.etc="res://.import/neon Cil.png-c4ba14ff27244d1b85b01e199c3e8b16.etc.stex"
 metadata={
-"imported_formats": [ "s3tc", "etc2" ],
+"imported_formats": [ "s3tc", "etc" ],
 "vram_texture": true
 }
 
 [deps]
 
 source_file="res://assets/sprites/skin3/neon Cil.png"
-dest_files=[ "res://.import/neon Cil.png-c4ba14ff27244d1b85b01e199c3e8b16.s3tc.stex", "res://.import/neon Cil.png-c4ba14ff27244d1b85b01e199c3e8b16.etc2.stex" ]
+dest_files=[ "res://.import/neon Cil.png-c4ba14ff27244d1b85b01e199c3e8b16.s3tc.stex", "res://.import/neon Cil.png-c4ba14ff27244d1b85b01e199c3e8b16.etc.stex" ]
 
 [params]
 

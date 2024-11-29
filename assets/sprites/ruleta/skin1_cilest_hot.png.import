@@ -3,16 +3,16 @@
 importer="texture"
 type="StreamTexture"
 path.s3tc="res://.import/skin1_cilest_hot.png-37b5c2142e90f87917978265b3ce450a.s3tc.stex"
-path.etc2="res://.import/skin1_cilest_hot.png-37b5c2142e90f87917978265b3ce450a.etc2.stex"
+path.etc="res://.import/skin1_cilest_hot.png-37b5c2142e90f87917978265b3ce450a.etc.stex"
 metadata={
-"imported_formats": [ "s3tc", "etc2" ],
+"imported_formats": [ "s3tc", "etc" ],
 "vram_texture": true
 }
 
 [deps]
 
 source_file="res://assets/sprites/ruleta/skin1_cilest_hot.png"
-dest_files=[ "res://.import/skin1_cilest_hot.png-37b5c2142e90f87917978265b3ce450a.s3tc.stex", "res://.import/skin1_cilest_hot.png-37b5c2142e90f87917978265b3ce450a.etc2.stex" ]
+dest_files=[ "res://.import/skin1_cilest_hot.png-37b5c2142e90f87917978265b3ce450a.s3tc.stex", "res://.import/skin1_cilest_hot.png-37b5c2142e90f87917978265b3ce450a.etc.stex" ]
 
 [params]
 

@@ -3,16 +3,16 @@
 importer="texture"
 type="StreamTexture"
 path.s3tc="res://.import/LOGO superior melicue_vista sorteo.png-294da5982114cc9ec7cdcef9d7ead1fd.s3tc.stex"
-path.etc2="res://.import/LOGO superior melicue_vista sorteo.png-294da5982114cc9ec7cdcef9d7ead1fd.etc2.stex"
+path.etc="res://.import/LOGO superior melicue_vista sorteo.png-294da5982114cc9ec7cdcef9d7ead1fd.etc.stex"
 metadata={
-"imported_formats": [ "s3tc", "etc2" ],
+"imported_formats": [ "s3tc", "etc" ],
 "vram_texture": true
 }
 
 [deps]
 
 source_file="res://assets/sprites/LOGO superior melicue_vista sorteo.png"
-dest_files=[ "res://.import/LOGO superior melicue_vista sorteo.png-294da5982114cc9ec7cdcef9d7ead1fd.s3tc.stex", "res://.import/LOGO superior melicue_vista sorteo.png-294da5982114cc9ec7cdcef9d7ead1fd.etc2.stex" ]
+dest_files=[ "res://.import/LOGO superior melicue_vista sorteo.png-294da5982114cc9ec7cdcef9d7ead1fd.s3tc.stex", "res://.import/LOGO superior melicue_vista sorteo.png-294da5982114cc9ec7cdcef9d7ead1fd.etc.stex" ]
 
 [params]
 

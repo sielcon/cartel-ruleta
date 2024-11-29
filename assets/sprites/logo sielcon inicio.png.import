@@ -3,16 +3,16 @@
 importer="texture"
 type="StreamTexture"
 path.s3tc="res://.import/logo sielcon inicio.png-5acf27d6e2b70d3e3a9cdc47204df24a.s3tc.stex"
-path.etc2="res://.import/logo sielcon inicio.png-5acf27d6e2b70d3e3a9cdc47204df24a.etc2.stex"
+path.etc="res://.import/logo sielcon inicio.png-5acf27d6e2b70d3e3a9cdc47204df24a.etc.stex"
 metadata={
-"imported_formats": [ "s3tc", "etc2" ],
+"imported_formats": [ "s3tc", "etc" ],
 "vram_texture": true
 }
 
 [deps]
 
 source_file="res://assets/sprites/logo sielcon inicio.png"
-dest_files=[ "res://.import/logo sielcon inicio.png-5acf27d6e2b70d3e3a9cdc47204df24a.s3tc.stex", "res://.import/logo sielcon inicio.png-5acf27d6e2b70d3e3a9cdc47204df24a.etc2.stex" ]
+dest_files=[ "res://.import/logo sielcon inicio.png-5acf27d6e2b70d3e3a9cdc47204df24a.s3tc.stex", "res://.import/logo sielcon inicio.png-5acf27d6e2b70d3e3a9cdc47204df24a.etc.stex" ]
 
 [params]
 

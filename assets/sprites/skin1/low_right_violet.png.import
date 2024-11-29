@@ -3,16 +3,16 @@
 importer="texture"
 type="StreamTexture"
 path.s3tc="res://.import/low_right_violet.png-d9f701a5eed7dada1918109bbfb57b14.s3tc.stex"
-path.etc2="res://.import/low_right_violet.png-d9f701a5eed7dada1918109bbfb57b14.etc2.stex"
+path.etc="res://.import/low_right_violet.png-d9f701a5eed7dada1918109bbfb57b14.etc.stex"
 metadata={
-"imported_formats": [ "s3tc", "etc2" ],
+"imported_formats": [ "s3tc", "etc" ],
 "vram_texture": true
 }
 
 [deps]
 
 source_file="res://assets/sprites/skin1/low_right_violet.png"
-dest_files=[ "res://.import/low_right_violet.png-d9f701a5eed7dada1918109bbfb57b14.s3tc.stex", "res://.import/low_right_violet.png-d9f701a5eed7dada1918109bbfb57b14.etc2.stex" ]
+dest_files=[ "res://.import/low_right_violet.png-d9f701a5eed7dada1918109bbfb57b14.s3tc.stex", "res://.import/low_right_violet.png-d9f701a5eed7dada1918109bbfb57b14.etc.stex" ]
 
 [params]
 
