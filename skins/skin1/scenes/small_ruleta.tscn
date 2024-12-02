@@ -32,7 +32,6 @@ stretch_mode = 6
 visible = false
 anchor_right = 1.0
 anchor_bottom = 1.0
-rect_rotation = 113.684
 rect_pivot_offset = Vector2( 540, 1290 )
 texture = ExtResource( 3 )
 expand = true
@@ -41,6 +40,7 @@ stretch_mode = 6
 [node name="Needles" type="Control" parent="."]
 anchor_right = 1.0
 anchor_bottom = 1.0
+rect_pivot_offset = Vector2( 540, 1290 )
 
 [node name="Table" type="TextureRect" parent="."]
 anchor_right = 1.0

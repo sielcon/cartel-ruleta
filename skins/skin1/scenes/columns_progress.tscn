@@ -33,7 +33,7 @@ script = ExtResource( 2 )
 first_column = NodePath("ColumnsProgressYellow/LeftColumn")
 second_column = NodePath("ColumnsProgressYellow/CenterColumn")
 third_column = NodePath("ColumnsProgressYellow/RightColumn")
-ease_curve = 5.0
+ease_curve = 1.1
 
 [node name="Columns" type="Label" parent="."]
 margin_right = 1080.0

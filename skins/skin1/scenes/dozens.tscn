@@ -38,6 +38,7 @@ script = ExtResource( 12 )
 first_column = NodePath("ColumnsProgressCeleste/LeftColumn")
 second_column = NodePath("ColumnsProgressCeleste/CenterColumn")
 third_column = NodePath("ColumnsProgressCeleste/RightColumn")
+ease_curve = 1.1
 
 [node name="Dozens" type="Label" parent="."]
 margin_right = 1080.0
