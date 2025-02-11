@@ -13,6 +13,18 @@ var USERNAME
 var PASSWORD
 var SCREEN_TIMEOUT
 
+
+# DEBERIA SACAR ESTOS EN EL FUTURO
+var CHIP_VALUES = []
+var CHIP_VALUES_2 = []
+var MIN_BET_VALUES = []
+var MAX_BET_VALUES = []
+var paytable_index = -1
+var paytable_index_2 = 0
+
+var CURRENCIES = []
+
+
 var logos = {
 	"header_big"	: "",
 	"header_small"	: "",
@@ -59,9 +71,17 @@ func _ready():
 		videos["screen3"] = config.get_value("videos", "1_1", [])
 
 	if config.has_section("logos"):
-		logos["header_big"]		= config.get_value("logos", "header_big", "")
+		logos["header_big"] 	= config.get_value("logos", "header_big", "")
 		logos["header_small"]	= config.get_value("logos", "header_small", "")
-		logos["screen"]			= config.get_value("logos", "screen", "")
+		logos["screen"] 		= config.get_value("logos", "screen", "")
+
+
+	if config.has_section("paytable"):
+		CHIP_VALUES = config.get_value("paytable", "chip_values_0", [])
+		CHIP_VALUES_2 = config.get_value("paytable", "chip_values_1", [])
+		MIN_BET_VALUES = config.get_value("paytable", "min_bet_values", [])
+		MAX_BET_VALUES = config.get_value("paytable", "max_bet_values", [])
+		CURRENCIES = config.get_value("paytable", "currencies", [])
 
 
 func get_video_for(screen_id: int) -> PoolStringArray:
@@ -81,3 +101,28 @@ func get_video_for(screen_id: int) -> PoolStringArray:
 			3:
 				v = ["res://videos/video3.ogv"]
 	return v
+
+
+func format_price(value: int) -> String:
+	var formatted_string: String
+	var fvalue = float(value)
+	var suffix = ""
+
+	if value >= pow(10, 6):
+		fvalue = value / pow(10, 6)
+		suffix = " MM"
+	elif value >= pow(10, 3):
+		fvalue = value / pow(10, 3)
+		suffix = " M"
+
+	if fvalue > 10:
+		formatted_string = "$%d" % fvalue
+	else:
+		# if less than 10, leave a decimal number
+		var formatted_value = "$%.1f" % fvalue
+
+		# remove decimal value if its x.0
+		formatted_string = "%s" % formatted_value.trim_suffix(".0")
+	formatted_string += suffix
+
+	return formatted_string

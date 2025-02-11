@@ -34,7 +34,7 @@ func _ready():
 	Broker.connect("data_updated", self, "_on_broker_data_updated")
 
 	if not Engine.editor_hint:
-		set_chip_value(Broker.data["betConfig"]["chip"])
+		_on_broker_data_updated()
 
 		if not Config.logos["header_small"].empty():
 			var image = Image.new()
@@ -44,12 +44,53 @@ func _ready():
 			logo.create_from_image(image)
 			$HBoxContainer/Logo.texture = logo
 
+		if has_node("HBoxContainer/ChipContainer/Chip"):
+			if not Config.CURRENCIES.empty():
+				$HBoxContainer/ChipContainer/Chip/Money_bottom.text = Config.CURRENCIES[0]
+
+				if Config.CURRENCIES.size() > 1:
+					$HBoxContainer/ChipContainer2.visible = true
+					$HBoxContainer/ChipContainer2/Chip/Money_bottom.text = Config.CURRENCIES[1]
+					$HBoxContainer/ChipContainer2/Chip/Price.text = Config.format_price(Config.CHIP_VALUES_2[Config.paytable_index_2])
+					$HBoxContainer/ChipContainer2/Chip/Price.update_size()
+					$HBoxContainer/Logo.visible = false
+
+				else:
+					$HBoxContainer/ChipContainer2.visible = false
+					$HBoxContainer/Logo.visible = true
+
+
+func _input(event):
+	if has_node("HBoxContainer/ChipContainer/Chip"):
+		if event is InputEventKey and event.is_pressed() and not event.is_echo() and event.scancode in [KEY_KP_4, KEY_KP_6, KEY_KP_1, KEY_KP_3]:
+			var paytable_size = Config.CHIP_VALUES.size()
+			if paytable_size > 0 and event.scancode in [KEY_KP_4, KEY_KP_6]:
+				match event.scancode:
+					KEY_KP_4:
+						Config.paytable_index = max(0, min(paytable_size - 1, Config.paytable_index - 1))
+						set_chip_value(Config.CHIP_VALUES[Config.paytable_index])
+					KEY_KP_6:
+						Config.paytable_index = max(0, min(paytable_size - 1, Config.paytable_index + 1))
+						set_chip_value(Config.CHIP_VALUES[Config.paytable_index])
+
+			paytable_size = Config.CHIP_VALUES_2.size()
+			if paytable_size > 0 and event.scancode in [KEY_KP_1, KEY_KP_3]:
+				match event.scancode:
+					KEY_KP_1:
+						Config.paytable_index_2 = max(0, min(paytable_size - 1, Config.paytable_index_2 - 1))
+						$HBoxContainer/ChipContainer2/Chip/Price.text = Config.format_price(Config.CHIP_VALUES_2[Config.paytable_index_2])
+						$HBoxContainer/ChipContainer2/Chip/Price.update_size()
+					KEY_KP_3:
+						Config.paytable_index_2 = max(0, min(paytable_size - 1, Config.paytable_index_2 + 1))
+						$HBoxContainer/ChipContainer2/Chip/Price.text = Config.format_price(Config.CHIP_VALUES_2[Config.paytable_index_2])
+						$HBoxContainer/ChipContainer2/Chip/Price.update_size()
+
 
 func set_chip_color(v):
 	chip_color = v
 
-	if has_node("HBoxContainer/MarginContainer/Chip"):
-		$HBoxContainer/MarginContainer/Chip.texture = chip_textures[v]
+	if has_node("HBoxContainer/ChipContainer/Chip"):
+		$HBoxContainer/ChipContainer/Chip.texture = chip_textures[v]
 
 
 func set_mesa_id(v):
@@ -62,27 +103,15 @@ func set_mesa_id(v):
 func set_chip_value(v):
 	chip_value = v
 
-	if has_node("HBoxContainer/MarginContainer/Chip/Price"):
-		var new_v = float(v)
-		var suffix = ""
-
-		if v >= pow(10, 6):
-			new_v = v / pow(10, 6)
-			suffix = " MM"
-		elif v >= pow(10, 3):
-			new_v = v / pow(10, 3)
-			suffix = " M"
-
-		if new_v > 10:
-			$HBoxContainer/MarginContainer/Chip/Price.text = "$%d" % new_v
-		else:
-			var formatted_value = "$%.1f" % new_v
-			$HBoxContainer/MarginContainer/Chip/Price.text = "%s" % formatted_value.trim_suffix(".0")
-		$HBoxContainer/MarginContainer/Chip/Price.text += suffix
-
-		$HBoxContainer/MarginContainer/Chip/Price.update_size()
+	if has_node("HBoxContainer/ChipContainer/Chip/Price"):
+		$HBoxContainer/ChipContainer/Chip/Price.text = Config.format_price(v)
+		$HBoxContainer/ChipContainer/Chip/Price.update_size()
 
 
 func _on_broker_data_updated():
 	set_mesa_id(Broker.data.get("tableNumber", 8))
-	set_chip_value(Broker.data.get("betConfig", {"chip": 10})["chip"])
+
+	if Config.paytable_index == -1:
+		set_chip_value(Broker.data.get("betConfig", {"chip": 10})["chip"])
+	else:
+		set_chip_value(Config.CHIP_VALUES[Config.paytable_index])

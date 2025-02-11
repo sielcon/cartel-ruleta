@@ -1,4 +1,4 @@
-[gd_scene load_steps=19 format=2]
+[gd_scene load_steps=20 format=2]
 
 [ext_resource path="res://assets/fonts/vector/myriadpro/MyriadPro-SemiboldSemiCn.otf" type="DynamicFontData" id=1]
 [ext_resource path="res://assets/sprites/chips/denom_mon_am.png" type="Texture" id=2]
@@ -8,9 +8,15 @@
 [ext_resource path="res://assets/fonts/vector/myriadpro/MyriadPro-BlackSemiCnIt.otf" type="DynamicFontData" id=6]
 [ext_resource path="res://src/header.gd" type="Script" id=7]
 [ext_resource path="res://src/autoresize_font.gd" type="Script" id=8]
+[ext_resource path="res://assets/sprites/chips/denom_mon_fu.png" type="Texture" id=9]
 
-[sub_resource type="DynamicFont" id=7]
-size = 48
+[sub_resource type="DynamicFont" id=2]
+size = 30
+use_filter = true
+font_data = ExtResource( 6 )
+
+[sub_resource type="DynamicFont" id=8]
+size = 36
 use_filter = true
 font_data = ExtResource( 5 )
 
@@ -29,8 +35,8 @@ size = 60
 use_filter = true
 font_data = ExtResource( 5 )
 
-[sub_resource type="DynamicFont" id=8]
-size = 36
+[sub_resource type="DynamicFont" id=7]
+size = 48
 use_filter = true
 font_data = ExtResource( 5 )
 
@@ -43,11 +49,6 @@ font_data = ExtResource( 5 )
 size = 12
 use_filter = true
 font_data = ExtResource( 5 )
-
-[sub_resource type="DynamicFont" id=2]
-size = 30
-use_filter = true
-font_data = ExtResource( 6 )
 
 [sub_resource type="DynamicFont" id=3]
 size = 76
@@ -72,6 +73,7 @@ script = ExtResource( 7 )
 __meta__ = {
 "_editor_description_": ""
 }
+chip_color = 2
 chip_value = 999999999
 mesa_id = 8
 
@@ -85,7 +87,8 @@ __meta__ = {
 }
 
 [node name="Logo" type="TextureRect" parent="HBoxContainer"]
-margin_right = 345.0
+visible = false
+margin_right = 258.0
 margin_bottom = 265.0
 size_flags_horizontal = 3
 texture = ExtResource( 4 )
@@ -95,9 +98,8 @@ __meta__ = {
 "_edit_use_anchors_": true
 }
 
-[node name="MarginContainer" type="MarginContainer" parent="HBoxContainer"]
-margin_left = 349.0
-margin_right = 694.0
+[node name="ChipContainer2" type="MarginContainer" parent="HBoxContainer"]
+margin_right = 345.0
 margin_bottom = 265.0
 mouse_filter = 1
 size_flags_horizontal = 3
@@ -105,7 +107,7 @@ __meta__ = {
 "_editor_description_": ""
 }
 
-[node name="Chip" type="TextureRect" parent="HBoxContainer/MarginContainer"]
+[node name="Chip" type="TextureRect" parent="HBoxContainer/ChipContainer2"]
 margin_right = 345.0
 margin_bottom = 265.0
 size_flags_horizontal = 3
@@ -116,16 +118,32 @@ __meta__ = {
 "_edit_use_anchors_": true
 }
 
-[node name="Price" type="Label" parent="HBoxContainer/MarginContainer/Chip"]
+[node name="Money_top" type="Label" parent="HBoxContainer/ChipContainer2/Chip"]
+visible = false
+anchor_left = 0.291353
+anchor_top = 0.264151
+anchor_right = 0.708647
+anchor_bottom = 0.396226
+custom_colors/font_color = Color( 0, 0, 0, 1 )
+custom_fonts/font = SubResource( 2 )
+text = "Pesos"
+align = 1
+clip_text = true
+uppercase = true
+__meta__ = {
+"_edit_use_anchors_": true
+}
+
+[node name="Price" type="Label" parent="HBoxContainer/ChipContainer2/Chip"]
 anchor_left = 0.24058
-anchor_top = 0.339623
+anchor_top = 0.354717
 anchor_right = 0.710145
 anchor_bottom = 0.664151
 margin_left = 4.00001
 margin_right = 4.0
 custom_colors/font_color = Color( 0, 0, 0, 1 )
-custom_fonts/font = SubResource( 7 )
-text = "$999 M"
+custom_fonts/font = SubResource( 8 )
+text = "$999 MM"
 align = 1
 valign = 1
 autowrap = true
@@ -137,7 +155,7 @@ __meta__ = {
 }
 fonts = [ SubResource( 1 ), SubResource( 6 ), SubResource( 5 ), SubResource( 7 ), SubResource( 8 ), SubResource( 9 ), SubResource( 10 ) ]
 
-[node name="Money" type="Label" parent="HBoxContainer/MarginContainer/Chip"]
+[node name="Money_bottom" type="Label" parent="HBoxContainer/ChipContainer2/Chip"]
 anchor_left = 0.291353
 anchor_top = 0.656604
 anchor_right = 0.708647
@@ -146,7 +164,82 @@ custom_colors/font_color = Color( 0, 0, 0, 1 )
 custom_fonts/font = SubResource( 2 )
 text = "Pesos"
 align = 1
+valign = 2
+clip_text = true
+uppercase = true
+__meta__ = {
+"_edit_use_anchors_": true
+}
+
+[node name="ChipContainer" type="MarginContainer" parent="HBoxContainer"]
+margin_left = 349.0
+margin_right = 694.0
+margin_bottom = 265.0
+mouse_filter = 1
+size_flags_horizontal = 3
+__meta__ = {
+"_editor_description_": ""
+}
+
+[node name="Chip" type="TextureRect" parent="HBoxContainer/ChipContainer"]
+margin_right = 345.0
+margin_bottom = 265.0
+size_flags_horizontal = 3
+texture = ExtResource( 9 )
+expand = true
+stretch_mode = 6
+__meta__ = {
+"_edit_use_anchors_": true
+}
+
+[node name="Money_top" type="Label" parent="HBoxContainer/ChipContainer/Chip"]
+visible = false
+anchor_left = 0.291353
+anchor_top = 0.264151
+anchor_right = 0.708647
+anchor_bottom = 0.396226
+custom_colors/font_color = Color( 0, 0, 0, 1 )
+custom_fonts/font = SubResource( 2 )
+text = "Pesos"
+align = 1
+clip_text = true
+uppercase = true
+__meta__ = {
+"_edit_use_anchors_": true
+}
+
+[node name="Price" type="Label" parent="HBoxContainer/ChipContainer/Chip"]
+anchor_left = 0.24058
+anchor_top = 0.354717
+anchor_right = 0.710145
+anchor_bottom = 0.664151
+margin_left = 4.00001
+margin_right = 4.0
+custom_colors/font_color = Color( 0, 0, 0, 1 )
+custom_fonts/font = SubResource( 8 )
+text = "$999 MM"
+align = 1
 valign = 1
+autowrap = true
+clip_text = true
+max_lines_visible = 1
+script = ExtResource( 8 )
+__meta__ = {
+"_edit_use_anchors_": true
+}
+fonts = [ SubResource( 1 ), SubResource( 6 ), SubResource( 5 ), SubResource( 7 ), SubResource( 8 ), SubResource( 9 ), SubResource( 10 ) ]
+
+[node name="Money_bottom" type="Label" parent="HBoxContainer/ChipContainer/Chip"]
+anchor_left = 0.291353
+anchor_top = 0.656604
+anchor_right = 0.708647
+anchor_bottom = 0.788679
+custom_colors/font_color = Color( 0, 0, 0, 1 )
+custom_fonts/font = SubResource( 2 )
+text = "Pesos"
+align = 1
+valign = 2
+clip_text = true
 uppercase = true
 __meta__ = {
 "_edit_use_anchors_": true
