@@ -56,12 +56,12 @@ func _ready():
 
 func set_hot_values(v: PoolStringArray):
 	hot_values = v
-	update_needles()
+#	update_needles()
 
 
 func set_cold_values(v: PoolStringArray):
 	cold_values = v
-	update_needles()
+#	update_needles()
 
 
 func set_board_type(v):
@@ -85,15 +85,19 @@ func update_needles():
 	if not has_node("Needles"):
 		return
 
-	var all_needles = PoolStringArray(hot_values)
-	all_needles.append_array(cold_values)
 	clear_needles()
+	populate_needles($HotNeedle, hot_values)
+	populate_needles($ColdNeedle, cold_values)
 
-	for number in all_needles:
-		if numbers[board_type].has(number):
-			var source_needle = $HotNeedle if hot_values.has(number) else $ColdNeedle
-			var needle_instance = source_needle.duplicate(DUPLICATE_USE_INSTANCING)
-			var number_position = numbers[board_type].find(number)
+
+func populate_needles(needle, values):
+	if values.empty():
+		return
+
+	for number in values:
+		if str(number) in numbers[board_type]:
+			var needle_instance = needle.duplicate(DUPLICATE_USE_INSTANCING)
+			var number_position = numbers[board_type].find(str(number))
 			var number_space = 360.0 / numbers[board_type].size()
 			needle_instance.set_rotation(deg2rad(number_position * number_space))
 			needle_instance.set_visible(true)

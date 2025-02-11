@@ -238,10 +238,10 @@ third_value = 29
 [node name="InformationScored" parent="CentralFrame" instance=ExtResource( 12 )]
 visible = false
 modulate = Color( 1, 1, 1, 0 )
-anchor_left = 0.0166667
-anchor_top = 0.0447762
-anchor_right = 0.983333
-anchor_bottom = 1.01327
+anchor_left = 0.0314815
+anchor_top = -0.00829178
+anchor_right = 0.998148
+anchor_bottom = 0.976783
 margin_right = 0.00012207
 __meta__ = {
 "_edit_use_anchors_": true,

@@ -4,8 +4,8 @@ extends "res://addons/GDPaho/PahoClient.gd"
 signal data_updated
 
 const MQTT_QOS = 0
-onready var MQTT_TOPIC = "sts/%s/s/%s/#" % [Config.APP_ID, Config.APP_CLIENT_ID]
 
+onready var MQTT_TOPIC = "sts/%s/s/%s/#" % [Config.APP_ID, Config.APP_CLIENT_ID]
 var _mqtt_data:= []
 var data: Dictionary
 

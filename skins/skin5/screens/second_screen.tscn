@@ -268,7 +268,6 @@ __meta__ = {
 first_value = 50
 second_value = 50
 min_angle = 140
-max_angle = 220
 
 [node name="LastPosition" parent="CentralFrame" instance=ExtResource( 21 )]
 visible = false

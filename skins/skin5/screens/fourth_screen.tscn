@@ -117,13 +117,11 @@ __meta__ = {
 }
 
 [node name="Background" type="TextureRect" parent="."]
-modulate = Color( 1, 1, 1, 0 )
 anchor_right = 1.0
 anchor_bottom = 1.0
 texture = ExtResource( 8 )
 
 [node name="Header" type="MarginContainer" parent="."]
-modulate = Color( 1, 1, 1, 0 )
 anchor_right = 1.0
 anchor_bottom = 0.229
 margin_bottom = 1.17993
@@ -231,9 +229,7 @@ text = "8"
 align = 1
 
 [node name="BigRuleta" parent="." instance=ExtResource( 1 )]
-modulate = Color( 1, 1, 1, 0 )
-margin_top = 120.0
-margin_bottom = 119.993
+margin_bottom = -0.00708008
 __meta__ = {
 "_edit_group_": true
 }

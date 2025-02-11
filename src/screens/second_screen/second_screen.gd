@@ -13,6 +13,7 @@ func _ready():
 
 		$FirstVideo.stream = streams[0]
 		$SecondVideo.stream = streams[1]
+		streams.clear()
 
 		if not Config.logos["screen"].empty():
 			var image = Image.new()
@@ -56,3 +57,9 @@ func _transition_out(_v):
 	yield($AnimationPlayer, "animation_finished")
 
 	emit_signal("exited")
+
+
+func _notification(what):
+	match what:
+		Node.NOTIFICATION_EXIT_TREE:
+			$CentralFrame/LogoInformation/Logo.texture = null

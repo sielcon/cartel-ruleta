@@ -1,4 +1,4 @@
-[gd_scene load_steps=49 format=2]
+[gd_scene load_steps=46 format=2]
 
 [ext_resource path="res://shaders/hot.shader" type="Shader" id=1]
 [ext_resource path="res://shaders/cold.shader" type="Shader" id=2]
@@ -18,15 +18,10 @@ lacunarity = 3.0
 seamless = true
 noise = SubResource( 6 )
 
-[sub_resource type="ViewportTexture" id=32]
-viewport_path = NodePath("Hot/LabelFX/Viewport")
-
 [sub_resource type="ShaderMaterial" id=9]
-resource_local_to_scene = true
 shader = ExtResource( 1 )
 shader_param/speed = 0.06
 shader_param/displacement = 0.1
-shader_param/screen_texture = SubResource( 32 )
 shader_param/noise_texture = SubResource( 7 )
 
 [sub_resource type="Environment" id=11]
@@ -141,17 +136,12 @@ persistence = 0.4
 seamless = true
 noise = SubResource( 22 )
 
-[sub_resource type="ViewportTexture" id=37]
-viewport_path = NodePath("Cold/LabelFX/Viewport")
-
 [sub_resource type="ShaderMaterial" id=19]
-resource_local_to_scene = true
 shader = ExtResource( 2 )
 shader_param/speed = 0.05
 shader_param/power = 1.0
 shader_param/min_threshold = 0.4
 shader_param/max_threshold = 0.8
-shader_param/screen_texture = SubResource( 37 )
 shader_param/noise_texture = SubResource( 23 )
 
 [sub_resource type="Environment" id=20]
@@ -199,9 +189,6 @@ outline_size = 10
 outline_color = Color( 0, 0.870588, 1, 1 )
 use_filter = true
 font_data = ExtResource( 3 )
-
-[sub_resource type="ViewportTexture" id=38]
-viewport_path = NodePath("Cold/LabelFX/Glow/Viewport")
 
 [sub_resource type="Environment" id=26]
 background_mode = 4
@@ -484,7 +471,6 @@ fonts = [ SubResource( 2 ), SubResource( 43 ), SubResource( 44 ), SubResource( 4
 [node name="Glow" type="TextureRect" parent="Cold/LabelFX"]
 anchor_right = 1.0
 anchor_bottom = 1.0
-texture = SubResource( 38 )
 stretch_mode = 6
 
 [node name="Viewport" type="Viewport" parent="Cold/LabelFX/Glow"]

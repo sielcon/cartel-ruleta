@@ -1,4 +1,4 @@
-[gd_scene load_steps=21 format=2]
+[gd_scene load_steps=18 format=2]
 
 [ext_resource path="res://src/timed_swapper.gd" type="Script" id=1]
 [ext_resource path="res://src/history/extended_history/extended_history.tscn" type="PackedScene" id=2]
@@ -9,15 +9,12 @@
 [ext_resource path="res://skins/skin1/scenes/dozens.tscn" type="PackedScene" id=7]
 [ext_resource path="res://assets/sprites/skin1/background_two.png" type="Texture" id=8]
 [ext_resource path="res://assets/fonts/vector/myriadpro/MyriadPro-Cond.otf" type="DynamicFontData" id=9]
-[ext_resource path="res://videos/video2.ogv" type="VideoStream" id=10]
 [ext_resource path="res://skins/skin1/scenes/low_high.tscn" type="PackedScene" id=11]
 [ext_resource path="res://skins/skin1/scenes/information_scored.tscn" type="PackedScene" id=12]
 [ext_resource path="res://skins/skin1/scenes/header.tscn" type="PackedScene" id=13]
-[ext_resource path="res://assets/sprites/logo_melicue.png" type="Texture" id=14]
 [ext_resource path="res://src/screens/second_screen/in.anim" type="Animation" id=16]
 [ext_resource path="res://src/screens/second_screen/out.anim" type="Animation" id=17]
 [ext_resource path="res://src/screens/second_screen/show_msg.anim" type="Animation" id=18]
-[ext_resource path="res://videos/video1.ogv" type="VideoStream" id=19]
 
 [sub_resource type="DynamicFont" id=5]
 size = 94
@@ -117,22 +114,25 @@ anchor_bottom = 1.0
 script = ExtResource( 3 )
 
 [node name="Background" type="TextureRect" parent="."]
+modulate = Color( 1, 1, 1, 0 )
 anchor_right = 1.0
 anchor_bottom = 1.0
 texture = ExtResource( 8 )
 
 [node name="Header" parent="." instance=ExtResource( 13 )]
+modulate = Color( 1, 1, 1, 0 )
 
 [node name="FirstVideo" parent="." instance=ExtResource( 4 )]
+modulate = Color( 1, 1, 1, 0 )
 anchor_top = 0.130233
 anchor_bottom = 0.378295
 margin_bottom = -6.10352e-05
-stream = ExtResource( 19 )
 __meta__ = {
 "_edit_use_anchors_": true
 }
 
 [node name="CentralFrame" type="Control" parent="."]
+modulate = Color( 1, 1, 1, 0 )
 anchor_top = 0.383333
 anchor_right = 1.0
 anchor_bottom = 0.617054
@@ -142,22 +142,23 @@ __meta__ = {
 "_editor_description_": ""
 }
 time_per_item = 5.0
-is_on = true
 items = [ NodePath("NumberHorizontal"), NodePath("LogoInformation"), NodePath("Colores"), NodePath("LowHigh"), NodePath("Docenas"), NodePath("InformationScored") ]
 
 [node name="NumberHorizontal" parent="CentralFrame" instance=ExtResource( 2 )]
+visible = false
+modulate = Color( 1, 1, 1, 0 )
 anchor_left = 0.0296296
 anchor_top = 0.0597015
 anchor_right = 0.966667
 anchor_bottom = 0.953565
-margin_left = 20.0
-margin_right = 19.9998
+margin_left = 40.0
+margin_right = 39.9987
 margin_bottom = 0.000183105
 __meta__ = {
 "_edit_use_anchors_": true,
 "_editor_description_": ""
 }
-history = PoolStringArray( "32", "13", "29", "1", "00", "13", "29", "1", "16", "31", "16", "1", "13", "29", "5" )
+history = PoolStringArray( "32", "13", "29", "1", "00", "13", "29", "1", "16", "31", "16", "1", "13", "29" )
 
 [node name="LogoInformation" type="Control" parent="CentralFrame"]
 visible = false
@@ -176,7 +177,6 @@ margin_left = -527.0
 margin_top = -296.5
 margin_right = 527.0
 margin_bottom = 296.5
-texture = ExtResource( 14 )
 expand = true
 stretch_mode = 6
 
@@ -188,7 +188,7 @@ anchor_top = 0.21393
 anchor_right = 0.95
 anchor_bottom = 0.855721
 margin_left = 20.0
-margin_right = 19.9998
+margin_right = 19.999
 __meta__ = {
 "_edit_use_anchors_": true
 }
@@ -205,7 +205,7 @@ anchor_top = 0.214759
 anchor_right = 0.95
 anchor_bottom = 0.785241
 margin_left = 20.0
-margin_right = 20.0002
+margin_right = 19.9761
 __meta__ = {
 "_edit_use_anchors_": true
 }
@@ -213,14 +213,11 @@ first_value = 55
 second_value = 45
 
 [node name="Docenas" parent="CentralFrame" instance=ExtResource( 7 )]
-visible = false
-modulate = Color( 1, 1, 1, 0 )
 anchor_left = 0.0407407
 anchor_top = 0.0713101
 anchor_right = 0.966667
 anchor_bottom = 0.927031
-margin_left = 20.0
-margin_right = 20.001
+margin_right = 0.0488281
 __meta__ = {
 "_edit_use_anchors_": true
 }
@@ -255,16 +252,17 @@ __meta__ = {
 }
 
 [node name="SecondVideo" parent="." instance=ExtResource( 4 )]
+modulate = Color( 1, 1, 1, 0 )
 anchor_top = 0.623256
 anchor_bottom = 0.883721
 margin_top = 0.00012207
 margin_bottom = 0.0
-stream = ExtResource( 10 )
 __meta__ = {
 "_edit_use_anchors_": true
 }
 
 [node name="Message" type="Label" parent="."]
+modulate = Color( 1, 1, 1, 0 )
 anchor_top = 0.9
 anchor_right = 1.0
 anchor_bottom = 1.0

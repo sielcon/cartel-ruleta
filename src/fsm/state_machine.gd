@@ -57,6 +57,7 @@ var next_scene: PackedScene
 var just_spinned := false
 var just_opened := false
 var is_spinning := false
+var is_transitioning := false
 
 
 func _ready():
@@ -73,6 +74,7 @@ func _ready():
 		$Timer.wait_time = Config.SCREEN_TIMEOUT
 
 		set_meta("demo_mode", cmdline_args.has("demo_mode"))
+		ProjectSettings.set("debug/settings/stdout/print_fps", cmdline_args.has("print_fps"))
 
 		# configurable arguments
 		if OS.is_debug_build():
@@ -87,6 +89,16 @@ func _ready():
 					if states[skin].size() > 0:
 						next = 0
 						load_next_scene()
+
+
+	if not Config.logos["screen"].empty():
+		var image = Image.new()
+		image.load(Config.logos["screen"])
+
+		var logo = ImageTexture.new()
+		logo.create_from_image(image)
+		$Overlay/ClosedTable/TextureRect.texture = logo
+		$Overlay/ClosedTable/TextureRect.visible = true
 
 
 func _input(event):
@@ -143,19 +155,29 @@ func enter_state():
 	$Overlay.raise()
 
 	# Transition new and old screens simultaneusly
+	is_transitioning = true
 	current.call_deferred("_transition_in", true)
 	if is_instance_valid(old):
 		old._transition_out(true)
 		yield(old, "exited")
 		old.queue_free()
 
+	is_transitioning = false
 	$Timer.start()
 
 
 func exit_state():
+	# Avoid transition interruptions
+	if is_transitioning:
+		if is_instance_valid(old):
+			yield(old, "exited")
+		else:
+			yield(current, "entered")
+
 	if next != null and states.size() > skin and states[skin].size() > next:
 		if is_instance_valid(thread) and thread.is_alive():
 			thread.wait_to_finish()
+
 		old = current
 		load_next_scene()
 
@@ -223,8 +245,8 @@ func _on_broker_data_updated():
 
 				if Broker.data["openTime"]["limit"] == 0 and Broker.data["openTime"]["left"] == 0:
 						$Overlay/ClosedTable/Time.hide()
-						$Overlay/ClosedTable/Label.text = """La mesa
-			está cerrada"""
+						$Overlay/ClosedTable/Label.text = """La mesa %s
+			está cerrada""" % Broker.data.get("tableNumber", 8)
 				else:
 					if Broker.data["openTime"]["limit"] < Broker.data["openTime"]["left"]:
 						var hours_left = floor(Broker.data["openTime"]["left"] / 3600.0)

@@ -19,3 +19,9 @@ func _ready():
 
 func _on_finished():
 	play()
+
+
+func _notification(what):
+	match what:
+		Node.NOTIFICATION_PREDELETE:
+			stream = null

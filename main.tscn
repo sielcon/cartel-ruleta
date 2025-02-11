@@ -1,39 +1,12 @@
-[gd_scene load_steps=13 format=2]
+[gd_scene load_steps=11 format=2]
 
 [ext_resource path="res://src/fsm/state_machine.gd" type="Script" id=1]
 [ext_resource path="res://assets/fonts/vector/myriadpro/MyriadPro-Bold.otf" type="DynamicFontData" id=2]
 [ext_resource path="res://assets/fonts/vector/myriadpro/MyriadPro-Regular.otf" type="DynamicFontData" id=3]
-[ext_resource path="res://assets/sprites/logo_melicue.png" type="Texture" id=4]
 [ext_resource path="res://assets/fonts/vector/myriadpro/MyriadPro-Black.otf" type="DynamicFontData" id=5]
 [ext_resource path="res://assets/fonts/vector/ARIAL ROUNDED/ARLRDBD.TTF" type="DynamicFontData" id=6]
 
-[sub_resource type="Shader" id=4]
-code = "shader_type canvas_item;
-
-uniform float radius = 0.3;
-uniform float balls = 10;
-uniform float spread = 0.1;
-uniform float speed = 3.0;
-uniform float border_margin = 0.2;
-uniform float balls_radius = 0.05;
-
-void fragment() {
-	
-	COLOR.a = 0.0; // Transparent by default
-	for (float i = 0.0; i < balls; i++)
-	{
-		float border = 0.5 - border_margin;
-		float t = speed * (TIME - spread * i);
-		vec2 pos = radius * vec2(sin(t), cos(t));
-		pos = clamp(pos, -border, border) + 0.5;
-		float d = distance(UV, pos);
-		
-		COLOR.a += smoothstep(d - fwidth(d), d + fwidth(d), balls_radius - balls_radius * i / balls);
-	}
-}"
-
 [sub_resource type="ShaderMaterial" id=5]
-shader = SubResource( 4 )
 
 [sub_resource type="DynamicFont" id=3]
 size = 96
@@ -57,6 +30,7 @@ anchor_bottom = 1.0
 script = ExtResource( 1 )
 
 [node name="LoadingSpinner" type="ColorRect" parent="."]
+visible = false
 material = SubResource( 5 )
 anchor_left = 1.0
 anchor_top = 1.0
@@ -91,7 +65,6 @@ valign = 1
 uppercase = true
 
 [node name="ClosedTable" type="VBoxContainer" parent="Overlay"]
-visible = false
 anchor_left = 0.0180556
 anchor_top = 0.0476744
 anchor_right = 0.981944
@@ -101,23 +74,25 @@ __meta__ = {
 }
 
 [node name="TextureRect" type="TextureRect" parent="Overlay/ClosedTable"]
-margin_right = 1041.0
-margin_bottom = 592.0
-texture = ExtResource( 4 )
+margin_right = 1040.0
+margin_bottom = 816.0
+size_flags_horizontal = 3
+size_flags_vertical = 3
+expand = true
 stretch_mode = 6
 
 [node name="Label" type="Label" parent="Overlay/ClosedTable"]
-margin_top = 596.0
-margin_right = 1041.0
-margin_bottom = 1524.0
+margin_top = 820.0
+margin_right = 1040.0
+margin_bottom = 1636.0
 size_flags_vertical = 3
 custom_fonts/font = SubResource( 1 )
 align = 1
 valign = 1
 
 [node name="Time" type="Label" parent="Overlay/ClosedTable"]
-margin_top = 1528.0
-margin_right = 1041.0
+margin_top = 1640.0
+margin_right = 1040.0
 margin_bottom = 2457.0
 size_flags_vertical = 3
 custom_fonts/font = SubResource( 2 )

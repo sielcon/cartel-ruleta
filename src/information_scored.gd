@@ -10,9 +10,14 @@ export(int, 1, 999999999) var min_bet setget set_min_bet
 # Called when the node enters the scene tree for the first time.
 func _ready():
 	if not Engine.editor_hint:
-		set_chip_value(Broker.data["betConfig"]["chip"])
-		set_max_bet(Broker.data["betConfig"]["max"])
-		set_min_bet(Broker.data["betConfig"]["min"])
+		if Config.paytable_index == -1:
+			set_chip_value(Broker.data["betConfig"]["chip"])
+			set_max_bet(Broker.data["betConfig"]["max"])
+			set_min_bet(Broker.data["betConfig"]["min"])
+		else:
+			set_chip_value(Config.CHIP_VALUES[Config.paytable_index])
+			set_max_bet(Config.MAX_BET_VALUES[Config.paytable_index])
+			set_min_bet(Config.MIN_BET_VALUES[Config.paytable_index])
 
 
 func set_chip_value(v):
@@ -24,10 +29,10 @@ func set_chip_value(v):
 
 		if v >= pow(10, 6):
 			new_v = v / pow(10, 6)
-			suffix = " M"
+			suffix = " MM"
 		elif v >= pow(10, 3):
 			new_v = v / pow(10, 3)
-			suffix = " K"
+			suffix = " M"
 
 		if new_v > 10:
 			$Chip.text = "$%d" % new_v

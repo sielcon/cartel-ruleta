@@ -23,6 +23,7 @@ func update_size():
 	if rect_size.x > 0:
 		for f in fonts:
 			add_font_override("font", f)
-			if f.get_wordwrap_string_size(text, rect_size.x).y <= f.get_height() \
+			if rect_size.y >= f.get_height() \
+				and f.get_wordwrap_string_size(text, rect_size.x).y <= f.get_height() \
 				and get_line_count() == 1:
 					break

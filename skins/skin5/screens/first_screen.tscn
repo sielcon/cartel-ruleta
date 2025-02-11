@@ -743,13 +743,11 @@ __meta__ = {
 }
 
 [node name="Background" type="TextureRect" parent="."]
-modulate = Color( 1, 1, 1, 0 )
 anchor_right = 1.0
 anchor_bottom = 1.0
 texture = ExtResource( 11 )
 
 [node name="FirstBlock" parent="." instance=ExtResource( 5 )]
-modulate = Color( 1, 1, 1, 0 )
 anchor_top = 0.00465116
 anchor_bottom = 0.121318
 margin_bottom = 0.0
@@ -773,7 +771,6 @@ __meta__ = {
 }
 
 [node name="Colores" parent="SecondBlock" instance=ExtResource( 12 )]
-modulate = Color( 1, 1, 1, 0 )
 anchor_right = 0.0
 anchor_bottom = 0.0
 margin_right = 959.0
@@ -794,7 +791,6 @@ size_flags_vertical = 3
 size_flags_stretch_ratio = 0.2
 
 [node name="Columnas" parent="SecondBlock" instance=ExtResource( 2 )]
-modulate = Color( 1, 1, 1, 0 )
 anchor_right = 0.0
 anchor_bottom = 0.0
 margin_top = 529.0
@@ -816,7 +812,6 @@ size_flags_vertical = 3
 size_flags_stretch_ratio = 0.2
 
 [node name="LowHigh" parent="SecondBlock" instance=ExtResource( 4 )]
-modulate = Color( 1, 1, 1, 0 )
 anchor_right = 0.0
 anchor_bottom = 0.0
 margin_top = 1058.0
@@ -836,7 +831,6 @@ size_flags_vertical = 3
 size_flags_stretch_ratio = 0.2
 
 [node name="Docenas" parent="SecondBlock" instance=ExtResource( 8 )]
-modulate = Color( 1, 1, 1, 0 )
 anchor_right = 0.0
 anchor_bottom = 0.0
 margin_top = 1588.0
@@ -863,7 +857,6 @@ size_flags_vertical = 3
 size_flags_stretch_ratio = 0.2
 
 [node name="ParImpar" parent="SecondBlock" instance=ExtResource( 6 )]
-modulate = Color( 1, 1, 1, 0 )
 anchor_right = 0.0
 anchor_bottom = 0.0
 margin_top = 2117.0
@@ -883,7 +876,6 @@ size_flags_vertical = 3
 size_flags_stretch_ratio = 0.2
 
 [node name="LastPosition" parent="SecondBlock" instance=ExtResource( 228 )]
-modulate = Color( 1, 1, 1, 0 )
 anchor_right = 0.0
 anchor_bottom = 0.0
 margin_top = 2647.0
@@ -892,11 +884,10 @@ margin_bottom = 3294.0
 size_flags_stretch_ratio = 3.35
 
 [node name="History" type="VBoxContainer" parent="."]
-modulate = Color( 1, 1, 1, 0 )
 anchor_left = 0.635185
 anchor_top = 0.275194
 anchor_right = 0.976481
-anchor_bottom = 0.957752
+anchor_bottom = 0.977519
 margin_right = 19.4
 rect_scale = Vector2( 0.95, 1 )
 custom_constants/separation = 5
@@ -909,16 +900,16 @@ next_number = "11"
 numbers = ExtResource( 202 )
 
 [node name="CenterContainer" type="CenterContainer" parent="History"]
-margin_right = 387.0
-margin_bottom = 351.0
+margin_right = 388.0
+margin_bottom = 361.0
 size_flags_horizontal = 3
 size_flags_vertical = 3
 
 [node name="Base" type="Control" parent="History/CenterContainer"]
-margin_left = 193.0
-margin_top = 175.0
-margin_right = 193.0
-margin_bottom = 175.0
+margin_left = 194.0
+margin_top = 180.0
+margin_right = 194.0
+margin_bottom = 180.0
 
 [node name="Red" type="TextureRect" parent="History/CenterContainer/Base"]
 modulate = Color( 1, 1, 1, 0 )
@@ -944,10 +935,10 @@ margin_bottom = 195.0
 texture = ExtResource( 199 )
 
 [node name="Number" type="Label" parent="History/CenterContainer"]
-margin_left = 139.0
-margin_top = 114.0
-margin_right = 247.0
-margin_bottom = 237.0
+margin_left = 140.0
+margin_top = 119.0
+margin_right = 248.0
+margin_bottom = 242.0
 rect_pivot_offset = Vector2( 54, 76.5 )
 custom_fonts/font = SubResource( 5 )
 text = "11 "
@@ -955,19 +946,19 @@ align = 1
 valign = 1
 
 [node name="Frame" type="Control" parent="History/CenterContainer"]
-margin_left = 193.0
-margin_top = 175.0
-margin_right = 193.0
-margin_bottom = 175.0
+margin_left = 194.0
+margin_top = 180.0
+margin_right = 194.0
+margin_bottom = 180.0
 
 [node name="AnimatedSprite" type="AnimatedSprite" parent="History/CenterContainer/Frame"]
 frames = SubResource( 4 )
 frame = 26
 
 [node name="MarginContainer" type="MarginContainer" parent="History"]
-margin_top = 356.0
-margin_right = 387.0
-margin_bottom = 1760.0
+margin_top = 366.0
+margin_right = 388.0
+margin_bottom = 1812.0
 rect_clip_content = true
 size_flags_horizontal = 3
 size_flags_vertical = 3
@@ -977,87 +968,87 @@ custom_constants/margin_bottom = -40
 
 [node name="VBoxContainer" type="VBoxContainer" parent="History/MarginContainer"]
 margin_top = -220.0
-margin_right = 387.0
-margin_bottom = 1444.0
-custom_constants/separation = -100
+margin_right = 388.0
+margin_bottom = 1486.0
+custom_constants/separation = -215
 
 [node name="NumberControl" parent="History/MarginContainer/VBoxContainer" instance=ExtResource( 224 )]
 anchor_right = 0.0
 anchor_bottom = 0.0
-margin_right = 387.0
-margin_bottom = 273.0
+margin_right = 388.0
+margin_bottom = 380.0
 value = "00"
 numbers = ExtResource( 202 )
 
 [node name="NumberControl2" parent="History/MarginContainer/VBoxContainer" instance=ExtResource( 224 )]
 anchor_right = 0.0
 anchor_bottom = 0.0
-margin_top = 173.0
-margin_right = 387.0
-margin_bottom = 447.0
+margin_top = 165.0
+margin_right = 388.0
+margin_bottom = 546.0
 value = "10"
 numbers = ExtResource( 202 )
 
 [node name="NumberControl3" parent="History/MarginContainer/VBoxContainer" instance=ExtResource( 224 )]
 anchor_right = 0.0
 anchor_bottom = 0.0
-margin_top = 347.0
-margin_right = 387.0
-margin_bottom = 621.0
+margin_top = 331.0
+margin_right = 388.0
+margin_bottom = 711.0
 value = "9"
 numbers = ExtResource( 202 )
 
 [node name="NumberControl4" parent="History/MarginContainer/VBoxContainer" instance=ExtResource( 224 )]
 anchor_right = 0.0
 anchor_bottom = 0.0
-margin_top = 521.0
-margin_right = 387.0
-margin_bottom = 795.0
+margin_top = 496.0
+margin_right = 388.0
+margin_bottom = 877.0
 value = "1"
 numbers = ExtResource( 202 )
 
 [node name="NumberControl5" parent="History/MarginContainer/VBoxContainer" instance=ExtResource( 224 )]
 anchor_right = 0.0
 anchor_bottom = 0.0
-margin_top = 695.0
-margin_right = 387.0
-margin_bottom = 968.0
+margin_top = 662.0
+margin_right = 388.0
+margin_bottom = 1043.0
 value = "18"
 numbers = ExtResource( 202 )
 
 [node name="NumberControl6" parent="History/MarginContainer/VBoxContainer" instance=ExtResource( 224 )]
 anchor_right = 0.0
 anchor_bottom = 0.0
-margin_top = 868.0
-margin_right = 387.0
-margin_bottom = 1142.0
+margin_top = 828.0
+margin_right = 388.0
+margin_bottom = 1208.0
 value = "31"
 numbers = ExtResource( 202 )
 
 [node name="NumberControl7" parent="History/MarginContainer/VBoxContainer" instance=ExtResource( 224 )]
 anchor_right = 0.0
 anchor_bottom = 0.0
-margin_top = 1042.0
-margin_right = 387.0
-margin_bottom = 1316.0
+margin_top = 993.0
+margin_right = 388.0
+margin_bottom = 1374.0
 value = "30"
 numbers = ExtResource( 202 )
 
 [node name="NumberControl8" parent="History/MarginContainer/VBoxContainer" instance=ExtResource( 224 )]
 anchor_right = 0.0
 anchor_bottom = 0.0
-margin_top = 1216.0
-margin_right = 387.0
-margin_bottom = 1490.0
+margin_top = 1159.0
+margin_right = 388.0
+margin_bottom = 1540.0
 value = "8"
 numbers = ExtResource( 202 )
 
 [node name="NumberControl9" parent="History/MarginContainer/VBoxContainer" instance=ExtResource( 224 )]
 anchor_right = 0.0
 anchor_bottom = 0.0
-margin_top = 1390.0
-margin_right = 387.0
-margin_bottom = 1664.0
+margin_top = 1325.0
+margin_right = 388.0
+margin_bottom = 1706.0
 numbers = ExtResource( 202 )
 
 [node name="AnimationPlayer" type="AnimationPlayer" parent="History"]

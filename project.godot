@@ -22,6 +22,7 @@ _global_script_class_icons={
 
 config/name="cartel-ruleta"
 run/main_scene="res://src/splash_screen/splash_screen.tscn"
+run/delta_smoothing=false
 boot_splash/image="res://assets/sprites/logo sielcon inicio.png"
 boot_splash/fullsize=false
 boot_splash/bg_color=Color( 0, 0, 0, 1 )
@@ -35,6 +36,8 @@ Broker="*res://src/core/broker.gd"
 
 [debug]
 
+settings/physics_interpolation/enable_warnings=false
+gdscript/warnings/enable=false
 gdscript/warnings/unused_signal=false
 
 [display]
@@ -53,6 +56,10 @@ enabled=PoolStringArray( "res://addons/GDPaho/plugin.cfg" )
 
 common/drop_mouse_on_gui_input_disabled=true
 
+[input_devices]
+
+buffering/agile_event_flushing=true
+
 [locale]
 
 translations=PoolStringArray( "res://locales/Sielcon Cartel - Traducciones.en.translation", "res://locales/Sielcon Cartel - Traducciones.es.translation", "res://locales/Sielcon Cartel - Traducciones.pt.translation" )
@@ -60,6 +67,11 @@ translation_remaps={
 "res://locales/skin5/hot_cold/en.tres": PoolStringArray( "res://locales/skin5/hot_cold/es.tres:es", "res://locales/skin5/hot_cold/pt.tres:pt" )
 }
 locale_filter=[ 1, [ "en", "es", "pt" ] ]
+
+[network]
+
+limits/debugger_stdout/max_chars_per_second=10240
+limits/debugger_stdout/max_messages_per_frame=100
 
 [physics]
 
@@ -71,5 +83,11 @@ quality/driver/driver_name="GLES2"
 threads/thread_model=2
 vram_compression/import_etc=true
 vram_compression/import_etc2=false
+misc/lossless_compression/webp_compression_level=4
+quality/depth_prepass/enable=false
+quality/skinning/software_skinning_fallback=false
+quality/spatial_partitioning/use_bvh=false
+quality/lightmapping/use_bicubic_sampling=false
 quality/filters/msaa=1
 quality/filters/use_fxaa=true
+quality/depth/hdr=false

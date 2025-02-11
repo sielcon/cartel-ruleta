@@ -106,6 +106,7 @@ texture = ExtResource( 3 )
 expand = true
 
 [node name="Label" type="Label" parent="ColoursProgress/Green"]
+visible = false
 anchor_right = 1.0
 anchor_bottom = 1.0
 custom_fonts/font = SubResource( 1 )
