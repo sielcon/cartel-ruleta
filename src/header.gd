@@ -88,22 +88,28 @@ func _input(event):
 
 func set_chip_color(v):
 	chip_color = v
-
-	if has_node("HBoxContainer/ChipContainer/Chip"):
+	
+	var chip = get_node_or_null("HBoxContainer/ChipContainer/Chip")
+	
+	if chip != null and is_instance_valid(chip):
 		$HBoxContainer/ChipContainer/Chip.texture = chip_textures[v]
 
 
 func set_mesa_id(v):
 	mesa_id = v
-
-	if has_node("HBoxContainer/VBoxContainer/Label"):
+	
+	var container_label = get_node_or_null("HBoxContainer/VBoxContainer/Label")
+	
+	if container_label != null and is_instance_valid(container_label):
 		$HBoxContainer/VBoxContainer/Label.text = String(v).pad_zeros(3)
 
 
 func set_chip_value(v):
 	chip_value = v
-
-	if has_node("HBoxContainer/ChipContainer/Chip/Price"):
+	
+	var chip_price = get_node_or_null("HBoxContainer/ChipContainer/Chip/Price")
+	
+	if chip_price != null and is_instance_valid(chip_price):
 		$HBoxContainer/ChipContainer/Chip/Price.text = Config.format_price(v)
 		$HBoxContainer/ChipContainer/Chip/Price.update_size()
 
