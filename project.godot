@@ -68,11 +68,6 @@ translation_remaps={
 }
 locale_filter=[ 1, [ "en", "es", "pt" ] ]
 
-[network]
-
-limits/debugger_stdout/max_chars_per_second=10240
-limits/debugger_stdout/max_messages_per_frame=100
-
 [physics]
 
 common/enable_pause_aware_picking=true

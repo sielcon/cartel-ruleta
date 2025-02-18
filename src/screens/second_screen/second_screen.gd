@@ -3,9 +3,10 @@ extends "res://src/fsm/state.gd"
 
 
 func _ready():
-	Broker.connect("data_updated", self, "_on_broker_data_updated")
+#	Broker.connect("data_updated", self, "_on_broker_data_updated")
 
 	if not Engine.editor_hint:
+		_on_broker_data_updated()
 		var videos := Config.get_video_for(2)
 		var streams = [VideoStreamTheora.new(), VideoStreamTheora.new()]
 		for i in range(streams.size()):
