@@ -117,6 +117,7 @@ __meta__ = {
 }
 
 [node name="Money_top" type="Label" parent="HBoxContainer/ChipContainer2/Chip"]
+visible = false
 anchor_left = 0.291353
 anchor_top = 0.264151
 anchor_right = 0.708647
@@ -190,6 +191,7 @@ __meta__ = {
 }
 
 [node name="Money_top" type="Label" parent="HBoxContainer/ChipContainer/Chip"]
+visible = false
 anchor_left = 0.291353
 anchor_top = 0.264151
 anchor_right = 0.708647
