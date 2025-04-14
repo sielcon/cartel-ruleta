@@ -2,7 +2,9 @@ tool
 extends Control
 
 
+# warning-ignore: UNUSED_SIGNAL
 signal entered
+# warning-ignore: UNUSED_SIGNAL
 signal exited
 
 

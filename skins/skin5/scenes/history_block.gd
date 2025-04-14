@@ -16,7 +16,7 @@ var current: String
 # Called when the node enters the scene tree for the first time.
 func _ready():
 	if not Engine.editor_hint:
-		var updated_history: PoolStringArray
+		var updated_history := PoolStringArray([])
 		updated_history.resize($MarginContainer/VBoxContainer.get_child_count() + 1)
 		updated_history.fill("")
 

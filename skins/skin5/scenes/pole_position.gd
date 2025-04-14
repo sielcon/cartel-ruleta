@@ -89,7 +89,7 @@ func set_last_positions(v: Dictionary):
 
 
 func dict_to_array(dict: Dictionary) -> Array:
-	var array: Array
+	var array := []
 	for key in dict:
 		array.push_back([key, dict[key]])
 

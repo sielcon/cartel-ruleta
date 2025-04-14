@@ -1,17 +1,18 @@
+tool
 extends Node
 
 
 var ENV_FILE = OS.get_executable_path().get_base_dir().plus_file(".env")
 
-var APP_ID
-var APP_CLIENT_ID
-var HEALTH_TIMEOUT
-var PROTOCOL
-var HOST
-var PORT
-var USERNAME
-var PASSWORD
-var SCREEN_TIMEOUT
+var APP_ID : String
+var APP_CLIENT_ID : String
+var HEALTH_TIMEOUT : float
+var PROTOCOL : String
+var HOST : String
+var PORT : int
+var USERNAME : String
+var PASSWORD : String
+var SCREEN_TIMEOUT : float
 
 
 # DEBERIA SACAR ESTOS EN EL FUTURO
@@ -90,7 +91,7 @@ func get_video_for(screen_id: int) -> PoolStringArray:
 	if not show_compiled_videos and not videos[k].empty():
 		var possible_videos := PoolStringArray(videos[k])
 		var dir = OS.get_executable_path().get_base_dir()
-		for i in range(number_of_videos[screen_id]):
+		for _i in range(number_of_videos[screen_id]):
 			var idx = randi() % possible_videos.size()
 			v.push_back(dir.plus_file(possible_videos[idx]))
 			possible_videos.remove(idx)

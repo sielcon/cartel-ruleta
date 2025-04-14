@@ -49,6 +49,7 @@ func _ready():
 	$HotNeedle.set_visible(false)
 	$ColdNeedle.set_visible(false)
 
+	# warning-ignore: RETURN_VALUE_DISCARDED
 	connect("item_rect_changed", self, "on_item_rect_changed")
 	on_item_rect_changed()
 	update_needles()

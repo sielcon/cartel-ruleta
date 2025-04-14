@@ -15,7 +15,9 @@ func _ready():
 	printt("Device id", Config.APP_CLIENT_ID)
 
 	if Config.HOST != null and Config.PORT != null:
+		# warning-ignore: RETURN_VALUE_DISCARDED
 		connect("connected", self, "_on_PahoClient_connected")
+		# warning-ignore: RETURN_VALUE_DISCARDED
 		connect("received", self, "_on_PahoClient_received")
 
 		broker_protocol = Config.PROTOCOL
@@ -36,17 +38,17 @@ func _process(_delta):
 		emit_signal("data_updated")
 
 
-func _process_data(data: Dictionary):
-	if data.has("statistics"):
-		var statistics: Array
-		var statistics_size = data["statistics"].size()
+func _process_data(raw_data: Dictionary):
+	if raw_data.has("statistics"):
+		var statistics := []
+		var statistics_size = raw_data["statistics"].size()
 		for i in range(statistics_size):
-			statistics.push_back([i, data["statistics"][i]])
+			statistics.push_back([i, raw_data["statistics"][i]])
 
 		statistics.sort_custom(self, "sort_array_by_value")
-		data["statistics"] = statistics
+		raw_data["statistics"] = statistics
 
-	return data
+	return raw_data
 
 
 func _on_PahoClient_received(topic, payload):
@@ -60,6 +62,7 @@ func _on_PahoClient_received(topic, payload):
 
 func _on_PahoClient_connected(_reason_code):
 	print("Connected to the broker!")
+	# warning-ignore: RETURN_VALUE_DISCARDED
 	subscribe(MQTT_TOPIC, MQTT_QOS)
 
 	var healthcheck = Timer.new()
@@ -71,6 +74,7 @@ func _on_PahoClient_connected(_reason_code):
 	_healthcheck_timeout()
 
 func _healthcheck_timeout():
+	# warning-ignore: RETURN_VALUE_DISCARDED
 	publish("sts/%s/c/%s/alive" % [Config.APP_ID, Config.APP_CLIENT_ID], \
 		JSON.print({
 			"status": "OK",

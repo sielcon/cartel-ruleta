@@ -68,7 +68,9 @@ func _ready():
 			_on_broker_connected(0)
 			_on_broker_data_updated()
 		else:
+			# warning-ignore: RETURN_VALUE_DISCARDED
 			Broker.connect("connected", self, "_on_broker_connected")
+		# warning-ignore: RETURN_VALUE_DISCARDED
 		Broker.connect("data_updated", self, "_on_broker_data_updated")
 		VisualServer.set_default_clear_color(Color.black)
 		$Timer.wait_time = Config.SCREEN_TIMEOUT
@@ -262,8 +264,9 @@ func _on_broker_data_updated():
 				show_overlay = true
 
 		if not is_instance_valid(current):
-			next = 0
-			load_next_scene()
+			if thread == null or not thread.is_active():
+				next = 0
+				load_next_scene()
 
 	$Overlay/NoInfo.visible = !has_info
 
@@ -278,5 +281,5 @@ func _on_broker_data_updated():
 		$Services.text = services
 
 
-func _on_child_entered_tree(node):
+func _on_child_entered_tree(_node):
 	$Services.call_deferred("raise")

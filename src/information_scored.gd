@@ -15,9 +15,12 @@ func _ready():
 			set_max_bet(Broker.data["betConfig"]["max"])
 			set_min_bet(Broker.data["betConfig"]["min"])
 		else:
-			set_chip_value(Config.CHIP_VALUES[Config.paytable_index])
-			set_max_bet(Config.MAX_BET_VALUES[Config.paytable_index])
-			set_min_bet(Config.MIN_BET_VALUES[Config.paytable_index])
+			if Config.CHIP_VALUES.size() > Config.paytable_index:
+				set_chip_value(Config.CHIP_VALUES[Config.paytable_index])
+			if Config.MAX_BET_VALUES.size() > Config.paytable_index:
+				set_max_bet(Config.MAX_BET_VALUES[Config.paytable_index])
+			if Config.MIN_BET_VALUES.size() > Config.paytable_index:
+				set_min_bet(Config.MIN_BET_VALUES[Config.paytable_index])
 
 
 func set_chip_value(v):

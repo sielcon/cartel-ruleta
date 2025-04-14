@@ -6,6 +6,7 @@ export (Array, Font) var fonts setget set_fonts
 
 
 func _ready():
+	# warning-ignore: RETURN_VALUE_DISCARDED
 	connect("resized", self, "update_size")
 	update_size()
 

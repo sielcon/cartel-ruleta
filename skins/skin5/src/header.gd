@@ -28,6 +28,9 @@ export(ChipColor) var chip_color setget set_chip_color
 export(int, 1, 999999999) var chip_value setget set_chip_value
 export(int, 0, 999) var mesa_id setget set_mesa_id
 
+onready var paytable1_size = Config.CHIP_VALUES.size()
+onready var paytable2_size = Config.CHIP_VALUES_2.size()
+
 
 # Called when the node enters the scene tree for the first time.
 func _ready():
@@ -49,6 +52,10 @@ func _ready():
 		if not Config.CURRENCIES.empty():
 			$HBoxContainer/ChipContainer/Chip/Money_bottom.text = Config.CURRENCIES[0]
 
+			if Config.paytable_index > -1:
+				$HBoxContainer/ChipContainer/Chip/Price.text = Config.format_price(Config.CHIP_VALUES[Config.paytable_index])
+				$HBoxContainer/ChipContainer/Chip/Price.update_size()
+
 			if Config.CURRENCIES.size() > 1:
 				$HBoxContainer/ChipContainer2.visible = true
 				$HBoxContainer/ChipContainer2/Chip/Money_bottom.text = Config.CURRENCIES[1]
@@ -61,29 +68,28 @@ func _ready():
 				$HBoxContainer/Logo.visible = true
 
 
-func _input(event):
-	if event is InputEventKey and event.is_pressed() and not event.is_echo() and event.scancode in [KEY_KP_4, KEY_KP_6, KEY_KP_1, KEY_KP_3]:
-		var paytable_size = Config.CHIP_VALUES.size()
-		if paytable_size > 0:
-			match event.scancode:
-				KEY_KP_4:
-					Config.paytable_index = max(0, min(paytable_size - 1, Config.paytable_index - 1))
-					set_chip_value(Config.CHIP_VALUES[Config.paytable_index])
-				KEY_KP_6:
-					Config.paytable_index = max(0, min(paytable_size - 1, Config.paytable_index + 1))
-					set_chip_value(Config.CHIP_VALUES[Config.paytable_index])
+func _unhandled_input(event: InputEvent):
+	if event.is_action_pressed("bets1_down"):
+		Config.paytable_index = clamp(Config.paytable_index - 1, 0, paytable1_size - 1)
+		set_chip_value(Config.CHIP_VALUES[Config.paytable_index])
+		return
 
-		paytable_size = Config.CHIP_VALUES_2.size()
-		if paytable_size > 0 and event.scancode in [KEY_KP_1, KEY_KP_3]:
-			match event.scancode:
-				KEY_KP_1:
-					Config.paytable_index_2 = max(0, min(paytable_size - 1, Config.paytable_index_2 - 1))
-					$HBoxContainer/ChipContainer2/Chip/Price.text = Config.format_price(Config.CHIP_VALUES_2[Config.paytable_index_2])
-					$HBoxContainer/ChipContainer2/Chip/Price.update_size()
-				KEY_KP_3:
-					Config.paytable_index_2 = max(0, min(paytable_size - 1, Config.paytable_index_2 + 1))
-					$HBoxContainer/ChipContainer2/Chip/Price.text = Config.format_price(Config.CHIP_VALUES_2[Config.paytable_index_2])
-					$HBoxContainer/ChipContainer2/Chip/Price.update_size()
+	if event.is_action_pressed("bets1_up"):
+		Config.paytable_index = clamp(Config.paytable_index + 1, 0, paytable1_size - 1)
+		set_chip_value(Config.CHIP_VALUES[Config.paytable_index])
+		return
+
+	if event.is_action_pressed("bets2_down"):
+		Config.paytable_index_2 = clamp(Config.paytable_index_2 - 1, 0, paytable2_size - 1)
+		$HBoxContainer/ChipContainer2/Chip/Price.text = Config.format_price(Config.CHIP_VALUES_2[Config.paytable_index_2])
+		$HBoxContainer/ChipContainer2/Chip/Price.update_size()
+		return
+
+	if event.is_action_pressed("bets2_up"):
+		Config.paytable_index_2 = clamp(Config.paytable_index_2 + 1, 0, paytable2_size - 1)
+		$HBoxContainer/ChipContainer2/Chip/Price.text = Config.format_price(Config.CHIP_VALUES_2[Config.paytable_index_2])
+		$HBoxContainer/ChipContainer2/Chip/Price.update_size()
+		return
 
 
 func set_chip_color(v):

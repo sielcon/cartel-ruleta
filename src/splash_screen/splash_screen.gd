@@ -18,7 +18,7 @@ func _ready():
 
 
 # Called every frame. 'delta' is the elapsed time since the previous frame.
-func _process(delta):
+func _process(_delta):
 	if is_instance_valid(ril):
 		var err = ril.poll()
 		set_process(err == OK)
@@ -26,6 +26,7 @@ func _process(delta):
 			main_scene = ril.get_resource()
 
 			if skip_splash:
+				# warning-ignore: RETURN_VALUE_DISCARDED
 				get_tree().change_scene_to(main_scene)
 
 
@@ -41,5 +42,8 @@ func _on_Timer_timeout():
 
 func _on_VideoPlayer_finished():
 	if is_instance_valid(main_scene):
+		# warning-ignore: RETURN_VALUE_DISCARDED
 		ril.wait()
+
+	# warning-ignore: RETURN_VALUE_DISCARDED
 	get_tree().change_scene_to(main_scene)

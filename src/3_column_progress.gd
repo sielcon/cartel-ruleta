@@ -18,6 +18,7 @@ export (float, EASE) var ease_curve = 1.0 setget set_ease_curve
 
 # Called when the node enters the scene tree for the first time.
 func _ready():
+	# warning-ignore: RETURN_VALUE_DISCARDED
 	connect("item_rect_changed", self, "on_item_rect_changed")
 
 
