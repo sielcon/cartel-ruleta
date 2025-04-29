@@ -3,6 +3,7 @@ extends Node
 
 
 var ENV_FILE = OS.get_executable_path().get_base_dir().plus_file(".env")
+var CACHE_FILE = "user://.cache"
 
 var APP_ID : String
 var APP_CLIENT_ID : String
@@ -20,8 +21,8 @@ var CHIP_VALUES = []
 var CHIP_VALUES_2 = []
 var MIN_BET_VALUES = []
 var MAX_BET_VALUES = []
-var paytable_index = -1
-var paytable_index_2 = 0
+var paytable_index = -1 setget set_paytable_index
+var paytable_index_2 = 0 setget set_paytable_index_2
 
 var CURRENCIES = []
 
@@ -44,12 +45,15 @@ var show_compiled_videos = true
 
 # Called when the node enters the scene tree for the first time.
 func _ready():
+
+	load_cache()
+
 	var config := ConfigFile.new()
 	var file := File.new()
 	if not file.file_exists(ENV_FILE):
 		if file.open(ENV_FILE, File.WRITE) != OK:
 			printerr("Unable to create .env file.")
-			return
+#			return
 
 		file.close()
 
@@ -127,3 +131,27 @@ func format_price(value: int) -> String:
 	formatted_string += suffix
 
 	return formatted_string
+
+
+func load_cache():
+	var file := File.new()
+	if file.file_exists(CACHE_FILE):
+		if file.open(CACHE_FILE, File.READ) == OK:
+			paytable_index = file.get_var(0)
+			paytable_index_2 = file.get_var(0)
+			file.close()
+
+func save_cache():
+	var file := File.new()
+	if file.open(CACHE_FILE, File.WRITE) == OK:
+		file.store_var(paytable_index)
+		file.store_var(paytable_index_2)
+		file.close()
+
+func set_paytable_index(v):
+	paytable_index = v
+	save_cache()
+
+func set_paytable_index_2(v):
+	paytable_index_2 = v
+	save_cache()

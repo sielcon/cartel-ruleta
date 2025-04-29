@@ -78,6 +78,12 @@ func _ready():
 		set_meta("demo_mode", cmdline_args.has("demo_mode"))
 		ProjectSettings.set("debug/settings/stdout/print_fps", cmdline_args.has("print_fps"))
 
+		if cmdline_args.has("clear_cache"):
+			var d := Directory.new()
+			d.remove(Config.CACHE_FILE)
+			Config.paytable_index = -1
+			Config.paytable_index_2 = 0
+
 		# configurable arguments
 		if OS.is_debug_build():
 			if not cmdline_args.empty():
