@@ -56,6 +56,7 @@ script = ExtResource( 3 )
 __meta__ = {
 "_editor_description_": ""
 }
+value = "37"
 
 [node name="Label" type="Label" parent="."]
 material = SubResource( 8 )
@@ -65,7 +66,7 @@ rect_min_size = Vector2( 143, 143 )
 size_flags_horizontal = 6
 size_flags_vertical = 2
 custom_fonts/font = SubResource( 9 )
-text = "16"
+text = "00"
 align = 1
 valign = 1
 __meta__ = {
@@ -78,7 +79,7 @@ anchor_bottom = 1.0
 rect_min_size = Vector2( 143, 143 )
 custom_colors/font_color = Color( 0, 0, 0, 0 )
 custom_fonts/font = SubResource( 3 )
-text = "16"
+text = "00"
 align = 1
 valign = 1
 

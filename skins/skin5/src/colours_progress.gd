@@ -13,7 +13,7 @@ export (float, 0, 120) var tween_delay
 export (bool) var tween_values setget _tween_values
 
 
-var red_numbers = [2,4,6,8,10,13,15,17,19,20,22,24,26,28,31,33,35,37]
+var red_numbers = [2,4,6,8,10,13,15,17,19,20,22,24,26,28,31,33,35]
 
 
 # Called when the node enters the scene tree for the first time.

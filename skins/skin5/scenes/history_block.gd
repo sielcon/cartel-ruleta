@@ -43,7 +43,7 @@ func set_history(v):
 func set_next_number(v):
 	next_number = v
 	if has_node("CenterContainer/Number") and int(v) < 38:
-		$CenterContainer/Number.text = "00" if v == "37" else v
+		$CenterContainer/Number.text = "00" if int(v) == 37 else v
 		$CenterContainer/Number.text += " "
 
 		if int(v) == 0 or int(v) == 37:

@@ -6,7 +6,7 @@ export (bool) var animate_next_number setget _animate_next_number
 export (SpriteFrames) var numbers setget set_numbers
 
 
-export (PoolStringArray) var history = PoolStringArray(["11", "00", "10", "9", "2", "18", "31", "30", "8", "14", "0", "26", "16"]) setget set_history
+export (PoolStringArray) var history = PoolStringArray(["11", "37", "10", "9", "2", "18", "31", "30", "8", "14", "0", "26", "16"]) setget set_history
 
 var current = "23"
 

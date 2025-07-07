@@ -6,7 +6,7 @@ export (String) var value setget set_value
 export (SpriteFrames) var numbers
 
 
-var red_numbers = [2,4,6,8,10,13,15,17,19,20,22,24,26,28,31,33,35,37]
+var red_numbers = [2,4,6,8,10,13,15,17,19,20,22,24,26,28,31,33,35]
 
 
 # Called when the node enters the scene tree for the first time.

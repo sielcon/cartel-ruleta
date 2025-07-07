@@ -27,7 +27,7 @@ func set_hot_numbers(v: PoolStringArray):
 
 	if not hot_nodes.empty():
 		for i in range(4):
-			get_node(hot_nodes[i]).text = hot_numbers[i]
+			get_node(hot_nodes[i]).text = "00" if int(hot_numbers[i]) == 37 else hot_numbers[i]
 
 
 func set_cold_numbers(v: PoolStringArray):
@@ -35,4 +35,4 @@ func set_cold_numbers(v: PoolStringArray):
 
 	if not cold_nodes.empty():
 		for i in range(4):
-			get_node(cold_nodes[i]).text = cold_numbers[i]
+			get_node(cold_nodes[i]).text = "00" if int(cold_numbers[i]) == 37 else cold_numbers[i]
