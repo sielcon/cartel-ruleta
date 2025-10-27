@@ -46,9 +46,9 @@ const RED_NUMBERS = ["1", "3", "5", "7", "9", "12", "14", "16", "18", "19", "21"
 
 
 @export var last_positions: Dictionary: set = set_last_positions
-@export var row_nodes # (Array, NodePath)
-@export var car_nodes # (Array, NodePath)
-@export var car_icons # (Array, Texture2D)
+@export var row_nodes : Array[NodePath] # (Array, NodePath)
+@export var car_nodes : Array[NodePath] # (Array, NodePath)
+@export var car_icons : Array[Texture2D] # (Array, Texture2D)
 
 
 class CustomSorter:
@@ -75,7 +75,7 @@ func set_last_positions(v: Dictionary):
 			var car_node = get_node(car_nodes[i])
 
 			# this is not needed. We leave it to check everything's OK
-			row_node.get_node("Number").text = str(i + 1)
+			row_node.get_node("Number").text = str(38 - i)
 			row_node.get_node("Text").text = number_strings[number]
 			row_node.get_node("Bonus").text = "%dX" % bonus
 

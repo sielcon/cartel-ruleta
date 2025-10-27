@@ -1,13 +1,13 @@
 [gd_scene load_steps=28 format=2]
 
-[ext_resource path="res://assets/fonts/bitmap/skin5/font- pole last position/font-vista1-58.fnt" type="FontFile" id=1]
-[ext_resource path="res://assets/sprites/skin5/skin5_vista1_car_position_red.png" type="Texture2D" id=2]
-[ext_resource path="res://assets/sprites/skin5/skin5_vista1_last_position_fdo.png" type="Texture2D" id=3]
-[ext_resource path="res://assets/fonts/vector/conthrax/conthrax-sb.ttf" type="FontFile" id=4]
-[ext_resource path="res://assets/sprites/skin5/skin5_vista1_car_position_black.png" type="Texture2D" id=5]
-[ext_resource path="res://assets/sprites/skin5/skin5_vista1_car_position_green.png" type="Texture2D" id=6]
-[ext_resource path="res://skins/skin5/scenes/last_position.gd" type="Script" id=7]
-[ext_resource path="res://src/autoresize_font.gd" type="Script" id=8]
+[ext_resource type="FontFile" uid="uid://dmi4s46na4xx7" path="res://assets/fonts/bitmap/skin5/font- pole last position/font-vista1-58.fnt" id="1"]
+[ext_resource type="Texture2D" uid="uid://dfj0bbx2ibcui" path="res://assets/sprites/skin5/skin5_vista1_car_position_red.png" id="2"]
+[ext_resource type="Texture2D" uid="uid://cj6nfsk73g0yk" path="res://assets/sprites/skin5/skin5_vista1_last_position_fdo.png" id="3"]
+[ext_resource type="FontFile" uid="uid://bovlbw34ph3af" path="res://assets/fonts/vector/conthrax/conthrax-sb.ttf" id="4"]
+[ext_resource type="Texture2D" uid="uid://cbrm02y7ipram" path="res://assets/sprites/skin5/skin5_vista1_car_position_black.png" id="5"]
+[ext_resource type="Texture2D" uid="uid://dq1guqgjge4" path="res://assets/sprites/skin5/skin5_vista1_car_position_green.png" id="6"]
+[ext_resource type="Script" uid="uid://cgyxrbkxjdffa" path="res://skins/skin5/src/last_position.gd" id="7"]
+[ext_resource type="Script" uid="uid://c3j6775lii7hf" path="res://src/autoresize_font.gd" id="8"]
 
 [sub_resource type="FontFile" id=14]
 size = 46

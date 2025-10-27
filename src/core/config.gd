@@ -2,7 +2,7 @@
 extends Node
 
 
-var ENV_FILE = OS.get_executable_path().get_base_dir().plus_file(".env")
+var ENV_FILE = OS.get_executable_path().get_base_dir().path_join(".env")
 var CACHE_FILE = "user://.cache"
 
 var APP_ID : String
@@ -49,8 +49,8 @@ func _ready():
 	load_cache()
 
 	var config := ConfigFile.new()
-	var file := File.new()
-	if not file.file_exists(ENV_FILE):
+	var file := FileAccess.new()
+	if not FileAccess.file_exists(ENV_FILE):
 		if file.open(ENV_FILE, File.WRITE) != OK:
 			printerr("Unable to create super.env file.")
 #			return

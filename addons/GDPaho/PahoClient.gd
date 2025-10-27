@@ -1,5 +1,6 @@
+@icon("icon.png")
+class_name PahoClient
 extends Node
-class_name PahoClient, "icon.png"
 
 
 signal connected(reason_code)
@@ -21,7 +22,8 @@ var broker_port: int
 @export var username: String = ""
 @export var password: String = ""
 
-@onready var _mqtt_client_class = preload("GDPaho.gdns")
+#@onready var _mqtt_client_class = preload("GDPaho.gdns")
+var _mqtt_client_class
 
 @onready var _mqtt_client: Object = null
 
@@ -38,7 +40,7 @@ func initialize() -> void:
 	_mqtt_client.connect("unsubscribed", Callable(self, "_on_MQTTClient_unsubscribed"))
 	_mqtt_client.connect("log", Callable(self, "_on_MQTTClient_log"))
 	_mqtt_client.connect("error", Callable(self, "_on_MQTTClient_error"))
-	var full_address = broker_protocol + "://" + broker_address + ":" + String(broker_port)
+	var full_address# = broker_protocol + "://" + broker_address + ":" + String(broker_port)
 	var rc_initialise: int = _mqtt_client.initialise_full_address(client_id, full_address)
 	var rc = rc_initialise
 	if not rc_initialise:
@@ -140,4 +142,3 @@ func _on_MQTTClient_log(level: int, message: String) -> void:
 
 func _on_MQTTClient_error(message: String, reason_code: int) -> void:
 	emit_signal("error_received", message, reason_code)
-
