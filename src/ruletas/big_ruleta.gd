@@ -1,4 +1,4 @@
-tool
+@tool
 extends Control
 
 
@@ -8,9 +8,9 @@ enum BoardType {
 	FRANCES_0,
 }
 
-export (BoardType) var board_type setget set_board_type
-export (String) var winner setget set_winner
-export (Array, Texture) var board_textures setget set_board_textures
+@export var board_type: BoardType: set = set_board_type
+@export var winner: String: set = set_winner
+@export var board_textures : set = set_board_textures
 
 var numbers := [
 	# AMERICANO_00
@@ -28,7 +28,7 @@ var black_numbers = [2,4,6,8,10,11,13,15,17,20,22,24,26,28,29,31,33,35]
 
 # Called when the node enters the scene tree for the first time.
 func _ready():
-	if not Engine.editor_hint:
+	if not Engine.is_editor_hint():
 		set_board_type(Broker.data["roulette_type"])
 		set_winner(String(Broker.data["last_numbers"][0]))
 
@@ -56,7 +56,7 @@ func update_winner():
 		var w = int(winner)
 		var number_position = numbers[board_type].find(winner)
 		var number_space = 360.0 / numbers[board_type].size()
-		$Numbers/TextureRect.set_rotation(-deg2rad(number_position * number_space))
+		$Numbers/TextureRect.set_rotation(-deg_to_rad(number_position * number_space))
 		if winner in ["0", "37"]:
 			$Information/Color.text = tr("number_zero") if winner == "0" else tr("number_double_zero")
 			$Information/OddEven.visible = false

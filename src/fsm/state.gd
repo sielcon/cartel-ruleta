@@ -1,4 +1,4 @@
-tool
+@tool
 extends Control
 
 
@@ -8,8 +8,8 @@ signal entered
 signal exited
 
 
-export (bool) var transition_in setget _transition_in
-export (bool) var transition_out setget _transition_out
+@export var transition_in: bool: set = _transition_in
+@export var transition_out: bool: set = _transition_out
 
 
 # Called when the node enters the scene tree for the first time.

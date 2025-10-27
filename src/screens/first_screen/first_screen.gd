@@ -1,4 +1,4 @@
-tool
+@tool
 extends "res://src/fsm/state.gd"
 
 
@@ -24,6 +24,6 @@ func _transition_in(_v):
 
 func _transition_out(_v):
 	$AnimationPlayer.play("out")
-	yield($AnimationPlayer, "animation_finished")
+	await $AnimationPlayer.animation_finished
 
 	emit_signal("exited")

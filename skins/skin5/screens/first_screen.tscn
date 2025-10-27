@@ -8,227 +8,227 @@
 [ext_resource path="res://skins/skin5/scenes/odd_even.tscn" type="PackedScene" id=6]
 [ext_resource path="res://skins/skin5/scenes/out.anim" type="Animation" id=7]
 [ext_resource path="res://skins/skin5/scenes/dozens.tscn" type="PackedScene" id=8]
-[ext_resource path="res://assets/sprites/skin5/last_numbers/win_frame and number/win_frame/win_frame22.png" type="Texture" id=10]
-[ext_resource path="res://assets/sprites/skin5/skin5_fdo1.png" type="Texture" id=11]
+[ext_resource path="res://assets/sprites/skin5/last_numbers/win_frame and number/win_frame/win_frame22.png" type="Texture2D" id=10]
+[ext_resource path="res://assets/sprites/skin5/skin5_fdo1.png" type="Texture2D" id=11]
 [ext_resource path="res://skins/skin5/scenes/colours_progress.tscn" type="PackedScene" id=12]
-[ext_resource path="res://assets/sprites/skin5/sprite_crono/crono05.png" type="Texture" id=13]
-[ext_resource path="res://assets/sprites/skin5/f1_sprite/f10014.png" type="Texture" id=14]
-[ext_resource path="res://assets/sprites/skin5/f1_sprite/f10018.png" type="Texture" id=15]
-[ext_resource path="res://assets/sprites/skin5/f1_sprite/f10051.png" type="Texture" id=16]
-[ext_resource path="res://assets/sprites/skin5/f1_sprite/f10015.png" type="Texture" id=17]
-[ext_resource path="res://assets/sprites/skin5/f1_sprite/f10057.png" type="Texture" id=18]
-[ext_resource path="res://assets/sprites/skin5/f1_sprite/f10022.png" type="Texture" id=19]
-[ext_resource path="res://assets/sprites/skin5/f1_sprite/f10039.png" type="Texture" id=20]
-[ext_resource path="res://assets/sprites/skin5/f1_sprite/f10028.png" type="Texture" id=21]
-[ext_resource path="res://assets/sprites/skin5/f1_sprite/f10043.png" type="Texture" id=22]
-[ext_resource path="res://assets/sprites/skin5/sprite_helmet/helmet0002.png" type="Texture" id=23]
-[ext_resource path="res://assets/sprites/skin5/sprite_helmet/helmet0015.png" type="Texture" id=24]
-[ext_resource path="res://assets/sprites/skin5/sprite_helmet/helmet0014.png" type="Texture" id=25]
-[ext_resource path="res://assets/sprites/skin5/sprite_helmet/helmet0007.png" type="Texture" id=26]
-[ext_resource path="res://assets/sprites/skin5/sprite_helmet/helmet0020.png" type="Texture" id=27]
-[ext_resource path="res://assets/sprites/skin5/f1_sprite/f10021.png" type="Texture" id=28]
-[ext_resource path="res://assets/sprites/skin5/sprite_helmet/helmet0019.png" type="Texture" id=29]
-[ext_resource path="res://assets/sprites/skin5/sprite_crono/crono56.png" type="Texture" id=30]
-[ext_resource path="res://assets/sprites/skin5/sprite_crono/crono57.png" type="Texture" id=31]
-[ext_resource path="res://assets/sprites/skin5/sprite_helmet/helmet0003.png" type="Texture" id=32]
-[ext_resource path="res://assets/sprites/skin5/sprite_helmet/helmet0021.png" type="Texture" id=33]
-[ext_resource path="res://assets/sprites/skin5/f1_sprite/f10024.png" type="Texture" id=34]
-[ext_resource path="res://assets/sprites/skin5/f1_sprite/f10027.png" type="Texture" id=35]
-[ext_resource path="res://assets/sprites/skin5/f1_sprite/f10019.png" type="Texture" id=36]
-[ext_resource path="res://assets/sprites/skin5/sprite_helmet/helmet0005.png" type="Texture" id=37]
-[ext_resource path="res://assets/sprites/skin5/sprite_helmet/helmet0006.png" type="Texture" id=38]
-[ext_resource path="res://assets/sprites/skin5/sprite_helmet/helmet0011.png" type="Texture" id=39]
-[ext_resource path="res://assets/sprites/skin5/f1_sprite/f10059.png" type="Texture" id=40]
-[ext_resource path="res://assets/sprites/skin5/f1_sprite/f10007.png" type="Texture" id=41]
-[ext_resource path="res://assets/sprites/skin5/sprite_helmet/helmet0016.png" type="Texture" id=42]
-[ext_resource path="res://assets/sprites/skin5/f1_sprite/f10052.png" type="Texture" id=43]
-[ext_resource path="res://assets/sprites/skin5/f1_sprite/f10058.png" type="Texture" id=44]
-[ext_resource path="res://assets/sprites/skin5/sprite_helmet/helmet0025.png" type="Texture" id=45]
-[ext_resource path="res://assets/sprites/skin5/sprite_helmet/helmet0039.png" type="Texture" id=46]
-[ext_resource path="res://assets/sprites/skin5/sprite_crono/crono22.png" type="Texture" id=47]
-[ext_resource path="res://assets/sprites/skin5/sprite_crono/crono23.png" type="Texture" id=48]
-[ext_resource path="res://assets/sprites/skin5/sprite_helmet/helmet0010.png" type="Texture" id=49]
-[ext_resource path="res://assets/sprites/skin5/sprite_crono/crono06.png" type="Texture" id=50]
-[ext_resource path="res://assets/sprites/skin5/f1_sprite/f10056.png" type="Texture" id=51]
-[ext_resource path="res://assets/sprites/skin5/sprite_helmet/helmet0055.png" type="Texture" id=52]
-[ext_resource path="res://assets/sprites/skin5/sprite_helmet/helmet0056.png" type="Texture" id=53]
-[ext_resource path="res://assets/sprites/skin5/sprite_helmet/helmet0057.png" type="Texture" id=54]
-[ext_resource path="res://assets/sprites/skin5/sprite_crono/crono21.png" type="Texture" id=55]
-[ext_resource path="res://assets/sprites/skin5/sprite_crono/crono20.png" type="Texture" id=56]
-[ext_resource path="res://assets/sprites/skin5/f1_sprite/f10042.png" type="Texture" id=57]
-[ext_resource path="res://assets/sprites/skin5/f1_sprite/f10013.png" type="Texture" id=58]
-[ext_resource path="res://assets/sprites/skin5/f1_sprite/f10006.png" type="Texture" id=59]
-[ext_resource path="res://assets/sprites/skin5/f1_sprite/f10010.png" type="Texture" id=60]
-[ext_resource path="res://assets/sprites/skin5/f1_sprite/f10003.png" type="Texture" id=61]
-[ext_resource path="res://assets/sprites/skin5/sprite_crono/crono08.png" type="Texture" id=62]
-[ext_resource path="res://assets/sprites/skin5/sprite_crono/crono09.png" type="Texture" id=63]
-[ext_resource path="res://assets/sprites/skin5/sprite_helmet/helmet0024.png" type="Texture" id=64]
-[ext_resource path="res://assets/sprites/skin5/f1_sprite/f10034.png" type="Texture" id=65]
-[ext_resource path="res://assets/sprites/skin5/sprite_crono/crono12.png" type="Texture" id=66]
-[ext_resource path="res://assets/sprites/skin5/f1_sprite/f10012.png" type="Texture" id=67]
-[ext_resource path="res://assets/sprites/skin5/f1_sprite/f10048.png" type="Texture" id=68]
-[ext_resource path="res://assets/sprites/skin5/f1_sprite/f10035.png" type="Texture" id=69]
-[ext_resource path="res://assets/sprites/skin5/f1_sprite/f10044.png" type="Texture" id=70]
-[ext_resource path="res://assets/sprites/skin5/f1_sprite/f10029.png" type="Texture" id=71]
-[ext_resource path="res://assets/sprites/skin5/f1_sprite/f10036.png" type="Texture" id=72]
-[ext_resource path="res://assets/sprites/skin5/f1_sprite/f10009.png" type="Texture" id=73]
-[ext_resource path="res://assets/sprites/skin5/f1_sprite/f10011.png" type="Texture" id=74]
-[ext_resource path="res://assets/sprites/skin5/sprite_crono/crono27.png" type="Texture" id=75]
-[ext_resource path="res://assets/sprites/skin5/sprite_crono/crono28.png" type="Texture" id=76]
-[ext_resource path="res://assets/sprites/skin5/sprite_helmet/helmet0042.png" type="Texture" id=77]
-[ext_resource path="res://assets/sprites/skin5/f1_sprite/f10049.png" type="Texture" id=78]
-[ext_resource path="res://assets/sprites/skin5/f1_sprite/f10020.png" type="Texture" id=79]
-[ext_resource path="res://assets/sprites/skin5/sprite_helmet/helmet0035.png" type="Texture" id=80]
-[ext_resource path="res://assets/sprites/skin5/f1_sprite/f10001.png" type="Texture" id=81]
-[ext_resource path="res://assets/sprites/skin5/sprite_helmet/helmet0018.png" type="Texture" id=82]
-[ext_resource path="res://assets/sprites/skin5/sprite_helmet/helmet0004.png" type="Texture" id=83]
-[ext_resource path="res://assets/sprites/skin5/f1_sprite/f10053.png" type="Texture" id=84]
-[ext_resource path="res://assets/sprites/skin5/f1_sprite/f10008.png" type="Texture" id=85]
-[ext_resource path="res://assets/sprites/skin5/sprite_crono/crono53.png" type="Texture" id=86]
-[ext_resource path="res://assets/sprites/skin5/sprite_crono/crono54.png" type="Texture" id=87]
-[ext_resource path="res://assets/sprites/skin5/sprite_crono/crono55.png" type="Texture" id=88]
-[ext_resource path="res://assets/sprites/skin5/sprite_helmet/helmet0027.png" type="Texture" id=89]
-[ext_resource path="res://assets/sprites/skin5/sprite_helmet/helmet0030.png" type="Texture" id=90]
-[ext_resource path="res://assets/sprites/skin5/sprite_helmet/helmet0023.png" type="Texture" id=91]
-[ext_resource path="res://assets/sprites/skin5/f1_sprite/f10000.png" type="Texture" id=92]
-[ext_resource path="res://assets/sprites/skin5/sprite_helmet/helmet0001.png" type="Texture" id=93]
-[ext_resource path="res://assets/sprites/skin5/f1_sprite/f10047.png" type="Texture" id=94]
-[ext_resource path="res://assets/sprites/skin5/f1_sprite/f10026.png" type="Texture" id=95]
-[ext_resource path="res://assets/sprites/skin5/f1_sprite/f10017.png" type="Texture" id=96]
-[ext_resource path="res://assets/sprites/skin5/f1_sprite/f10050.png" type="Texture" id=97]
-[ext_resource path="res://assets/sprites/skin5/f1_sprite/f10055.png" type="Texture" id=98]
-[ext_resource path="res://assets/sprites/skin5/sprite_helmet/helmet0047.png" type="Texture" id=99]
-[ext_resource path="res://assets/sprites/skin5/sprite_helmet/helmet0045.png" type="Texture" id=100]
-[ext_resource path="res://assets/sprites/skin5/f1_sprite/f10054.png" type="Texture" id=101]
-[ext_resource path="res://assets/sprites/skin5/f1_sprite/f10030.png" type="Texture" id=102]
-[ext_resource path="res://assets/sprites/skin5/f1_sprite/f10004.png" type="Texture" id=103]
-[ext_resource path="res://assets/sprites/skin5/f1_sprite/f10037.png" type="Texture" id=104]
-[ext_resource path="res://assets/sprites/skin5/sprite_helmet/helmet0009.png" type="Texture" id=105]
-[ext_resource path="res://assets/sprites/skin5/f1_sprite/f10002.png" type="Texture" id=106]
-[ext_resource path="res://assets/sprites/skin5/sprite_helmet/helmet0037.png" type="Texture" id=107]
-[ext_resource path="res://assets/sprites/skin5/sprite_crono/crono04.png" type="Texture" id=108]
-[ext_resource path="res://assets/sprites/skin5/f1_sprite/f10045.png" type="Texture" id=109]
-[ext_resource path="res://assets/sprites/skin5/f1_sprite/f10060.png" type="Texture" id=110]
-[ext_resource path="res://assets/sprites/skin5/f1_sprite/f10032.png" type="Texture" id=111]
-[ext_resource path="res://assets/sprites/skin5/sprite_crono/crono31.png" type="Texture" id=112]
-[ext_resource path="res://assets/sprites/skin5/f1_sprite/f10005.png" type="Texture" id=113]
-[ext_resource path="res://assets/sprites/skin5/f1_sprite/f10031.png" type="Texture" id=114]
-[ext_resource path="res://assets/sprites/skin5/sprite_crono/crono14.png" type="Texture" id=115]
-[ext_resource path="res://assets/sprites/skin5/sprite_helmet/helmet0044.png" type="Texture" id=116]
-[ext_resource path="res://assets/sprites/skin5/sprite_helmet/helmet0026.png" type="Texture" id=117]
-[ext_resource path="res://assets/sprites/skin5/sprite_crono/crono00.png" type="Texture" id=118]
-[ext_resource path="res://assets/sprites/skin5/sprite_helmet/helmet0043.png" type="Texture" id=119]
-[ext_resource path="res://assets/sprites/skin5/sprite_helmet/helmet0059.png" type="Texture" id=120]
-[ext_resource path="res://assets/sprites/skin5/sprite_helmet/helmet0058.png" type="Texture" id=121]
-[ext_resource path="res://assets/sprites/skin5/sprite_helmet/helmet0000.png" type="Texture" id=122]
-[ext_resource path="res://assets/sprites/skin5/sprite_crono/crono15.png" type="Texture" id=123]
-[ext_resource path="res://assets/sprites/skin5/sprite_crono/crono41.png" type="Texture" id=124]
-[ext_resource path="res://assets/sprites/skin5/sprite_crono/crono42.png" type="Texture" id=125]
-[ext_resource path="res://assets/sprites/skin5/sprite_crono/crono43.png" type="Texture" id=126]
-[ext_resource path="res://assets/sprites/skin5/sprite_crono/crono30.png" type="Texture" id=127]
-[ext_resource path="res://assets/sprites/skin5/sprite_crono/crono29.png" type="Texture" id=128]
-[ext_resource path="res://assets/sprites/skin5/sprite_crono/crono58.png" type="Texture" id=129]
-[ext_resource path="res://assets/sprites/skin5/sprite_crono/crono59.png" type="Texture" id=130]
-[ext_resource path="res://assets/sprites/skin5/sprite_crono/crono50.png" type="Texture" id=131]
-[ext_resource path="res://assets/sprites/skin5/sprite_crono/crono52.png" type="Texture" id=132]
-[ext_resource path="res://assets/sprites/skin5/sprite_crono/crono51.png" type="Texture" id=133]
-[ext_resource path="res://assets/sprites/skin5/sprite_crono/crono03.png" type="Texture" id=134]
-[ext_resource path="res://assets/sprites/skin5/sprite_helmet/helmet0054.png" type="Texture" id=135]
-[ext_resource path="res://assets/sprites/skin5/sprite_helmet/helmet0053.png" type="Texture" id=136]
-[ext_resource path="res://assets/sprites/skin5/f1_sprite/f10016.png" type="Texture" id=137]
-[ext_resource path="res://assets/sprites/skin5/sprite_helmet/helmet0038.png" type="Texture" id=138]
-[ext_resource path="res://assets/sprites/skin5/sprite_helmet/helmet0052.png" type="Texture" id=139]
-[ext_resource path="res://assets/sprites/skin5/sprite_helmet/helmet0051.png" type="Texture" id=140]
-[ext_resource path="res://assets/sprites/skin5/sprite_helmet/helmet0048.png" type="Texture" id=141]
-[ext_resource path="res://assets/sprites/skin5/f1_sprite/f10025.png" type="Texture" id=142]
-[ext_resource path="res://assets/sprites/skin5/sprite_helmet/helmet0040.png" type="Texture" id=143]
-[ext_resource path="res://assets/sprites/skin5/sprite_helmet/helmet0036.png" type="Texture" id=144]
-[ext_resource path="res://assets/sprites/skin5/sprite_crono/crono34.png" type="Texture" id=145]
-[ext_resource path="res://assets/sprites/skin5/sprite_crono/crono35.png" type="Texture" id=146]
-[ext_resource path="res://assets/sprites/skin5/sprite_helmet/helmet0022.png" type="Texture" id=147]
-[ext_resource path="res://assets/sprites/skin5/sprite_crono/crono07.png" type="Texture" id=148]
-[ext_resource path="res://assets/sprites/skin5/sprite_crono/crono36.png" type="Texture" id=149]
-[ext_resource path="res://assets/sprites/skin5/sprite_crono/crono37.png" type="Texture" id=150]
-[ext_resource path="res://assets/sprites/skin5/sprite_crono/crono38.png" type="Texture" id=151]
-[ext_resource path="res://assets/sprites/skin5/sprite_crono/crono16.png" type="Texture" id=152]
-[ext_resource path="res://assets/sprites/skin5/sprite_crono/crono40.png" type="Texture" id=153]
-[ext_resource path="res://assets/sprites/skin5/sprite_crono/crono17.png" type="Texture" id=154]
-[ext_resource path="res://assets/sprites/skin5/sprite_helmet/helmet0029.png" type="Texture" id=155]
-[ext_resource path="res://assets/sprites/skin5/sprite_helmet/helmet0028.png" type="Texture" id=156]
-[ext_resource path="res://assets/sprites/skin5/sprite_helmet/helmet0008.png" type="Texture" id=157]
-[ext_resource path="res://assets/sprites/skin5/sprite_helmet/helmet0050.png" type="Texture" id=158]
-[ext_resource path="res://assets/sprites/skin5/sprite_helmet/helmet0049.png" type="Texture" id=159]
-[ext_resource path="res://assets/sprites/skin5/sprite_helmet/helmet0034.png" type="Texture" id=160]
-[ext_resource path="res://assets/sprites/skin5/sprite_crono/crono44.png" type="Texture" id=161]
-[ext_resource path="res://assets/sprites/skin5/sprite_crono/crono45.png" type="Texture" id=162]
-[ext_resource path="res://assets/sprites/skin5/sprite_crono/crono32.png" type="Texture" id=163]
-[ext_resource path="res://assets/sprites/skin5/sprite_crono/crono33.png" type="Texture" id=164]
-[ext_resource path="res://assets/sprites/skin5/sprite_crono/crono26.png" type="Texture" id=165]
-[ext_resource path="res://assets/sprites/skin5/sprite_crono/crono10.png" type="Texture" id=166]
-[ext_resource path="res://assets/sprites/skin5/sprite_crono/crono11.png" type="Texture" id=167]
-[ext_resource path="res://assets/sprites/skin5/sprite_crono/crono13.png" type="Texture" id=168]
-[ext_resource path="res://assets/sprites/skin5/sprite_helmet/helmet0013.png" type="Texture" id=169]
-[ext_resource path="res://assets/sprites/skin5/sprite_crono/crono46.png" type="Texture" id=170]
-[ext_resource path="res://assets/sprites/skin5/sprite_crono/crono47.png" type="Texture" id=171]
-[ext_resource path="res://assets/sprites/skin5/sprite_crono/crono39.png" type="Texture" id=172]
-[ext_resource path="res://assets/sprites/skin5/sprite_crono/crono48.png" type="Texture" id=173]
-[ext_resource path="res://assets/sprites/skin5/sprite_crono/crono49.png" type="Texture" id=174]
-[ext_resource path="res://assets/sprites/skin5/f1_sprite/f10046.png" type="Texture" id=175]
-[ext_resource path="res://assets/sprites/skin5/sprite_helmet/helmet0012.png" type="Texture" id=176]
-[ext_resource path="res://assets/sprites/skin5/sprite_crono/crono25.png" type="Texture" id=177]
-[ext_resource path="res://assets/sprites/skin5/sprite_crono/crono24.png" type="Texture" id=178]
-[ext_resource path="res://assets/sprites/skin5/sprite_helmet/helmet0046.png" type="Texture" id=179]
-[ext_resource path="res://assets/sprites/skin5/sprite_helmet/helmet0031.png" type="Texture" id=180]
-[ext_resource path="res://assets/sprites/skin5/sprite_crono/crono60.png" type="Texture" id=181]
-[ext_resource path="res://assets/sprites/skin5/sprite_helmet/helmet0033.png" type="Texture" id=182]
-[ext_resource path="res://assets/sprites/skin5/sprite_helmet/helmet0032.png" type="Texture" id=183]
-[ext_resource path="res://assets/sprites/skin5/sprite_crono/crono02.png" type="Texture" id=184]
-[ext_resource path="res://assets/sprites/skin5/sprite_helmet/helmet0017.png" type="Texture" id=185]
-[ext_resource path="res://assets/sprites/skin5/sprite_crono/crono18.png" type="Texture" id=186]
-[ext_resource path="res://assets/sprites/skin5/sprite_crono/crono19.png" type="Texture" id=187]
-[ext_resource path="res://assets/sprites/skin5/f1_sprite/f10038.png" type="Texture" id=188]
-[ext_resource path="res://assets/sprites/skin5/f1_sprite/f10040.png" type="Texture" id=189]
-[ext_resource path="res://assets/sprites/skin5/f1_sprite/f10033.png" type="Texture" id=190]
-[ext_resource path="res://assets/sprites/skin5/f1_sprite/f10041.png" type="Texture" id=191]
-[ext_resource path="res://assets/sprites/skin5/f1_sprite/f10023.png" type="Texture" id=192]
-[ext_resource path="res://assets/sprites/skin5/sprite_helmet/helmet0041.png" type="Texture" id=193]
-[ext_resource path="res://assets/sprites/skin5/sprite_crono/crono01.png" type="Texture" id=194]
-[ext_resource path="res://assets/sprites/skin5/last_numbers/win_frame and number/win_frame/win_frame08.png" type="Texture" id=195]
-[ext_resource path="res://assets/sprites/skin5/last_numbers/win_frame and number/win_frame/win_frame10.png" type="Texture" id=196]
-[ext_resource path="res://assets/sprites/skin5/last_numbers/win_frame and number/win_frame/win_frame18.png" type="Texture" id=197]
-[ext_resource path="res://assets/sprites/skin5/last_numbers/win_frame and number/win_frame/win_frame02.png" type="Texture" id=198]
-[ext_resource path="res://assets/sprites/skin5/last_numbers/win_frame and number/win_number/win_37_00.png" type="Texture" id=199]
-[ext_resource path="res://assets/sprites/skin5/last_numbers/win_frame and number/win_frame/win_frame16.png" type="Texture" id=200]
-[ext_resource path="res://assets/sprites/skin5/last_numbers/win_frame and number/win_frame/win_frame21.png" type="Texture" id=201]
+[ext_resource path="res://assets/sprites/skin5/sprite_crono/crono05.png" type="Texture2D" id=13]
+[ext_resource path="res://assets/sprites/skin5/f1_sprite/f10014.png" type="Texture2D" id=14]
+[ext_resource path="res://assets/sprites/skin5/f1_sprite/f10018.png" type="Texture2D" id=15]
+[ext_resource path="res://assets/sprites/skin5/f1_sprite/f10051.png" type="Texture2D" id=16]
+[ext_resource path="res://assets/sprites/skin5/f1_sprite/f10015.png" type="Texture2D" id=17]
+[ext_resource path="res://assets/sprites/skin5/f1_sprite/f10057.png" type="Texture2D" id=18]
+[ext_resource path="res://assets/sprites/skin5/f1_sprite/f10022.png" type="Texture2D" id=19]
+[ext_resource path="res://assets/sprites/skin5/f1_sprite/f10039.png" type="Texture2D" id=20]
+[ext_resource path="res://assets/sprites/skin5/f1_sprite/f10028.png" type="Texture2D" id=21]
+[ext_resource path="res://assets/sprites/skin5/f1_sprite/f10043.png" type="Texture2D" id=22]
+[ext_resource path="res://assets/sprites/skin5/sprite_helmet/helmet0002.png" type="Texture2D" id=23]
+[ext_resource path="res://assets/sprites/skin5/sprite_helmet/helmet0015.png" type="Texture2D" id=24]
+[ext_resource path="res://assets/sprites/skin5/sprite_helmet/helmet0014.png" type="Texture2D" id=25]
+[ext_resource path="res://assets/sprites/skin5/sprite_helmet/helmet0007.png" type="Texture2D" id=26]
+[ext_resource path="res://assets/sprites/skin5/sprite_helmet/helmet0020.png" type="Texture2D" id=27]
+[ext_resource path="res://assets/sprites/skin5/f1_sprite/f10021.png" type="Texture2D" id=28]
+[ext_resource path="res://assets/sprites/skin5/sprite_helmet/helmet0019.png" type="Texture2D" id=29]
+[ext_resource path="res://assets/sprites/skin5/sprite_crono/crono56.png" type="Texture2D" id=30]
+[ext_resource path="res://assets/sprites/skin5/sprite_crono/crono57.png" type="Texture2D" id=31]
+[ext_resource path="res://assets/sprites/skin5/sprite_helmet/helmet0003.png" type="Texture2D" id=32]
+[ext_resource path="res://assets/sprites/skin5/sprite_helmet/helmet0021.png" type="Texture2D" id=33]
+[ext_resource path="res://assets/sprites/skin5/f1_sprite/f10024.png" type="Texture2D" id=34]
+[ext_resource path="res://assets/sprites/skin5/f1_sprite/f10027.png" type="Texture2D" id=35]
+[ext_resource path="res://assets/sprites/skin5/f1_sprite/f10019.png" type="Texture2D" id=36]
+[ext_resource path="res://assets/sprites/skin5/sprite_helmet/helmet0005.png" type="Texture2D" id=37]
+[ext_resource path="res://assets/sprites/skin5/sprite_helmet/helmet0006.png" type="Texture2D" id=38]
+[ext_resource path="res://assets/sprites/skin5/sprite_helmet/helmet0011.png" type="Texture2D" id=39]
+[ext_resource path="res://assets/sprites/skin5/f1_sprite/f10059.png" type="Texture2D" id=40]
+[ext_resource path="res://assets/sprites/skin5/f1_sprite/f10007.png" type="Texture2D" id=41]
+[ext_resource path="res://assets/sprites/skin5/sprite_helmet/helmet0016.png" type="Texture2D" id=42]
+[ext_resource path="res://assets/sprites/skin5/f1_sprite/f10052.png" type="Texture2D" id=43]
+[ext_resource path="res://assets/sprites/skin5/f1_sprite/f10058.png" type="Texture2D" id=44]
+[ext_resource path="res://assets/sprites/skin5/sprite_helmet/helmet0025.png" type="Texture2D" id=45]
+[ext_resource path="res://assets/sprites/skin5/sprite_helmet/helmet0039.png" type="Texture2D" id=46]
+[ext_resource path="res://assets/sprites/skin5/sprite_crono/crono22.png" type="Texture2D" id=47]
+[ext_resource path="res://assets/sprites/skin5/sprite_crono/crono23.png" type="Texture2D" id=48]
+[ext_resource path="res://assets/sprites/skin5/sprite_helmet/helmet0010.png" type="Texture2D" id=49]
+[ext_resource path="res://assets/sprites/skin5/sprite_crono/crono06.png" type="Texture2D" id=50]
+[ext_resource path="res://assets/sprites/skin5/f1_sprite/f10056.png" type="Texture2D" id=51]
+[ext_resource path="res://assets/sprites/skin5/sprite_helmet/helmet0055.png" type="Texture2D" id=52]
+[ext_resource path="res://assets/sprites/skin5/sprite_helmet/helmet0056.png" type="Texture2D" id=53]
+[ext_resource path="res://assets/sprites/skin5/sprite_helmet/helmet0057.png" type="Texture2D" id=54]
+[ext_resource path="res://assets/sprites/skin5/sprite_crono/crono21.png" type="Texture2D" id=55]
+[ext_resource path="res://assets/sprites/skin5/sprite_crono/crono20.png" type="Texture2D" id=56]
+[ext_resource path="res://assets/sprites/skin5/f1_sprite/f10042.png" type="Texture2D" id=57]
+[ext_resource path="res://assets/sprites/skin5/f1_sprite/f10013.png" type="Texture2D" id=58]
+[ext_resource path="res://assets/sprites/skin5/f1_sprite/f10006.png" type="Texture2D" id=59]
+[ext_resource path="res://assets/sprites/skin5/f1_sprite/f10010.png" type="Texture2D" id=60]
+[ext_resource path="res://assets/sprites/skin5/f1_sprite/f10003.png" type="Texture2D" id=61]
+[ext_resource path="res://assets/sprites/skin5/sprite_crono/crono08.png" type="Texture2D" id=62]
+[ext_resource path="res://assets/sprites/skin5/sprite_crono/crono09.png" type="Texture2D" id=63]
+[ext_resource path="res://assets/sprites/skin5/sprite_helmet/helmet0024.png" type="Texture2D" id=64]
+[ext_resource path="res://assets/sprites/skin5/f1_sprite/f10034.png" type="Texture2D" id=65]
+[ext_resource path="res://assets/sprites/skin5/sprite_crono/crono12.png" type="Texture2D" id=66]
+[ext_resource path="res://assets/sprites/skin5/f1_sprite/f10012.png" type="Texture2D" id=67]
+[ext_resource path="res://assets/sprites/skin5/f1_sprite/f10048.png" type="Texture2D" id=68]
+[ext_resource path="res://assets/sprites/skin5/f1_sprite/f10035.png" type="Texture2D" id=69]
+[ext_resource path="res://assets/sprites/skin5/f1_sprite/f10044.png" type="Texture2D" id=70]
+[ext_resource path="res://assets/sprites/skin5/f1_sprite/f10029.png" type="Texture2D" id=71]
+[ext_resource path="res://assets/sprites/skin5/f1_sprite/f10036.png" type="Texture2D" id=72]
+[ext_resource path="res://assets/sprites/skin5/f1_sprite/f10009.png" type="Texture2D" id=73]
+[ext_resource path="res://assets/sprites/skin5/f1_sprite/f10011.png" type="Texture2D" id=74]
+[ext_resource path="res://assets/sprites/skin5/sprite_crono/crono27.png" type="Texture2D" id=75]
+[ext_resource path="res://assets/sprites/skin5/sprite_crono/crono28.png" type="Texture2D" id=76]
+[ext_resource path="res://assets/sprites/skin5/sprite_helmet/helmet0042.png" type="Texture2D" id=77]
+[ext_resource path="res://assets/sprites/skin5/f1_sprite/f10049.png" type="Texture2D" id=78]
+[ext_resource path="res://assets/sprites/skin5/f1_sprite/f10020.png" type="Texture2D" id=79]
+[ext_resource path="res://assets/sprites/skin5/sprite_helmet/helmet0035.png" type="Texture2D" id=80]
+[ext_resource path="res://assets/sprites/skin5/f1_sprite/f10001.png" type="Texture2D" id=81]
+[ext_resource path="res://assets/sprites/skin5/sprite_helmet/helmet0018.png" type="Texture2D" id=82]
+[ext_resource path="res://assets/sprites/skin5/sprite_helmet/helmet0004.png" type="Texture2D" id=83]
+[ext_resource path="res://assets/sprites/skin5/f1_sprite/f10053.png" type="Texture2D" id=84]
+[ext_resource path="res://assets/sprites/skin5/f1_sprite/f10008.png" type="Texture2D" id=85]
+[ext_resource path="res://assets/sprites/skin5/sprite_crono/crono53.png" type="Texture2D" id=86]
+[ext_resource path="res://assets/sprites/skin5/sprite_crono/crono54.png" type="Texture2D" id=87]
+[ext_resource path="res://assets/sprites/skin5/sprite_crono/crono55.png" type="Texture2D" id=88]
+[ext_resource path="res://assets/sprites/skin5/sprite_helmet/helmet0027.png" type="Texture2D" id=89]
+[ext_resource path="res://assets/sprites/skin5/sprite_helmet/helmet0030.png" type="Texture2D" id=90]
+[ext_resource path="res://assets/sprites/skin5/sprite_helmet/helmet0023.png" type="Texture2D" id=91]
+[ext_resource path="res://assets/sprites/skin5/f1_sprite/f10000.png" type="Texture2D" id=92]
+[ext_resource path="res://assets/sprites/skin5/sprite_helmet/helmet0001.png" type="Texture2D" id=93]
+[ext_resource path="res://assets/sprites/skin5/f1_sprite/f10047.png" type="Texture2D" id=94]
+[ext_resource path="res://assets/sprites/skin5/f1_sprite/f10026.png" type="Texture2D" id=95]
+[ext_resource path="res://assets/sprites/skin5/f1_sprite/f10017.png" type="Texture2D" id=96]
+[ext_resource path="res://assets/sprites/skin5/f1_sprite/f10050.png" type="Texture2D" id=97]
+[ext_resource path="res://assets/sprites/skin5/f1_sprite/f10055.png" type="Texture2D" id=98]
+[ext_resource path="res://assets/sprites/skin5/sprite_helmet/helmet0047.png" type="Texture2D" id=99]
+[ext_resource path="res://assets/sprites/skin5/sprite_helmet/helmet0045.png" type="Texture2D" id=100]
+[ext_resource path="res://assets/sprites/skin5/f1_sprite/f10054.png" type="Texture2D" id=101]
+[ext_resource path="res://assets/sprites/skin5/f1_sprite/f10030.png" type="Texture2D" id=102]
+[ext_resource path="res://assets/sprites/skin5/f1_sprite/f10004.png" type="Texture2D" id=103]
+[ext_resource path="res://assets/sprites/skin5/f1_sprite/f10037.png" type="Texture2D" id=104]
+[ext_resource path="res://assets/sprites/skin5/sprite_helmet/helmet0009.png" type="Texture2D" id=105]
+[ext_resource path="res://assets/sprites/skin5/f1_sprite/f10002.png" type="Texture2D" id=106]
+[ext_resource path="res://assets/sprites/skin5/sprite_helmet/helmet0037.png" type="Texture2D" id=107]
+[ext_resource path="res://assets/sprites/skin5/sprite_crono/crono04.png" type="Texture2D" id=108]
+[ext_resource path="res://assets/sprites/skin5/f1_sprite/f10045.png" type="Texture2D" id=109]
+[ext_resource path="res://assets/sprites/skin5/f1_sprite/f10060.png" type="Texture2D" id=110]
+[ext_resource path="res://assets/sprites/skin5/f1_sprite/f10032.png" type="Texture2D" id=111]
+[ext_resource path="res://assets/sprites/skin5/sprite_crono/crono31.png" type="Texture2D" id=112]
+[ext_resource path="res://assets/sprites/skin5/f1_sprite/f10005.png" type="Texture2D" id=113]
+[ext_resource path="res://assets/sprites/skin5/f1_sprite/f10031.png" type="Texture2D" id=114]
+[ext_resource path="res://assets/sprites/skin5/sprite_crono/crono14.png" type="Texture2D" id=115]
+[ext_resource path="res://assets/sprites/skin5/sprite_helmet/helmet0044.png" type="Texture2D" id=116]
+[ext_resource path="res://assets/sprites/skin5/sprite_helmet/helmet0026.png" type="Texture2D" id=117]
+[ext_resource path="res://assets/sprites/skin5/sprite_crono/crono00.png" type="Texture2D" id=118]
+[ext_resource path="res://assets/sprites/skin5/sprite_helmet/helmet0043.png" type="Texture2D" id=119]
+[ext_resource path="res://assets/sprites/skin5/sprite_helmet/helmet0059.png" type="Texture2D" id=120]
+[ext_resource path="res://assets/sprites/skin5/sprite_helmet/helmet0058.png" type="Texture2D" id=121]
+[ext_resource path="res://assets/sprites/skin5/sprite_helmet/helmet0000.png" type="Texture2D" id=122]
+[ext_resource path="res://assets/sprites/skin5/sprite_crono/crono15.png" type="Texture2D" id=123]
+[ext_resource path="res://assets/sprites/skin5/sprite_crono/crono41.png" type="Texture2D" id=124]
+[ext_resource path="res://assets/sprites/skin5/sprite_crono/crono42.png" type="Texture2D" id=125]
+[ext_resource path="res://assets/sprites/skin5/sprite_crono/crono43.png" type="Texture2D" id=126]
+[ext_resource path="res://assets/sprites/skin5/sprite_crono/crono30.png" type="Texture2D" id=127]
+[ext_resource path="res://assets/sprites/skin5/sprite_crono/crono29.png" type="Texture2D" id=128]
+[ext_resource path="res://assets/sprites/skin5/sprite_crono/crono58.png" type="Texture2D" id=129]
+[ext_resource path="res://assets/sprites/skin5/sprite_crono/crono59.png" type="Texture2D" id=130]
+[ext_resource path="res://assets/sprites/skin5/sprite_crono/crono50.png" type="Texture2D" id=131]
+[ext_resource path="res://assets/sprites/skin5/sprite_crono/crono52.png" type="Texture2D" id=132]
+[ext_resource path="res://assets/sprites/skin5/sprite_crono/crono51.png" type="Texture2D" id=133]
+[ext_resource path="res://assets/sprites/skin5/sprite_crono/crono03.png" type="Texture2D" id=134]
+[ext_resource path="res://assets/sprites/skin5/sprite_helmet/helmet0054.png" type="Texture2D" id=135]
+[ext_resource path="res://assets/sprites/skin5/sprite_helmet/helmet0053.png" type="Texture2D" id=136]
+[ext_resource path="res://assets/sprites/skin5/f1_sprite/f10016.png" type="Texture2D" id=137]
+[ext_resource path="res://assets/sprites/skin5/sprite_helmet/helmet0038.png" type="Texture2D" id=138]
+[ext_resource path="res://assets/sprites/skin5/sprite_helmet/helmet0052.png" type="Texture2D" id=139]
+[ext_resource path="res://assets/sprites/skin5/sprite_helmet/helmet0051.png" type="Texture2D" id=140]
+[ext_resource path="res://assets/sprites/skin5/sprite_helmet/helmet0048.png" type="Texture2D" id=141]
+[ext_resource path="res://assets/sprites/skin5/f1_sprite/f10025.png" type="Texture2D" id=142]
+[ext_resource path="res://assets/sprites/skin5/sprite_helmet/helmet0040.png" type="Texture2D" id=143]
+[ext_resource path="res://assets/sprites/skin5/sprite_helmet/helmet0036.png" type="Texture2D" id=144]
+[ext_resource path="res://assets/sprites/skin5/sprite_crono/crono34.png" type="Texture2D" id=145]
+[ext_resource path="res://assets/sprites/skin5/sprite_crono/crono35.png" type="Texture2D" id=146]
+[ext_resource path="res://assets/sprites/skin5/sprite_helmet/helmet0022.png" type="Texture2D" id=147]
+[ext_resource path="res://assets/sprites/skin5/sprite_crono/crono07.png" type="Texture2D" id=148]
+[ext_resource path="res://assets/sprites/skin5/sprite_crono/crono36.png" type="Texture2D" id=149]
+[ext_resource path="res://assets/sprites/skin5/sprite_crono/crono37.png" type="Texture2D" id=150]
+[ext_resource path="res://assets/sprites/skin5/sprite_crono/crono38.png" type="Texture2D" id=151]
+[ext_resource path="res://assets/sprites/skin5/sprite_crono/crono16.png" type="Texture2D" id=152]
+[ext_resource path="res://assets/sprites/skin5/sprite_crono/crono40.png" type="Texture2D" id=153]
+[ext_resource path="res://assets/sprites/skin5/sprite_crono/crono17.png" type="Texture2D" id=154]
+[ext_resource path="res://assets/sprites/skin5/sprite_helmet/helmet0029.png" type="Texture2D" id=155]
+[ext_resource path="res://assets/sprites/skin5/sprite_helmet/helmet0028.png" type="Texture2D" id=156]
+[ext_resource path="res://assets/sprites/skin5/sprite_helmet/helmet0008.png" type="Texture2D" id=157]
+[ext_resource path="res://assets/sprites/skin5/sprite_helmet/helmet0050.png" type="Texture2D" id=158]
+[ext_resource path="res://assets/sprites/skin5/sprite_helmet/helmet0049.png" type="Texture2D" id=159]
+[ext_resource path="res://assets/sprites/skin5/sprite_helmet/helmet0034.png" type="Texture2D" id=160]
+[ext_resource path="res://assets/sprites/skin5/sprite_crono/crono44.png" type="Texture2D" id=161]
+[ext_resource path="res://assets/sprites/skin5/sprite_crono/crono45.png" type="Texture2D" id=162]
+[ext_resource path="res://assets/sprites/skin5/sprite_crono/crono32.png" type="Texture2D" id=163]
+[ext_resource path="res://assets/sprites/skin5/sprite_crono/crono33.png" type="Texture2D" id=164]
+[ext_resource path="res://assets/sprites/skin5/sprite_crono/crono26.png" type="Texture2D" id=165]
+[ext_resource path="res://assets/sprites/skin5/sprite_crono/crono10.png" type="Texture2D" id=166]
+[ext_resource path="res://assets/sprites/skin5/sprite_crono/crono11.png" type="Texture2D" id=167]
+[ext_resource path="res://assets/sprites/skin5/sprite_crono/crono13.png" type="Texture2D" id=168]
+[ext_resource path="res://assets/sprites/skin5/sprite_helmet/helmet0013.png" type="Texture2D" id=169]
+[ext_resource path="res://assets/sprites/skin5/sprite_crono/crono46.png" type="Texture2D" id=170]
+[ext_resource path="res://assets/sprites/skin5/sprite_crono/crono47.png" type="Texture2D" id=171]
+[ext_resource path="res://assets/sprites/skin5/sprite_crono/crono39.png" type="Texture2D" id=172]
+[ext_resource path="res://assets/sprites/skin5/sprite_crono/crono48.png" type="Texture2D" id=173]
+[ext_resource path="res://assets/sprites/skin5/sprite_crono/crono49.png" type="Texture2D" id=174]
+[ext_resource path="res://assets/sprites/skin5/f1_sprite/f10046.png" type="Texture2D" id=175]
+[ext_resource path="res://assets/sprites/skin5/sprite_helmet/helmet0012.png" type="Texture2D" id=176]
+[ext_resource path="res://assets/sprites/skin5/sprite_crono/crono25.png" type="Texture2D" id=177]
+[ext_resource path="res://assets/sprites/skin5/sprite_crono/crono24.png" type="Texture2D" id=178]
+[ext_resource path="res://assets/sprites/skin5/sprite_helmet/helmet0046.png" type="Texture2D" id=179]
+[ext_resource path="res://assets/sprites/skin5/sprite_helmet/helmet0031.png" type="Texture2D" id=180]
+[ext_resource path="res://assets/sprites/skin5/sprite_crono/crono60.png" type="Texture2D" id=181]
+[ext_resource path="res://assets/sprites/skin5/sprite_helmet/helmet0033.png" type="Texture2D" id=182]
+[ext_resource path="res://assets/sprites/skin5/sprite_helmet/helmet0032.png" type="Texture2D" id=183]
+[ext_resource path="res://assets/sprites/skin5/sprite_crono/crono02.png" type="Texture2D" id=184]
+[ext_resource path="res://assets/sprites/skin5/sprite_helmet/helmet0017.png" type="Texture2D" id=185]
+[ext_resource path="res://assets/sprites/skin5/sprite_crono/crono18.png" type="Texture2D" id=186]
+[ext_resource path="res://assets/sprites/skin5/sprite_crono/crono19.png" type="Texture2D" id=187]
+[ext_resource path="res://assets/sprites/skin5/f1_sprite/f10038.png" type="Texture2D" id=188]
+[ext_resource path="res://assets/sprites/skin5/f1_sprite/f10040.png" type="Texture2D" id=189]
+[ext_resource path="res://assets/sprites/skin5/f1_sprite/f10033.png" type="Texture2D" id=190]
+[ext_resource path="res://assets/sprites/skin5/f1_sprite/f10041.png" type="Texture2D" id=191]
+[ext_resource path="res://assets/sprites/skin5/f1_sprite/f10023.png" type="Texture2D" id=192]
+[ext_resource path="res://assets/sprites/skin5/sprite_helmet/helmet0041.png" type="Texture2D" id=193]
+[ext_resource path="res://assets/sprites/skin5/sprite_crono/crono01.png" type="Texture2D" id=194]
+[ext_resource path="res://assets/sprites/skin5/last_numbers/win_frame and number/win_frame/win_frame08.png" type="Texture2D" id=195]
+[ext_resource path="res://assets/sprites/skin5/last_numbers/win_frame and number/win_frame/win_frame10.png" type="Texture2D" id=196]
+[ext_resource path="res://assets/sprites/skin5/last_numbers/win_frame and number/win_frame/win_frame18.png" type="Texture2D" id=197]
+[ext_resource path="res://assets/sprites/skin5/last_numbers/win_frame and number/win_frame/win_frame02.png" type="Texture2D" id=198]
+[ext_resource path="res://assets/sprites/skin5/last_numbers/win_frame and number/win_number/win_37_00.png" type="Texture2D" id=199]
+[ext_resource path="res://assets/sprites/skin5/last_numbers/win_frame and number/win_frame/win_frame16.png" type="Texture2D" id=200]
+[ext_resource path="res://assets/sprites/skin5/last_numbers/win_frame and number/win_frame/win_frame21.png" type="Texture2D" id=201]
 [ext_resource path="res://skins/skin5/src/numbers.tres" type="SpriteFrames" id=202]
-[ext_resource path="res://assets/sprites/skin5/last_numbers/win_frame and number/win_number/win_02_00.png" type="Texture" id=203]
-[ext_resource path="res://assets/sprites/skin5/last_numbers/win_frame and number/win_frame/win_frame04.png" type="Texture" id=204]
+[ext_resource path="res://assets/sprites/skin5/last_numbers/win_frame and number/win_number/win_02_00.png" type="Texture2D" id=203]
+[ext_resource path="res://assets/sprites/skin5/last_numbers/win_frame and number/win_frame/win_frame04.png" type="Texture2D" id=204]
 [ext_resource path="res://skins/skin5/scenes/history_block.gd" type="Script" id=205]
-[ext_resource path="res://assets/sprites/skin5/last_numbers/win_frame and number/win_frame/win_frame13.png" type="Texture" id=206]
-[ext_resource path="res://assets/sprites/skin5/last_numbers/win_frame and number/win_frame/win_frame05.png" type="Texture" id=207]
-[ext_resource path="res://assets/sprites/skin5/last_numbers/win_frame and number/win_frame/win_frame14.png" type="Texture" id=208]
-[ext_resource path="res://assets/sprites/skin5/last_numbers/win_frame and number/win_frame/win_frame11.png" type="Texture" id=209]
-[ext_resource path="res://assets/sprites/skin5/last_numbers/win_frame and number/win_frame/win_frame09.png" type="Texture" id=210]
-[ext_resource path="res://assets/sprites/skin5/last_numbers/win_frame and number/win_frame/win_frame20.png" type="Texture" id=211]
-[ext_resource path="res://assets/sprites/skin5/last_numbers/win_frame and number/win_frame/win_frame06.png" type="Texture" id=212]
-[ext_resource path="res://assets/sprites/skin5/last_numbers/win_frame and number/win_frame/win_frame23.png" type="Texture" id=213]
-[ext_resource path="res://assets/sprites/skin5/last_numbers/win_frame and number/win_frame/win_frame15.png" type="Texture" id=214]
-[ext_resource path="res://assets/sprites/skin5/last_numbers/win_frame and number/win_frame/win_frame19.png" type="Texture" id=215]
-[ext_resource path="res://assets/sprites/skin5/last_numbers/win_frame and number/win_number/win_01_00.png" type="Texture" id=216]
-[ext_resource path="res://assets/sprites/skin5/last_numbers/win_frame and number/win_frame/win_frame01.png" type="Texture" id=217]
-[ext_resource path="res://assets/sprites/skin5/last_numbers/win_frame and number/win_frame/win_frame17.png" type="Texture" id=218]
-[ext_resource path="res://assets/sprites/skin5/last_numbers/win_frame and number/win_frame/win_frame26.png" type="Texture" id=219]
-[ext_resource path="res://assets/sprites/skin5/last_numbers/win_frame and number/win_frame/win_frame24.png" type="Texture" id=220]
-[ext_resource path="res://assets/sprites/skin5/last_numbers/win_frame and number/win_frame/win_frame03.png" type="Texture" id=221]
-[ext_resource path="res://assets/sprites/skin5/last_numbers/win_frame and number/win_frame/win_frame07.png" type="Texture" id=222]
-[ext_resource path="res://assets/sprites/skin5/last_numbers/win_frame and number/win_frame/win_frame00.png" type="Texture" id=223]
+[ext_resource path="res://assets/sprites/skin5/last_numbers/win_frame and number/win_frame/win_frame13.png" type="Texture2D" id=206]
+[ext_resource path="res://assets/sprites/skin5/last_numbers/win_frame and number/win_frame/win_frame05.png" type="Texture2D" id=207]
+[ext_resource path="res://assets/sprites/skin5/last_numbers/win_frame and number/win_frame/win_frame14.png" type="Texture2D" id=208]
+[ext_resource path="res://assets/sprites/skin5/last_numbers/win_frame and number/win_frame/win_frame11.png" type="Texture2D" id=209]
+[ext_resource path="res://assets/sprites/skin5/last_numbers/win_frame and number/win_frame/win_frame09.png" type="Texture2D" id=210]
+[ext_resource path="res://assets/sprites/skin5/last_numbers/win_frame and number/win_frame/win_frame20.png" type="Texture2D" id=211]
+[ext_resource path="res://assets/sprites/skin5/last_numbers/win_frame and number/win_frame/win_frame06.png" type="Texture2D" id=212]
+[ext_resource path="res://assets/sprites/skin5/last_numbers/win_frame and number/win_frame/win_frame23.png" type="Texture2D" id=213]
+[ext_resource path="res://assets/sprites/skin5/last_numbers/win_frame and number/win_frame/win_frame15.png" type="Texture2D" id=214]
+[ext_resource path="res://assets/sprites/skin5/last_numbers/win_frame and number/win_frame/win_frame19.png" type="Texture2D" id=215]
+[ext_resource path="res://assets/sprites/skin5/last_numbers/win_frame and number/win_number/win_01_00.png" type="Texture2D" id=216]
+[ext_resource path="res://assets/sprites/skin5/last_numbers/win_frame and number/win_frame/win_frame01.png" type="Texture2D" id=217]
+[ext_resource path="res://assets/sprites/skin5/last_numbers/win_frame and number/win_frame/win_frame17.png" type="Texture2D" id=218]
+[ext_resource path="res://assets/sprites/skin5/last_numbers/win_frame and number/win_frame/win_frame26.png" type="Texture2D" id=219]
+[ext_resource path="res://assets/sprites/skin5/last_numbers/win_frame and number/win_frame/win_frame24.png" type="Texture2D" id=220]
+[ext_resource path="res://assets/sprites/skin5/last_numbers/win_frame and number/win_frame/win_frame03.png" type="Texture2D" id=221]
+[ext_resource path="res://assets/sprites/skin5/last_numbers/win_frame and number/win_frame/win_frame07.png" type="Texture2D" id=222]
+[ext_resource path="res://assets/sprites/skin5/last_numbers/win_frame and number/win_frame/win_frame00.png" type="Texture2D" id=223]
 [ext_resource path="res://src/history/vertical/number_control/number_control.tscn" type="PackedScene" id=224]
-[ext_resource path="res://assets/fonts/vector/Planetium-X Bold Italic Demo.otf" type="DynamicFontData" id=225]
-[ext_resource path="res://assets/sprites/skin5/last_numbers/win_frame and number/win_frame/win_frame25.png" type="Texture" id=226]
-[ext_resource path="res://assets/sprites/skin5/last_numbers/win_frame and number/win_frame/win_frame12.png" type="Texture" id=227]
+[ext_resource path="res://assets/fonts/vector/Planetium-X Bold Italic Demo.otf" type="FontFile" id=225]
+[ext_resource path="res://assets/sprites/skin5/last_numbers/win_frame and number/win_frame/win_frame25.png" type="Texture2D" id=226]
+[ext_resource path="res://assets/sprites/skin5/last_numbers/win_frame and number/win_frame/win_frame12.png" type="Texture2D" id=227]
 [ext_resource path="res://skins/skin5/scenes/last_position.tscn" type="PackedScene" id=228]
 
-[sub_resource type="DynamicFont" id=5]
+[sub_resource type="FontFile" id=5]
 size = 96
 use_filter = true
 extra_spacing_space = -18
@@ -245,60 +245,60 @@ animations = [ {
 [sub_resource type="Animation" id=1]
 length = 0.001
 tracks/0/type = "value"
-tracks/0/path = NodePath("MarginContainer:custom_constants/margin_top")
+tracks/0/path = NodePath("MarginContainer:theme_override_constants/margin_top")
 tracks/0/interp = 1
 tracks/0/loop_wrap = true
 tracks/0/imported = false
 tracks/0/enabled = true
 tracks/0/keys = {
-"times": PoolRealArray( 0 ),
-"transitions": PoolRealArray( 1 ),
+"times": PackedFloat32Array( 0 ),
+"transitions": PackedFloat32Array( 1 ),
 "update": 0,
 "values": [ -220 ]
 }
 tracks/1/type = "value"
-tracks/1/path = NodePath("MarginContainer:custom_constants/margin_bottom")
+tracks/1/path = NodePath("MarginContainer:theme_override_constants/margin_bottom")
 tracks/1/interp = 1
 tracks/1/loop_wrap = true
 tracks/1/imported = false
 tracks/1/enabled = true
 tracks/1/keys = {
-"times": PoolRealArray( 0 ),
-"transitions": PoolRealArray( 1 ),
+"times": PackedFloat32Array( 0 ),
+"transitions": PackedFloat32Array( 1 ),
 "update": 0,
 "values": [ -40 ]
 }
 tracks/2/type = "value"
-tracks/2/path = NodePath("CenterContainer/Frame/AnimatedSprite:visible")
+tracks/2/path = NodePath("CenterContainer/Frame/AnimatedSprite2D:visible")
 tracks/2/interp = 1
 tracks/2/loop_wrap = true
 tracks/2/imported = false
 tracks/2/enabled = true
 tracks/2/keys = {
-"times": PoolRealArray( 0 ),
-"transitions": PoolRealArray( 1 ),
+"times": PackedFloat32Array( 0 ),
+"transitions": PackedFloat32Array( 1 ),
 "update": 1,
 "values": [ true ]
 }
 tracks/3/type = "bezier"
-tracks/3/path = NodePath("CenterContainer/Number:rect_scale:x")
+tracks/3/path = NodePath("CenterContainer/Number:scale:x")
 tracks/3/interp = 1
 tracks/3/loop_wrap = true
 tracks/3/imported = false
 tracks/3/enabled = true
 tracks/3/keys = {
-"points": PoolRealArray( 1, -0.25, 0, 0.25, 0 ),
-"times": PoolRealArray( 0 )
+"points": PackedFloat32Array( 1, -0.25, 0, 0.25, 0 ),
+"times": PackedFloat32Array( 0 )
 }
 tracks/4/type = "bezier"
-tracks/4/path = NodePath("CenterContainer/Number:rect_scale:y")
+tracks/4/path = NodePath("CenterContainer/Number:scale:y")
 tracks/4/interp = 1
 tracks/4/loop_wrap = true
 tracks/4/imported = false
 tracks/4/enabled = true
 tracks/4/keys = {
-"points": PoolRealArray( 1, -0.25, 0, 0.25, 0 ),
-"times": PoolRealArray( 0 )
+"points": PackedFloat32Array( 1, -0.25, 0, 0.25, 0 ),
+"times": PackedFloat32Array( 0 )
 }
 tracks/5/type = "value"
 tracks/5/path = NodePath("CenterContainer/Number:modulate")
@@ -307,20 +307,20 @@ tracks/5/loop_wrap = true
 tracks/5/imported = false
 tracks/5/enabled = true
 tracks/5/keys = {
-"times": PoolRealArray( 0 ),
-"transitions": PoolRealArray( 1 ),
+"times": PackedFloat32Array( 0 ),
+"transitions": PackedFloat32Array( 1 ),
 "update": 0,
 "values": [ Color( 1, 1, 1, 1 ) ]
 }
 tracks/6/type = "value"
-tracks/6/path = NodePath("CenterContainer/Frame/AnimatedSprite:frame")
+tracks/6/path = NodePath("CenterContainer/Frame/AnimatedSprite2D:frame")
 tracks/6/interp = 1
 tracks/6/loop_wrap = true
 tracks/6/imported = false
 tracks/6/enabled = true
 tracks/6/keys = {
-"times": PoolRealArray( 0 ),
-"transitions": PoolRealArray( 1 ),
+"times": PackedFloat32Array( 0 ),
+"transitions": PackedFloat32Array( 1 ),
 "update": 1,
 "values": [ 26 ]
 }
@@ -331,8 +331,8 @@ tracks/7/loop_wrap = true
 tracks/7/imported = false
 tracks/7/enabled = true
 tracks/7/keys = {
-"times": PoolRealArray( 0 ),
-"transitions": PoolRealArray( 1 ),
+"times": PackedFloat32Array( 0 ),
+"transitions": PackedFloat32Array( 1 ),
 "update": 0,
 "values": [ Color( 1, 1, 1, 1 ) ]
 }
@@ -341,50 +341,50 @@ tracks/7/keys = {
 resource_name = "new_number"
 length = 3.0
 tracks/0/type = "value"
-tracks/0/path = NodePath("MarginContainer:custom_constants/margin_top")
+tracks/0/path = NodePath("MarginContainer:theme_override_constants/margin_top")
 tracks/0/interp = 1
 tracks/0/loop_wrap = true
 tracks/0/imported = false
 tracks/0/enabled = true
 tracks/0/keys = {
-"times": PoolRealArray( 0, 1, 3 ),
-"transitions": PoolRealArray( 1, 1, 1 ),
+"times": PackedFloat32Array( 0, 1, 3 ),
+"transitions": PackedFloat32Array( 1, 1, 1 ),
 "update": 0,
 "values": [ -220, -220, -40 ]
 }
 tracks/1/type = "value"
-tracks/1/path = NodePath("MarginContainer:custom_constants/margin_bottom")
+tracks/1/path = NodePath("MarginContainer:theme_override_constants/margin_bottom")
 tracks/1/interp = 1
 tracks/1/loop_wrap = true
 tracks/1/imported = false
 tracks/1/enabled = true
 tracks/1/keys = {
-"times": PoolRealArray( 0, 1, 3 ),
-"transitions": PoolRealArray( 1, 1, 1 ),
+"times": PackedFloat32Array( 0, 1, 3 ),
+"transitions": PackedFloat32Array( 1, 1, 1 ),
 "update": 0,
 "values": [ -40, -40, -220 ]
 }
 tracks/2/type = "value"
-tracks/2/path = NodePath("CenterContainer/Frame/AnimatedSprite:frame")
+tracks/2/path = NodePath("CenterContainer/Frame/AnimatedSprite2D:frame")
 tracks/2/interp = 1
 tracks/2/loop_wrap = true
 tracks/2/imported = false
 tracks/2/enabled = true
 tracks/2/keys = {
-"times": PoolRealArray( 0, 1, 2 ),
-"transitions": PoolRealArray( 1, 1, 1 ),
+"times": PackedFloat32Array( 0, 1, 2 ),
+"transitions": PackedFloat32Array( 1, 1, 1 ),
 "update": 0,
 "values": [ 26, 0, 26 ]
 }
 tracks/3/type = "value"
-tracks/3/path = NodePath("CenterContainer/Frame/AnimatedSprite:animation")
+tracks/3/path = NodePath("CenterContainer/Frame/AnimatedSprite2D:animation")
 tracks/3/interp = 1
 tracks/3/loop_wrap = true
 tracks/3/imported = false
 tracks/3/enabled = true
 tracks/3/keys = {
-"times": PoolRealArray( 0 ),
-"transitions": PoolRealArray( 1 ),
+"times": PackedFloat32Array( 0 ),
+"transitions": PackedFloat32Array( 1 ),
 "update": 1,
 "values": [ "default" ]
 }
@@ -395,30 +395,30 @@ tracks/4/loop_wrap = true
 tracks/4/imported = false
 tracks/4/enabled = true
 tracks/4/keys = {
-"times": PoolRealArray( 0, 1, 2 ),
-"transitions": PoolRealArray( 1, 1, 1 ),
+"times": PackedFloat32Array( 0, 1, 2 ),
+"transitions": PackedFloat32Array( 1, 1, 1 ),
 "update": 0,
 "values": [ Color( 1, 1, 1, 1 ), Color( 1, 1, 1, 0 ), Color( 1, 1, 1, 1 ) ]
 }
 tracks/5/type = "bezier"
-tracks/5/path = NodePath("CenterContainer/Number:rect_scale:x")
+tracks/5/path = NodePath("CenterContainer/Number:scale:x")
 tracks/5/interp = 1
 tracks/5/loop_wrap = true
 tracks/5/imported = false
 tracks/5/enabled = true
 tracks/5/keys = {
-"points": PoolRealArray( 1, -0.25, 0, 0.5, 0.5, 1e-05, -0.25, 0, 0.25, 0, 1e-05, -0.25, 0, 0.25, 0, 1, -0.5, 0.5, 0.25, 0 ),
-"times": PoolRealArray( 0, 0.9, 1.1, 2 )
+"points": PackedFloat32Array( 1, -0.25, 0, 0.5, 0.5, 1e-05, -0.25, 0, 0.25, 0, 1e-05, -0.25, 0, 0.25, 0, 1, -0.5, 0.5, 0.25, 0 ),
+"times": PackedFloat32Array( 0, 0.9, 1.1, 2 )
 }
 tracks/6/type = "bezier"
-tracks/6/path = NodePath("CenterContainer/Number:rect_scale:y")
+tracks/6/path = NodePath("CenterContainer/Number:scale:y")
 tracks/6/interp = 1
 tracks/6/loop_wrap = true
 tracks/6/imported = false
 tracks/6/enabled = true
 tracks/6/keys = {
-"points": PoolRealArray( 1, -0.25, 0, 0.5, 0.5, 1e-05, -0.25, 0, 0.25, 0, 1e-05, -0.25, 0, 0.25, 0, 1, -0.5, 0.5, 0.25, 0 ),
-"times": PoolRealArray( 0, 0.9, 1.1, 2 )
+"points": PackedFloat32Array( 1, -0.25, 0, 0.5, 0.5, 1e-05, -0.25, 0, 0.25, 0, 1e-05, -0.25, 0, 0.25, 0, 1, -0.5, 0.5, 0.25, 0 ),
+"times": PackedFloat32Array( 0, 0.9, 1.1, 2 )
 }
 tracks/7/type = "value"
 tracks/7/path = NodePath("CenterContainer/Number:modulate")
@@ -427,8 +427,8 @@ tracks/7/loop_wrap = true
 tracks/7/imported = false
 tracks/7/enabled = true
 tracks/7/keys = {
-"times": PoolRealArray( 0, 0.7, 1.1 ),
-"transitions": PoolRealArray( 1, 1, 1 ),
+"times": PackedFloat32Array( 0, 0.7, 1.1 ),
+"transitions": PackedFloat32Array( 1, 1, 1 ),
 "update": 1,
 "values": [ Color( 1, 1, 1, 1 ), Color( 1, 1, 1, 0 ), Color( 1, 1, 1, 1 ) ]
 }
@@ -455,50 +455,50 @@ animations = [ {
 length = 6.0
 loop = true
 tracks/0/type = "value"
-tracks/0/path = NodePath("AnimatedSprite:animation")
+tracks/0/path = NodePath("AnimatedSprite2D:animation")
 tracks/0/interp = 1
 tracks/0/loop_wrap = true
 tracks/0/imported = false
 tracks/0/enabled = true
 tracks/0/keys = {
-"times": PoolRealArray( 0 ),
-"transitions": PoolRealArray( 1 ),
+"times": PackedFloat32Array( 0 ),
+"transitions": PackedFloat32Array( 1 ),
 "update": 1,
 "values": [ "f1" ]
 }
 tracks/1/type = "value"
-tracks/1/path = NodePath("AnimatedSprite:frame")
+tracks/1/path = NodePath("AnimatedSprite2D:frame")
 tracks/1/interp = 1
 tracks/1/loop_wrap = true
 tracks/1/imported = false
 tracks/1/enabled = true
 tracks/1/keys = {
-"times": PoolRealArray( 0, 3, 6 ),
-"transitions": PoolRealArray( 1, 1, 1 ),
+"times": PackedFloat32Array( 0, 3, 6 ),
+"transitions": PackedFloat32Array( 1, 1, 1 ),
 "update": 0,
 "values": [ 0, 60, 0 ]
 }
 tracks/2/type = "value"
-tracks/2/path = NodePath("AnimatedSprite:position")
+tracks/2/path = NodePath("AnimatedSprite2D:position")
 tracks/2/interp = 1
 tracks/2/loop_wrap = true
 tracks/2/imported = false
 tracks/2/enabled = true
 tracks/2/keys = {
-"times": PoolRealArray( 0 ),
-"transitions": PoolRealArray( 1 ),
+"times": PackedFloat32Array( 0 ),
+"transitions": PackedFloat32Array( 1 ),
 "update": 0,
 "values": [ Vector2( 180, -118 ) ]
 }
 tracks/3/type = "value"
-tracks/3/path = NodePath("AnimatedSprite:visible")
+tracks/3/path = NodePath("AnimatedSprite2D:visible")
 tracks/3/interp = 1
 tracks/3/loop_wrap = true
 tracks/3/imported = false
 tracks/3/enabled = true
 tracks/3/keys = {
-"times": PoolRealArray( 0 ),
-"transitions": PoolRealArray( 1 ),
+"times": PackedFloat32Array( 0 ),
+"transitions": PackedFloat32Array( 1 ),
 "update": 1,
 "values": [ true ]
 }
@@ -507,50 +507,50 @@ tracks/3/keys = {
 length = 6.0
 loop = true
 tracks/0/type = "value"
-tracks/0/path = NodePath("AnimatedSprite:animation")
+tracks/0/path = NodePath("AnimatedSprite2D:animation")
 tracks/0/interp = 1
 tracks/0/loop_wrap = true
 tracks/0/imported = false
 tracks/0/enabled = true
 tracks/0/keys = {
-"times": PoolRealArray( 0 ),
-"transitions": PoolRealArray( 1 ),
+"times": PackedFloat32Array( 0 ),
+"transitions": PackedFloat32Array( 1 ),
 "update": 1,
 "values": [ "helmet" ]
 }
 tracks/1/type = "value"
-tracks/1/path = NodePath("AnimatedSprite:frame")
+tracks/1/path = NodePath("AnimatedSprite2D:frame")
 tracks/1/interp = 1
 tracks/1/loop_wrap = true
 tracks/1/imported = false
 tracks/1/enabled = true
 tracks/1/keys = {
-"times": PoolRealArray( 0, 3, 6 ),
-"transitions": PoolRealArray( 1, 1, 1 ),
+"times": PackedFloat32Array( 0, 3, 6 ),
+"transitions": PackedFloat32Array( 1, 1, 1 ),
 "update": 0,
 "values": [ 0, 60, 0 ]
 }
 tracks/2/type = "value"
-tracks/2/path = NodePath("AnimatedSprite:position")
+tracks/2/path = NodePath("AnimatedSprite2D:position")
 tracks/2/interp = 1
 tracks/2/loop_wrap = true
 tracks/2/imported = false
 tracks/2/enabled = true
 tracks/2/keys = {
-"times": PoolRealArray( 0 ),
-"transitions": PoolRealArray( 1 ),
+"times": PackedFloat32Array( 0 ),
+"transitions": PackedFloat32Array( 1 ),
 "update": 0,
 "values": [ Vector2( 180, -118 ) ]
 }
 tracks/3/type = "value"
-tracks/3/path = NodePath("AnimatedSprite:visible")
+tracks/3/path = NodePath("AnimatedSprite2D:visible")
 tracks/3/interp = 1
 tracks/3/loop_wrap = true
 tracks/3/imported = false
 tracks/3/enabled = true
 tracks/3/keys = {
-"times": PoolRealArray( 0 ),
-"transitions": PoolRealArray( 1 ),
+"times": PackedFloat32Array( 0 ),
+"transitions": PackedFloat32Array( 1 ),
 "update": 1,
 "values": [ true ]
 }
@@ -560,50 +560,50 @@ resource_name = "3"
 length = 6.0
 loop = true
 tracks/0/type = "value"
-tracks/0/path = NodePath("AnimatedSprite:animation")
+tracks/0/path = NodePath("AnimatedSprite2D:animation")
 tracks/0/interp = 1
 tracks/0/loop_wrap = true
 tracks/0/imported = false
 tracks/0/enabled = true
 tracks/0/keys = {
-"times": PoolRealArray( 0 ),
-"transitions": PoolRealArray( 1 ),
+"times": PackedFloat32Array( 0 ),
+"transitions": PackedFloat32Array( 1 ),
 "update": 1,
 "values": [ "crono" ]
 }
 tracks/1/type = "value"
-tracks/1/path = NodePath("AnimatedSprite:frame")
+tracks/1/path = NodePath("AnimatedSprite2D:frame")
 tracks/1/interp = 1
 tracks/1/loop_wrap = true
 tracks/1/imported = false
 tracks/1/enabled = true
 tracks/1/keys = {
-"times": PoolRealArray( 0, 3, 6 ),
-"transitions": PoolRealArray( 1, 1, 1 ),
+"times": PackedFloat32Array( 0, 3, 6 ),
+"transitions": PackedFloat32Array( 1, 1, 1 ),
 "update": 0,
 "values": [ 0, 60, 0 ]
 }
 tracks/2/type = "value"
-tracks/2/path = NodePath("AnimatedSprite:position")
+tracks/2/path = NodePath("AnimatedSprite2D:position")
 tracks/2/interp = 1
 tracks/2/loop_wrap = true
 tracks/2/imported = false
 tracks/2/enabled = true
 tracks/2/keys = {
-"times": PoolRealArray( 0, 3, 6 ),
-"transitions": PoolRealArray( 1, 1, 1 ),
+"times": PackedFloat32Array( 0, 3, 6 ),
+"transitions": PackedFloat32Array( 1, 1, 1 ),
 "update": 0,
 "values": [ Vector2( 180, -142 ), Vector2( 192.632, -142 ), Vector2( 180, -142 ) ]
 }
 tracks/3/type = "value"
-tracks/3/path = NodePath("AnimatedSprite:visible")
+tracks/3/path = NodePath("AnimatedSprite2D:visible")
 tracks/3/interp = 1
 tracks/3/loop_wrap = true
 tracks/3/imported = false
 tracks/3/enabled = true
 tracks/3/keys = {
-"times": PoolRealArray( 0 ),
-"transitions": PoolRealArray( 1 ),
+"times": PackedFloat32Array( 0 ),
+"transitions": PackedFloat32Array( 1 ),
 "update": 1,
 "values": [ true ]
 }
@@ -611,14 +611,14 @@ tracks/3/keys = {
 [sub_resource type="Animation" id=8]
 length = 0.001
 tracks/0/type = "value"
-tracks/0/path = NodePath("AnimatedSprite:visible")
+tracks/0/path = NodePath("AnimatedSprite2D:visible")
 tracks/0/interp = 1
 tracks/0/loop_wrap = true
 tracks/0/imported = false
 tracks/0/enabled = true
 tracks/0/keys = {
-"times": PoolRealArray( 0 ),
-"transitions": PoolRealArray( 1 ),
+"times": PackedFloat32Array( 0 ),
+"transitions": PackedFloat32Array( 1 ),
 "update": 1,
 "values": [ false ]
 }
@@ -632,8 +632,8 @@ tracks/0/loop_wrap = true
 tracks/0/imported = false
 tracks/0/enabled = true
 tracks/0/keys = {
-"times": PoolRealArray( 0 ),
-"transitions": PoolRealArray( 1 ),
+"times": PackedFloat32Array( 0 ),
+"transitions": PackedFloat32Array( 1 ),
 "update": 0,
 "values": [ Color( 1, 1, 1, 0 ) ]
 }
@@ -644,8 +644,8 @@ tracks/1/loop_wrap = true
 tracks/1/imported = false
 tracks/1/enabled = true
 tracks/1/keys = {
-"times": PoolRealArray( 0 ),
-"transitions": PoolRealArray( 1 ),
+"times": PackedFloat32Array( 0 ),
+"transitions": PackedFloat32Array( 1 ),
 "update": 0,
 "values": [ Color( 1, 1, 1, 0 ) ]
 }
@@ -656,8 +656,8 @@ tracks/2/loop_wrap = true
 tracks/2/imported = false
 tracks/2/enabled = true
 tracks/2/keys = {
-"times": PoolRealArray( 0 ),
-"transitions": PoolRealArray( 1 ),
+"times": PackedFloat32Array( 0 ),
+"transitions": PackedFloat32Array( 1 ),
 "update": 0,
 "values": [ Color( 1, 1, 1, 0 ) ]
 }
@@ -668,8 +668,8 @@ tracks/3/loop_wrap = true
 tracks/3/imported = false
 tracks/3/enabled = true
 tracks/3/keys = {
-"times": PoolRealArray( 0 ),
-"transitions": PoolRealArray( 1 ),
+"times": PackedFloat32Array( 0 ),
+"transitions": PackedFloat32Array( 1 ),
 "update": 0,
 "values": [ Color( 1, 1, 1, 0 ) ]
 }
@@ -680,8 +680,8 @@ tracks/4/loop_wrap = true
 tracks/4/imported = false
 tracks/4/enabled = true
 tracks/4/keys = {
-"times": PoolRealArray( 0 ),
-"transitions": PoolRealArray( 1 ),
+"times": PackedFloat32Array( 0 ),
+"transitions": PackedFloat32Array( 1 ),
 "update": 0,
 "values": [ Color( 1, 1, 1, 0 ) ]
 }
@@ -692,8 +692,8 @@ tracks/5/loop_wrap = true
 tracks/5/imported = false
 tracks/5/enabled = true
 tracks/5/keys = {
-"times": PoolRealArray( 0 ),
-"transitions": PoolRealArray( 1 ),
+"times": PackedFloat32Array( 0 ),
+"transitions": PackedFloat32Array( 1 ),
 "update": 0,
 "values": [ Color( 1, 1, 1, 0 ) ]
 }
@@ -704,8 +704,8 @@ tracks/6/loop_wrap = true
 tracks/6/imported = false
 tracks/6/enabled = true
 tracks/6/keys = {
-"times": PoolRealArray( 0 ),
-"transitions": PoolRealArray( 1 ),
+"times": PackedFloat32Array( 0 ),
+"transitions": PackedFloat32Array( 1 ),
 "update": 0,
 "values": [ Color( 1, 1, 1, 0 ) ]
 }
@@ -716,8 +716,8 @@ tracks/7/loop_wrap = true
 tracks/7/imported = false
 tracks/7/enabled = true
 tracks/7/keys = {
-"times": PoolRealArray( 0 ),
-"transitions": PoolRealArray( 1 ),
+"times": PackedFloat32Array( 0 ),
+"transitions": PackedFloat32Array( 1 ),
 "update": 0,
 "values": [ Color( 1, 1, 1, 0 ) ]
 }
@@ -728,8 +728,8 @@ tracks/8/loop_wrap = true
 tracks/8/imported = false
 tracks/8/enabled = true
 tracks/8/keys = {
-"times": PoolRealArray( 0 ),
-"transitions": PoolRealArray( 1 ),
+"times": PackedFloat32Array( 0 ),
+"transitions": PackedFloat32Array( 1 ),
 "update": 0,
 "values": [ Color( 1, 1, 1, 0 ) ]
 }
@@ -750,7 +750,7 @@ texture = ExtResource( 11 )
 [node name="FirstBlock" parent="." instance=ExtResource( 5 )]
 anchor_top = 0.00465116
 anchor_bottom = 0.121318
-margin_bottom = 0.0
+offset_bottom = 0.0
 __meta__ = {
 "_edit_horizontal_guides_": [ 197.0 ],
 "_edit_use_anchors_": true,
@@ -762,10 +762,10 @@ anchor_left = 0.05
 anchor_top = 0.162791
 anchor_right = 0.583333
 anchor_bottom = 0.923178
-margin_top = -3.05176e-05
-margin_right = 384.0
-margin_bottom = 1333.2
-rect_scale = Vector2( 0.6, 0.6 )
+offset_top = -3.05176e-05
+offset_right = 384.0
+offset_bottom = 1333.2
+scale = Vector2( 0.6, 0.6 )
 __meta__ = {
 "_edit_use_anchors_": true
 }
@@ -773,8 +773,8 @@ __meta__ = {
 [node name="Colores" parent="SecondBlock" instance=ExtResource( 12 )]
 anchor_right = 0.0
 anchor_bottom = 0.0
-margin_right = 959.0
-margin_bottom = 482.0
+offset_right = 959.0
+offset_bottom = 482.0
 size_flags_vertical = 3
 size_flags_stretch_ratio = 2.5
 red_value = 48
@@ -784,18 +784,18 @@ tween_duration = 2.0
 tween_delay = 1.0
 
 [node name="Separator" type="Control" parent="SecondBlock"]
-margin_top = 486.0
-margin_right = 959.0
-margin_bottom = 525.0
+offset_top = 486.0
+offset_right = 959.0
+offset_bottom = 525.0
 size_flags_vertical = 3
 size_flags_stretch_ratio = 0.2
 
 [node name="Columnas" parent="SecondBlock" instance=ExtResource( 2 )]
 anchor_right = 0.0
 anchor_bottom = 0.0
-margin_top = 529.0
-margin_right = 959.0
-margin_bottom = 1012.0
+offset_top = 529.0
+offset_right = 959.0
+offset_bottom = 1012.0
 size_flags_vertical = 3
 size_flags_stretch_ratio = 2.5
 first_value = 32
@@ -805,18 +805,18 @@ tween_duration = 2.0
 tween_delay = 1.0
 
 [node name="Separator2" type="Control" parent="SecondBlock"]
-margin_top = 1016.0
-margin_right = 959.0
-margin_bottom = 1054.0
+offset_top = 1016.0
+offset_right = 959.0
+offset_bottom = 1054.0
 size_flags_vertical = 3
 size_flags_stretch_ratio = 0.2
 
 [node name="LowHigh" parent="SecondBlock" instance=ExtResource( 4 )]
 anchor_right = 0.0
 anchor_bottom = 0.0
-margin_top = 1058.0
-margin_right = 959.0
-margin_bottom = 1541.0
+offset_top = 1058.0
+offset_right = 959.0
+offset_bottom = 1541.0
 size_flags_stretch_ratio = 2.5
 first_value = 55
 second_value = 45
@@ -824,18 +824,18 @@ tween_duration = 2.0
 tween_delay = 1.0
 
 [node name="Separator3" type="Control" parent="SecondBlock"]
-margin_top = 1545.0
-margin_right = 959.0
-margin_bottom = 1584.0
+offset_top = 1545.0
+offset_right = 959.0
+offset_bottom = 1584.0
 size_flags_vertical = 3
 size_flags_stretch_ratio = 0.2
 
 [node name="Docenas" parent="SecondBlock" instance=ExtResource( 8 )]
 anchor_right = 0.0
 anchor_bottom = 0.0
-margin_top = 1588.0
-margin_right = 959.0
-margin_bottom = 2071.0
+offset_top = 1588.0
+offset_right = 959.0
+offset_bottom = 2071.0
 size_flags_vertical = 3
 size_flags_stretch_ratio = 2.5
 __meta__ = {
@@ -850,18 +850,18 @@ tween_duration = 2.0
 tween_delay = 1.0
 
 [node name="Separator4" type="Control" parent="SecondBlock"]
-margin_top = 2075.0
-margin_right = 959.0
-margin_bottom = 2113.0
+offset_top = 2075.0
+offset_right = 959.0
+offset_bottom = 2113.0
 size_flags_vertical = 3
 size_flags_stretch_ratio = 0.2
 
 [node name="ParImpar" parent="SecondBlock" instance=ExtResource( 6 )]
 anchor_right = 0.0
 anchor_bottom = 0.0
-margin_top = 2117.0
-margin_right = 959.0
-margin_bottom = 2600.0
+offset_top = 2117.0
+offset_right = 959.0
+offset_bottom = 2600.0
 size_flags_stretch_ratio = 2.5
 first_value = 55
 second_value = 45
@@ -869,18 +869,18 @@ tween_duration = 2.0
 tween_delay = 1.0
 
 [node name="Separator5" type="Control" parent="SecondBlock"]
-margin_top = 2604.0
-margin_right = 959.0
-margin_bottom = 2643.0
+offset_top = 2604.0
+offset_right = 959.0
+offset_bottom = 2643.0
 size_flags_vertical = 3
 size_flags_stretch_ratio = 0.2
 
 [node name="LastPosition" parent="SecondBlock" instance=ExtResource( 228 )]
 anchor_right = 0.0
 anchor_bottom = 0.0
-margin_top = 2647.0
-margin_right = 959.0
-margin_bottom = 3294.0
+offset_top = 2647.0
+offset_right = 959.0
+offset_bottom = 3294.0
 size_flags_stretch_ratio = 3.35
 
 [node name="History" type="VBoxContainer" parent="."]
@@ -888,9 +888,9 @@ anchor_left = 0.635185
 anchor_top = 0.275194
 anchor_right = 0.976481
 anchor_bottom = 0.977519
-margin_right = 19.4
-rect_scale = Vector2( 0.95, 1 )
-custom_constants/separation = 5
+offset_right = 19.4
+scale = Vector2( 0.95, 1 )
+theme_override_constants/separation = 5
 script = ExtResource( 205 )
 __meta__ = {
 "_edit_use_anchors_": true,
@@ -900,155 +900,155 @@ next_number = "11"
 numbers = ExtResource( 202 )
 
 [node name="CenterContainer" type="CenterContainer" parent="History"]
-margin_right = 388.0
-margin_bottom = 361.0
+offset_right = 388.0
+offset_bottom = 361.0
 size_flags_horizontal = 3
 size_flags_vertical = 3
 
 [node name="Base" type="Control" parent="History/CenterContainer"]
-margin_left = 194.0
-margin_top = 180.0
-margin_right = 194.0
-margin_bottom = 180.0
+offset_left = 194.0
+offset_top = 180.0
+offset_right = 194.0
+offset_bottom = 180.0
 
 [node name="Red" type="TextureRect" parent="History/CenterContainer/Base"]
 modulate = Color( 1, 1, 1, 0 )
-margin_left = -195.0
-margin_top = -195.0
-margin_right = 195.0
-margin_bottom = 195.0
+offset_left = -195.0
+offset_top = -195.0
+offset_right = 195.0
+offset_bottom = 195.0
 texture = ExtResource( 216 )
 
 [node name="Black" type="TextureRect" parent="History/CenterContainer/Base"]
-margin_left = -195.0
-margin_top = -195.0
-margin_right = 195.0
-margin_bottom = 195.0
+offset_left = -195.0
+offset_top = -195.0
+offset_right = 195.0
+offset_bottom = 195.0
 texture = ExtResource( 203 )
 
 [node name="Green" type="TextureRect" parent="History/CenterContainer/Base"]
 modulate = Color( 1, 1, 1, 0 )
-margin_left = -195.0
-margin_top = -195.0
-margin_right = 195.0
-margin_bottom = 195.0
+offset_left = -195.0
+offset_top = -195.0
+offset_right = 195.0
+offset_bottom = 195.0
 texture = ExtResource( 199 )
 
 [node name="Number" type="Label" parent="History/CenterContainer"]
-margin_left = 140.0
-margin_top = 119.0
-margin_right = 248.0
-margin_bottom = 242.0
-rect_pivot_offset = Vector2( 54, 76.5 )
-custom_fonts/font = SubResource( 5 )
+offset_left = 140.0
+offset_top = 119.0
+offset_right = 248.0
+offset_bottom = 242.0
+pivot_offset = Vector2( 54, 76.5 )
+theme_override_fonts/font = SubResource( 5 )
 text = "11 "
 align = 1
 valign = 1
 
 [node name="Frame" type="Control" parent="History/CenterContainer"]
-margin_left = 194.0
-margin_top = 180.0
-margin_right = 194.0
-margin_bottom = 180.0
+offset_left = 194.0
+offset_top = 180.0
+offset_right = 194.0
+offset_bottom = 180.0
 
-[node name="AnimatedSprite" type="AnimatedSprite" parent="History/CenterContainer/Frame"]
+[node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="History/CenterContainer/Frame"]
 frames = SubResource( 4 )
 frame = 26
 
 [node name="MarginContainer" type="MarginContainer" parent="History"]
-margin_top = 366.0
-margin_right = 388.0
-margin_bottom = 1812.0
-rect_clip_content = true
+offset_top = 366.0
+offset_right = 388.0
+offset_bottom = 1812.0
+clip_contents = true
 size_flags_horizontal = 3
 size_flags_vertical = 3
 size_flags_stretch_ratio = 4.0
-custom_constants/margin_top = -220
-custom_constants/margin_bottom = -40
+theme_override_constants/margin_top = -220
+theme_override_constants/margin_bottom = -40
 
 [node name="VBoxContainer" type="VBoxContainer" parent="History/MarginContainer"]
-margin_top = -220.0
-margin_right = 388.0
-margin_bottom = 1486.0
-custom_constants/separation = -215
+offset_top = -220.0
+offset_right = 388.0
+offset_bottom = 1486.0
+theme_override_constants/separation = -215
 
 [node name="NumberControl" parent="History/MarginContainer/VBoxContainer" instance=ExtResource( 224 )]
 anchor_right = 0.0
 anchor_bottom = 0.0
-margin_right = 388.0
-margin_bottom = 380.0
+offset_right = 388.0
+offset_bottom = 380.0
 value = "00"
 numbers = ExtResource( 202 )
 
 [node name="NumberControl2" parent="History/MarginContainer/VBoxContainer" instance=ExtResource( 224 )]
 anchor_right = 0.0
 anchor_bottom = 0.0
-margin_top = 165.0
-margin_right = 388.0
-margin_bottom = 546.0
+offset_top = 165.0
+offset_right = 388.0
+offset_bottom = 546.0
 value = "10"
 numbers = ExtResource( 202 )
 
 [node name="NumberControl3" parent="History/MarginContainer/VBoxContainer" instance=ExtResource( 224 )]
 anchor_right = 0.0
 anchor_bottom = 0.0
-margin_top = 331.0
-margin_right = 388.0
-margin_bottom = 711.0
+offset_top = 331.0
+offset_right = 388.0
+offset_bottom = 711.0
 value = "9"
 numbers = ExtResource( 202 )
 
 [node name="NumberControl4" parent="History/MarginContainer/VBoxContainer" instance=ExtResource( 224 )]
 anchor_right = 0.0
 anchor_bottom = 0.0
-margin_top = 496.0
-margin_right = 388.0
-margin_bottom = 877.0
+offset_top = 496.0
+offset_right = 388.0
+offset_bottom = 877.0
 value = "1"
 numbers = ExtResource( 202 )
 
 [node name="NumberControl5" parent="History/MarginContainer/VBoxContainer" instance=ExtResource( 224 )]
 anchor_right = 0.0
 anchor_bottom = 0.0
-margin_top = 662.0
-margin_right = 388.0
-margin_bottom = 1043.0
+offset_top = 662.0
+offset_right = 388.0
+offset_bottom = 1043.0
 value = "18"
 numbers = ExtResource( 202 )
 
 [node name="NumberControl6" parent="History/MarginContainer/VBoxContainer" instance=ExtResource( 224 )]
 anchor_right = 0.0
 anchor_bottom = 0.0
-margin_top = 828.0
-margin_right = 388.0
-margin_bottom = 1208.0
+offset_top = 828.0
+offset_right = 388.0
+offset_bottom = 1208.0
 value = "31"
 numbers = ExtResource( 202 )
 
 [node name="NumberControl7" parent="History/MarginContainer/VBoxContainer" instance=ExtResource( 224 )]
 anchor_right = 0.0
 anchor_bottom = 0.0
-margin_top = 993.0
-margin_right = 388.0
-margin_bottom = 1374.0
+offset_top = 993.0
+offset_right = 388.0
+offset_bottom = 1374.0
 value = "30"
 numbers = ExtResource( 202 )
 
 [node name="NumberControl8" parent="History/MarginContainer/VBoxContainer" instance=ExtResource( 224 )]
 anchor_right = 0.0
 anchor_bottom = 0.0
-margin_top = 1159.0
-margin_right = 388.0
-margin_bottom = 1540.0
+offset_top = 1159.0
+offset_right = 388.0
+offset_bottom = 1540.0
 value = "8"
 numbers = ExtResource( 202 )
 
 [node name="NumberControl9" parent="History/MarginContainer/VBoxContainer" instance=ExtResource( 224 )]
 anchor_right = 0.0
 anchor_bottom = 0.0
-margin_top = 1325.0
-margin_right = 388.0
-margin_bottom = 1706.0
+offset_top = 1325.0
+offset_right = 388.0
+offset_bottom = 1706.0
 numbers = ExtResource( 202 )
 
 [node name="AnimationPlayer" type="AnimationPlayer" parent="History"]
@@ -1064,7 +1064,7 @@ one_shot = true
 wait_time = 0.8
 one_shot = true
 
-[node name="AnimatedSprite" type="AnimatedSprite" parent="History"]
+[node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="History"]
 visible = false
 position = Vector2( 180, -118 )
 scale = Vector2( 0.8, 0.8 )

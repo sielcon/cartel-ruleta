@@ -1,4 +1,4 @@
-tool
+@tool
 extends MarginContainer
 
 
@@ -24,22 +24,22 @@ var chip_textures = [
 	preload("res://assets/sprites/chips/denom_mon_rve.png"),
 ]
 
-export(ChipColor) var chip_color setget set_chip_color
-export(int, 1, 999999999) var chip_value setget set_chip_value
-export(int, 0, 999) var mesa_id setget set_mesa_id
+@export var chip_color: ChipColor: set = set_chip_color
+@export var chip_value : set = set_chip_value
+@export var mesa_id : set = set_mesa_id
 
-onready var paytable1_size = Config.CHIP_VALUES.size()
-onready var paytable2_size = Config.CHIP_VALUES_2.size()
+@onready var paytable1_size = Config.CHIP_VALUES.size()
+@onready var paytable2_size = Config.CHIP_VALUES_2.size()
 
 
 # Called when the node enters the scene tree for the first time.
 func _ready():
 #	Broker.connect("data_updated", self, "_on_broker_data_updated")
 
-	if not Engine.editor_hint:
+	if not Engine.is_editor_hint():
 		_on_broker_data_updated()
 
-		if not Config.logos["header_small"].empty():
+		if not Config.logos["header_small"].is_empty():
 			var image = Image.new()
 			image.load(Config.logos["header_small"])
 
@@ -48,7 +48,7 @@ func _ready():
 			$HBoxContainer/Logo.texture = logo
 
 		if has_node("HBoxContainer/ChipContainer/Chip"):
-			if not Config.CURRENCIES.empty():
+			if not Config.CURRENCIES.is_empty():
 				$HBoxContainer/ChipContainer/Chip/Money_bottom.text = Config.CURRENCIES[0]
 
 				if Config.paytable_index > -1:

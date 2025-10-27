@@ -1,10 +1,10 @@
 extends Control
 
 
-export var skip_splash := false
+@export var skip_splash := false
 
 
-var ril: ResourceInteractiveLoader
+var ril: ResourceLoader
 var main_scene: PackedScene
 
 
@@ -13,8 +13,8 @@ func _ready():
 	if not OS.is_debug_build():
 		skip_splash = false
 
-	ril = ResourceLoader.load_interactive("res://main.tscn")
-	$VideoPlayer.visible = false
+	ril = ResourceLoader.load_threaded_request("res://main.tscn")
+	$VideoStreamPlayer.visible = false
 
 
 # Called every frame. 'delta' is the elapsed time since the previous frame.
@@ -27,17 +27,17 @@ func _process(_delta):
 
 			if skip_splash:
 				# warning-ignore: RETURN_VALUE_DISCARDED
-				get_tree().change_scene_to(main_scene)
+				get_tree().change_scene_to_packed(main_scene)
 
 
 
 func _on_Timer_timeout():
 	var t = get_tree().create_tween().set_parallel(true)
-	t.tween_property($TextureRect, "modulate", Color.transparent, .24).from(Color.white)
-	t.tween_property($VideoPlayer, "modulate", Color.white, .24).from(Color.transparent)
-	t.chain().tween_callback($VideoPlayer, "play")
+	t.tween_property($TextureRect, "modulate", Color.TRANSPARENT, .24).from(Color.WHITE)
+	t.tween_property($VideoStreamPlayer, "modulate", Color.WHITE, .24).from(Color.TRANSPARENT)
+	t.chain().tween_callback(Callable($VideoStreamPlayer, "play"))
 
-	$VideoPlayer.visible = true
+	$VideoStreamPlayer.visible = true
 
 
 func _on_VideoPlayer_finished():
@@ -46,4 +46,4 @@ func _on_VideoPlayer_finished():
 		ril.wait()
 
 	# warning-ignore: RETURN_VALUE_DISCARDED
-	get_tree().change_scene_to(main_scene)
+	get_tree().change_scene_to_packed(main_scene)

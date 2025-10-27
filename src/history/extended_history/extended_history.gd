@@ -1,16 +1,16 @@
-tool
+@tool
 extends VBoxContainer
 
 
-export (SpriteFrames) var numbers setget set_numbers
-export (PoolStringArray) var history setget set_history
-export (Array, NodePath) var number_nodes
+@export var numbers: SpriteFrames: set = set_numbers
+@export var history: PackedStringArray: set = set_history
+@export var number_nodes # (Array, NodePath)
 
 
 # Called when the node enters the scene tree for the first time.
 func _ready():
-	if not Engine.editor_hint:
-		var updated_history := PoolStringArray([])
+	if not Engine.is_editor_hint():
+		var updated_history := PackedStringArray([])
 		updated_history.resize(number_nodes.size())
 
 		for i in range(updated_history.size()):
@@ -35,5 +35,5 @@ func set_history(v):
 		for i in range(number_nodes_size):
 			var h = history[i]
 			var number_index = 0 if h == "37" else int(min(numbers.get_frame_count(anim_name), max(1, int(h) + 1)))
-			get_node(number_nodes[i]).visible = not h.empty()
+			get_node(number_nodes[i]).visible = not h.is_empty()
 			get_node(number_nodes[i]).texture = numbers.get_frame(anim_name, number_index)

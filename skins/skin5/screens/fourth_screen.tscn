@@ -1,27 +1,27 @@
 [gd_scene load_steps=12 format=2]
 
 [ext_resource path="res://skins/skin5/scenes/big_ruleta.tscn" type="PackedScene" id=1]
-[ext_resource path="res://assets/fonts/bitmap/skin5/vista4--mesa-106/vista4--mesa-106.fnt" type="BitmapFont" id=2]
-[ext_resource path="res://assets/fonts/bitmap/skin5/vista4-odometro-mesa-121/vista4-odometro-mesa-121.fnt" type="BitmapFont" id=3]
+[ext_resource path="res://assets/fonts/bitmap/skin5/vista4--mesa-106/vista4--mesa-106.fnt" type="FontFile" id=2]
+[ext_resource path="res://assets/fonts/bitmap/skin5/vista4-odometro-mesa-121/vista4-odometro-mesa-121.fnt" type="FontFile" id=3]
 [ext_resource path="res://src/screens/fourth_screen/out.anim" type="Animation" id=4]
 [ext_resource path="res://src/screens/fourth_screen/in.anim" type="Animation" id=5]
 [ext_resource path="res://skins/skin5/scenes/header.gd" type="Script" id=6]
 [ext_resource path="res://src/screens/fourth_screen/fourth_screen.gd" type="Script" id=7]
-[ext_resource path="res://assets/sprites/skin5/skin5_vista4_fdo.png" type="Texture" id=8]
-[ext_resource path="res://assets/sprites/LOGO superior melicue_vista sorteo.png" type="Texture" id=9]
-[ext_resource path="res://assets/sprites/skin5/fdo_odom_mesa.png" type="Texture" id=10]
+[ext_resource path="res://assets/sprites/skin5/skin5_vista4_fdo.png" type="Texture2D" id=8]
+[ext_resource path="res://assets/sprites/LOGO superior melicue_vista sorteo.png" type="Texture2D" id=9]
+[ext_resource path="res://assets/sprites/skin5/fdo_odom_mesa.png" type="Texture2D" id=10]
 
 [sub_resource type="Animation" id=2]
 length = 0.001
 tracks/0/type = "value"
-tracks/0/path = NodePath("BigRuleta/Numbers:rect_rotation")
+tracks/0/path = NodePath("BigRuleta/Numbers:rotation")
 tracks/0/interp = 1
 tracks/0/loop_wrap = true
 tracks/0/imported = false
 tracks/0/enabled = true
 tracks/0/keys = {
-"times": PoolRealArray( 0 ),
-"transitions": PoolRealArray( 1 ),
+"times": PackedFloat32Array( 0 ),
+"transitions": PackedFloat32Array( 1 ),
 "update": 0,
 "values": [ -360.0 ]
 }
@@ -32,8 +32,8 @@ tracks/1/loop_wrap = true
 tracks/1/imported = false
 tracks/1/enabled = true
 tracks/1/keys = {
-"times": PoolRealArray( 0 ),
-"transitions": PoolRealArray( 1 ),
+"times": PackedFloat32Array( 0 ),
+"transitions": PackedFloat32Array( 1 ),
 "update": 0,
 "values": [ false ]
 }
@@ -44,8 +44,8 @@ tracks/2/loop_wrap = true
 tracks/2/imported = false
 tracks/2/enabled = true
 tracks/2/keys = {
-"times": PoolRealArray( 0 ),
-"transitions": PoolRealArray( 1 ),
+"times": PackedFloat32Array( 0 ),
+"transitions": PackedFloat32Array( 1 ),
 "update": 0,
 "values": [ Color( 1, 1, 1, 0 ) ]
 }
@@ -56,30 +56,30 @@ tracks/3/loop_wrap = true
 tracks/3/imported = false
 tracks/3/enabled = true
 tracks/3/keys = {
-"times": PoolRealArray( 0 ),
-"transitions": PoolRealArray( 1 ),
+"times": PackedFloat32Array( 0 ),
+"transitions": PackedFloat32Array( 1 ),
 "update": 0,
 "values": [ Color( 1, 1, 1, 0 ) ]
 }
 tracks/4/type = "bezier"
-tracks/4/path = NodePath("BigRuleta:rect_position:x")
+tracks/4/path = NodePath("BigRuleta:position:x")
 tracks/4/interp = 1
 tracks/4/loop_wrap = true
 tracks/4/imported = false
 tracks/4/enabled = true
 tracks/4/keys = {
-"points": PoolRealArray( 0, -0.25, 0, 0.25, 0 ),
-"times": PoolRealArray( 0 )
+"points": PackedFloat32Array( 0, -0.25, 0, 0.25, 0 ),
+"times": PackedFloat32Array( 0 )
 }
 tracks/5/type = "bezier"
-tracks/5/path = NodePath("BigRuleta:rect_position:y")
+tracks/5/path = NodePath("BigRuleta:position:y")
 tracks/5/interp = 1
 tracks/5/loop_wrap = true
 tracks/5/imported = false
 tracks/5/enabled = true
 tracks/5/keys = {
-"points": PoolRealArray( 712.08, -0.25, 0, 0.25, 0 ),
-"times": PoolRealArray( 0 )
+"points": PackedFloat32Array( 712.08, -0.25, 0, 0.25, 0 ),
+"times": PackedFloat32Array( 0 )
 }
 tracks/6/type = "value"
 tracks/6/path = NodePath("Header:modulate")
@@ -88,8 +88,8 @@ tracks/6/loop_wrap = true
 tracks/6/imported = false
 tracks/6/enabled = true
 tracks/6/keys = {
-"times": PoolRealArray( 0 ),
-"transitions": PoolRealArray( 1 ),
+"times": PackedFloat32Array( 0 ),
+"transitions": PackedFloat32Array( 1 ),
 "update": 0,
 "values": [ Color( 1, 1, 1, 0 ) ]
 }
@@ -100,8 +100,8 @@ tracks/7/loop_wrap = true
 tracks/7/imported = false
 tracks/7/enabled = true
 tracks/7/keys = {
-"times": PoolRealArray( 0 ),
-"transitions": PoolRealArray( 1 ),
+"times": PackedFloat32Array( 0 ),
+"transitions": PackedFloat32Array( 1 ),
 "update": 0,
 "values": [ false ]
 }
@@ -109,7 +109,7 @@ tracks/7/keys = {
 [node name="FourthScreen" type="Control"]
 anchor_right = 1.0
 anchor_bottom = 1.0
-rect_pivot_offset = Vector2( -1720, -720 )
+pivot_offset = Vector2( -1720, -720 )
 script = ExtResource( 7 )
 __meta__ = {
 "_edit_horizontal_guides_": [ 270.0 ],
@@ -124,12 +124,12 @@ texture = ExtResource( 8 )
 [node name="Header" type="MarginContainer" parent="."]
 anchor_right = 1.0
 anchor_bottom = 0.229
-margin_bottom = 1.17993
+offset_bottom = 1.17993
 mouse_filter = 1
-custom_constants/margin_right = 18
-custom_constants/margin_top = 18
-custom_constants/margin_left = 18
-custom_constants/margin_bottom = 18
+theme_override_constants/margin_right = 18
+theme_override_constants/margin_top = 18
+theme_override_constants/margin_left = 18
+theme_override_constants/margin_bottom = 18
 script = ExtResource( 6 )
 __meta__ = {
 "_editor_description_": ""
@@ -137,17 +137,17 @@ __meta__ = {
 mesa_id = 8
 
 [node name="HBoxContainer" type="HBoxContainer" parent="Header"]
-margin_left = 18.0
-margin_top = 18.0
-margin_right = 1062.0
-margin_bottom = 573.0
+offset_left = 18.0
+offset_top = 18.0
+offset_right = 1062.0
+offset_bottom = 573.0
 __meta__ = {
 "_edit_use_anchors_": true
 }
 
 [node name="Logo" type="TextureRect" parent="Header/HBoxContainer"]
-margin_right = 520.0
-margin_bottom = 555.0
+offset_right = 520.0
+offset_bottom = 555.0
 size_flags_horizontal = 3
 texture = ExtResource( 9 )
 expand = true
@@ -157,18 +157,18 @@ __meta__ = {
 }
 
 [node name="VBoxContainer" type="VBoxContainer" parent="Header/HBoxContainer"]
-margin_left = 524.0
-margin_right = 1044.0
-margin_bottom = 555.0
+offset_left = 524.0
+offset_right = 1044.0
+offset_bottom = 555.0
 size_flags_horizontal = 3
 size_flags_vertical = 3
 
 [node name="Table" type="Label" parent="Header/HBoxContainer/VBoxContainer"]
-margin_right = 520.0
-margin_bottom = 239.0
+offset_right = 520.0
+offset_bottom = 239.0
 size_flags_horizontal = 3
 size_flags_vertical = 7
-custom_fonts/font = ExtResource( 2 )
+theme_override_fonts/font = ExtResource( 2 )
 text = "Mesa"
 align = 1
 valign = 2
@@ -179,9 +179,9 @@ __meta__ = {
 }
 
 [node name="Control" type="Control" parent="Header/HBoxContainer/VBoxContainer"]
-margin_top = 243.0
-margin_right = 520.0
-margin_bottom = 555.0
+offset_top = 243.0
+offset_right = 520.0
+offset_bottom = 555.0
 size_flags_vertical = 3
 size_flags_stretch_ratio = 1.3
 
@@ -200,36 +200,36 @@ anchor_right = 1.0
 anchor_bottom = 1.0
 
 [node name="Label1" type="Label" parent="Header/HBoxContainer/VBoxContainer/Control/TextureRect/HBoxContainer"]
-margin_right = 131.0
-margin_bottom = 150.0
+offset_right = 131.0
+offset_bottom = 150.0
 size_flags_horizontal = 3
 size_flags_vertical = 7
-custom_fonts/font = ExtResource( 3 )
+theme_override_fonts/font = ExtResource( 3 )
 text = "0"
 align = 1
 
 [node name="Label2" type="Label" parent="Header/HBoxContainer/VBoxContainer/Control/TextureRect/HBoxContainer"]
-margin_left = 135.0
-margin_right = 266.0
-margin_bottom = 150.0
+offset_left = 135.0
+offset_right = 266.0
+offset_bottom = 150.0
 size_flags_horizontal = 3
 size_flags_vertical = 7
-custom_fonts/font = ExtResource( 3 )
+theme_override_fonts/font = ExtResource( 3 )
 text = "0"
 align = 1
 
 [node name="Label3" type="Label" parent="Header/HBoxContainer/VBoxContainer/Control/TextureRect/HBoxContainer"]
-margin_left = 270.0
-margin_right = 401.0
-margin_bottom = 150.0
+offset_left = 270.0
+offset_right = 401.0
+offset_bottom = 150.0
 size_flags_horizontal = 3
 size_flags_vertical = 7
-custom_fonts/font = ExtResource( 3 )
+theme_override_fonts/font = ExtResource( 3 )
 text = "8"
 align = 1
 
 [node name="BigRuleta" parent="." instance=ExtResource( 1 )]
-margin_bottom = -0.00708008
+offset_bottom = -0.00708008
 __meta__ = {
 "_edit_group_": true
 }

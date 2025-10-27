@@ -2,119 +2,119 @@
 
 [ext_resource path="res://skins/skin1/scenes/history_block.tscn" type="PackedScene" id=1]
 [ext_resource path="res://skins/skin2/scenes/number_frames.tres" type="SpriteFrames" id=2]
-[ext_resource path="res://assets/sprites/skin2/skin2_num_16.png" type="Texture" id=3]
+[ext_resource path="res://assets/sprites/skin2/skin2_num_16.png" type="Texture2D" id=3]
 
 [node name="History" instance=ExtResource( 1 )]
 anchor_top = 0.270155
 anchor_right = 1.00005
 anchor_bottom = 0.948449
-margin_top = 0.0
-margin_right = 18.9502
+offset_top = 0.0
+offset_right = 18.9502
 numbers = ExtResource( 2 )
-history = PoolStringArray( "00", "10", "9", "2", "18", "31", "30", "8", "14", "0", "26", "16" )
+history = PackedStringArray( "00", "10", "9", "2", "18", "31", "30", "8", "14", "0", "26", "16" )
 
 [node name="Number" parent="." index="0"]
-margin_right = 379.0
+offset_right = 379.0
 texture = ExtResource( 3 )
 
 [node name="MarginContainer" parent="." index="1"]
-margin_right = 379.0
-margin_bottom = 1749.0
+offset_right = 379.0
+offset_bottom = 1749.0
 
 [node name="VBoxContainer" parent="MarginContainer" index="0"]
-margin_right = 379.0
-margin_bottom = 1462.0
-custom_constants/separation = -5
+offset_right = 379.0
+offset_bottom = 1462.0
+theme_override_constants/separation = -5
 
 [node name="NumberControl12" parent="MarginContainer/VBoxContainer" index="0"]
-margin_right = 379.0
-margin_bottom = 167.0
-custom_constants/separation = -150
+offset_right = 379.0
+offset_bottom = 167.0
+theme_override_constants/separation = -150
 value = "16"
 numbers = ExtResource( 2 )
 
 [node name="NumberControl" parent="MarginContainer/VBoxContainer" index="1"]
-margin_top = 162.0
-margin_right = 379.0
-margin_bottom = 329.0
-custom_constants/separation = -150
+offset_top = 162.0
+offset_right = 379.0
+offset_bottom = 329.0
+theme_override_constants/separation = -150
 value = "26"
 numbers = ExtResource( 2 )
 
 [node name="NumberControl2" parent="MarginContainer/VBoxContainer" index="2"]
-margin_top = 324.0
-margin_right = 379.0
-margin_bottom = 491.0
-custom_constants/separation = -150
+offset_top = 324.0
+offset_right = 379.0
+offset_bottom = 491.0
+theme_override_constants/separation = -150
 value = "0"
 numbers = ExtResource( 2 )
 
 [node name="NumberControl3" parent="MarginContainer/VBoxContainer" index="3"]
-margin_top = 486.0
-margin_right = 379.0
-margin_bottom = 653.0
-custom_constants/separation = -150
+offset_top = 486.0
+offset_right = 379.0
+offset_bottom = 653.0
+theme_override_constants/separation = -150
 value = "14"
 numbers = ExtResource( 2 )
 
 [node name="NumberControl4" parent="MarginContainer/VBoxContainer" index="4"]
-margin_top = 648.0
-margin_right = 379.0
-margin_bottom = 815.0
-custom_constants/separation = -150
+offset_top = 648.0
+offset_right = 379.0
+offset_bottom = 815.0
+theme_override_constants/separation = -150
 value = "8"
 numbers = ExtResource( 2 )
 
 [node name="NumberControl5" parent="MarginContainer/VBoxContainer" index="5"]
-margin_top = 810.0
-margin_right = 379.0
-margin_bottom = 977.0
-custom_constants/separation = -150
+offset_top = 810.0
+offset_right = 379.0
+offset_bottom = 977.0
+theme_override_constants/separation = -150
 value = "30"
 numbers = ExtResource( 2 )
 
 [node name="NumberControl6" parent="MarginContainer/VBoxContainer" index="6"]
-margin_top = 972.0
-margin_right = 379.0
-margin_bottom = 1139.0
-custom_constants/separation = -150
+offset_top = 972.0
+offset_right = 379.0
+offset_bottom = 1139.0
+theme_override_constants/separation = -150
 value = "31"
 numbers = ExtResource( 2 )
 
 [node name="NumberControl7" parent="MarginContainer/VBoxContainer" index="7"]
-margin_top = 1134.0
-margin_right = 379.0
-margin_bottom = 1301.0
-custom_constants/separation = -150
+offset_top = 1134.0
+offset_right = 379.0
+offset_bottom = 1301.0
+theme_override_constants/separation = -150
 value = "18"
 numbers = ExtResource( 2 )
 
 [node name="NumberControl8" parent="MarginContainer/VBoxContainer" index="8"]
-margin_top = 1296.0
-margin_right = 379.0
-margin_bottom = 1463.0
-custom_constants/separation = -150
+offset_top = 1296.0
+offset_right = 379.0
+offset_bottom = 1463.0
+theme_override_constants/separation = -150
 value = "2"
 numbers = ExtResource( 2 )
 
 [node name="NumberControl9" parent="MarginContainer/VBoxContainer" index="9"]
-margin_top = 1458.0
-margin_right = 379.0
-margin_bottom = 1626.0
-custom_constants/separation = -150
+offset_top = 1458.0
+offset_right = 379.0
+offset_bottom = 1626.0
+theme_override_constants/separation = -150
 value = "9"
 numbers = ExtResource( 2 )
 
 [node name="NumberControl10" parent="MarginContainer/VBoxContainer" index="10"]
 visible = false
-margin_top = 1845.0
-margin_bottom = 2026.0
-custom_constants/separation = -150
+offset_top = 1845.0
+offset_bottom = 2026.0
+theme_override_constants/separation = -150
 value = "10"
 numbers = ExtResource( 2 )
 
 [node name="NumberControl11" parent="MarginContainer/VBoxContainer" index="11"]
 visible = false
-custom_constants/separation = -150
+theme_override_constants/separation = -150
 value = "00"
 numbers = ExtResource( 2 )

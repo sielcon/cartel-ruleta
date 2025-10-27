@@ -1,13 +1,13 @@
-tool
+@tool
 extends VBoxContainer
 
 
 const RED_NUMBERS = ["1", "3", "5", "7", "9", "12", "14", "16", "18", "19", "21", "23", "25", "27", "30", "32", "34", "36"]
 
-export (String) var next_number setget set_next_number
-export (SpriteFrames) var numbers setget set_numbers
-export (bool) var animate_next_number setget _animate_next_number
-export (PoolStringArray) var history setget set_history
+@export var next_number: String: set = set_next_number
+@export var numbers: SpriteFrames: set = set_numbers
+@export var animate_next_number: bool: set = _animate_next_number
+@export var history: PackedStringArray: set = set_history
 
 
 var current: String
@@ -15,8 +15,8 @@ var current: String
 
 # Called when the node enters the scene tree for the first time.
 func _ready():
-	if not Engine.editor_hint:
-		var updated_history := PoolStringArray([])
+	if not Engine.is_editor_hint():
+		var updated_history := PackedStringArray([])
 		updated_history.resize($MarginContainer/VBoxContainer.get_child_count() + 1)
 		updated_history.fill("")
 
@@ -56,7 +56,7 @@ func set_next_number(v):
 
 func set_next_base(node_name):
 	for c in $CenterContainer/Base.get_children():
-		c.modulate = Color.white if c.name == node_name else Color.transparent
+		c.modulate = Color.WHITE if c.name == node_name else Color.TRANSPARENT
 
 
 func set_numbers(v):
@@ -67,14 +67,14 @@ func set_numbers(v):
 
 
 func update_history_numbers():
-	if has_node("MarginContainer/VBoxContainer") and not history.empty():
+	if has_node("MarginContainer/VBoxContainer") and not history.is_empty():
 		$MarginContainer/VBoxContainer.get_child(0).value = history[0]
 		for i in range(1, history.size()):
 			$MarginContainer/VBoxContainer.get_child(i - 1).value = history[i]
 
 
 func _animate_next_number(_v):
-	if not history.empty():
+	if not history.is_empty():
 		var before_last = history[1]
 		if int(before_last) < 1:
 			set_next_base("Green")
@@ -89,7 +89,7 @@ func _animate_next_number(_v):
 
 
 func _on_Number_redraw():
-	$CenterContainer/Number.rect_pivot_offset = Vector2($CenterContainer/Number.rect_size.x / 2.0, $CenterContainer/Number.rect_pivot_offset.y)
+	$CenterContainer/Number.pivot_offset = Vector2($CenterContainer/Number.size.x / 2.0, $CenterContainer/Number.pivot_offset.y)
 
 
 func _on_NewNumber_timeout():
@@ -103,7 +103,7 @@ func _on_UpdateBigNumber_timeout():
 
 
 func show_old_number():
-	$MarginContainer.add_constant_override("margin_bottom", -280)
-	$MarginContainer.add_constant_override("margin_top", -50)
+	$MarginContainer.add_theme_constant_override("offset_bottom", -280)
+	$MarginContainer.add_theme_constant_override("offset_top", -50)
 	current = next_number
 	set_next_number(history[0])

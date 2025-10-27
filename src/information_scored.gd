@@ -1,15 +1,15 @@
-tool
+@tool
 extends HBoxContainer
 
 
-export(int, 1, 999999999) var chip_value setget set_chip_value
-export(int, 1, 999999999) var max_bet setget set_max_bet
-export(int, 1, 999999999) var min_bet setget set_min_bet
+@export var chip_value : set = set_chip_value
+@export var max_bet : set = set_max_bet
+@export var min_bet : set = set_min_bet
 
 
 # Called when the node enters the scene tree for the first time.
 func _ready():
-	if not Engine.editor_hint:
+	if not Engine.is_editor_hint():
 		if Config.paytable_index == -1:
 			set_chip_value(Broker.data["betConfig"]["chip"])
 			set_max_bet(Broker.data["betConfig"]["max"])

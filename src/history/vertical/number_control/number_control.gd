@@ -1,9 +1,9 @@
-tool
+@tool
 extends HBoxContainer
 
 
-export (String) var value setget set_value
-export (SpriteFrames) var numbers
+@export var value: String: set = set_value
+@export var numbers: SpriteFrames
 
 
 var red_numbers = [2,4,6,8,10,13,15,17,19,20,22,24,26,28,31,33,35]
@@ -17,7 +17,7 @@ func _ready():
 func set_value(v: String):
 	value = v
 
-	if not has_node("RedNumber") and v.is_valid_integer():
+	if not has_node("RedNumber") and v.is_valid_int():
 		return
 
 	var anim_name = numbers.get_animation_names()[0]

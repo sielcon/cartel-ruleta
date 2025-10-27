@@ -1,4 +1,4 @@
-tool
+@tool
 extends Node
 
 
@@ -43,11 +43,11 @@ enum UISkin {
 }
 
 
-export (UISkin) var skin
-export var next := -1
+@export var skin: UISkin
+@export var next := -1
 
 # Debug controls
-export var switch_to_next: bool setget debug_switch_to_next
+@export var switch_to_next: bool: set = debug_switch_to_next
 
 
 var current: Node
@@ -63,33 +63,33 @@ var is_transitioning := false
 func _ready():
 	$LoadingSpinner.visible = OS.is_debug_build()
 	var cmdline_args = get_cmdline_arguments()
-	if not Engine.editor_hint:
+	if not Engine.is_editor_hint():
 		if Broker.is_connected_to_broker():
 			_on_broker_connected(0)
 			_on_broker_data_updated()
 		else:
 			# warning-ignore: RETURN_VALUE_DISCARDED
-			Broker.connect("connected", self, "_on_broker_connected")
+			Broker.connect("connected", Callable(self, "_on_broker_connected"))
 		# warning-ignore: RETURN_VALUE_DISCARDED
-		Broker.connect("data_updated", self, "_on_broker_data_updated")
-		VisualServer.set_default_clear_color(Color.black)
+		Broker.connect("data_updated", Callable(self, "_on_broker_data_updated"))
+		RenderingServer.set_default_clear_color(Color.BLACK)
 		$Timer.wait_time = Config.SCREEN_TIMEOUT
 
 		set_meta("demo_mode", cmdline_args.has("demo_mode"))
 		ProjectSettings.set("debug/settings/stdout/print_fps", cmdline_args.has("print_fps"))
 
 		if cmdline_args.has("clear_cache"):
-			var d := Directory.new()
+			var d := DirAccess.new()
 			d.remove(Config.CACHE_FILE)
 			Config.paytable_index = -1
 			Config.paytable_index_2 = 0
 
 		# configurable arguments
 		if OS.is_debug_build():
-			if not cmdline_args.empty():
+			if not cmdline_args.is_empty():
 				set_meta("use_spacebar", cmdline_args.has("use_spacebar"))
 
-				OS.window_fullscreen = not cmdline_args.has("use_windowed")
+				get_window().mode = Window.MODE_EXCLUSIVE_FULLSCREEN if (not cmdline_args.has("use_windowed")) else Window.MODE_WINDOWED
 
 				# Auto-enter first state of the selected skin
 				if cmdline_args.has("skin"):
@@ -99,7 +99,7 @@ func _ready():
 						load_next_scene()
 
 
-	if not Config.logos["screen"].empty():
+	if not Config.logos["screen"].is_empty():
 		var image = Image.new()
 		image.load(Config.logos["screen"])
 
@@ -110,13 +110,13 @@ func _ready():
 
 
 func _input(event):
-	if not Engine.editor_hint:
+	if not Engine.is_editor_hint():
 		if event is InputEventKey and event.pressed:
-			if event.scancode == KEY_ESCAPE:
+			if event.keycode == KEY_ESCAPE:
 				get_tree().quit(0)
 
 			if get_meta("use_spacebar", false):
-				if event.scancode == KEY_SPACE and not event.echo:
+				if event.keycode == KEY_SPACE and not event.echo:
 					goto_next_scene()
 
 
@@ -129,7 +129,7 @@ func load_next_scene():
 		TYPE_STRING:
 			$LoadingSpinner.raise()
 			thread = Thread.new()
-			if thread.start(self, "scene_load", states[skin][next]) != OK:
+			if thread.start(Callable(self, "scene_load").bind(states[skin][next])) != OK:
 				printerr("cant create thread")
 		TYPE_OBJECT:
 			next_scene = states[skin][next]
@@ -137,7 +137,7 @@ func load_next_scene():
 
 
 func scene_load(path):
-	var ril = ResourceLoader.load_interactive(path)
+	var ril = ResourceLoader.load_threaded_request(path)
 	while true:
 		var err = ril.poll()
 		if err == ERR_FILE_EOF:
@@ -154,7 +154,7 @@ func enter_state():
 	if thread and thread.is_active():
 		thread.wait_to_finish()
 
-	current = next_scene.instance()
+	current = next_scene.instantiate()
 	add_child(current)
 	if is_instance_valid(old):
 		old.raise()
@@ -167,7 +167,7 @@ func enter_state():
 	current.call_deferred("_transition_in", true)
 	if is_instance_valid(old):
 		old._transition_out(true)
-		yield(old, "exited")
+		await old.exited
 		old.queue_free()
 
 	is_transitioning = false
@@ -178,9 +178,9 @@ func exit_state():
 	# Avoid transition interruptions
 	if is_transitioning:
 		if is_instance_valid(old):
-			yield(old, "exited")
+			await old.exited
 		else:
-			yield(current, "entered")
+			await current.entered
 
 	if next != null and states.size() > skin and states[skin].size() > next:
 		if is_instance_valid(thread) and thread.is_alive():

@@ -1,18 +1,18 @@
-tool
+@tool
 extends VBoxContainer
 
 
-export (int, 0, 100) var min_value = 1
+@export var min_value = 1 # (int, 0, 100)
 
-export (int, 0, 100) var red_value setget set_red_value
-export (int, 0, 100) var green_value setget set_green_value
-export (int, 0, 100) var black_value setget set_black_value
+@export var red_value : set = set_red_value
+@export var green_value : set = set_green_value
+@export var black_value : set = set_black_value
 
-export (float, 0, 120) var tween_duration
-export (float, 0, 120) var tween_delay
-export (bool) var tween_values setget _tween_values
+@export var tween_duration # (float, 0, 120)
+@export var tween_delay # (float, 0, 120)
+@export var tween_values: bool: set = _tween_values
 
-export (float, EASE) var ease_curve = 1.0 setget set_ease_curve
+@export var ease_curve = 1.0: set = set_ease_curve
 
 
 var red_numbers = [2,4,6,8,10,13,15,17,19,20,22,24,26,28,31,33,35,37]
@@ -20,7 +20,7 @@ var red_numbers = [2,4,6,8,10,13,15,17,19,20,22,24,26,28,31,33,35,37]
 
 # Called when the node enters the scene tree for the first time.
 func _ready():
-	if not Engine.editor_hint:
+	if not Engine.is_editor_hint():
 		set_red_value(  Broker.data["historicalStatistics"]["red"])
 		set_green_value(Broker.data["historicalStatistics"]["green"])
 		set_black_value(Broker.data["historicalStatistics"]["black"])

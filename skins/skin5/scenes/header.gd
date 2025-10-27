@@ -1,4 +1,4 @@
-tool
+@tool
 extends "res://src/header.gd"
 
 
@@ -9,4 +9,4 @@ func set_mesa_id(v):
 	if has_node("HBoxContainer/VBoxContainer/Control/TextureRect/HBoxContainer"):
 		for i in range(str_mesa_id.length()):
 			$HBoxContainer/VBoxContainer/Control/TextureRect/HBoxContainer\
-				.get_node("Label%d" % (i + 1)).text = str_mesa_id.substr(i, 1)
+				super.get_node("Label%d" % (i + 1)).text = str_mesa_id.substr(i, 1)

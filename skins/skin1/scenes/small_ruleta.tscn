@@ -1,9 +1,9 @@
 [gd_scene load_steps=6 format=2]
 
-[ext_resource path="res://assets/sprites/ruleta/skin1_cilest_fdo.png" type="Texture" id=1]
-[ext_resource path="res://assets/sprites/ruleta/skin1_cilest_00_americano.png" type="Texture" id=2]
-[ext_resource path="res://assets/sprites/ruleta/skin1_cilest_cold.png" type="Texture" id=3]
-[ext_resource path="res://assets/sprites/ruleta/skin1_cilest_hot.png" type="Texture" id=4]
+[ext_resource path="res://assets/sprites/ruleta/skin1_cilest_fdo.png" type="Texture2D" id=1]
+[ext_resource path="res://assets/sprites/ruleta/skin1_cilest_00_americano.png" type="Texture2D" id=2]
+[ext_resource path="res://assets/sprites/ruleta/skin1_cilest_cold.png" type="Texture2D" id=3]
+[ext_resource path="res://assets/sprites/ruleta/skin1_cilest_hot.png" type="Texture2D" id=4]
 [ext_resource path="res://src/ruletas/small_ruleta.gd" type="Script" id=5]
 
 [node name="Ruleta" type="Control"]
@@ -22,8 +22,8 @@ stretch_mode = 6
 visible = false
 anchor_right = 1.0
 anchor_bottom = 1.0
-rect_rotation = 360.0
-rect_pivot_offset = Vector2( 540, 1290 )
+rotation = 360.0
+pivot_offset = Vector2( 540, 1290 )
 texture = ExtResource( 4 )
 expand = true
 stretch_mode = 6
@@ -32,7 +32,7 @@ stretch_mode = 6
 visible = false
 anchor_right = 1.0
 anchor_bottom = 1.0
-rect_pivot_offset = Vector2( 540, 1290 )
+pivot_offset = Vector2( 540, 1290 )
 texture = ExtResource( 3 )
 expand = true
 stretch_mode = 6
@@ -40,7 +40,7 @@ stretch_mode = 6
 [node name="Needles" type="Control" parent="."]
 anchor_right = 1.0
 anchor_bottom = 1.0
-rect_pivot_offset = Vector2( 540, 1290 )
+pivot_offset = Vector2( 540, 1290 )
 
 [node name="Table" type="TextureRect" parent="."]
 anchor_right = 1.0

@@ -1,20 +1,20 @@
-tool
+@tool
 extends VBoxContainer
 
-export (String) var next_number
-export (bool) var animate_next_number setget _animate_next_number
-export (SpriteFrames) var numbers setget set_numbers
+@export var next_number: String
+@export var animate_next_number: bool: set = _animate_next_number
+@export var numbers: SpriteFrames: set = set_numbers
 
 
-export (PoolStringArray) var history = PoolStringArray(["11", "37", "10", "9", "2", "18", "31", "30", "8", "14", "0", "26", "16"]) setget set_history
+@export var history: PackedStringArray = PackedStringArray(["11", "37", "10", "9", "2", "18", "31", "30", "8", "14", "0", "26", "16"]): set = set_history
 
 var current = "23"
 
 
 # Called when the node enters the scene tree for the first time.
 func _ready():
-	if not Engine.editor_hint:
-		var updated_history := PoolStringArray()
+	if not Engine.is_editor_hint():
+		var updated_history := PackedStringArray()
 		updated_history.resize(13)
 		updated_history.fill("")
 

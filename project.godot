@@ -6,26 +6,17 @@
 ;   [section] ; section goes between []
 ;   param=value ; assign values to parameters
 
-config_version=4
-
-_global_script_classes=[ {
-"base": "Node",
-"class": "PahoClient",
-"language": "GDScript",
-"path": "res://addons/GDPaho/PahoClient.gd"
-} ]
-_global_script_class_icons={
-"PahoClient": "res://addons/GDPaho/icon.png"
-}
+config_version=5
 
 [application]
 
 config/name="cartel-ruleta"
 run/main_scene="res://src/splash_screen/splash_screen.tscn"
+config/features=PackedStringArray("4.5")
 run/delta_smoothing=false
-boot_splash/image="res://assets/sprites/logo sielcon inicio.png"
+boot_splash/bg_color=Color(0, 0, 0, 1)
 boot_splash/fullsize=false
-boot_splash/bg_color=Color( 0, 0, 0, 1 )
+boot_splash/image="res://assets/sprites/logo sielcon inicio.png"
 config/icon="res://icon.png"
 
 [autoload]
@@ -40,11 +31,10 @@ settings/physics_interpolation/enable_warnings=false
 
 [display]
 
-window/size/width=1080
-window/size/height=2580
-window/size/fullscreen=true
+window/size/viewport_width=1080
+window/size/viewport_height=2580
 window/stretch/mode="viewport"
-window/stretch/aspect="keep"
+window/size/fullscreen=true
 
 [editor]
 
@@ -52,7 +42,7 @@ convert_text_resources_to_binary_on_export=true
 
 [editor_plugins]
 
-enabled=PoolStringArray( "res://addons/GDPaho/plugin.cfg" )
+enabled=PackedStringArray("res://addons/GDPaho/plugin.cfg")
 
 [gui]
 
@@ -62,27 +52,27 @@ common/drop_mouse_on_gui_input_disabled=true
 
 bets1_up={
 "deadzone": 0.5,
-"events": [ Object(InputEventKey,"resource_local_to_scene":false,"resource_name":"","device":0,"alt":false,"shift":false,"control":false,"meta":false,"command":false,"pressed":false,"scancode":0,"physical_scancode":51,"unicode":0,"echo":false,"script":null)
-, Object(InputEventKey,"resource_local_to_scene":false,"resource_name":"","device":0,"alt":false,"shift":false,"control":false,"meta":false,"command":false,"pressed":false,"scancode":0,"physical_scancode":16777353,"unicode":0,"echo":false,"script":null)
- ]
+"events": [Object(InputEventKey,"resource_local_to_scene":false,"resource_name":"","device":0,"window_id":0,"alt_pressed":false,"shift_pressed":false,"ctrl_pressed":false,"meta_pressed":false,"pressed":false,"keycode":0,"physical_keycode":51,"key_label":0,"unicode":0,"location":0,"echo":false,"script":null)
+, Object(InputEventKey,"resource_local_to_scene":false,"resource_name":"","device":0,"window_id":0,"alt_pressed":false,"shift_pressed":false,"ctrl_pressed":false,"meta_pressed":false,"pressed":false,"keycode":0,"physical_keycode":4194441,"key_label":0,"unicode":0,"location":0,"echo":false,"script":null)
+]
 }
 bets1_down={
 "deadzone": 0.5,
-"events": [ Object(InputEventKey,"resource_local_to_scene":false,"resource_name":"","device":0,"alt":false,"shift":false,"control":false,"meta":false,"command":false,"pressed":false,"scancode":0,"physical_scancode":49,"unicode":0,"echo":false,"script":null)
-, Object(InputEventKey,"resource_local_to_scene":false,"resource_name":"","device":0,"alt":false,"shift":false,"control":false,"meta":false,"command":false,"pressed":false,"scancode":0,"physical_scancode":16777351,"unicode":0,"echo":false,"script":null)
- ]
+"events": [Object(InputEventKey,"resource_local_to_scene":false,"resource_name":"","device":0,"window_id":0,"alt_pressed":false,"shift_pressed":false,"ctrl_pressed":false,"meta_pressed":false,"pressed":false,"keycode":0,"physical_keycode":49,"key_label":0,"unicode":0,"location":0,"echo":false,"script":null)
+, Object(InputEventKey,"resource_local_to_scene":false,"resource_name":"","device":0,"window_id":0,"alt_pressed":false,"shift_pressed":false,"ctrl_pressed":false,"meta_pressed":false,"pressed":false,"keycode":0,"physical_keycode":4194439,"key_label":0,"unicode":0,"location":0,"echo":false,"script":null)
+]
 }
 bets2_up={
 "deadzone": 0.5,
-"events": [ Object(InputEventKey,"resource_local_to_scene":false,"resource_name":"","device":0,"alt":false,"shift":false,"control":false,"meta":false,"command":false,"pressed":false,"scancode":0,"physical_scancode":54,"unicode":0,"echo":false,"script":null)
-, Object(InputEventKey,"resource_local_to_scene":false,"resource_name":"","device":0,"alt":false,"shift":false,"control":false,"meta":false,"command":false,"pressed":false,"scancode":0,"physical_scancode":16777356,"unicode":0,"echo":false,"script":null)
- ]
+"events": [Object(InputEventKey,"resource_local_to_scene":false,"resource_name":"","device":0,"window_id":0,"alt_pressed":false,"shift_pressed":false,"ctrl_pressed":false,"meta_pressed":false,"pressed":false,"keycode":0,"physical_keycode":54,"key_label":0,"unicode":0,"location":0,"echo":false,"script":null)
+, Object(InputEventKey,"resource_local_to_scene":false,"resource_name":"","device":0,"window_id":0,"alt_pressed":false,"shift_pressed":false,"ctrl_pressed":false,"meta_pressed":false,"pressed":false,"keycode":0,"physical_keycode":4194444,"key_label":0,"unicode":0,"location":0,"echo":false,"script":null)
+]
 }
 bets2_down={
 "deadzone": 0.5,
-"events": [ Object(InputEventKey,"resource_local_to_scene":false,"resource_name":"","device":0,"alt":false,"shift":false,"control":false,"meta":false,"command":false,"pressed":false,"scancode":0,"physical_scancode":52,"unicode":0,"echo":false,"script":null)
-, Object(InputEventKey,"resource_local_to_scene":false,"resource_name":"","device":0,"alt":false,"shift":false,"control":false,"meta":false,"command":false,"pressed":false,"scancode":0,"physical_scancode":16777354,"unicode":0,"echo":false,"script":null)
- ]
+"events": [Object(InputEventKey,"resource_local_to_scene":false,"resource_name":"","device":0,"window_id":0,"alt_pressed":false,"shift_pressed":false,"ctrl_pressed":false,"meta_pressed":false,"pressed":false,"keycode":0,"physical_keycode":52,"key_label":0,"unicode":0,"location":0,"echo":false,"script":null)
+, Object(InputEventKey,"resource_local_to_scene":false,"resource_name":"","device":0,"window_id":0,"alt_pressed":false,"shift_pressed":false,"ctrl_pressed":false,"meta_pressed":false,"pressed":false,"keycode":0,"physical_keycode":4194442,"key_label":0,"unicode":0,"location":0,"echo":false,"script":null)
+]
 }
 
 [input_devices]
@@ -91,11 +81,11 @@ buffering/agile_event_flushing=true
 
 [locale]
 
-translations=PoolStringArray( "res://locales/Sielcon Cartel - Traducciones.en.translation", "res://locales/Sielcon Cartel - Traducciones.es.translation", "res://locales/Sielcon Cartel - Traducciones.pt.translation" )
+translations=PackedStringArray("res://locales/Sielcon Cartel - Traducciones.en.translation", "res://locales/Sielcon Cartel - Traducciones.es.translation", "res://locales/Sielcon Cartel - Traducciones.pt.translation")
 translation_remaps={
-"res://locales/skin5/hot_cold/en.tres": PoolStringArray( "res://locales/skin5/hot_cold/es.tres:es", "res://locales/skin5/hot_cold/pt.tres:pt" )
+"res://locales/skin5/hot_cold/en.tres": PackedStringArray("res://locales/skin5/hot_cold/es.tres:es", "res://locales/skin5/hot_cold/pt.tres:pt")
 }
-locale_filter=[ 1, [ "en", "es", "pt" ] ]
+locale_filter=[1, ["en", "es", "pt"]]
 
 [physics]
 
@@ -103,12 +93,11 @@ common/enable_pause_aware_picking=true
 
 [rendering]
 
+driver/depth_prepass/enable=false
 quality/driver/driver_name="GLES2"
 threads/thread_model=2
 vram_compression/import_etc=true
-vram_compression/import_etc2=false
 misc/lossless_compression/webp_compression_level=4
-quality/depth_prepass/enable=false
 quality/skinning/software_skinning_fallback=false
 quality/spatial_partitioning/use_bvh=false
 quality/lightmapping/use_bicubic_sampling=false

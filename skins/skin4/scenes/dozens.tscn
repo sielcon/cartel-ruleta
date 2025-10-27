@@ -1,25 +1,25 @@
 [gd_scene load_steps=11 format=2]
 
 [ext_resource path="res://skins/skin1/scenes/dozens.tscn" type="PackedScene" id=1]
-[ext_resource path="res://assets/fonts/bitmap/skin4/ArialRoundedMTBold 137 gold/ArialRoundedMTBold 137 gold.fnt" type="BitmapFont" id=2]
-[ext_resource path="res://assets/sprites/skin4/skin4_doc3_b.png" type="Texture" id=3]
-[ext_resource path="res://assets/sprites/skin4/skin4_doc1_b.png" type="Texture" id=4]
-[ext_resource path="res://assets/sprites/skin4/skin4_doc1_t.png" type="Texture" id=5]
-[ext_resource path="res://assets/sprites/skin4/skin4_doc2_b.png" type="Texture" id=6]
-[ext_resource path="res://assets/sprites/skin4/skin4_doc2_c.png" type="Texture" id=7]
-[ext_resource path="res://assets/fonts/bitmap/skin4/ArialRoundedMTBold_127/ArialRoundedMTBold_127.fnt" type="BitmapFont" id=8]
-[ext_resource path="res://assets/fonts/bitmap/skin4/ArialRoundedMTBold_117/ArialRoundedMTBold_117.fnt" type="BitmapFont" id=9]
-[ext_resource path="res://assets/fonts/bitmap/skin4/ArialRoundedMTBold_107/ArialRoundedMTBold_107.fnt" type="BitmapFont" id=10]
+[ext_resource path="res://assets/fonts/bitmap/skin4/ArialRoundedMTBold 137 gold/ArialRoundedMTBold 137 gold.fnt" type="FontFile" id=2]
+[ext_resource path="res://assets/sprites/skin4/skin4_doc3_b.png" type="Texture2D" id=3]
+[ext_resource path="res://assets/sprites/skin4/skin4_doc1_b.png" type="Texture2D" id=4]
+[ext_resource path="res://assets/sprites/skin4/skin4_doc1_t.png" type="Texture2D" id=5]
+[ext_resource path="res://assets/sprites/skin4/skin4_doc2_b.png" type="Texture2D" id=6]
+[ext_resource path="res://assets/sprites/skin4/skin4_doc2_c.png" type="Texture2D" id=7]
+[ext_resource path="res://assets/fonts/bitmap/skin4/ArialRoundedMTBold_127/ArialRoundedMTBold_127.fnt" type="FontFile" id=8]
+[ext_resource path="res://assets/fonts/bitmap/skin4/ArialRoundedMTBold_117/ArialRoundedMTBold_117.fnt" type="FontFile" id=9]
+[ext_resource path="res://assets/fonts/bitmap/skin4/ArialRoundedMTBold_107/ArialRoundedMTBold_107.fnt" type="FontFile" id=10]
 
 [node name="Docenas" instance=ExtResource( 1 )]
-margin_right = -240.0
-margin_bottom = -2023.0
+offset_right = -240.0
+offset_bottom = -2023.0
 
 [node name="Dozens" parent="." index="0"]
-margin_right = 840.0
-margin_bottom = 163.0
-rect_min_size = Vector2( 0, 163 )
-custom_fonts/font = ExtResource( 2 )
+offset_right = 840.0
+offset_bottom = 163.0
+custom_minimum_size = Vector2( 0, 163 )
+theme_override_fonts/font = ExtResource( 2 )
 valign = 0
 __meta__ = {
 "_editor_description_": ""
@@ -27,61 +27,61 @@ __meta__ = {
 fonts = [ ExtResource( 2 ), ExtResource( 8 ), ExtResource( 9 ), ExtResource( 10 ) ]
 
 [node name="ColumnsProgressCeleste" parent="." index="1"]
-margin_top = 167.0
-margin_right = 840.0
-margin_bottom = 557.0
+offset_top = 167.0
+offset_right = 840.0
+offset_bottom = 557.0
 
 [node name="LeftColumn" parent="ColumnsProgressCeleste" index="0"]
-margin_right = 277.0
-margin_bottom = 390.0
+offset_right = 277.0
+offset_bottom = 390.0
 
 [node name="Control" parent="ColumnsProgressCeleste/LeftColumn" index="0"]
-margin_right = 277.0
-margin_bottom = 60.0
+offset_right = 277.0
+offset_bottom = 60.0
 size_flags_stretch_ratio = 0.215891
 
 [node name="Top" parent="ColumnsProgressCeleste/LeftColumn" index="1"]
-margin_top = 60.0
-margin_right = 277.0
-margin_bottom = 140.0
-rect_min_size = Vector2( 182, 80 )
+offset_top = 60.0
+offset_right = 277.0
+offset_bottom = 140.0
+custom_minimum_size = Vector2( 182, 80 )
 texture = ExtResource( 5 )
 region_rect = Rect2( -1.237, 0, 181.274, 66 )
 patch_margin_left = 7
 patch_margin_right = 1
 
 [node name="Center" parent="ColumnsProgressCeleste/LeftColumn" index="2"]
-margin_top = 140.0
-margin_right = 277.0
-margin_bottom = 240.0
+offset_top = 140.0
+offset_right = 277.0
+offset_bottom = 240.0
 texture = ExtResource( 7 )
 region_rect = Rect2( -2.835, 1.391, 178.652, 39.292 )
 
 [node name="Bottom" parent="ColumnsProgressCeleste/LeftColumn" index="3"]
-margin_top = 240.0
-margin_right = 277.0
-margin_bottom = 390.0
-rect_min_size = Vector2( 182, 150 )
+offset_top = 240.0
+offset_right = 277.0
+offset_bottom = 390.0
+custom_minimum_size = Vector2( 182, 150 )
 texture = ExtResource( 4 )
 
 [node name="Label" parent="ColumnsProgressCeleste/LeftColumn/Bottom" index="0"]
-margin_top = 44.0
+offset_top = 44.0
 
 [node name="CenterColumn" parent="ColumnsProgressCeleste" index="1"]
-margin_left = 281.0
-margin_right = 558.0
-margin_bottom = 390.0
+offset_left = 281.0
+offset_right = 558.0
+offset_bottom = 390.0
 
 [node name="Control" parent="ColumnsProgressCeleste/CenterColumn" index="0"]
-margin_right = 277.0
-margin_bottom = 60.0
+offset_right = 277.0
+offset_bottom = 60.0
 size_flags_stretch_ratio = 0.215891
 
 [node name="Top" parent="ColumnsProgressCeleste/CenterColumn" index="1"]
-margin_top = 60.0
-margin_right = 277.0
-margin_bottom = 140.0
-rect_min_size = Vector2( 182, 80 )
+offset_top = 60.0
+offset_right = 277.0
+offset_bottom = 140.0
+custom_minimum_size = Vector2( 182, 80 )
 texture = ExtResource( 5 )
 region_rect = Rect2( -4.024, 0, 182.15, 66 )
 patch_margin_left = 7
@@ -91,9 +91,9 @@ __meta__ = {
 }
 
 [node name="Center" parent="ColumnsProgressCeleste/CenterColumn" index="2"]
-margin_top = 140.0
-margin_right = 277.0
-margin_bottom = 240.0
+offset_top = 140.0
+offset_right = 277.0
+offset_bottom = 240.0
 texture = ExtResource( 7 )
 region_rect = Rect2( -5.512, 1.391, 179.275, 39.292 )
 __meta__ = {
@@ -101,30 +101,30 @@ __meta__ = {
 }
 
 [node name="Bottom" parent="ColumnsProgressCeleste/CenterColumn" index="3"]
-margin_top = 240.0
-margin_right = 277.0
-margin_bottom = 390.0
-rect_min_size = Vector2( 182, 150 )
+offset_top = 240.0
+offset_right = 277.0
+offset_bottom = 390.0
+custom_minimum_size = Vector2( 182, 150 )
 texture = ExtResource( 3 )
 
 [node name="Label" parent="ColumnsProgressCeleste/CenterColumn/Bottom" index="0"]
-margin_top = 44.0
+offset_top = 44.0
 
 [node name="RightColumn" parent="ColumnsProgressCeleste" index="2"]
-margin_left = 562.0
-margin_right = 840.0
-margin_bottom = 390.0
+offset_left = 562.0
+offset_right = 840.0
+offset_bottom = 390.0
 
 [node name="Control" parent="ColumnsProgressCeleste/RightColumn" index="0"]
-margin_right = 278.0
-margin_bottom = 60.0
+offset_right = 278.0
+offset_bottom = 60.0
 size_flags_stretch_ratio = 0.215891
 
 [node name="Top" parent="ColumnsProgressCeleste/RightColumn" index="1"]
-margin_top = 60.0
-margin_right = 278.0
-margin_bottom = 140.0
-rect_min_size = Vector2( 182, 80 )
+offset_top = 60.0
+offset_right = 278.0
+offset_bottom = 140.0
+custom_minimum_size = Vector2( 182, 80 )
 texture = ExtResource( 5 )
 region_rect = Rect2( -1.237, 0, 181.274, 66 )
 patch_margin_left = 7
@@ -134,9 +134,9 @@ __meta__ = {
 }
 
 [node name="Center" parent="ColumnsProgressCeleste/RightColumn" index="2"]
-margin_top = 140.0
-margin_right = 278.0
-margin_bottom = 240.0
+offset_top = 140.0
+offset_right = 278.0
+offset_bottom = 240.0
 texture = ExtResource( 7 )
 region_rect = Rect2( -2.835, 1.391, 178.652, 39.292 )
 __meta__ = {
@@ -144,11 +144,11 @@ __meta__ = {
 }
 
 [node name="Bottom" parent="ColumnsProgressCeleste/RightColumn" index="3"]
-margin_top = 240.0
-margin_right = 278.0
-margin_bottom = 390.0
-rect_min_size = Vector2( 182, 150 )
+offset_top = 240.0
+offset_right = 278.0
+offset_bottom = 390.0
+custom_minimum_size = Vector2( 182, 150 )
 texture = ExtResource( 6 )
 
 [node name="Label" parent="ColumnsProgressCeleste/RightColumn/Bottom" index="0"]
-margin_top = 44.0
+offset_top = 44.0

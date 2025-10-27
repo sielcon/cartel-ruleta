@@ -1,21 +1,21 @@
 [gd_scene load_steps=16 format=2]
 
-[ext_resource path="res://assets/sprites/skin1/black_center.png" type="Texture" id=1]
-[ext_resource path="res://assets/sprites/skin1/black_right.png" type="Texture" id=2]
-[ext_resource path="res://assets/sprites/skin1/green.png" type="Texture" id=3]
-[ext_resource path="res://assets/sprites/skin1/red_left.png" type="Texture" id=4]
-[ext_resource path="res://assets/sprites/skin1/red_right.png" type="Texture" id=5]
-[ext_resource path="res://assets/sprites/skin1/red_center.png" type="Texture" id=6]
-[ext_resource path="res://assets/sprites/skin1/black_left.png" type="Texture" id=7]
-[ext_resource path="res://assets/fonts/bitmap/skin1/myriad_135 titulos grandes/myriad_135.fnt" type="BitmapFont" id=8]
+[ext_resource path="res://assets/sprites/skin1/black_center.png" type="Texture2D" id=1]
+[ext_resource path="res://assets/sprites/skin1/black_right.png" type="Texture2D" id=2]
+[ext_resource path="res://assets/sprites/skin1/green.png" type="Texture2D" id=3]
+[ext_resource path="res://assets/sprites/skin1/red_left.png" type="Texture2D" id=4]
+[ext_resource path="res://assets/sprites/skin1/red_right.png" type="Texture2D" id=5]
+[ext_resource path="res://assets/sprites/skin1/red_center.png" type="Texture2D" id=6]
+[ext_resource path="res://assets/sprites/skin1/black_left.png" type="Texture2D" id=7]
+[ext_resource path="res://assets/fonts/bitmap/skin1/myriad_135 titulos grandes/myriad_135.fnt" type="FontFile" id=8]
 [ext_resource path="res://src/colours_progress.gd" type="Script" id=9]
-[ext_resource path="res://assets/fonts/vector/myriadpro/MyriadPro-BoldCond.otf" type="DynamicFontData" id=10]
+[ext_resource path="res://assets/fonts/vector/myriadpro/MyriadPro-BoldCond.otf" type="FontFile" id=10]
 [ext_resource path="res://src/autoresize_font.gd" type="Script" id=11]
-[ext_resource path="res://assets/fonts/bitmap/skin1/MyriadPro-BoldSemiCn_125/MyriadPro-BoldSemiCn_125.fnt" type="BitmapFont" id=12]
-[ext_resource path="res://assets/fonts/bitmap/skin1/MyriadPro-BoldSemiCn_115/MyriadPro-BoldSemiCn_115.fnt" type="BitmapFont" id=13]
-[ext_resource path="res://assets/fonts/bitmap/skin1/MyriadPro-BoldSemiCn_105/MyriadPro-BoldSemiCn_105.fnt" type="BitmapFont" id=14]
+[ext_resource path="res://assets/fonts/bitmap/skin1/MyriadPro-BoldSemiCn_125/MyriadPro-BoldSemiCn_125.fnt" type="FontFile" id=12]
+[ext_resource path="res://assets/fonts/bitmap/skin1/MyriadPro-BoldSemiCn_115/MyriadPro-BoldSemiCn_115.fnt" type="FontFile" id=13]
+[ext_resource path="res://assets/fonts/bitmap/skin1/MyriadPro-BoldSemiCn_105/MyriadPro-BoldSemiCn_105.fnt" type="FontFile" id=14]
 
-[sub_resource type="DynamicFont" id=1]
+[sub_resource type="FontFile" id=1]
 size = 96
 use_filter = true
 font_data = ExtResource( 10 )
@@ -28,11 +28,11 @@ script = ExtResource( 9 )
 ease_curve = 1.1
 
 [node name="Colours" type="Label" parent="."]
-margin_right = 1080.0
-margin_bottom = 135.0
+offset_right = 1080.0
+offset_bottom = 135.0
 size_flags_horizontal = 3
 size_flags_vertical = 1
-custom_fonts/font = ExtResource( 8 )
+theme_override_fonts/font = ExtResource( 8 )
 text = "colors"
 align = 1
 valign = 1
@@ -42,35 +42,35 @@ script = ExtResource( 11 )
 fonts = [ ExtResource( 8 ), ExtResource( 12 ), ExtResource( 13 ), ExtResource( 14 ) ]
 
 [node name="ColoursProgress" type="HBoxContainer" parent="."]
-margin_top = 139.0
-margin_right = 1080.0
-margin_bottom = 361.0
-rect_min_size = Vector2( 720, 0 )
+offset_top = 139.0
+offset_right = 1080.0
+offset_bottom = 361.0
+custom_minimum_size = Vector2( 720, 0 )
 size_flags_horizontal = 3
-custom_constants/separation = 0
+theme_override_constants/separation = 0
 __meta__ = {
 "_edit_group_": true
 }
 
 [node name="Red" type="HBoxContainer" parent="ColoursProgress"]
-margin_right = 433.0
-margin_bottom = 222.0
+offset_right = 433.0
+offset_bottom = 222.0
 size_flags_horizontal = 3
 size_flags_stretch_ratio = 0.01
-custom_constants/separation = 0
+theme_override_constants/separation = 0
 
 [node name="RedLeft" type="TextureRect" parent="ColoursProgress/Red"]
-margin_right = 57.0
-margin_bottom = 222.0
-rect_min_size = Vector2( 57, 222 )
+offset_right = 57.0
+offset_bottom = 222.0
+custom_minimum_size = Vector2( 57, 222 )
 texture = ExtResource( 4 )
 expand = true
 
 [node name="RedCenter" type="TextureRect" parent="ColoursProgress/Red"]
-margin_left = 57.0
-margin_right = 406.0
-margin_bottom = 222.0
-rect_min_size = Vector2( 0, 222 )
+offset_left = 57.0
+offset_right = 406.0
+offset_bottom = 222.0
+custom_minimum_size = Vector2( 0, 222 )
 size_flags_horizontal = 3
 texture = ExtResource( 6 )
 expand = true
@@ -80,7 +80,7 @@ stretch_mode = 1
 anchor_left = -0.163324
 anchor_right = 1.0745
 anchor_bottom = 1.0
-custom_fonts/font = SubResource( 1 )
+theme_override_fonts/font = SubResource( 1 )
 text = "0%"
 align = 1
 valign = 1
@@ -90,18 +90,18 @@ __meta__ = {
 
 [node name="RedRight" type="TextureRect" parent="ColoursProgress/Red"]
 show_behind_parent = true
-margin_left = 406.0
-margin_right = 433.0
-margin_bottom = 222.0
-rect_min_size = Vector2( 27, 222 )
+offset_left = 406.0
+offset_right = 433.0
+offset_bottom = 222.0
+custom_minimum_size = Vector2( 27, 222 )
 texture = ExtResource( 5 )
 expand = true
 
 [node name="Green" type="TextureRect" parent="ColoursProgress"]
-margin_left = 433.0
-margin_right = 647.0
-margin_bottom = 222.0
-rect_min_size = Vector2( 214, 222 )
+offset_left = 433.0
+offset_right = 647.0
+offset_bottom = 222.0
+custom_minimum_size = Vector2( 214, 222 )
 texture = ExtResource( 3 )
 expand = true
 
@@ -109,31 +109,31 @@ expand = true
 visible = false
 anchor_right = 1.0
 anchor_bottom = 1.0
-custom_fonts/font = SubResource( 1 )
+theme_override_fonts/font = SubResource( 1 )
 text = "0%"
 align = 1
 valign = 1
 
 [node name="Black" type="HBoxContainer" parent="ColoursProgress"]
-margin_left = 647.0
-margin_right = 1080.0
-margin_bottom = 222.0
+offset_left = 647.0
+offset_right = 1080.0
+offset_bottom = 222.0
 size_flags_horizontal = 3
 size_flags_stretch_ratio = 0.01
-custom_constants/separation = 0
+theme_override_constants/separation = 0
 
 [node name="BlackLeft" type="TextureRect" parent="ColoursProgress/Black"]
-margin_right = 15.0
-margin_bottom = 222.0
-rect_min_size = Vector2( 15, 222 )
+offset_right = 15.0
+offset_bottom = 222.0
+custom_minimum_size = Vector2( 15, 222 )
 texture = ExtResource( 7 )
 expand = true
 
 [node name="BlackCenter" type="TextureRect" parent="ColoursProgress/Black"]
-margin_left = 15.0
-margin_right = 374.0
-margin_bottom = 222.0
-rect_min_size = Vector2( 0, 222 )
+offset_left = 15.0
+offset_right = 374.0
+offset_bottom = 222.0
+custom_minimum_size = Vector2( 0, 222 )
 size_flags_horizontal = 3
 texture = ExtResource( 1 )
 expand = true
@@ -143,8 +143,8 @@ stretch_mode = 1
 anchor_left = -0.0389972
 anchor_right = 1.16435
 anchor_bottom = 1.0
-margin_right = 3.05176e-05
-custom_fonts/font = SubResource( 1 )
+offset_right = 3.05176e-05
+theme_override_fonts/font = SubResource( 1 )
 text = "0%"
 align = 1
 valign = 1
@@ -154,10 +154,10 @@ __meta__ = {
 
 [node name="BlackRight" type="TextureRect" parent="ColoursProgress/Black"]
 show_behind_parent = true
-margin_left = 374.0
-margin_right = 433.0
-margin_bottom = 222.0
-rect_min_size = Vector2( 59, 222 )
+offset_left = 374.0
+offset_right = 433.0
+offset_bottom = 222.0
+custom_minimum_size = Vector2( 59, 222 )
 texture = ExtResource( 2 )
 expand = true
 
