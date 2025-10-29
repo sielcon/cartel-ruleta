@@ -1,17 +1,17 @@
 [gd_scene load_steps=12 format=2]
 
-[ext_resource path="res://assets/sprites/skin5/skin5_vista1_colores_centroaguja.png" type="Texture" id=1]
-[ext_resource path="res://assets/fonts/bitmap/skin5/vista 2 titulos tacometros 76/vista 2 titulos tacometros 76.fnt" type="BitmapFont" id=2]
-[ext_resource path="res://assets/sprites/skin5/skin5_vista1_docenas_aguja.png" type="Texture" id=3]
-[ext_resource path="res://assets/sprites/skin5/skin5_vista1_docenas_fdo.png" type="Texture" id=4]
-[ext_resource path="res://assets/fonts/vector/ARIAL ROUNDED/ARLRDBD.TTF" type="DynamicFontData" id=5]
+[ext_resource path="res://assets/sprites/skin5/skin5_vista1_colores_centroaguja.png" type="Texture2D" id=1]
+[ext_resource path="res://assets/fonts/bitmap/skin5/vista 2 titulos tacometros 76/vista 2 titulos tacometros 76.fnt" type="FontFile" id=2]
+[ext_resource path="res://assets/sprites/skin5/skin5_vista1_docenas_aguja.png" type="Texture2D" id=3]
+[ext_resource path="res://assets/sprites/skin5/skin5_vista1_docenas_fdo.png" type="Texture2D" id=4]
+[ext_resource path="res://assets/fonts/vector/ARIAL ROUNDED/ARLRDBD.TTF" type="FontFile" id=5]
 [ext_resource path="res://src/autoresize_font.gd" type="Script" id=6]
 [ext_resource path="res://skins/skin5/src/dozens.gd" type="Script" id=7]
-[ext_resource path="res://assets/fonts/bitmap/skin5/Matamata-Bold_71/Matamata-Bold_71.fnt" type="BitmapFont" id=8]
-[ext_resource path="res://assets/fonts/bitmap/skin5/Matamata-Bold_61/Matamata-Bold_61.fnt" type="BitmapFont" id=9]
-[ext_resource path="res://assets/fonts/bitmap/skin5/Matamata-Bold_66/Matamata-Bold_66.fnt" type="BitmapFont" id=10]
+[ext_resource path="res://assets/fonts/bitmap/skin5/Matamata-Bold_71/Matamata-Bold_71.fnt" type="FontFile" id=8]
+[ext_resource path="res://assets/fonts/bitmap/skin5/Matamata-Bold_61/Matamata-Bold_61.fnt" type="FontFile" id=9]
+[ext_resource path="res://assets/fonts/bitmap/skin5/Matamata-Bold_66/Matamata-Bold_66.fnt" type="FontFile" id=10]
 
-[sub_resource type="DynamicFont" id=1]
+[sub_resource type="FontFile" id=1]
 size = 42
 use_filter = true
 extra_spacing_space = -5
@@ -20,7 +20,7 @@ font_data = ExtResource( 5 )
 [node name="Control" type="AspectRatioContainer"]
 anchor_right = 1.0
 anchor_bottom = 1.0
-rect_min_size = Vector2( 603, 259 )
+custom_minimum_size = Vector2( 603, 259 )
 ratio = 2.1307
 alignment_vertical = 0
 script = ExtResource( 7 )
@@ -35,8 +35,8 @@ ease_curve = -1.5
 [node name="Tween" type="Tween" parent="."]
 
 [node name="Background" type="TextureRect" parent="."]
-margin_right = 1080.0
-margin_bottom = 506.876
+offset_right = 1080.0
+offset_bottom = 506.876
 texture = ExtResource( 4 )
 expand = true
 __meta__ = {
@@ -45,24 +45,24 @@ __meta__ = {
 }
 
 [node name="VBoxContainer" type="VBoxContainer" parent="."]
-margin_right = 1080.0
-margin_bottom = 506.876
+offset_right = 1080.0
+offset_bottom = 506.876
 size_flags_horizontal = 3
 size_flags_vertical = 3
 
 [node name="MarginContainer" type="MarginContainer" parent="VBoxContainer"]
-margin_right = 1080.0
-margin_bottom = 110.0
+offset_right = 1080.0
+offset_bottom = 110.0
 size_flags_vertical = 3
-custom_constants/margin_right = 245
-custom_constants/margin_left = 245
+theme_override_constants/margin_right = 245
+theme_override_constants/margin_left = 245
 
 [node name="Label" type="Label" parent="VBoxContainer/MarginContainer"]
-margin_left = 245.0
-margin_right = 835.0
-margin_bottom = 110.0
+offset_left = 245.0
+offset_right = 835.0
+offset_bottom = 110.0
 size_flags_vertical = 3
-custom_fonts/font = ExtResource( 2 )
+theme_override_fonts/font = ExtResource( 2 )
 text = "dozens"
 align = 1
 valign = 2
@@ -75,10 +75,10 @@ __meta__ = {
 fonts = [ ExtResource( 2 ), ExtResource( 8 ), ExtResource( 10 ), ExtResource( 9 ) ]
 
 [node name="Gauges" type="Control" parent="VBoxContainer"]
-margin_top = 114.0
-margin_right = 1080.0
-margin_bottom = 506.0
-rect_pivot_offset = Vector2( -597, 23 )
+offset_top = 114.0
+offset_right = 1080.0
+offset_bottom = 506.0
+pivot_offset = Vector2( -597, 23 )
 size_flags_vertical = 3
 size_flags_stretch_ratio = 3.54
 
@@ -99,7 +99,7 @@ anchor_left = -0.0208333
 anchor_top = 0.5
 anchor_right = 0.979167
 anchor_bottom = 3.0
-rect_pivot_offset = Vector2( 23.9998, 0 )
+pivot_offset = Vector2( 23.9998, 0 )
 texture = ExtResource( 3 )
 expand = true
 __meta__ = {
@@ -124,7 +124,7 @@ anchor_left = -0.0208334
 anchor_top = 0.5
 anchor_right = 0.979168
 anchor_bottom = 3.0
-rect_pivot_offset = Vector2( 23.9998, 0 )
+pivot_offset = Vector2( 23.9998, 0 )
 texture = ExtResource( 3 )
 expand = true
 __meta__ = {
@@ -150,7 +150,7 @@ anchor_left = -0.0208333
 anchor_top = 0.5
 anchor_right = 0.979165
 anchor_bottom = 3.0
-rect_pivot_offset = Vector2( 24.0003, 0 )
+pivot_offset = Vector2( 24.0003, 0 )
 texture = ExtResource( 3 )
 expand = true
 __meta__ = {
@@ -163,7 +163,7 @@ anchor_left = 0.105556
 anchor_top = 0.843103
 anchor_right = 0.22963
 anchor_bottom = 0.968103
-custom_fonts/font = SubResource( 1 )
+theme_override_fonts/font = SubResource( 1 )
 text = "0 %"
 align = 1
 valign = 1
@@ -177,7 +177,7 @@ anchor_left = 0.437037
 anchor_top = 0.843103
 anchor_right = 0.561111
 anchor_bottom = 0.968103
-custom_fonts/font = SubResource( 1 )
+theme_override_fonts/font = SubResource( 1 )
 text = "0 %"
 align = 1
 valign = 1
@@ -191,7 +191,7 @@ anchor_left = 0.766667
 anchor_top = 0.843103
 anchor_right = 0.890741
 anchor_bottom = 0.968103
-custom_fonts/font = SubResource( 1 )
+theme_override_fonts/font = SubResource( 1 )
 text = "0 %"
 align = 1
 valign = 1

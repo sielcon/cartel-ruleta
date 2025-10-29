@@ -1,19 +1,19 @@
 [gd_scene load_steps=12 format=2]
 
-[ext_resource path="res://shaders/hot_cold_number.shader" type="Shader" id=1]
-[ext_resource path="res://assets/fonts/vector/myriadpro/MyriadPro-Black.otf" type="DynamicFontData" id=2]
+[ext_resource path="res://shaders/hot_cold_number.gdshader" type="Shader" id=1]
+[ext_resource path="res://assets/fonts/vector/myriadpro/MyriadPro-Black.otf" type="FontFile" id=2]
 [ext_resource path="res://src/label_fxs/numbers/hot_cold_number.gd" type="Script" id=3]
-[ext_resource path="res://assets/sprites/base_hot_and_cold/base_num_hot.png" type="Texture" id=4]
+[ext_resource path="res://assets/sprites/base_hot_and_cold/base_num_hot.png" type="Texture2D" id=4]
 
 [sub_resource type="Gradient" id=13]
-offsets = PoolRealArray( 0, 0.728111, 1 )
-colors = PoolColorArray( 1, 0.941176, 0.380392, 1, 1, 0.0392157, 0, 1, 1, 0, 0, 1 )
+offsets = PackedFloat32Array( 0, 0.728111, 1 )
+colors = PackedColorArray( 1, 0.941176, 0.380392, 1, 1, 0.0392157, 0, 1, 1, 0, 0, 1 )
 
-[sub_resource type="GradientTexture" id=14]
+[sub_resource type="GradientTexture2D" id=14]
 gradient = SubResource( 13 )
 
-[sub_resource type="OpenSimplexNoise" id=15]
-octaves = 6
+[sub_resource type="FastNoiseLite" id=15]
+fractal_octaves = 6
 period = 196.4
 persistence = 1.0
 lacunarity = 2.53
@@ -31,12 +31,12 @@ shader_param/y_offset = -0.02
 shader_param/noise_texture = SubResource( 16 )
 shader_param/color_texture = SubResource( 14 )
 
-[sub_resource type="DynamicFont" id=9]
+[sub_resource type="FontFile" id=9]
 size = 95
 use_filter = true
 font_data = ExtResource( 2 )
 
-[sub_resource type="DynamicFont" id=3]
+[sub_resource type="FontFile" id=3]
 size = 94
 outline_size = 2
 outline_color = Color( 1, 1, 0.95, 0.85 )
@@ -47,9 +47,9 @@ font_data = ExtResource( 2 )
 material = SubResource( 8 )
 anchor_right = 1.0
 anchor_bottom = 1.0
-margin_right = -937.0
-margin_bottom = -2437.0
-rect_min_size = Vector2( 143, 143 )
+offset_right = -937.0
+offset_bottom = -2437.0
+custom_minimum_size = Vector2( 143, 143 )
 size_flags_horizontal = 6
 size_flags_vertical = 6
 script = ExtResource( 3 )
@@ -62,10 +62,10 @@ value = "37"
 material = SubResource( 8 )
 anchor_right = 1.0
 anchor_bottom = 1.0
-rect_min_size = Vector2( 143, 143 )
+custom_minimum_size = Vector2( 143, 143 )
 size_flags_horizontal = 6
 size_flags_vertical = 2
-custom_fonts/font = SubResource( 9 )
+theme_override_fonts/font = SubResource( 9 )
 text = "00"
 align = 1
 valign = 1
@@ -76,9 +76,9 @@ __meta__ = {
 [node name="Border" type="Label" parent="."]
 anchor_right = 1.0
 anchor_bottom = 1.0
-rect_min_size = Vector2( 143, 143 )
-custom_colors/font_color = Color( 0, 0, 0, 0 )
-custom_fonts/font = SubResource( 3 )
+custom_minimum_size = Vector2( 143, 143 )
+theme_override_colors/font_color = Color( 0, 0, 0, 0 )
+theme_override_fonts/font = SubResource( 3 )
 text = "00"
 align = 1
 valign = 1
@@ -86,13 +86,13 @@ valign = 1
 [node name="Background" type="MarginContainer" parent="."]
 anchor_right = 1.0
 anchor_bottom = 1.0
-custom_constants/margin_top = -15
-custom_constants/margin_bottom = 3
+theme_override_constants/margin_top = -15
+theme_override_constants/margin_bottom = 3
 
 [node name="TextureRect" type="TextureRect" parent="Background"]
-margin_top = -15.0
-margin_right = 143.0
-margin_bottom = 140.0
+offset_top = -15.0
+offset_right = 143.0
+offset_bottom = 140.0
 texture = ExtResource( 4 )
 expand = true
 stretch_mode = 7

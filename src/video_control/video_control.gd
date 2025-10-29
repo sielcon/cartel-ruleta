@@ -1,5 +1,5 @@
-tool
-extends VideoPlayer
+@tool
+extends VideoStreamPlayer
 
 
 # Declare member variables here. Examples:

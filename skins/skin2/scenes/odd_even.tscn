@@ -1,15 +1,15 @@
 [gd_scene load_steps=11 format=2]
 
 [ext_resource path="res://skins/skin1/scenes/odd_even.tscn" type="PackedScene" id=1]
-[ext_resource path="res://assets/fonts/bitmap/skin2/ArialRoundedMTBold_120/ArialRoundedMTBold_120.fnt" type="BitmapFont" id=2]
-[ext_resource path="res://assets/sprites/skin2/skin2_impar_left.png" type="Texture" id=3]
-[ext_resource path="res://assets/sprites/skin2/skin2_par_right.png" type="Texture" id=4]
-[ext_resource path="res://assets/sprites/skin2/skin2_par-impar_center.png" type="Texture" id=5]
-[ext_resource path="res://assets/sprites/skin2/skin2_par_left.png" type="Texture" id=6]
-[ext_resource path="res://assets/sprites/skin2/skin2_impar_right.png" type="Texture" id=7]
-[ext_resource path="res://assets/fonts/bitmap/skin2/ArialRoundedMTBold_130/ArialRoundedMTBold_130.fnt" type="BitmapFont" id=8]
-[ext_resource path="res://assets/fonts/bitmap/skin2/ArialRoundedMTBold_110/ArialRoundedMTBold_110.fnt" type="BitmapFont" id=9]
-[ext_resource path="res://assets/fonts/bitmap/skin2/ArialRoundedMTBold_92/round 92.fnt" type="BitmapFont" id=10]
+[ext_resource path="res://assets/fonts/bitmap/skin2/ArialRoundedMTBold_120/ArialRoundedMTBold_120.fnt" type="FontFile" id=2]
+[ext_resource path="res://assets/sprites/skin2/skin2_impar_left.png" type="Texture2D" id=3]
+[ext_resource path="res://assets/sprites/skin2/skin2_par_right.png" type="Texture2D" id=4]
+[ext_resource path="res://assets/sprites/skin2/skin2_par-impar_center.png" type="Texture2D" id=5]
+[ext_resource path="res://assets/sprites/skin2/skin2_par_left.png" type="Texture2D" id=6]
+[ext_resource path="res://assets/sprites/skin2/skin2_impar_right.png" type="Texture2D" id=7]
+[ext_resource path="res://assets/fonts/bitmap/skin2/ArialRoundedMTBold_130/ArialRoundedMTBold_130.fnt" type="FontFile" id=8]
+[ext_resource path="res://assets/fonts/bitmap/skin2/ArialRoundedMTBold_110/ArialRoundedMTBold_110.fnt" type="FontFile" id=9]
+[ext_resource path="res://assets/fonts/bitmap/skin2/ArialRoundedMTBold_92/round 92.fnt" type="FontFile" id=10]
 
 [node name="ParImpar" instance=ExtResource( 1 )]
 anchor_right = 0.777778
@@ -19,58 +19,58 @@ __meta__ = {
 }
 
 [node name="HBoxContainer" parent="." index="0"]
-margin_right = 840.0
-margin_bottom = 163.0
+offset_right = 840.0
+offset_bottom = 163.0
 
 [node name="Even" parent="HBoxContainer" index="0"]
-margin_right = 840.0
-margin_bottom = 163.0
-rect_min_size = Vector2( 0, 163 )
+offset_right = 840.0
+offset_bottom = 163.0
+custom_minimum_size = Vector2( 0, 163 )
 size_flags_vertical = 1
-custom_fonts/font = ExtResource( 8 )
+theme_override_fonts/font = ExtResource( 8 )
 __meta__ = {
 "_editor_description_": ""
 }
 fonts = [ ExtResource( 8 ), ExtResource( 2 ), ExtResource( 9 ), ExtResource( 10 ) ]
 
 [node name="OddEvenGreen" parent="." index="1"]
-margin_top = 167.0
-margin_right = 840.0
-margin_bottom = 303.0
+offset_top = 167.0
+offset_right = 840.0
+offset_bottom = 303.0
 
 [node name="OddLeft" parent="OddEvenGreen" index="0"]
-margin_right = 60.0
-margin_bottom = 136.0
-rect_min_size = Vector2( 60, 136 )
+offset_right = 60.0
+offset_bottom = 136.0
+custom_minimum_size = Vector2( 60, 136 )
 texture = ExtResource( 6 )
 
 [node name="OddCenter" parent="OddEvenGreen" index="1"]
-margin_left = 60.0
-margin_right = 402.0
-margin_bottom = 136.0
+offset_left = 60.0
+offset_right = 402.0
+offset_bottom = 136.0
 texture = ExtResource( 5 )
 
 [node name="OddRight" parent="OddEvenGreen" index="2"]
-margin_left = 402.0
-margin_right = 424.0
-margin_bottom = 136.0
+offset_left = 402.0
+offset_right = 424.0
+offset_bottom = 136.0
 texture = ExtResource( 4 )
 
 [node name="EvenLeft" parent="OddEvenGreen" index="3"]
-margin_left = 424.0
-margin_right = 438.0
-margin_bottom = 136.0
+offset_left = 424.0
+offset_right = 438.0
+offset_bottom = 136.0
 texture = ExtResource( 3 )
 
 [node name="EvenCenter" parent="OddEvenGreen" index="4"]
-margin_left = 438.0
-margin_right = 780.0
-margin_bottom = 136.0
+offset_left = 438.0
+offset_right = 780.0
+offset_bottom = 136.0
 texture = ExtResource( 5 )
 
 [node name="EvenRight" parent="OddEvenGreen" index="5"]
-margin_left = 780.0
-margin_right = 840.0
-margin_bottom = 136.0
-rect_min_size = Vector2( 60, 136 )
+offset_left = 780.0
+offset_right = 840.0
+offset_bottom = 136.0
+custom_minimum_size = Vector2( 60, 136 )
 texture = ExtResource( 7 )

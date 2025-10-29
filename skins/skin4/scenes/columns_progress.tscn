@@ -1,15 +1,15 @@
 [gd_scene load_steps=11 format=2]
 
 [ext_resource path="res://skins/skin1/scenes/columns_progress.tscn" type="PackedScene" id=1]
-[ext_resource path="res://assets/fonts/bitmap/skin4/ArialRoundedMTBold 137 gold/ArialRoundedMTBold 137 gold.fnt" type="BitmapFont" id=2]
-[ext_resource path="res://assets/sprites/skin4/skin4_col2_b.png" type="Texture" id=3]
-[ext_resource path="res://assets/sprites/skin4/skin4_col3_b.png" type="Texture" id=4]
-[ext_resource path="res://assets/sprites/skin4/skin4_col1_b.png" type="Texture" id=5]
-[ext_resource path="res://assets/sprites/skin4/skin4_col1_c.png" type="Texture" id=6]
-[ext_resource path="res://assets/sprites/skin4/skin4_col1_t.png" type="Texture" id=7]
-[ext_resource path="res://assets/fonts/bitmap/skin4/ArialRoundedMTBold_127/ArialRoundedMTBold_127.fnt" type="BitmapFont" id=8]
-[ext_resource path="res://assets/fonts/bitmap/skin4/ArialRoundedMTBold_117/ArialRoundedMTBold_117.fnt" type="BitmapFont" id=9]
-[ext_resource path="res://assets/fonts/bitmap/skin4/ArialRoundedMTBold_107/ArialRoundedMTBold_107.fnt" type="BitmapFont" id=10]
+[ext_resource path="res://assets/fonts/bitmap/skin4/ArialRoundedMTBold 137 gold/ArialRoundedMTBold 137 gold.fnt" type="FontFile" id=2]
+[ext_resource path="res://assets/sprites/skin4/skin4_col2_b.png" type="Texture2D" id=3]
+[ext_resource path="res://assets/sprites/skin4/skin4_col3_b.png" type="Texture2D" id=4]
+[ext_resource path="res://assets/sprites/skin4/skin4_col1_b.png" type="Texture2D" id=5]
+[ext_resource path="res://assets/sprites/skin4/skin4_col1_c.png" type="Texture2D" id=6]
+[ext_resource path="res://assets/sprites/skin4/skin4_col1_t.png" type="Texture2D" id=7]
+[ext_resource path="res://assets/fonts/bitmap/skin4/ArialRoundedMTBold_127/ArialRoundedMTBold_127.fnt" type="FontFile" id=8]
+[ext_resource path="res://assets/fonts/bitmap/skin4/ArialRoundedMTBold_117/ArialRoundedMTBold_117.fnt" type="FontFile" id=9]
+[ext_resource path="res://assets/fonts/bitmap/skin4/ArialRoundedMTBold_107/ArialRoundedMTBold_107.fnt" type="FontFile" id=10]
 
 [node name="Columnas" instance=ExtResource( 1 )]
 anchor_right = 0.777778
@@ -19,39 +19,39 @@ __meta__ = {
 }
 
 [node name="Columns" parent="." index="0"]
-margin_right = 840.0
-margin_bottom = 163.0
-rect_min_size = Vector2( 0, 163 )
-custom_fonts/font = ExtResource( 2 )
+offset_right = 840.0
+offset_bottom = 163.0
+custom_minimum_size = Vector2( 0, 163 )
+theme_override_fonts/font = ExtResource( 2 )
 valign = 0
 fonts = [ ExtResource( 2 ), ExtResource( 8 ), ExtResource( 9 ), ExtResource( 10 ) ]
 
 [node name="ColumnsProgressYellow" parent="." index="1"]
-margin_top = 167.0
-margin_right = 840.0
-margin_bottom = 557.0
-custom_constants/separation = -27
+offset_top = 167.0
+offset_right = 840.0
+offset_bottom = 557.0
+theme_override_constants/separation = -27
 
 [node name="LeftColumn" parent="ColumnsProgressYellow" index="0"]
-margin_right = 298.0
-margin_bottom = 390.0
+offset_right = 298.0
+offset_bottom = 390.0
 
 [node name="Control" parent="ColumnsProgressYellow/LeftColumn" index="0"]
-margin_right = 298.0
-margin_bottom = 60.0
+offset_right = 298.0
+offset_bottom = 60.0
 size_flags_stretch_ratio = 0.216279
 
 [node name="Top" parent="ColumnsProgressYellow/LeftColumn" index="1"]
-margin_top = 60.0
-margin_right = 298.0
-margin_bottom = 140.0
-rect_min_size = Vector2( 182, 80 )
+offset_top = 60.0
+offset_right = 298.0
+offset_bottom = 140.0
+custom_minimum_size = Vector2( 182, 80 )
 texture = ExtResource( 7 )
 
 [node name="Center" parent="ColumnsProgressYellow/LeftColumn" index="2"]
-margin_top = 140.0
-margin_right = 298.0
-margin_bottom = 240.0
+offset_top = 140.0
+offset_right = 298.0
+offset_bottom = 240.0
 mouse_filter = 1
 texture = ExtResource( 6 )
 region_rect = Rect2( 0, 1, 200, 56 )
@@ -63,10 +63,10 @@ __meta__ = {
 }
 
 [node name="Bottom" parent="ColumnsProgressYellow/LeftColumn" index="3"]
-margin_top = 240.0
-margin_right = 298.0
-margin_bottom = 390.0
-rect_min_size = Vector2( 182, 150 )
+offset_top = 240.0
+offset_right = 298.0
+offset_bottom = 390.0
+custom_minimum_size = Vector2( 182, 150 )
 texture = ExtResource( 5 )
 region_rect = Rect2( 0, 0, 197.58, 124 )
 
@@ -77,29 +77,29 @@ __meta__ = {
 }
 
 [node name="CenterColumn" parent="ColumnsProgressYellow" index="1"]
-margin_left = 271.0
-margin_right = 569.0
-margin_bottom = 390.0
+offset_left = 271.0
+offset_right = 569.0
+offset_bottom = 390.0
 
 [node name="Control" parent="ColumnsProgressYellow/CenterColumn" index="0"]
-margin_right = 298.0
-margin_bottom = 60.0
+offset_right = 298.0
+offset_bottom = 60.0
 size_flags_stretch_ratio = 0.216279
 
 [node name="Top" parent="ColumnsProgressYellow/CenterColumn" index="1"]
-margin_top = 60.0
-margin_right = 298.0
-margin_bottom = 140.0
-rect_min_size = Vector2( 182, 80 )
+offset_top = 60.0
+offset_right = 298.0
+offset_bottom = 140.0
+custom_minimum_size = Vector2( 182, 80 )
 texture = ExtResource( 7 )
 __meta__ = {
 "_editor_description_": ""
 }
 
 [node name="Center" parent="ColumnsProgressYellow/CenterColumn" index="2"]
-margin_top = 140.0
-margin_right = 298.0
-margin_bottom = 240.0
+offset_top = 140.0
+offset_right = 298.0
+offset_bottom = 240.0
 mouse_filter = 1
 texture = ExtResource( 6 )
 region_rect = Rect2( 0.727, 1, 200, 53 )
@@ -111,10 +111,10 @@ __meta__ = {
 }
 
 [node name="Bottom" parent="ColumnsProgressYellow/CenterColumn" index="3"]
-margin_top = 240.0
-margin_right = 298.0
-margin_bottom = 390.0
-rect_min_size = Vector2( 182, 150 )
+offset_top = 240.0
+offset_right = 298.0
+offset_bottom = 390.0
+custom_minimum_size = Vector2( 182, 150 )
 texture = ExtResource( 3 )
 region_rect = Rect2( -4.553, 0, 197.098, 124 )
 __meta__ = {
@@ -129,29 +129,29 @@ __meta__ = {
 }
 
 [node name="RightColumn" parent="ColumnsProgressYellow" index="2"]
-margin_left = 542.0
-margin_right = 840.0
-margin_bottom = 390.0
+offset_left = 542.0
+offset_right = 840.0
+offset_bottom = 390.0
 
 [node name="Control" parent="ColumnsProgressYellow/RightColumn" index="0"]
-margin_right = 298.0
-margin_bottom = 60.0
+offset_right = 298.0
+offset_bottom = 60.0
 size_flags_stretch_ratio = 0.216279
 
 [node name="Top" parent="ColumnsProgressYellow/RightColumn" index="1"]
-margin_top = 60.0
-margin_right = 298.0
-margin_bottom = 140.0
-rect_min_size = Vector2( 182, 80 )
+offset_top = 60.0
+offset_right = 298.0
+offset_bottom = 140.0
+custom_minimum_size = Vector2( 182, 80 )
 texture = ExtResource( 7 )
 __meta__ = {
 "_editor_description_": ""
 }
 
 [node name="Center" parent="ColumnsProgressYellow/RightColumn" index="2"]
-margin_top = 140.0
-margin_right = 298.0
-margin_bottom = 240.0
+offset_top = 140.0
+offset_right = 298.0
+offset_bottom = 240.0
 mouse_filter = 1
 texture = ExtResource( 6 )
 region_rect = Rect2( 0, 1, 199.082, 56 )
@@ -163,10 +163,10 @@ __meta__ = {
 }
 
 [node name="Bottom" parent="ColumnsProgressYellow/RightColumn" index="3"]
-margin_top = 240.0
-margin_right = 298.0
-margin_bottom = 390.0
-rect_min_size = Vector2( 182, 150 )
+offset_top = 240.0
+offset_right = 298.0
+offset_bottom = 390.0
+custom_minimum_size = Vector2( 182, 150 )
 texture = ExtResource( 4 )
 region_rect = Rect2( -5.311, 0, 196.501, 124 )
 __meta__ = {

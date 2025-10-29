@@ -1,61 +1,61 @@
 [gd_scene load_steps=20 format=2]
 
-[ext_resource path="res://assets/fonts/vector/myriadpro/MyriadPro-SemiboldSemiCn.otf" type="DynamicFontData" id=1]
-[ext_resource path="res://assets/sprites/chips/denom_mon_am.png" type="Texture" id=2]
-[ext_resource path="res://assets/fonts/vector/myriadpro/MyriadPro-BoldCond.otf" type="DynamicFontData" id=3]
-[ext_resource path="res://assets/sprites/LOGO superior melicue.png" type="Texture" id=4]
-[ext_resource path="res://assets/fonts/vector/myriadpro/MyriadPro-BlackIt.otf" type="DynamicFontData" id=5]
-[ext_resource path="res://assets/fonts/vector/myriadpro/MyriadPro-BlackSemiCnIt.otf" type="DynamicFontData" id=6]
+[ext_resource path="res://assets/fonts/vector/myriadpro/MyriadPro-SemiboldSemiCn.otf" type="FontFile" id=1]
+[ext_resource path="res://assets/sprites/chips/denom_mon_am.png" type="Texture2D" id=2]
+[ext_resource path="res://assets/fonts/vector/myriadpro/MyriadPro-BoldCond.otf" type="FontFile" id=3]
+[ext_resource path="res://assets/sprites/LOGO superior melicue.png" type="Texture2D" id=4]
+[ext_resource path="res://assets/fonts/vector/myriadpro/MyriadPro-BlackIt.otf" type="FontFile" id=5]
+[ext_resource path="res://assets/fonts/vector/myriadpro/MyriadPro-BlackSemiCnIt.otf" type="FontFile" id=6]
 [ext_resource path="res://src/header.gd" type="Script" id=7]
 [ext_resource path="res://src/autoresize_font.gd" type="Script" id=8]
-[ext_resource path="res://assets/sprites/chips/denom_mon_fu.png" type="Texture" id=9]
+[ext_resource path="res://assets/sprites/chips/denom_mon_fu.png" type="Texture2D" id=9]
 
-[sub_resource type="DynamicFont" id=2]
+[sub_resource type="FontFile" id=2]
 size = 30
 use_filter = true
 font_data = ExtResource( 6 )
 
-[sub_resource type="DynamicFont" id=8]
+[sub_resource type="FontFile" id=8]
 size = 36
 use_filter = true
 font_data = ExtResource( 5 )
 
-[sub_resource type="DynamicFont" id=1]
+[sub_resource type="FontFile" id=1]
 size = 96
 use_filter = true
 font_data = ExtResource( 5 )
 
-[sub_resource type="DynamicFont" id=6]
+[sub_resource type="FontFile" id=6]
 size = 84
 use_filter = true
 font_data = ExtResource( 5 )
 
-[sub_resource type="DynamicFont" id=5]
+[sub_resource type="FontFile" id=5]
 size = 60
 use_filter = true
 font_data = ExtResource( 5 )
 
-[sub_resource type="DynamicFont" id=7]
+[sub_resource type="FontFile" id=7]
 size = 48
 use_filter = true
 font_data = ExtResource( 5 )
 
-[sub_resource type="DynamicFont" id=9]
+[sub_resource type="FontFile" id=9]
 size = 24
 use_filter = true
 font_data = ExtResource( 5 )
 
-[sub_resource type="DynamicFont" id=10]
+[sub_resource type="FontFile" id=10]
 size = 12
 use_filter = true
 font_data = ExtResource( 5 )
 
-[sub_resource type="DynamicFont" id=3]
+[sub_resource type="FontFile" id=3]
 size = 76
 use_filter = true
 font_data = ExtResource( 1 )
 
-[sub_resource type="DynamicFont" id=4]
+[sub_resource type="FontFile" id=4]
 size = 138
 use_filter = true
 font_data = ExtResource( 3 )
@@ -63,12 +63,12 @@ font_data = ExtResource( 3 )
 [node name="Header" type="MarginContainer"]
 anchor_right = 1.0
 anchor_bottom = 0.116667
-margin_bottom = -0.000854492
+offset_bottom = -0.000854492
 mouse_filter = 1
-custom_constants/margin_right = 18
-custom_constants/margin_top = 18
-custom_constants/margin_left = 18
-custom_constants/margin_bottom = 18
+theme_override_constants/margin_right = 18
+theme_override_constants/margin_top = 18
+theme_override_constants/margin_left = 18
+theme_override_constants/margin_bottom = 18
 script = ExtResource( 7 )
 __meta__ = {
 "_editor_description_": ""
@@ -78,18 +78,18 @@ chip_value = 999999999
 mesa_id = 8
 
 [node name="HBoxContainer" type="HBoxContainer" parent="."]
-margin_left = 18.0
-margin_top = 18.0
-margin_right = 1062.0
-margin_bottom = 283.0
+offset_left = 18.0
+offset_top = 18.0
+offset_right = 1062.0
+offset_bottom = 283.0
 __meta__ = {
 "_edit_use_anchors_": true
 }
 
 [node name="Logo" type="TextureRect" parent="HBoxContainer"]
 visible = false
-margin_right = 258.0
-margin_bottom = 265.0
+offset_right = 258.0
+offset_bottom = 265.0
 size_flags_horizontal = 3
 texture = ExtResource( 4 )
 expand = true
@@ -99,8 +99,8 @@ __meta__ = {
 }
 
 [node name="ChipContainer2" type="MarginContainer" parent="HBoxContainer"]
-margin_right = 345.0
-margin_bottom = 265.0
+offset_right = 345.0
+offset_bottom = 265.0
 mouse_filter = 1
 size_flags_horizontal = 3
 __meta__ = {
@@ -108,8 +108,8 @@ __meta__ = {
 }
 
 [node name="Chip" type="TextureRect" parent="HBoxContainer/ChipContainer2"]
-margin_right = 345.0
-margin_bottom = 265.0
+offset_right = 345.0
+offset_bottom = 265.0
 size_flags_horizontal = 3
 texture = ExtResource( 2 )
 expand = true
@@ -124,8 +124,8 @@ anchor_left = 0.291353
 anchor_top = 0.264151
 anchor_right = 0.708647
 anchor_bottom = 0.396226
-custom_colors/font_color = Color( 0, 0, 0, 1 )
-custom_fonts/font = SubResource( 2 )
+theme_override_colors/font_color = Color( 0, 0, 0, 1 )
+theme_override_fonts/font = SubResource( 2 )
 text = "Pesos"
 align = 1
 clip_text = true
@@ -139,10 +139,10 @@ anchor_left = 0.24058
 anchor_top = 0.354717
 anchor_right = 0.710145
 anchor_bottom = 0.664151
-margin_left = 4.00001
-margin_right = 4.0
-custom_colors/font_color = Color( 0, 0, 0, 1 )
-custom_fonts/font = SubResource( 8 )
+offset_left = 4.00001
+offset_right = 4.0
+theme_override_colors/font_color = Color( 0, 0, 0, 1 )
+theme_override_fonts/font = SubResource( 8 )
 text = "$999 MM"
 align = 1
 valign = 1
@@ -160,8 +160,8 @@ anchor_left = 0.291353
 anchor_top = 0.656604
 anchor_right = 0.708647
 anchor_bottom = 0.788679
-custom_colors/font_color = Color( 0, 0, 0, 1 )
-custom_fonts/font = SubResource( 2 )
+theme_override_colors/font_color = Color( 0, 0, 0, 1 )
+theme_override_fonts/font = SubResource( 2 )
 text = "Pesos"
 align = 1
 valign = 2
@@ -172,9 +172,9 @@ __meta__ = {
 }
 
 [node name="ChipContainer" type="MarginContainer" parent="HBoxContainer"]
-margin_left = 349.0
-margin_right = 694.0
-margin_bottom = 265.0
+offset_left = 349.0
+offset_right = 694.0
+offset_bottom = 265.0
 mouse_filter = 1
 size_flags_horizontal = 3
 __meta__ = {
@@ -182,8 +182,8 @@ __meta__ = {
 }
 
 [node name="Chip" type="TextureRect" parent="HBoxContainer/ChipContainer"]
-margin_right = 345.0
-margin_bottom = 265.0
+offset_right = 345.0
+offset_bottom = 265.0
 size_flags_horizontal = 3
 texture = ExtResource( 9 )
 expand = true
@@ -198,8 +198,8 @@ anchor_left = 0.291353
 anchor_top = 0.264151
 anchor_right = 0.708647
 anchor_bottom = 0.396226
-custom_colors/font_color = Color( 0, 0, 0, 1 )
-custom_fonts/font = SubResource( 2 )
+theme_override_colors/font_color = Color( 0, 0, 0, 1 )
+theme_override_fonts/font = SubResource( 2 )
 text = "Pesos"
 align = 1
 clip_text = true
@@ -213,10 +213,10 @@ anchor_left = 0.24058
 anchor_top = 0.354717
 anchor_right = 0.710145
 anchor_bottom = 0.664151
-margin_left = 4.00001
-margin_right = 4.0
-custom_colors/font_color = Color( 0, 0, 0, 1 )
-custom_fonts/font = SubResource( 8 )
+offset_left = 4.00001
+offset_right = 4.0
+theme_override_colors/font_color = Color( 0, 0, 0, 1 )
+theme_override_fonts/font = SubResource( 8 )
 text = "$999 MM"
 align = 1
 valign = 1
@@ -234,8 +234,8 @@ anchor_left = 0.291353
 anchor_top = 0.656604
 anchor_right = 0.708647
 anchor_bottom = 0.788679
-custom_colors/font_color = Color( 0, 0, 0, 1 )
-custom_fonts/font = SubResource( 2 )
+theme_override_colors/font_color = Color( 0, 0, 0, 1 )
+theme_override_fonts/font = SubResource( 2 )
 text = "Pesos"
 align = 1
 valign = 2
@@ -246,18 +246,18 @@ __meta__ = {
 }
 
 [node name="VBoxContainer" type="VBoxContainer" parent="HBoxContainer"]
-margin_left = 698.0
-margin_right = 1044.0
-margin_bottom = 265.0
+offset_left = 698.0
+offset_right = 1044.0
+offset_bottom = 265.0
 size_flags_horizontal = 3
 size_flags_vertical = 3
 
 [node name="Table" type="Label" parent="HBoxContainer/VBoxContainer"]
-margin_right = 346.0
-margin_bottom = 122.0
+offset_right = 346.0
+offset_bottom = 122.0
 size_flags_horizontal = 3
 size_flags_vertical = 7
-custom_fonts/font = SubResource( 3 )
+theme_override_fonts/font = SubResource( 3 )
 text = "table"
 align = 1
 valign = 2
@@ -267,11 +267,11 @@ __meta__ = {
 }
 
 [node name="Label" type="Label" parent="HBoxContainer/VBoxContainer"]
-margin_top = 126.0
-margin_right = 346.0
-margin_bottom = 265.0
+offset_top = 126.0
+offset_right = 346.0
+offset_bottom = 265.0
 size_flags_horizontal = 3
 size_flags_vertical = 7
-custom_fonts/font = SubResource( 4 )
+theme_override_fonts/font = SubResource( 4 )
 text = "008"
 align = 1

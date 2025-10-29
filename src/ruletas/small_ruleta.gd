@@ -1,4 +1,4 @@
-tool
+@tool
 extends Control
 
 
@@ -10,9 +10,9 @@ enum BoardType {
 	FRANCES_0,
 }
 
-export (BoardType) var board_type setget set_board_type
-export (PoolStringArray) var hot_values setget set_hot_values
-export (PoolStringArray) var cold_values setget set_cold_values
+@export var board_type: BoardType: set = set_board_type
+@export var hot_values: PackedStringArray: set = set_hot_values
+@export var cold_values: PackedStringArray: set = set_cold_values
 
 var numbers := [
 	# AMERICANO_00
@@ -34,7 +34,7 @@ var board_textures = [
 
 # Called when the node enters the scene tree for the first time.
 func _ready():
-	if not Engine.editor_hint:
+	if not Engine.is_editor_hint():
 		cold_values = Broker.data["historicalStatistics"]["cold"].slice(0, MQTT_SAMPLES_LENGTH)
 		hot_values = Broker.data["historicalStatistics"]["hot"].slice(0, MQTT_SAMPLES_LENGTH)
 #		cold_values.resize(MQTT_SAMPLES_LENGTH)
@@ -50,17 +50,17 @@ func _ready():
 	$ColdNeedle.set_visible(false)
 
 	# warning-ignore: RETURN_VALUE_DISCARDED
-	connect("item_rect_changed", self, "on_item_rect_changed")
+	connect("item_rect_changed", Callable(self, "on_item_rect_changed"))
 	on_item_rect_changed()
 	update_needles()
 
 
-func set_hot_values(v: PoolStringArray):
+func set_hot_values(v: PackedStringArray):
 	hot_values = v
 #	update_needles()
 
 
-func set_cold_values(v: PoolStringArray):
+func set_cold_values(v: PackedStringArray):
 	cold_values = v
 #	update_needles()
 
@@ -73,13 +73,13 @@ func set_board_type(v):
 
 func on_item_rect_changed():
 	# Update everyones pivot point
-	var center = Vector2(rect_size.x, rect_size.y) / 2.0
+	var center = Vector2(size.x, size.y) / 2.0
 	var all_needles = $Needles.get_children()
 	all_needles.append_array([$Needles, $HotNeedle, $ColdNeedle])
 
 	for needle in all_needles:
-		needle.rect_pivot_offset = center
-		needle.rect_pivot_offset = center
+		needle.pivot_offset = center
+		needle.pivot_offset = center
 
 
 func update_needles():
@@ -92,15 +92,15 @@ func update_needles():
 
 
 func populate_needles(needle, values):
-	if values.empty():
+	if values.is_empty():
 		return
 
 	for number in values:
 		if str(number) in numbers[board_type]:
-			var needle_instance = needle.duplicate(DUPLICATE_USE_INSTANCING)
+			var needle_instance = needle.duplicate(DUPLICATE_USE_INSTANTIATION)
 			var number_position = numbers[board_type].find(str(number))
 			var number_space = 360.0 / numbers[board_type].size()
-			needle_instance.set_rotation(deg2rad(number_position * number_space))
+			needle_instance.set_rotation(deg_to_rad(number_position * number_space))
 			needle_instance.set_visible(true)
 			$Needles.add_child(needle_instance)
 

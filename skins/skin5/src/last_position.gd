@@ -1,4 +1,4 @@
-tool
+@tool
 extends Control
 
 
@@ -45,10 +45,10 @@ const number_strings = {
 const RED_NUMBERS = ["1", "3", "5", "7", "9", "12", "14", "16", "18", "19", "21", "23", "25", "27", "30", "32", "34", "36"]
 
 
-export (Dictionary) var last_positions setget set_last_positions
-export (Array, NodePath) var row_nodes
-export (Array, NodePath) var car_nodes
-export (Array, Texture) var car_icons
+@export var last_positions: Dictionary: set = set_last_positions
+@export var row_nodes : Array[NodePath] # (Array, NodePath)
+@export var car_nodes : Array[NodePath] # (Array, NodePath)
+@export var car_icons : Array[Texture2D] # (Array, Texture2D)
 
 
 class CustomSorter:
@@ -65,7 +65,7 @@ func set_last_positions(v: Dictionary):
 	last_positions = v
 
 	var sorted = dict_to_array(v)
-	sorted.sort_custom(CustomSorter, "sort_descending")
+	sorted.sort_custom(Callable(CustomSorter, "sort_descending"))
 
 	for i in range(last_positions.size()):
 		if i < row_nodes.size():

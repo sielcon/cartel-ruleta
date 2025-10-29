@@ -1,20 +1,20 @@
-tool
+@tool
 extends VBoxContainer
 
 
-export (int, 0, 100) var min_value = 1
+@export var min_value = 1 # (int, 0, 100)
 
-export (int, 0, 100) var first_value setget set_first_value
-export (int, 0, 100) var second_value setget set_second_value
+@export var first_value : float : set = set_first_value
+@export var second_value : float : set = set_second_value
 
-export (NodePath) var first_group
-export (NodePath) var second_group
+@export var first_group: NodePath
+@export var second_group: NodePath
 
-export (float, 0, 120) var tween_duration
-export (float, 0, 120) var tween_delay
-export (bool) var tween_values setget _tween_values
+@export_range(0, 120) var tween_duration
+@export_range(0, 120) var tween_delay
+@export var tween_values: bool: set = _tween_values
 
-export (float, EASE) var ease_curve = 1.0 setget set_ease_curve
+@export var ease_curve = 1.0: set = set_ease_curve
 
 
 # Called when the node enters the scene tree for the first time.

@@ -5,22 +5,22 @@
 [ext_resource path="res://src/screens/second_screen/second_screen.gd" type="Script" id=3]
 [ext_resource path="res://src/video_control/video_control.tscn" type="PackedScene" id=4]
 [ext_resource path="res://skins/skin3/scenes/colours_progress.tscn" type="PackedScene" id=5]
-[ext_resource path="res://assets/sprites/skin3/skin3_fdo2-3.png" type="Texture" id=6]
+[ext_resource path="res://assets/sprites/skin3/skin3_fdo2-3.png" type="Texture2D" id=6]
 [ext_resource path="res://skins/skin3/scenes/dozens.tscn" type="PackedScene" id=7]
-[ext_resource path="res://assets/sprites/skin3/marco_central.png" type="Texture" id=8]
-[ext_resource path="res://assets/fonts/vector/myriadpro/MyriadPro-Cond.otf" type="DynamicFontData" id=9]
+[ext_resource path="res://assets/sprites/skin3/marco_central.png" type="Texture2D" id=8]
+[ext_resource path="res://assets/fonts/vector/myriadpro/MyriadPro-Cond.otf" type="FontFile" id=9]
 [ext_resource path="res://videos/video2.ogv" type="VideoStream" id=10]
 [ext_resource path="res://skins/skin3/scenes/low_high.tscn" type="PackedScene" id=11]
 [ext_resource path="res://skins/skin3/scenes/information_scored.tscn" type="PackedScene" id=12]
 [ext_resource path="res://skins/skin3/scenes/header.tscn" type="PackedScene" id=13]
-[ext_resource path="res://assets/sprites/logo_melicue.png" type="Texture" id=14]
+[ext_resource path="res://assets/sprites/logo_melicue.png" type="Texture2D" id=14]
 [ext_resource path="res://skins/skin3/scenes/number_frames.tres" type="SpriteFrames" id=15]
 [ext_resource path="res://src/screens/second_screen/in.anim" type="Animation" id=16]
 [ext_resource path="res://src/screens/second_screen/out.anim" type="Animation" id=17]
 [ext_resource path="res://src/screens/second_screen/show_msg.anim" type="Animation" id=18]
 [ext_resource path="res://videos/video1.ogv" type="VideoStream" id=19]
 
-[sub_resource type="DynamicFont" id=5]
+[sub_resource type="FontFile" id=5]
 size = 94
 use_filter = true
 font_data = ExtResource( 9 )
@@ -34,8 +34,8 @@ tracks/0/loop_wrap = true
 tracks/0/imported = false
 tracks/0/enabled = true
 tracks/0/keys = {
-"times": PoolRealArray( 0 ),
-"transitions": PoolRealArray( 1 ),
+"times": PackedFloat32Array( 0 ),
+"transitions": PackedFloat32Array( 1 ),
 "update": 0,
 "values": [ Color( 1, 1, 1, 0 ) ]
 }
@@ -46,8 +46,8 @@ tracks/1/loop_wrap = true
 tracks/1/imported = false
 tracks/1/enabled = true
 tracks/1/keys = {
-"times": PoolRealArray( 0 ),
-"transitions": PoolRealArray( 1 ),
+"times": PackedFloat32Array( 0 ),
+"transitions": PackedFloat32Array( 1 ),
 "update": 0,
 "values": [ Color( 1, 1, 1, 0 ) ]
 }
@@ -58,8 +58,8 @@ tracks/2/loop_wrap = true
 tracks/2/imported = false
 tracks/2/enabled = true
 tracks/2/keys = {
-"times": PoolRealArray( 0 ),
-"transitions": PoolRealArray( 1 ),
+"times": PackedFloat32Array( 0 ),
+"transitions": PackedFloat32Array( 1 ),
 "update": 0,
 "values": [ Color( 1, 1, 1, 0 ) ]
 }
@@ -70,8 +70,8 @@ tracks/3/loop_wrap = true
 tracks/3/imported = false
 tracks/3/enabled = true
 tracks/3/keys = {
-"times": PoolRealArray( 0 ),
-"transitions": PoolRealArray( 1 ),
+"times": PackedFloat32Array( 0 ),
+"transitions": PackedFloat32Array( 1 ),
 "update": 0,
 "values": [ Color( 1, 1, 1, 0 ) ]
 }
@@ -82,8 +82,8 @@ tracks/4/loop_wrap = true
 tracks/4/imported = false
 tracks/4/enabled = true
 tracks/4/keys = {
-"times": PoolRealArray( 0 ),
-"transitions": PoolRealArray( 1 ),
+"times": PackedFloat32Array( 0 ),
+"transitions": PackedFloat32Array( 1 ),
 "update": 0,
 "values": [ 0.0 ]
 }
@@ -94,8 +94,8 @@ tracks/5/loop_wrap = true
 tracks/5/imported = false
 tracks/5/enabled = true
 tracks/5/keys = {
-"times": PoolRealArray( 0 ),
-"transitions": PoolRealArray( 1 ),
+"times": PackedFloat32Array( 0 ),
+"transitions": PackedFloat32Array( 1 ),
 "update": 0,
 "values": [ Color( 1, 1, 1, 1 ) ]
 }
@@ -106,8 +106,8 @@ tracks/6/loop_wrap = true
 tracks/6/imported = false
 tracks/6/enabled = true
 tracks/6/keys = {
-"times": PoolRealArray( 0 ),
-"transitions": PoolRealArray( 1 ),
+"times": PackedFloat32Array( 0 ),
+"transitions": PackedFloat32Array( 1 ),
 "update": 0,
 "values": [ Color( 1, 1, 1, 0 ) ]
 }
@@ -130,7 +130,7 @@ modulate = Color( 1, 1, 1, 0 )
 modulate = Color( 1, 1, 1, 0 )
 anchor_top = 0.130233
 anchor_bottom = 0.378295
-margin_bottom = -6.10352e-05
+offset_bottom = -6.10352e-05
 stream = ExtResource( 19 )
 __meta__ = {
 "_edit_use_anchors_": true
@@ -170,15 +170,15 @@ __meta__ = {
 "_editor_description_": ""
 }
 numbers = ExtResource( 15 )
-history = PoolStringArray( "", "", "", "", "", "", "", "", "", "", "", "", "", "" )
+history = PackedStringArray( "", "", "", "", "", "", "", "", "", "", "", "", "", "" )
 
 [node name="LogoInformation" type="Control" parent="CentralFrame"]
 visible = false
 modulate = Color( 1, 1, 1, 0 )
 anchor_right = 1.0
 anchor_bottom = 1.0
-margin_left = 20.0
-margin_right = 20.0
+offset_left = 20.0
+offset_right = 20.0
 
 [node name="Logo" type="TextureRect" parent="CentralFrame/LogoInformation"]
 anchor_right = 1.0
@@ -194,8 +194,8 @@ anchor_left = 0.05
 anchor_top = 0.195688
 anchor_right = 0.95
 anchor_bottom = 0.837479
-margin_left = 20.0
-margin_right = 20.0013
+offset_left = 20.0
+offset_right = 20.0013
 __meta__ = {
 "_edit_use_anchors_": true
 }
@@ -211,8 +211,8 @@ anchor_left = 0.05
 anchor_top = 0.21476
 anchor_right = 0.95
 anchor_bottom = 0.78524
-margin_left = 20.0
-margin_right = 19.9977
+offset_left = 20.0
+offset_right = 19.9977
 __meta__ = {
 "_edit_use_anchors_": true
 }
@@ -226,8 +226,8 @@ anchor_left = 0.05
 anchor_top = 0.0597015
 anchor_right = 0.95
 anchor_bottom = 0.945274
-margin_left = 20.0
-margin_right = 19.9995
+offset_left = 20.0
+offset_right = 19.9995
 __meta__ = {
 "_edit_use_anchors_": true
 }
@@ -250,8 +250,8 @@ __meta__ = {
 modulate = Color( 1, 1, 1, 0 )
 anchor_top = 0.623256
 anchor_bottom = 0.883721
-margin_top = 0.00012207
-margin_bottom = 0.0
+offset_top = 0.00012207
+offset_bottom = 0.0
 stream = ExtResource( 10 )
 __meta__ = {
 "_edit_use_anchors_": true
@@ -262,7 +262,7 @@ modulate = Color( 1, 1, 1, 0 )
 anchor_top = 0.905814
 anchor_right = 1.0
 anchor_bottom = 0.985271
-custom_fonts/font = SubResource( 5 )
+theme_override_fonts/font = SubResource( 5 )
 text = "no_more_bets"
 align = 1
 valign = 1

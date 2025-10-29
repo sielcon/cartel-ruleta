@@ -1,25 +1,25 @@
-tool
+@tool
 extends VBoxContainer
 
-export (int, 0, 100) var first_value setget set_first_value
-export (int, 0, 100) var second_value setget set_second_value
-export (int, 0, 100) var third_value setget set_third_value
+@export var first_value : float : set = set_first_value
+@export var second_value : float : set = set_second_value
+@export var third_value : float : set = set_third_value
 
-export (NodePath) var first_column
-export (NodePath) var second_column
-export (NodePath) var third_column
+@export var first_column: NodePath
+@export var second_column: NodePath
+@export var third_column: NodePath
 
-export (float, 0, 120) var tween_duration
-export (float, 0, 120) var tween_delay
-export (bool) var tween_values setget _tween_values
+@export_range(0, 120) var tween_duration
+@export_range(0, 120) var tween_delay
+@export var tween_values: bool: set = _tween_values
 
-export (float, EASE) var ease_curve = 1.0 setget set_ease_curve
+@export var ease_curve = 1.0: set = set_ease_curve
 
 
 # Called when the node enters the scene tree for the first time.
 func _ready():
 	# warning-ignore: RETURN_VALUE_DISCARDED
-	connect("item_rect_changed", self, "on_item_rect_changed")
+	connect("item_rect_changed", Callable(self, "on_item_rect_changed"))
 
 
 func set_ease_curve(v: float):
@@ -51,7 +51,7 @@ func set_third_value(v: int):
 
 func update_value(column, value):
 	if has_node(column):
-		var height_ratio = rect_size.y / ProjectSettings.get("display/window/size/height")
+		var height_ratio = size.y / ProjectSettings.get("display/window/size/viewport_height")
 		if height_ratio > 0.0:
 			var value01 = ease(value / 100.0, ease_curve)
 			var column_node = get_node(column)
@@ -69,7 +69,7 @@ func on_item_rect_changed():
 func _tween_values(_v):
 	if has_node("Tween"):
 		# weird issue on screen 1 skin 4, didn't reset the values before tweening
-		yield(get_tree(), "idle_frame")
+		await get_tree().idle_frame
 		update_value(first_column, 0)
 		update_value(second_column, 0)
 		update_value(third_column, 0)

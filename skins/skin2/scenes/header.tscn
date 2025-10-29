@@ -4,36 +4,36 @@
 
 [node name="Header" instance=ExtResource( 1 )]
 anchor_bottom = 0.111628
-margin_bottom = 0.0
+offset_bottom = 0.0
 __meta__ = {
 "_edit_use_anchors_": true,
 "_editor_description_": ""
 }
 
 [node name="HBoxContainer" parent="." index="0"]
-margin_bottom = 270.0
+offset_bottom = 270.0
 
 [node name="Logo" parent="HBoxContainer" index="0"]
-margin_bottom = 252.0
+offset_bottom = 252.0
 
 [node name="ChipContainer2" parent="HBoxContainer" index="1"]
-margin_bottom = 252.0
+offset_bottom = 252.0
 
 [node name="Chip" parent="HBoxContainer/ChipContainer2" index="0"]
-margin_bottom = 252.0
+offset_bottom = 252.0
 
 [node name="ChipContainer" parent="HBoxContainer" index="2"]
-margin_bottom = 252.0
+offset_bottom = 252.0
 
 [node name="Chip" parent="HBoxContainer/ChipContainer" index="0"]
-margin_bottom = 252.0
+offset_bottom = 252.0
 
 [node name="VBoxContainer" parent="HBoxContainer" index="3"]
-margin_bottom = 252.0
+offset_bottom = 252.0
 
 [node name="Table" parent="HBoxContainer/VBoxContainer" index="0"]
-margin_bottom = 109.0
+offset_bottom = 109.0
 
 [node name="Label" parent="HBoxContainer/VBoxContainer" index="1"]
-margin_top = 113.0
-margin_bottom = 252.0
+offset_top = 113.0
+offset_bottom = 252.0

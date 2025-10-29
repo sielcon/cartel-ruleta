@@ -1,41 +1,41 @@
 [gd_scene load_steps=39 format=2]
 
-[ext_resource path="res://assets/sprites/skin5/last_numbers/win_frame and number/win_frame/win_frame16.png" type="Texture" id=1]
-[ext_resource path="res://src/history/vertical/number_control/number_control.tscn" type="PackedScene" id=2]
-[ext_resource path="res://skins/skin5/src/numbers.tres" type="SpriteFrames" id=3]
-[ext_resource path="res://assets/sprites/skin5/last_numbers/win_frame and number/win_frame/win_frame24.png" type="Texture" id=4]
-[ext_resource path="res://assets/sprites/skin5/last_numbers/win_frame and number/win_frame/win_frame25.png" type="Texture" id=5]
-[ext_resource path="res://assets/sprites/skin5/last_numbers/win_frame and number/win_frame/win_frame04.png" type="Texture" id=6]
-[ext_resource path="res://skins/skin5/scenes/history_block.gd" type="Script" id=7]
-[ext_resource path="res://assets/sprites/skin5/last_numbers/win_frame and number/win_frame/win_frame10.png" type="Texture" id=8]
-[ext_resource path="res://assets/sprites/skin5/last_numbers/win_frame and number/win_frame/win_frame26.png" type="Texture" id=9]
-[ext_resource path="res://assets/sprites/skin5/last_numbers/win_frame and number/win_number/win_02_00.png" type="Texture" id=10]
-[ext_resource path="res://assets/sprites/skin5/last_numbers/win_frame and number/win_frame/win_frame05.png" type="Texture" id=11]
-[ext_resource path="res://assets/sprites/skin5/last_numbers/win_frame and number/win_frame/win_frame01.png" type="Texture" id=12]
-[ext_resource path="res://assets/sprites/skin5/last_numbers/win_frame and number/win_frame/win_frame03.png" type="Texture" id=13]
-[ext_resource path="res://assets/sprites/skin5/last_numbers/win_frame and number/win_frame/win_frame23.png" type="Texture" id=14]
-[ext_resource path="res://assets/sprites/skin5/last_numbers/win_frame and number/win_frame/win_frame08.png" type="Texture" id=15]
-[ext_resource path="res://assets/sprites/skin5/last_numbers/win_frame and number/win_frame/win_frame13.png" type="Texture" id=16]
-[ext_resource path="res://assets/sprites/skin5/last_numbers/win_frame and number/win_frame/win_frame19.png" type="Texture" id=17]
-[ext_resource path="res://assets/sprites/skin5/last_numbers/win_frame and number/win_frame/win_frame17.png" type="Texture" id=18]
-[ext_resource path="res://assets/sprites/skin5/last_numbers/win_frame and number/win_frame/win_frame09.png" type="Texture" id=19]
-[ext_resource path="res://assets/sprites/skin5/last_numbers/win_frame and number/win_frame/win_frame15.png" type="Texture" id=20]
-[ext_resource path="res://assets/sprites/skin5/last_numbers/win_frame and number/win_frame/win_frame00.png" type="Texture" id=21]
-[ext_resource path="res://assets/sprites/skin5/last_numbers/win_frame and number/win_frame/win_frame12.png" type="Texture" id=22]
-[ext_resource path="res://assets/sprites/skin5/last_numbers/win_frame and number/win_frame/win_frame18.png" type="Texture" id=23]
-[ext_resource path="res://assets/sprites/skin5/last_numbers/win_frame and number/win_frame/win_frame22.png" type="Texture" id=24]
-[ext_resource path="res://assets/sprites/skin5/last_numbers/win_frame and number/win_frame/win_frame07.png" type="Texture" id=25]
-[ext_resource path="res://assets/sprites/skin5/last_numbers/win_frame and number/win_frame/win_frame21.png" type="Texture" id=26]
-[ext_resource path="res://assets/sprites/skin5/last_numbers/win_frame and number/win_number/win_01_00.png" type="Texture" id=27]
-[ext_resource path="res://assets/sprites/skin5/last_numbers/win_frame and number/win_frame/win_frame06.png" type="Texture" id=28]
-[ext_resource path="res://assets/sprites/skin5/last_numbers/win_frame and number/win_frame/win_frame02.png" type="Texture" id=29]
-[ext_resource path="res://assets/sprites/skin5/last_numbers/win_frame and number/win_frame/win_frame20.png" type="Texture" id=30]
-[ext_resource path="res://assets/sprites/skin5/last_numbers/win_frame and number/win_frame/win_frame14.png" type="Texture" id=31]
-[ext_resource path="res://assets/sprites/skin5/last_numbers/win_frame and number/win_frame/win_frame11.png" type="Texture" id=32]
-[ext_resource path="res://assets/sprites/skin5/last_numbers/win_frame and number/win_number/win_37_00.png" type="Texture" id=33]
-[ext_resource path="res://assets/fonts/vector/Planetium-X Bold Italic Demo.otf" type="DynamicFontData" id=34]
+[ext_resource type="Texture2D" uid="uid://fob4srgoqfre" path="res://assets/sprites/skin5/last_numbers/win_frame and number/win_frame/win_frame16.png" id="1"]
+[ext_resource type="PackedScene" path="res://src/history/vertical/number_control/number_control.tscn" id="2"]
+[ext_resource type="SpriteFrames" path="res://skins/skin5/src/numbers.tres" id="3"]
+[ext_resource type="Texture2D" uid="uid://b1cew4cy703sg" path="res://assets/sprites/skin5/last_numbers/win_frame and number/win_frame/win_frame24.png" id="4"]
+[ext_resource type="Texture2D" uid="uid://cqg0ay21mln6q" path="res://assets/sprites/skin5/last_numbers/win_frame and number/win_frame/win_frame25.png" id="5"]
+[ext_resource type="Texture2D" uid="uid://cl8jgr4drj234" path="res://assets/sprites/skin5/last_numbers/win_frame and number/win_frame/win_frame04.png" id="6"]
+[ext_resource type="Script" uid="uid://bg48vx7q4op2u" path="res://skins/skin5/src/history/history_block.gd" id="7"]
+[ext_resource type="Texture2D" uid="uid://cntvuhk7ksvmg" path="res://assets/sprites/skin5/last_numbers/win_frame and number/win_frame/win_frame10.png" id="8"]
+[ext_resource type="Texture2D" uid="uid://qhg2itukx324" path="res://assets/sprites/skin5/last_numbers/win_frame and number/win_frame/win_frame26.png" id="9"]
+[ext_resource type="Texture2D" uid="uid://dbch5ae3watt5" path="res://assets/sprites/skin5/last_numbers/win_frame and number/win_number/win_02_00.png" id="10"]
+[ext_resource type="Texture2D" uid="uid://d3vltgqbl3un7" path="res://assets/sprites/skin5/last_numbers/win_frame and number/win_frame/win_frame05.png" id="11"]
+[ext_resource type="Texture2D" uid="uid://cdhsqe0dewdfu" path="res://assets/sprites/skin5/last_numbers/win_frame and number/win_frame/win_frame01.png" id="12"]
+[ext_resource type="Texture2D" uid="uid://lcgwl2r3b6m" path="res://assets/sprites/skin5/last_numbers/win_frame and number/win_frame/win_frame03.png" id="13"]
+[ext_resource type="Texture2D" uid="uid://ci8kphowjwh1h" path="res://assets/sprites/skin5/last_numbers/win_frame and number/win_frame/win_frame23.png" id="14"]
+[ext_resource type="Texture2D" uid="uid://ckdanrysr1qai" path="res://assets/sprites/skin5/last_numbers/win_frame and number/win_frame/win_frame08.png" id="15"]
+[ext_resource type="Texture2D" uid="uid://ogc1ow6lx27y" path="res://assets/sprites/skin5/last_numbers/win_frame and number/win_frame/win_frame13.png" id="16"]
+[ext_resource type="Texture2D" uid="uid://7fcer3sanq1u" path="res://assets/sprites/skin5/last_numbers/win_frame and number/win_frame/win_frame19.png" id="17"]
+[ext_resource type="Texture2D" uid="uid://mll0lrheimiq" path="res://assets/sprites/skin5/last_numbers/win_frame and number/win_frame/win_frame17.png" id="18"]
+[ext_resource type="Texture2D" uid="uid://bhka70p0uxr16" path="res://assets/sprites/skin5/last_numbers/win_frame and number/win_frame/win_frame09.png" id="19"]
+[ext_resource type="Texture2D" uid="uid://b80yswxqnwp41" path="res://assets/sprites/skin5/last_numbers/win_frame and number/win_frame/win_frame15.png" id="20"]
+[ext_resource type="Texture2D" uid="uid://b6qs7rn5mm2i8" path="res://assets/sprites/skin5/last_numbers/win_frame and number/win_frame/win_frame00.png" id="21"]
+[ext_resource type="Texture2D" uid="uid://bveffdiw6qjiv" path="res://assets/sprites/skin5/last_numbers/win_frame and number/win_frame/win_frame12.png" id="22"]
+[ext_resource type="Texture2D" uid="uid://dglwjpxw6qwyc" path="res://assets/sprites/skin5/last_numbers/win_frame and number/win_frame/win_frame18.png" id="23"]
+[ext_resource type="Texture2D" uid="uid://ceka4ksmvpc36" path="res://assets/sprites/skin5/last_numbers/win_frame and number/win_frame/win_frame22.png" id="24"]
+[ext_resource type="Texture2D" uid="uid://8catk6rhw0am" path="res://assets/sprites/skin5/last_numbers/win_frame and number/win_frame/win_frame07.png" id="25"]
+[ext_resource type="Texture2D" uid="uid://ciqoysws70poe" path="res://assets/sprites/skin5/last_numbers/win_frame and number/win_frame/win_frame21.png" id="26"]
+[ext_resource type="Texture2D" uid="uid://u40bwb1omy3f" path="res://assets/sprites/skin5/last_numbers/win_frame and number/win_number/win_01_00.png" id="27"]
+[ext_resource type="Texture2D" uid="uid://bj0y6rpl27f08" path="res://assets/sprites/skin5/last_numbers/win_frame and number/win_frame/win_frame06.png" id="28"]
+[ext_resource type="Texture2D" uid="uid://4e7yglwk1s5n" path="res://assets/sprites/skin5/last_numbers/win_frame and number/win_frame/win_frame02.png" id="29"]
+[ext_resource type="Texture2D" uid="uid://ukhujjx7oqwy" path="res://assets/sprites/skin5/last_numbers/win_frame and number/win_frame/win_frame20.png" id="30"]
+[ext_resource type="Texture2D" uid="uid://cks025tyklyef" path="res://assets/sprites/skin5/last_numbers/win_frame and number/win_frame/win_frame14.png" id="31"]
+[ext_resource type="Texture2D" uid="uid://bqasnqgjwmiix" path="res://assets/sprites/skin5/last_numbers/win_frame and number/win_frame/win_frame11.png" id="32"]
+[ext_resource type="Texture2D" uid="uid://begnmgpankdhb" path="res://assets/sprites/skin5/last_numbers/win_frame and number/win_number/win_37_00.png" id="33"]
+[ext_resource type="FontFile" uid="uid://bvfbevrwxxarj" path="res://assets/fonts/vector/Planetium-X Bold Italic Demo.otf" id="34"]
 
-[sub_resource type="DynamicFont" id=5]
+[sub_resource type="FontFile" id=5]
 size = 96
 use_filter = true
 extra_spacing_space = -18
@@ -52,38 +52,38 @@ animations = [ {
 [sub_resource type="Animation" id=1]
 length = 0.001
 tracks/0/type = "value"
-tracks/0/path = NodePath("MarginContainer:custom_constants/margin_top")
+tracks/0/path = NodePath("MarginContainer:theme_override_constants/margin_top")
 tracks/0/interp = 1
 tracks/0/loop_wrap = true
 tracks/0/imported = false
 tracks/0/enabled = true
 tracks/0/keys = {
-"times": PoolRealArray( 0 ),
-"transitions": PoolRealArray( 1 ),
+"times": PackedFloat32Array( 0 ),
+"transitions": PackedFloat32Array( 1 ),
 "update": 0,
 "values": [ -280 ]
 }
 tracks/1/type = "value"
-tracks/1/path = NodePath("MarginContainer:custom_constants/margin_bottom")
+tracks/1/path = NodePath("MarginContainer:theme_override_constants/margin_bottom")
 tracks/1/interp = 1
 tracks/1/loop_wrap = true
 tracks/1/imported = false
 tracks/1/enabled = true
 tracks/1/keys = {
-"times": PoolRealArray( 0 ),
-"transitions": PoolRealArray( 1 ),
+"times": PackedFloat32Array( 0 ),
+"transitions": PackedFloat32Array( 1 ),
 "update": 0,
 "values": [ -50 ]
 }
 tracks/2/type = "value"
-tracks/2/path = NodePath("CenterContainer/Frame/AnimatedSprite:visible")
+tracks/2/path = NodePath("CenterContainer/Frame/AnimatedSprite2D:visible")
 tracks/2/interp = 1
 tracks/2/loop_wrap = true
 tracks/2/imported = false
 tracks/2/enabled = true
 tracks/2/keys = {
-"times": PoolRealArray( 0 ),
-"transitions": PoolRealArray( 1 ),
+"times": PackedFloat32Array( 0 ),
+"transitions": PackedFloat32Array( 1 ),
 "update": 1,
 "values": [ true ]
 }
@@ -94,40 +94,40 @@ tracks/3/loop_wrap = true
 tracks/3/imported = false
 tracks/3/enabled = true
 tracks/3/keys = {
-"times": PoolRealArray( 0 ),
-"transitions": PoolRealArray( 1 ),
+"times": PackedFloat32Array( 0 ),
+"transitions": PackedFloat32Array( 1 ),
 "update": 0,
 "values": [ Color( 1, 1, 1, 0 ) ]
 }
 tracks/4/type = "bezier"
-tracks/4/path = NodePath("CenterContainer/Number:rect_scale:x")
+tracks/4/path = NodePath("CenterContainer/Number:scale:x")
 tracks/4/interp = 1
 tracks/4/loop_wrap = true
 tracks/4/imported = false
 tracks/4/enabled = true
 tracks/4/keys = {
-"points": PoolRealArray( 1e-05, -0.25, 0, 0.25, 0 ),
-"times": PoolRealArray( 0 )
+"points": PackedFloat32Array( 1e-05, -0.25, 0, 0.25, 0 ),
+"times": PackedFloat32Array( 0 )
 }
 tracks/5/type = "bezier"
-tracks/5/path = NodePath("CenterContainer/Number:rect_scale:y")
+tracks/5/path = NodePath("CenterContainer/Number:scale:y")
 tracks/5/interp = 1
 tracks/5/loop_wrap = true
 tracks/5/imported = false
 tracks/5/enabled = true
 tracks/5/keys = {
-"points": PoolRealArray( 1e-05, -0.25, 0, 0.25, 0 ),
-"times": PoolRealArray( 0 )
+"points": PackedFloat32Array( 1e-05, -0.25, 0, 0.25, 0 ),
+"times": PackedFloat32Array( 0 )
 }
 tracks/6/type = "value"
-tracks/6/path = NodePath("CenterContainer/Frame/AnimatedSprite:frame")
+tracks/6/path = NodePath("CenterContainer/Frame/AnimatedSprite2D:frame")
 tracks/6/interp = 1
 tracks/6/loop_wrap = true
 tracks/6/imported = false
 tracks/6/enabled = true
 tracks/6/keys = {
-"times": PoolRealArray( 0 ),
-"transitions": PoolRealArray( 1 ),
+"times": PackedFloat32Array( 0 ),
+"transitions": PackedFloat32Array( 1 ),
 "update": 1,
 "values": [ 26 ]
 }
@@ -138,8 +138,8 @@ tracks/7/loop_wrap = true
 tracks/7/imported = false
 tracks/7/enabled = true
 tracks/7/keys = {
-"times": PoolRealArray( 0 ),
-"transitions": PoolRealArray( 1 ),
+"times": PackedFloat32Array( 0 ),
+"transitions": PackedFloat32Array( 1 ),
 "update": 0,
 "values": [ Color( 1, 1, 1, 1 ) ]
 }
@@ -148,50 +148,50 @@ tracks/7/keys = {
 resource_name = "new_number"
 length = 3.0
 tracks/0/type = "value"
-tracks/0/path = NodePath("MarginContainer:custom_constants/margin_top")
+tracks/0/path = NodePath("MarginContainer:theme_override_constants/margin_top")
 tracks/0/interp = 1
 tracks/0/loop_wrap = true
 tracks/0/imported = false
 tracks/0/enabled = true
 tracks/0/keys = {
-"times": PoolRealArray( 0, 1, 3 ),
-"transitions": PoolRealArray( 1, 1, 1 ),
+"times": PackedFloat32Array( 0, 1, 3 ),
+"transitions": PackedFloat32Array( 1, 1, 1 ),
 "update": 0,
 "values": [ -280, -280, -50 ]
 }
 tracks/1/type = "value"
-tracks/1/path = NodePath("MarginContainer:custom_constants/margin_bottom")
+tracks/1/path = NodePath("MarginContainer:theme_override_constants/margin_bottom")
 tracks/1/interp = 1
 tracks/1/loop_wrap = true
 tracks/1/imported = false
 tracks/1/enabled = true
 tracks/1/keys = {
-"times": PoolRealArray( 0, 1, 3 ),
-"transitions": PoolRealArray( 1, 1, 1 ),
+"times": PackedFloat32Array( 0, 1, 3 ),
+"transitions": PackedFloat32Array( 1, 1, 1 ),
 "update": 0,
 "values": [ -50, -50, -280 ]
 }
 tracks/2/type = "value"
-tracks/2/path = NodePath("CenterContainer/Frame/AnimatedSprite:frame")
+tracks/2/path = NodePath("CenterContainer/Frame/AnimatedSprite2D:frame")
 tracks/2/interp = 1
 tracks/2/loop_wrap = true
 tracks/2/imported = false
 tracks/2/enabled = true
 tracks/2/keys = {
-"times": PoolRealArray( 0, 1, 2 ),
-"transitions": PoolRealArray( 1, 1, 1 ),
+"times": PackedFloat32Array( 0, 1, 2 ),
+"transitions": PackedFloat32Array( 1, 1, 1 ),
 "update": 0,
 "values": [ 26, 0, 26 ]
 }
 tracks/3/type = "value"
-tracks/3/path = NodePath("CenterContainer/Frame/AnimatedSprite:animation")
+tracks/3/path = NodePath("CenterContainer/Frame/AnimatedSprite2D:animation")
 tracks/3/interp = 1
 tracks/3/loop_wrap = true
 tracks/3/imported = false
 tracks/3/enabled = true
 tracks/3/keys = {
-"times": PoolRealArray( 0 ),
-"transitions": PoolRealArray( 1 ),
+"times": PackedFloat32Array( 0 ),
+"transitions": PackedFloat32Array( 1 ),
 "update": 1,
 "values": [ "default" ]
 }
@@ -202,30 +202,30 @@ tracks/4/loop_wrap = true
 tracks/4/imported = false
 tracks/4/enabled = true
 tracks/4/keys = {
-"times": PoolRealArray( 0, 1, 2 ),
-"transitions": PoolRealArray( 1, 1, 1 ),
+"times": PackedFloat32Array( 0, 1, 2 ),
+"transitions": PackedFloat32Array( 1, 1, 1 ),
 "update": 0,
 "values": [ Color( 1, 1, 1, 1 ), Color( 1, 1, 1, 0 ), Color( 1, 1, 1, 1 ) ]
 }
 tracks/5/type = "bezier"
-tracks/5/path = NodePath("CenterContainer/Number:rect_scale:x")
+tracks/5/path = NodePath("CenterContainer/Number:scale:x")
 tracks/5/interp = 1
 tracks/5/loop_wrap = true
 tracks/5/imported = false
 tracks/5/enabled = true
 tracks/5/keys = {
-"points": PoolRealArray( 1, -0.25, 0, 0.5, 0.5, 1e-05, -0.25, 0, 0.25, 0, 1e-05, -0.25, 0, 0.25, 0, 1, -0.5, 0.5, 0.25, 0 ),
-"times": PoolRealArray( 0, 0.9, 1.1, 2 )
+"points": PackedFloat32Array( 1, -0.25, 0, 0.5, 0.5, 1e-05, -0.25, 0, 0.25, 0, 1e-05, -0.25, 0, 0.25, 0, 1, -0.5, 0.5, 0.25, 0 ),
+"times": PackedFloat32Array( 0, 0.9, 1.1, 2 )
 }
 tracks/6/type = "bezier"
-tracks/6/path = NodePath("CenterContainer/Number:rect_scale:y")
+tracks/6/path = NodePath("CenterContainer/Number:scale:y")
 tracks/6/interp = 1
 tracks/6/loop_wrap = true
 tracks/6/imported = false
 tracks/6/enabled = true
 tracks/6/keys = {
-"points": PoolRealArray( 1, -0.25, 0, 0.5, 0.5, 1e-05, -0.25, 0, 0.25, 0, 1e-05, -0.25, 0, 0.25, 0, 1, -0.5, 0.5, 0.25, 0 ),
-"times": PoolRealArray( 0, 0.9, 1.1, 2 )
+"points": PackedFloat32Array( 1, -0.25, 0, 0.5, 0.5, 1e-05, -0.25, 0, 0.25, 0, 1e-05, -0.25, 0, 0.25, 0, 1, -0.5, 0.5, 0.25, 0 ),
+"times": PackedFloat32Array( 0, 0.9, 1.1, 2 )
 }
 tracks/7/type = "value"
 tracks/7/path = NodePath("MarginContainer/VBoxContainer/NumberControl9:modulate")
@@ -234,8 +234,8 @@ tracks/7/loop_wrap = true
 tracks/7/imported = false
 tracks/7/enabled = true
 tracks/7/keys = {
-"times": PoolRealArray( 1, 3 ),
-"transitions": PoolRealArray( 1, 1 ),
+"times": PackedFloat32Array( 1, 3 ),
+"transitions": PackedFloat32Array( 1, 1 ),
 "update": 0,
 "values": [ Color( 1, 1, 1, 1 ), Color( 1, 1, 1, 0 ) ]
 }
@@ -244,9 +244,9 @@ tracks/7/keys = {
 anchor_left = 0.474074
 anchor_right = 0.949954
 anchor_bottom = 1.0
-margin_right = 27.05
-rect_scale = Vector2( 0.95, 1 )
-custom_constants/separation = 5
+offset_right = 27.05
+scale = Vector2( 0.95, 1 )
+theme_override_constants/separation = 5
 script = ExtResource( 7 )
 __meta__ = {
 "_edit_use_anchors_": true,
@@ -256,149 +256,149 @@ next_number = "00"
 numbers = ExtResource( 3 )
 
 [node name="CenterContainer" type="CenterContainer" parent="."]
-margin_right = 541.0
-margin_bottom = 429.0
+offset_right = 541.0
+offset_bottom = 429.0
 size_flags_horizontal = 3
 size_flags_vertical = 3
 
 [node name="Base" type="Control" parent="CenterContainer"]
 modulate = Color( 1, 1, 1, 0 )
-margin_left = 270.0
-margin_top = 214.0
-margin_right = 270.0
-margin_bottom = 214.0
+offset_left = 270.0
+offset_top = 214.0
+offset_right = 270.0
+offset_bottom = 214.0
 
 [node name="Red" type="TextureRect" parent="CenterContainer/Base"]
 modulate = Color( 1, 1, 1, 0 )
-margin_left = -195.0
-margin_top = -195.0
-margin_right = 195.0
-margin_bottom = 195.0
+offset_left = -195.0
+offset_top = -195.0
+offset_right = 195.0
+offset_bottom = 195.0
 texture = ExtResource( 27 )
 
 [node name="Black" type="TextureRect" parent="CenterContainer/Base"]
 modulate = Color( 1, 1, 1, 0 )
-margin_left = -195.0
-margin_top = -195.0
-margin_right = 195.0
-margin_bottom = 195.0
+offset_left = -195.0
+offset_top = -195.0
+offset_right = 195.0
+offset_bottom = 195.0
 texture = ExtResource( 10 )
 
 [node name="Green" type="TextureRect" parent="CenterContainer/Base"]
-margin_left = -195.0
-margin_top = -195.0
-margin_right = 195.0
-margin_bottom = 195.0
+offset_left = -195.0
+offset_top = -195.0
+offset_right = 195.0
+offset_bottom = 195.0
 texture = ExtResource( 33 )
 
 [node name="Number" type="Label" parent="CenterContainer"]
-margin_left = 181.0
-margin_top = 153.0
-margin_right = 359.0
-margin_bottom = 276.0
-rect_scale = Vector2( 1e-05, 1e-05 )
-rect_pivot_offset = Vector2( 89, 76.5 )
-custom_fonts/font = SubResource( 5 )
+offset_left = 181.0
+offset_top = 153.0
+offset_right = 359.0
+offset_bottom = 276.0
+scale = Vector2( 1e-05, 1e-05 )
+pivot_offset = Vector2( 89, 76.5 )
+theme_override_fonts/font = SubResource( 5 )
 text = "00 "
 align = 1
 valign = 1
 
 [node name="Frame" type="Control" parent="CenterContainer"]
-margin_left = 270.0
-margin_top = 214.0
-margin_right = 270.0
-margin_bottom = 214.0
+offset_left = 270.0
+offset_top = 214.0
+offset_right = 270.0
+offset_bottom = 214.0
 
-[node name="AnimatedSprite" type="AnimatedSprite" parent="CenterContainer/Frame"]
+[node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="CenterContainer/Frame"]
 frames = SubResource( 4 )
 frame = 26
 
 [node name="MarginContainer" type="MarginContainer" parent="."]
-margin_top = 434.0
-margin_right = 541.0
-margin_bottom = 2580.0
-rect_clip_content = true
+offset_top = 434.0
+offset_right = 541.0
+offset_bottom = 2580.0
+clip_contents = true
 size_flags_horizontal = 3
 size_flags_vertical = 3
 size_flags_stretch_ratio = 5.0
-custom_constants/margin_top = -280
-custom_constants/margin_bottom = -50
+theme_override_constants/margin_top = -280
+theme_override_constants/margin_bottom = -50
 
 [node name="VBoxContainer" type="VBoxContainer" parent="MarginContainer"]
-margin_top = -280.0
-margin_right = 541.0
-margin_bottom = 2196.0
-custom_constants/separation = -100
+offset_top = -280.0
+offset_right = 541.0
+offset_bottom = 2196.0
+theme_override_constants/separation = -100
 
 [node name="NumberControl" parent="MarginContainer/VBoxContainer" instance=ExtResource( 2 )]
 anchor_right = 0.0
 anchor_bottom = 0.0
-margin_right = 541.0
-margin_bottom = 364.0
+offset_right = 541.0
+offset_bottom = 364.0
 numbers = ExtResource( 3 )
 
 [node name="NumberControl2" parent="MarginContainer/VBoxContainer" instance=ExtResource( 2 )]
 anchor_right = 0.0
 anchor_bottom = 0.0
-margin_top = 264.0
-margin_right = 541.0
-margin_bottom = 628.0
+offset_top = 264.0
+offset_right = 541.0
+offset_bottom = 628.0
 numbers = ExtResource( 3 )
 
 [node name="NumberControl3" parent="MarginContainer/VBoxContainer" instance=ExtResource( 2 )]
 anchor_right = 0.0
 anchor_bottom = 0.0
-margin_top = 528.0
-margin_right = 541.0
-margin_bottom = 892.0
+offset_top = 528.0
+offset_right = 541.0
+offset_bottom = 892.0
 numbers = ExtResource( 3 )
 
 [node name="NumberControl4" parent="MarginContainer/VBoxContainer" instance=ExtResource( 2 )]
 anchor_right = 0.0
 anchor_bottom = 0.0
-margin_top = 792.0
-margin_right = 541.0
-margin_bottom = 1156.0
+offset_top = 792.0
+offset_right = 541.0
+offset_bottom = 1156.0
 numbers = ExtResource( 3 )
 
 [node name="NumberControl5" parent="MarginContainer/VBoxContainer" instance=ExtResource( 2 )]
 anchor_right = 0.0
 anchor_bottom = 0.0
-margin_top = 1056.0
-margin_right = 541.0
-margin_bottom = 1420.0
+offset_top = 1056.0
+offset_right = 541.0
+offset_bottom = 1420.0
 numbers = ExtResource( 3 )
 
 [node name="NumberControl6" parent="MarginContainer/VBoxContainer" instance=ExtResource( 2 )]
 anchor_right = 0.0
 anchor_bottom = 0.0
-margin_top = 1320.0
-margin_right = 541.0
-margin_bottom = 1684.0
+offset_top = 1320.0
+offset_right = 541.0
+offset_bottom = 1684.0
 numbers = ExtResource( 3 )
 
 [node name="NumberControl7" parent="MarginContainer/VBoxContainer" instance=ExtResource( 2 )]
 anchor_right = 0.0
 anchor_bottom = 0.0
-margin_top = 1584.0
-margin_right = 541.0
-margin_bottom = 1948.0
+offset_top = 1584.0
+offset_right = 541.0
+offset_bottom = 1948.0
 numbers = ExtResource( 3 )
 
 [node name="NumberControl8" parent="MarginContainer/VBoxContainer" instance=ExtResource( 2 )]
 anchor_right = 0.0
 anchor_bottom = 0.0
-margin_top = 1848.0
-margin_right = 541.0
-margin_bottom = 2212.0
+offset_top = 1848.0
+offset_right = 541.0
+offset_bottom = 2212.0
 numbers = ExtResource( 3 )
 
 [node name="NumberControl9" parent="MarginContainer/VBoxContainer" instance=ExtResource( 2 )]
 anchor_right = 0.0
 anchor_bottom = 0.0
-margin_top = 2112.0
-margin_right = 541.0
-margin_bottom = 2476.0
+offset_top = 2112.0
+offset_right = 541.0
+offset_bottom = 2476.0
 numbers = ExtResource( 3 )
 
 [node name="AnimationPlayer" type="AnimationPlayer" parent="."]

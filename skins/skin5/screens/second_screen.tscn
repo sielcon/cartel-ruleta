@@ -3,17 +3,17 @@
 [ext_resource path="res://src/screens/second_screen/out.anim" type="Animation" id=1]
 [ext_resource path="res://skins/skin5/scenes/colours_progress.tscn" type="PackedScene" id=2]
 [ext_resource path="res://src/screens/second_screen/second_screen.gd" type="Script" id=3]
-[ext_resource path="res://assets/sprites/skin5/marco_central.png" type="Texture" id=4]
-[ext_resource path="res://assets/sprites/logo_melicue.png" type="Texture" id=5]
+[ext_resource path="res://assets/sprites/skin5/marco_central.png" type="Texture2D" id=4]
+[ext_resource path="res://assets/sprites/logo_melicue.png" type="Texture2D" id=5]
 [ext_resource path="res://skins/skin5/scenes/extended_history.tscn" type="PackedScene" id=6]
 [ext_resource path="res://skins/skin5/scenes/dozens.tscn" type="PackedScene" id=7]
-[ext_resource path="res://assets/fonts/vector/conthrax/conthrax-sb.ttf" type="DynamicFontData" id=8]
+[ext_resource path="res://assets/fonts/vector/conthrax/conthrax-sb.ttf" type="FontFile" id=8]
 [ext_resource path="res://src/screens/second_screen/in.anim" type="Animation" id=9]
 [ext_resource path="res://skins/skin5/scenes/header.tscn" type="PackedScene" id=10]
 [ext_resource path="res://src/screens/second_screen/show_msg.anim" type="Animation" id=11]
 [ext_resource path="res://videos/video2.ogv" type="VideoStream" id=12]
 [ext_resource path="res://videos/video1.ogv" type="VideoStream" id=13]
-[ext_resource path="res://assets/sprites/skin5/skin2_fdo2-3.png" type="Texture" id=14]
+[ext_resource path="res://assets/sprites/skin5/skin2_fdo2-3.png" type="Texture2D" id=14]
 [ext_resource path="res://skins/skin5/scenes/odd_even.tscn" type="PackedScene" id=15]
 [ext_resource path="res://skins/skin5/scenes/low_high.tscn" type="PackedScene" id=16]
 [ext_resource path="res://src/timed_swapper.gd" type="Script" id=17]
@@ -22,7 +22,7 @@
 [ext_resource path="res://skins/skin5/scenes/pole_position.tscn" type="PackedScene" id=20]
 [ext_resource path="res://skins/skin5/scenes/last_position.tscn" type="PackedScene" id=21]
 
-[sub_resource type="DynamicFont" id=5]
+[sub_resource type="FontFile" id=5]
 size = 76
 use_filter = true
 extra_spacing_char = -6
@@ -38,8 +38,8 @@ tracks/0/loop_wrap = true
 tracks/0/imported = false
 tracks/0/enabled = true
 tracks/0/keys = {
-"times": PoolRealArray( 0 ),
-"transitions": PoolRealArray( 1 ),
+"times": PackedFloat32Array( 0 ),
+"transitions": PackedFloat32Array( 1 ),
 "update": 0,
 "values": [ Color( 1, 1, 1, 0 ) ]
 }
@@ -50,8 +50,8 @@ tracks/1/loop_wrap = true
 tracks/1/imported = false
 tracks/1/enabled = true
 tracks/1/keys = {
-"times": PoolRealArray( 0 ),
-"transitions": PoolRealArray( 1 ),
+"times": PackedFloat32Array( 0 ),
+"transitions": PackedFloat32Array( 1 ),
 "update": 0,
 "values": [ Color( 1, 1, 1, 0 ) ]
 }
@@ -62,8 +62,8 @@ tracks/2/loop_wrap = true
 tracks/2/imported = false
 tracks/2/enabled = true
 tracks/2/keys = {
-"times": PoolRealArray( 0 ),
-"transitions": PoolRealArray( 1 ),
+"times": PackedFloat32Array( 0 ),
+"transitions": PackedFloat32Array( 1 ),
 "update": 0,
 "values": [ Color( 1, 1, 1, 0 ) ]
 }
@@ -74,8 +74,8 @@ tracks/3/loop_wrap = true
 tracks/3/imported = false
 tracks/3/enabled = true
 tracks/3/keys = {
-"times": PoolRealArray( 0 ),
-"transitions": PoolRealArray( 1 ),
+"times": PackedFloat32Array( 0 ),
+"transitions": PackedFloat32Array( 1 ),
 "update": 0,
 "values": [ Color( 1, 1, 1, 0 ) ]
 }
@@ -86,8 +86,8 @@ tracks/4/loop_wrap = true
 tracks/4/imported = false
 tracks/4/enabled = true
 tracks/4/keys = {
-"times": PoolRealArray( 0 ),
-"transitions": PoolRealArray( 1 ),
+"times": PackedFloat32Array( 0 ),
+"transitions": PackedFloat32Array( 1 ),
 "update": 0,
 "values": [ 0.0 ]
 }
@@ -98,8 +98,8 @@ tracks/5/loop_wrap = true
 tracks/5/imported = false
 tracks/5/enabled = true
 tracks/5/keys = {
-"times": PoolRealArray( 0 ),
-"transitions": PoolRealArray( 1 ),
+"times": PackedFloat32Array( 0 ),
+"transitions": PackedFloat32Array( 1 ),
 "update": 0,
 "values": [ Color( 1, 1, 1, 1 ) ]
 }
@@ -110,8 +110,8 @@ tracks/6/loop_wrap = true
 tracks/6/imported = false
 tracks/6/enabled = true
 tracks/6/keys = {
-"times": PoolRealArray( 0 ),
-"transitions": PoolRealArray( 1 ),
+"times": PackedFloat32Array( 0 ),
+"transitions": PackedFloat32Array( 1 ),
 "update": 0,
 "values": [ Color( 1, 1, 1, 0 ) ]
 }
@@ -133,13 +133,13 @@ texture = ExtResource( 14 )
 [node name="Header" parent="." instance=ExtResource( 10 )]
 anchor_top = 0.00465116
 anchor_bottom = 0.121318
-margin_bottom = 0.0
+offset_bottom = 0.0
 chip_value = 999999999
 
 [node name="FirstVideo" parent="." instance=ExtResource( 18 )]
 anchor_top = 0.130233
 anchor_bottom = 0.366667
-margin_bottom = -6.10352e-05
+offset_bottom = -6.10352e-05
 stream = ExtResource( 13 )
 __meta__ = {
 "_edit_use_anchors_": true
@@ -149,8 +149,8 @@ __meta__ = {
 anchor_top = 0.383333
 anchor_right = 1.0
 anchor_bottom = 0.617054
-margin_top = 11.0
-margin_bottom = 11.0
+offset_top = 11.0
+offset_bottom = 11.0
 script = ExtResource( 17 )
 __meta__ = {
 "_editor_description_": ""
@@ -163,13 +163,13 @@ anchor_left = 0.0444444
 anchor_top = -0.00497512
 anchor_right = 0.956481
 anchor_bottom = 1.00497
-margin_left = 20.0
-margin_right = 19.9993
+offset_left = 20.0
+offset_right = 19.9993
 __meta__ = {
 "_edit_use_anchors_": true,
 "_editor_description_": ""
 }
-history = PoolStringArray( "", "", "", "", "", "", "", "", "", "", "", "" )
+history = PackedStringArray( "", "", "", "", "", "", "", "", "", "", "", "" )
 
 [node name="LogoInformation" type="Control" parent="CentralFrame"]
 visible = false
@@ -178,8 +178,8 @@ anchor_left = 0.0902778
 anchor_top = 0.0588725
 anchor_right = 0.909722
 anchor_bottom = 0.894693
-margin_left = 20.0
-margin_right = 20.0
+offset_left = 20.0
+offset_right = 20.0
 __meta__ = {
 "_edit_use_anchors_": true
 }
@@ -198,8 +198,8 @@ anchor_left = 0.0648148
 anchor_top = 0.0961857
 anchor_right = 0.937037
 anchor_bottom = 0.854063
-margin_left = 20.0
-margin_right = 19.9992
+offset_left = 20.0
+offset_right = 19.9992
 __meta__ = {
 "_edit_use_anchors_": true
 }
@@ -212,9 +212,9 @@ visible = false
 modulate = Color( 1, 1, 1, 0 )
 anchor_top = 0.0679934
 anchor_bottom = 0.925373
-margin_left = 20.0
-margin_right = 20.0
-margin_bottom = -6.10352e-05
+offset_left = 20.0
+offset_right = 20.0
+offset_bottom = -6.10352e-05
 __meta__ = {
 "_edit_use_anchors_": true
 }
@@ -228,8 +228,8 @@ anchor_left = 0.0287037
 anchor_top = 0.0978441
 anchor_right = 0.962963
 anchor_bottom = 0.971807
-margin_left = 20.0
-margin_right = 20.0005
+offset_left = 20.0
+offset_right = 20.0005
 __meta__ = {
 "_edit_use_anchors_": true
 }
@@ -244,10 +244,10 @@ anchor_left = 0.0333333
 anchor_top = 0.0829188
 anchor_right = 0.966667
 anchor_bottom = 0.956882
-margin_left = 20.0
-margin_top = 6.10352e-05
-margin_right = 20.0002
-margin_bottom = 6.10352e-05
+offset_left = 20.0
+offset_top = 6.10352e-05
+offset_right = 20.0002
+offset_bottom = 6.10352e-05
 __meta__ = {
 "_edit_horizontal_guides_": [ 366.0 ],
 "_edit_use_anchors_": true,
@@ -276,8 +276,8 @@ anchor_left = 0.109259
 anchor_top = 0.0107795
 anchor_right = 0.890741
 anchor_bottom = 0.962686
-margin_left = 20.0
-margin_right = 20.0
+offset_left = 20.0
+offset_right = 20.0
 
 [node name="PolePosition" parent="CentralFrame" instance=ExtResource( 20 )]
 visible = false
@@ -286,8 +286,8 @@ anchor_left = 0.109259
 anchor_top = 0.0107794
 anchor_right = 0.890741
 anchor_bottom = 0.962686
-margin_left = 20.0
-margin_right = 20.0
+offset_left = 20.0
+offset_right = 20.0
 
 [node name="TextureRect" type="TextureRect" parent="CentralFrame"]
 anchor_top = -0.179104
@@ -302,8 +302,8 @@ __meta__ = {
 [node name="SecondVideo" parent="." instance=ExtResource( 18 )]
 anchor_top = 0.637209
 anchor_bottom = 0.887597
-margin_top = 0.00012207
-margin_bottom = 0.0
+offset_top = 0.00012207
+offset_bottom = 0.0
 stream = ExtResource( 12 )
 __meta__ = {
 "_edit_use_anchors_": true
@@ -313,7 +313,7 @@ __meta__ = {
 anchor_top = 0.9
 anchor_right = 1.0
 anchor_bottom = 0.983333
-custom_fonts/font = SubResource( 5 )
+theme_override_fonts/font = SubResource( 5 )
 text = "no_more_bets"
 align = 1
 valign = 1

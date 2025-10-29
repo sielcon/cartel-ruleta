@@ -1,15 +1,14 @@
-tool
+@tool
 extends Control
 
-
-# warning-ignore: UNUSED_SIGNAL
+@warning_ignore_start("unused_signal")
 signal entered
-# warning-ignore: UNUSED_SIGNAL
 signal exited
+@warning_ignore_restore("unused_signal")
 
 
-export (bool) var transition_in setget _transition_in
-export (bool) var transition_out setget _transition_out
+@export var transition_in: bool: set = _transition_in
+@export var transition_out: bool: set = _transition_out
 
 
 # Called when the node enters the scene tree for the first time.

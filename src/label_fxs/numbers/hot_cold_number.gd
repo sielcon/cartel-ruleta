@@ -1,7 +1,7 @@
-tool
+@tool
 extends Control
 
-export (String) var value setget set_value
+@export var value: String: set = set_value
 
 
 func set_value(v: String):

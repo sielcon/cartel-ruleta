@@ -1,15 +1,15 @@
-tool
+@tool
 extends "res://src/fsm/state.gd"
 
 
 func _ready():
 #	Broker.connect("data_updated", self, "_on_broker_data_updated")
 
-	if not Engine.editor_hint:
+	if not Engine.is_editor_hint():
 		_on_broker_data_updated()
 		var stream := VideoStreamTheora.new()
 		stream.set_file(Config.get_video_for(3)[0])
-		$VideoPlayer.stream = stream
+		$VideoStreamPlayer.stream = stream
 		Config.show_compiled_videos = false
 
 
@@ -29,16 +29,16 @@ func _transition_in(_v):
 			$Message.percent_visible = 1 if Broker.data["table_state"] == 1 else 0
 
 	$AnimationPlayer.play("in")
-	yield($AnimationPlayer, "animation_finished")
+	await $AnimationPlayer.animation_finished
 
-	$VideoPlayer.play()
+	$VideoStreamPlayer.play()
 
 	emit_signal("entered")
 
 
 func _transition_out(_v):
-	$VideoPlayer.stop()
+	$VideoStreamPlayer.stop()
 	$AnimationPlayer.play("out")
-	yield($AnimationPlayer, "animation_finished")
+	await $AnimationPlayer.animation_finished
 
 	emit_signal("exited")

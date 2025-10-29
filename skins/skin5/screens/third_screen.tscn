@@ -1,18 +1,18 @@
 [gd_scene load_steps=20 format=2]
 
-[ext_resource path="res://assets/fonts/bitmap/skin5/font f1 55 hot cold numbers/font f1 55 hot cold numbers_cold.fnt" type="BitmapFont" id=1]
+[ext_resource path="res://assets/fonts/bitmap/skin5/font f1 55 hot cold numbers/font f1 55 hot cold numbers_cold.fnt" type="FontFile" id=1]
 [ext_resource path="res://src/screens/third_screen/third_screen.gd" type="Script" id=2]
 [ext_resource path="res://videos/video3.ogv" type="VideoStream" id=3]
 [ext_resource path="res://src/screens/third_screen/out.anim" type="Animation" id=4]
 [ext_resource path="res://src/screens/third_screen/in.anim" type="Animation" id=5]
 [ext_resource path="res://src/screens/third_screen/show_msg.anim" type="Animation" id=6]
-[ext_resource path="res://assets/sprites/skin5/skin2_fdo2-3.png" type="Texture" id=7]
-[ext_resource path="res://assets/sprites/skin5/marco_central.png" type="Texture" id=8]
+[ext_resource path="res://assets/sprites/skin5/skin2_fdo2-3.png" type="Texture2D" id=7]
+[ext_resource path="res://assets/sprites/skin5/marco_central.png" type="Texture2D" id=8]
 [ext_resource path="res://skins/skin5/scenes/header.tscn" type="PackedScene" id=9]
-[ext_resource path="res://assets/fonts/bitmap/skin5/font f1 55 hot cold numbers/font f1 55 hot cold numbers_hot.fnt" type="BitmapFont" id=10]
+[ext_resource path="res://assets/fonts/bitmap/skin5/font f1 55 hot cold numbers/font f1 55 hot cold numbers_hot.fnt" type="FontFile" id=10]
 [ext_resource path="res://src/video_control/video_control.tscn" type="PackedScene" id=11]
-[ext_resource path="res://assets/fonts/vector/conthrax/conthrax-sb.ttf" type="DynamicFontData" id=12]
-[ext_resource path="res://assets/sprites/skin5/fdo_cold_hot.png" type="Texture" id=13]
+[ext_resource path="res://assets/fonts/vector/conthrax/conthrax-sb.ttf" type="FontFile" id=12]
+[ext_resource path="res://assets/sprites/skin5/fdo_cold_hot.png" type="Texture2D" id=13]
 [ext_resource path="res://locales/skin5/hot_cold/en.tres" type="SpriteFrames" id=14]
 [ext_resource path="res://skins/skin5/src/hot_cold.gd" type="Script" id=106]
 
@@ -25,20 +25,20 @@ tracks/0/loop_wrap = true
 tracks/0/imported = false
 tracks/0/enabled = true
 tracks/0/keys = {
-"times": PoolRealArray( 0 ),
-"transitions": PoolRealArray( 1 ),
+"times": PackedFloat32Array( 0 ),
+"transitions": PackedFloat32Array( 1 ),
 "update": 0,
 "values": [ Color( 1, 1, 1, 0 ) ]
 }
 tracks/1/type = "value"
-tracks/1/path = NodePath("AnimatedSprite:frame")
+tracks/1/path = NodePath("AnimatedSprite2D:frame")
 tracks/1/interp = 1
 tracks/1/loop_wrap = true
 tracks/1/imported = false
 tracks/1/enabled = true
 tracks/1/keys = {
-"times": PoolRealArray( 0 ),
-"transitions": PoolRealArray( 1 ),
+"times": PackedFloat32Array( 0 ),
+"transitions": PackedFloat32Array( 1 ),
 "update": 1,
 "values": [ 0 ]
 }
@@ -47,14 +47,14 @@ tracks/1/keys = {
 resource_name = "hot_cold"
 length = 3.0
 tracks/0/type = "value"
-tracks/0/path = NodePath("AnimatedSprite:frame")
+tracks/0/path = NodePath("AnimatedSprite2D:frame")
 tracks/0/interp = 1
 tracks/0/loop_wrap = true
 tracks/0/imported = false
 tracks/0/enabled = true
 tracks/0/keys = {
-"times": PoolRealArray( 0, 3 ),
-"transitions": PoolRealArray( 1, 1 ),
+"times": PackedFloat32Array( 0, 3 ),
+"transitions": PackedFloat32Array( 1, 1 ),
 "update": 0,
 "values": [ 0, 91 ]
 }
@@ -65,13 +65,13 @@ tracks/1/loop_wrap = true
 tracks/1/imported = false
 tracks/1/enabled = true
 tracks/1/keys = {
-"times": PoolRealArray( 0, 0.7, 3 ),
-"transitions": PoolRealArray( 1, 1, 1 ),
+"times": PackedFloat32Array( 0, 0.7, 3 ),
+"transitions": PackedFloat32Array( 1, 1, 1 ),
 "update": 0,
 "values": [ Color( 1, 1, 1, 0 ), Color( 1, 1, 1, 0 ), Color( 1, 1, 1, 1 ) ]
 }
 
-[sub_resource type="DynamicFont" id=5]
+[sub_resource type="FontFile" id=5]
 size = 76
 use_filter = true
 extra_spacing_char = -6
@@ -87,8 +87,8 @@ tracks/0/loop_wrap = true
 tracks/0/imported = false
 tracks/0/enabled = true
 tracks/0/keys = {
-"times": PoolRealArray( 0 ),
-"transitions": PoolRealArray( 1 ),
+"times": PackedFloat32Array( 0 ),
+"transitions": PackedFloat32Array( 1 ),
 "update": 0,
 "values": [ Color( 1, 1, 1, 0 ) ]
 }
@@ -99,20 +99,20 @@ tracks/1/loop_wrap = true
 tracks/1/imported = false
 tracks/1/enabled = true
 tracks/1/keys = {
-"times": PoolRealArray( 0 ),
-"transitions": PoolRealArray( 1 ),
+"times": PackedFloat32Array( 0 ),
+"transitions": PackedFloat32Array( 1 ),
 "update": 0,
 "values": [ 0.0 ]
 }
 tracks/2/type = "value"
-tracks/2/path = NodePath("VideoPlayer:modulate")
+tracks/2/path = NodePath("VideoStreamPlayer:modulate")
 tracks/2/interp = 1
 tracks/2/loop_wrap = true
 tracks/2/imported = false
 tracks/2/enabled = true
 tracks/2/keys = {
-"times": PoolRealArray( 0 ),
-"transitions": PoolRealArray( 1 ),
+"times": PackedFloat32Array( 0 ),
+"transitions": PackedFloat32Array( 1 ),
 "update": 0,
 "values": [ Color( 1, 1, 1, 0 ) ]
 }
@@ -123,8 +123,8 @@ tracks/3/loop_wrap = true
 tracks/3/imported = false
 tracks/3/enabled = true
 tracks/3/keys = {
-"times": PoolRealArray( 0 ),
-"transitions": PoolRealArray( 1 ),
+"times": PackedFloat32Array( 0 ),
+"transitions": PackedFloat32Array( 1 ),
 "update": 0,
 "values": [ Color( 1, 1, 1, 0 ) ]
 }
@@ -135,8 +135,8 @@ tracks/4/loop_wrap = true
 tracks/4/imported = false
 tracks/4/enabled = true
 tracks/4/keys = {
-"times": PoolRealArray( 0 ),
-"transitions": PoolRealArray( 1 ),
+"times": PackedFloat32Array( 0 ),
+"transitions": PackedFloat32Array( 1 ),
 "update": 0,
 "values": [ Color( 1, 1, 1, 1 ) ]
 }
@@ -147,8 +147,8 @@ tracks/5/loop_wrap = true
 tracks/5/imported = false
 tracks/5/enabled = true
 tracks/5/keys = {
-"times": PoolRealArray( 0 ),
-"transitions": PoolRealArray( 1 ),
+"times": PackedFloat32Array( 0 ),
+"transitions": PackedFloat32Array( 1 ),
 "update": 0,
 "values": [ Color( 1, 1, 1, 0 ) ]
 }
@@ -159,8 +159,8 @@ tracks/6/loop_wrap = true
 tracks/6/imported = false
 tracks/6/enabled = true
 tracks/6/keys = {
-"times": PoolRealArray( 0 ),
-"transitions": PoolRealArray( 1 ),
+"times": PackedFloat32Array( 0 ),
+"transitions": PackedFloat32Array( 1 ),
 "update": 0,
 "values": [ Color( 1, 1, 1, 0 ) ]
 }
@@ -173,13 +173,13 @@ script = ExtResource( 2 )
 [node name="Background" type="TextureRect" parent="."]
 anchor_right = 1.0
 anchor_bottom = 1.0
-margin_right = 1.0
+offset_right = 1.0
 texture = ExtResource( 7 )
 
 [node name="Header" parent="." instance=ExtResource( 9 )]
 anchor_top = 0.00465116
 anchor_bottom = 0.121318
-margin_bottom = 0.0
+offset_bottom = 0.0
 chip_value = 999999999
 
 [node name="CentralFrame" type="Control" parent="."]
@@ -205,7 +205,7 @@ anchor_left = 0.0333333
 anchor_top = 0.120641
 anchor_right = 1.03426
 anchor_bottom = 1.29797
-margin_right = 0.00012207
+offset_right = 0.00012207
 texture = ExtResource( 13 )
 __meta__ = {
 "_edit_use_anchors_": true,
@@ -218,13 +218,13 @@ anchor_left = 0.0814815
 anchor_top = 0.468023
 anchor_right = 0.923148
 anchor_bottom = 0.623547
-margin_bottom = -3.05176e-05
+offset_bottom = -3.05176e-05
 script = ExtResource( 106 )
 __meta__ = {
 "_edit_use_anchors_": true
 }
-hot_numbers = PoolStringArray( "00", "15", "20", "3" )
-cold_numbers = PoolStringArray( "1", "36", "24", "19" )
+hot_numbers = PackedStringArray( "00", "15", "20", "3" )
+cold_numbers = PackedStringArray( "1", "36", "24", "19" )
 hot_nodes = [ NodePath("Label5"), NodePath("Label6"), NodePath("Label7"), NodePath("Label8") ]
 cold_nodes = [ NodePath("Label"), NodePath("Label2"), NodePath("Label3"), NodePath("Label4") ]
 
@@ -234,7 +234,7 @@ anchor_right = 0.123212
 anchor_bottom = 1.0
 size_flags_horizontal = 3
 size_flags_vertical = 3
-custom_fonts/font = ExtResource( 1 )
+theme_override_fonts/font = ExtResource( 1 )
 text = "1"
 align = 1
 valign = 1
@@ -248,7 +248,7 @@ anchor_right = 0.248625
 anchor_bottom = 1.0
 size_flags_horizontal = 3
 size_flags_vertical = 3
-custom_fonts/font = ExtResource( 1 )
+theme_override_fonts/font = ExtResource( 1 )
 text = "36"
 align = 1
 valign = 1
@@ -262,7 +262,7 @@ anchor_right = 0.372937
 anchor_bottom = 1.0
 size_flags_horizontal = 3
 size_flags_vertical = 3
-custom_fonts/font = ExtResource( 1 )
+theme_override_fonts/font = ExtResource( 1 )
 text = "24"
 align = 1
 valign = 1
@@ -276,7 +276,7 @@ anchor_right = 0.49835
 anchor_bottom = 1.0
 size_flags_horizontal = 3
 size_flags_vertical = 3
-custom_fonts/font = ExtResource( 1 )
+theme_override_fonts/font = ExtResource( 1 )
 text = "19"
 align = 1
 valign = 1
@@ -290,7 +290,7 @@ anchor_right = 0.625963
 anchor_bottom = 1.0
 size_flags_horizontal = 3
 size_flags_vertical = 3
-custom_fonts/font = ExtResource( 10 )
+theme_override_fonts/font = ExtResource( 10 )
 text = "00"
 align = 1
 valign = 1
@@ -304,7 +304,7 @@ anchor_right = 0.749175
 anchor_bottom = 1.0
 size_flags_horizontal = 3
 size_flags_vertical = 3
-custom_fonts/font = ExtResource( 10 )
+theme_override_fonts/font = ExtResource( 10 )
 text = "15"
 align = 1
 valign = 1
@@ -318,7 +318,7 @@ anchor_right = 0.874587
 anchor_bottom = 1.0
 size_flags_horizontal = 3
 size_flags_vertical = 3
-custom_fonts/font = ExtResource( 10 )
+theme_override_fonts/font = ExtResource( 10 )
 text = "20"
 align = 1
 valign = 1
@@ -332,7 +332,7 @@ anchor_right = 1.0
 anchor_bottom = 1.0
 size_flags_horizontal = 3
 size_flags_vertical = 3
-custom_fonts/font = ExtResource( 10 )
+theme_override_fonts/font = ExtResource( 10 )
 text = "3"
 align = 1
 valign = 1
@@ -340,7 +340,7 @@ __meta__ = {
 "_edit_use_anchors_": true
 }
 
-[node name="AnimatedSprite" type="AnimatedSprite" parent="CentralFrame"]
+[node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="CentralFrame"]
 position = Vector2( 544, 329 )
 scale = Vector2( 0.99, 0.99 )
 frames = ExtResource( 14 )
@@ -352,12 +352,12 @@ anims/hot_cold = SubResource( 32 )
 [node name="Timer" type="Timer" parent="CentralFrame"]
 one_shot = true
 
-[node name="VideoPlayer" parent="." instance=ExtResource( 11 )]
+[node name="VideoStreamPlayer" parent="." instance=ExtResource( 11 )]
 anchor_top = 0.167248
 anchor_right = 1.00093
 anchor_bottom = 0.58624
-margin_top = 3.05176e-05
-margin_bottom = 0.0
+offset_top = 3.05176e-05
+offset_bottom = 0.0
 stream = ExtResource( 3 )
 __meta__ = {
 "_editor_description_": ""
@@ -367,7 +367,7 @@ __meta__ = {
 anchor_top = 0.9
 anchor_right = 1.0
 anchor_bottom = 0.983333
-custom_fonts/font = SubResource( 5 )
+theme_override_fonts/font = SubResource( 5 )
 text = "no_more_bets"
 align = 1
 valign = 1

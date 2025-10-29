@@ -1,8 +1,8 @@
-tool
+@tool
 extends Node
 
 
-var ENV_FILE = OS.get_executable_path().get_base_dir().plus_file(".env")
+var ENV_FILE = OS.get_executable_path().get_base_dir().path_join(".env")
 var CACHE_FILE = "user://.cache"
 
 var APP_ID : String
@@ -21,8 +21,8 @@ var CHIP_VALUES = []
 var CHIP_VALUES_2 = []
 var MIN_BET_VALUES = []
 var MAX_BET_VALUES = []
-var paytable_index = -1 setget set_paytable_index
-var paytable_index_2 = 0 setget set_paytable_index_2
+var paytable_index = -1: set = set_paytable_index
+var paytable_index_2 = 0: set = set_paytable_index_2
 
 var CURRENCIES = []
 
@@ -49,16 +49,16 @@ func _ready():
 	load_cache()
 
 	var config := ConfigFile.new()
-	var file := File.new()
-	if not file.file_exists(ENV_FILE):
-		if file.open(ENV_FILE, File.WRITE) != OK:
-			printerr("Unable to create .env file.")
+	if not FileAccess.file_exists(ENV_FILE):
+		var file = FileAccess.open(ENV_FILE, FileAccess.WRITE)
+		if FileAccess.get_open_error() != OK:
+			printerr("Unable to create super.env file.")
 #			return
 
 		file.close()
 
 	if config.load(ENV_FILE) != OK:
-		printerr("Config file not setup correctly. Check .env.example file")
+		printerr("Config file not setup correctly. Check super.env.example file")
 		return
 
 	PROTOCOL = config.get_value("connection", "PROTOCOL", "tcp").to_lower()
@@ -89,16 +89,16 @@ func _ready():
 		CURRENCIES = config.get_value("paytable", "currencies", [])
 
 
-func get_video_for(screen_id: int) -> PoolStringArray:
+func get_video_for(screen_id: int) -> PackedStringArray:
 	var k = "screen%d" % screen_id
-	var v := PoolStringArray()
-	if not show_compiled_videos and not videos[k].empty():
-		var possible_videos := PoolStringArray(videos[k])
+	var v := PackedStringArray()
+	if not show_compiled_videos and not videos[k].is_empty():
+		var possible_videos := PackedStringArray(videos[k])
 		var dir = OS.get_executable_path().get_base_dir()
 		for _i in range(number_of_videos[screen_id]):
 			var idx = randi() % possible_videos.size()
 			v.push_back(dir.plus_file(possible_videos[idx]))
-			possible_videos.remove(idx)
+			possible_videos.remove_at(idx)
 	else:
 		match screen_id:
 			2:
@@ -134,19 +134,20 @@ func format_price(value: int) -> String:
 
 
 func load_cache():
-	var file := File.new()
-	if file.file_exists(CACHE_FILE):
-		if file.open(CACHE_FILE, File.READ) == OK:
+	if FileAccess.file_exists(CACHE_FILE):
+		var file := FileAccess.open(CACHE_FILE, FileAccess.READ)
+		if FileAccess.get_open_error() == OK:
 			paytable_index = file.get_var(0)
 			paytable_index_2 = file.get_var(0)
 			file.close()
 
 func save_cache():
-	var file := File.new()
-	if file.open(CACHE_FILE, File.WRITE) == OK:
-		file.store_var(paytable_index)
-		file.store_var(paytable_index_2)
-		file.close()
+	if FileAccess.file_exists(CACHE_FILE):
+		var file := FileAccess.open(CACHE_FILE, FileAccess.WRITE)
+		if FileAccess.get_open_error() == OK:
+			file.store_var(paytable_index)
+			file.store_var(paytable_index_2)
+			file.close()
 
 func set_paytable_index(v):
 	paytable_index = v
