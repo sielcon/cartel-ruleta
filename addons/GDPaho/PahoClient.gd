@@ -1,6 +1,6 @@
 @icon("icon.png")
-class_name PahoClient
 extends Node
+class_name PahoClient
 
 
 signal connected(reason_code)
@@ -15,23 +15,17 @@ signal error_received(message, reason_code)
 
 @export var client_id: String = "MQTTClient"
 @export var clean_session: bool = true
-var broker_protocol: String
-var broker_address: String
-var broker_port: int
+@export var broker_address: String = "localhost"
+@export var broker_port: int = 1883
 @export var broker_keep_alive: int = 60
 @export var username: String = ""
 @export var password: String = ""
 
-#@onready var _mqtt_client_class = preload("GDPaho.gdns")
-var _mqtt_client_class
-
 @onready var _mqtt_client: Object = null
 
 
-func initialize() -> void:
-	if not _mqtt_client_class:
-		return
-	_mqtt_client = _mqtt_client_class.new()
+func initialise() -> void:
+	_mqtt_client = GDPaho.new()
 	_mqtt_client.connect("connected", Callable(self, "_on_MQTTClient_connected"))
 	_mqtt_client.connect("disconnected", Callable(self, "_on_MQTTClient_disconnected"))
 	_mqtt_client.connect("published", Callable(self, "_on_MQTTClient_published"))
@@ -40,8 +34,8 @@ func initialize() -> void:
 	_mqtt_client.connect("unsubscribed", Callable(self, "_on_MQTTClient_unsubscribed"))
 	_mqtt_client.connect("log", Callable(self, "_on_MQTTClient_log"))
 	_mqtt_client.connect("error", Callable(self, "_on_MQTTClient_error"))
-	var full_address# = broker_protocol + "://" + broker_address + ":" + String(broker_port)
-	var rc_initialise: int = _mqtt_client.initialise_full_address(client_id, full_address)
+
+	var rc_initialise: int = _mqtt_client.initialise(client_id, broker_address, str(broker_port))
 	var rc = rc_initialise
 	if not rc_initialise:
 		if username != "" and password != "":
@@ -80,19 +74,17 @@ func broker_reconnect() -> int:
 	return _mqtt_client.broker_reconnect()
 
 
-func reinitialize() -> void:
+func reinitialise() -> void:
 	if _mqtt_client:
 		if is_connected_to_broker():
 			_mqtt_client.broker_disconnect()
 			while is_connected_to_broker(): pass
 		_mqtt_client = null
-	initialize()
+	initialise()
 
 
 func is_connected_to_broker() -> int:
-	if _mqtt_client != null:
-		return _mqtt_client.is_connected_to_broker()
-	return 0
+	return _mqtt_client.is_connected_to_broker()
 
 
 func broker_disconnect() -> int:
@@ -112,7 +104,7 @@ func publish(topic: String, payload: String, qos: int = 0, retain: bool = false)
 
 
 func _on_MQTTClient_connected(reason_code: int) -> void:
-	await get_tree().create_timer(0.1).timeout # ARM bugfix (deadlock)
+	await get_tree().create_timer(0.1).timeout
 	emit_signal("connected", reason_code)
 
 

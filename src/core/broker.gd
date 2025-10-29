@@ -20,13 +20,13 @@ func _ready():
 		# warning-ignore: RETURN_VALUE_DISCARDED
 		connect("received", Callable(self, "_on_PahoClient_received"))
 
-		broker_protocol = Config.PROTOCOL
+		#broker_protocol = Config.PROTOCOL
 		broker_address = Config.HOST
 		broker_port = Config.PORT
 		username = Config.USERNAME
 		password = Config.PASSWORD
 
-		initialize()
+		initialise()
 
 
 # Called every frame. 'delta' is the elapsed time since the previous frame.

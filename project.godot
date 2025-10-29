@@ -21,9 +21,9 @@ config/icon="res://icon.png"
 
 [autoload]
 
-GDPaho="*res://addons/GDPaho/GDPahoUtils.gd"
 Config="*res://src/core/config.gd"
 Broker="*res://src/core/broker.gd"
+GDPahoUtils="*res://addons/GDPaho/GDPahoUtils.gd"
 
 [debug]
 
