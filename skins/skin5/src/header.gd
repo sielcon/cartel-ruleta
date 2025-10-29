@@ -24,9 +24,9 @@ var chip_textures = [
 	preload("res://assets/sprites/chips/denom_mon_rve.png"),
 ]
 
-@export var chip_color: ChipColor: set = set_chip_color
-@export var chip_value : set = set_chip_value
-@export var mesa_id : set = set_mesa_id
+@export var chip_color : ChipColor: set = set_chip_color
+@export var chip_value : int : set = set_chip_value
+@export var mesa_id : int : set = set_mesa_id
 
 @onready var paytable1_size = Config.CHIP_VALUES.size()
 @onready var paytable2_size = Config.CHIP_VALUES_2.size()
@@ -34,8 +34,6 @@ var chip_textures = [
 
 # Called when the node enters the scene tree for the first time.
 func _ready():
-#	Broker.connect("data_updated", self, "_on_broker_data_updated")
-
 	if not Engine.is_editor_hint():
 		_on_broker_data_updated()
 
@@ -105,8 +103,7 @@ func set_mesa_id(v):
 
 	if has_node("HBoxContainer/VBoxContainer/Control/TextureRect/HBoxContainer"):
 		for i in range(str_mesa_id.length()):
-			$HBoxContainer/VBoxContainer/Control/TextureRect/HBoxContainer\
-				super.get_node("Label%d" % (i + 1)).text = str_mesa_id.substr(i, 1)
+			$HBoxContainer/VBoxContainer/Control/TextureRect/HBoxContainer.get_node("Label%d" % (i + 1)).text = str_mesa_id.substr(i, 1)
 
 
 func set_chip_value(v):

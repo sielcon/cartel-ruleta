@@ -1,11 +1,11 @@
 extends Control
 
 
+@export_file("*.tscn") var main_scene
 @export var skip_splash := false
 
 
-var ril: ResourceLoader
-var main_scene: PackedScene
+var main_packed_scene : PackedScene
 
 
 # Called when the node enters the scene tree for the first time.
@@ -13,21 +13,19 @@ func _ready():
 	if not OS.is_debug_build():
 		skip_splash = false
 
-	ril = ResourceLoader.load_threaded_request("res://main.tscn")
+	ResourceLoader.load_threaded_request(main_scene)
 	$VideoStreamPlayer.visible = false
 
 
 # Called every frame. 'delta' is the elapsed time since the previous frame.
 func _process(_delta):
-	if is_instance_valid(ril):
-		var err = ril.poll()
-		set_process(err == OK)
-		if err == ERR_FILE_EOF:
-			main_scene = ril.get_resource()
+	var status = ResourceLoader.load_threaded_get_status(main_scene)
+	set_process(status == ResourceLoader.THREAD_LOAD_IN_PROGRESS)
+	if status == ResourceLoader.THREAD_LOAD_LOADED:
+		main_packed_scene = ResourceLoader.load_threaded_get(main_scene)
 
-			if skip_splash:
-				# warning-ignore: RETURN_VALUE_DISCARDED
-				get_tree().change_scene_to_packed(main_scene)
+		if skip_splash:
+			get_tree().change_scene_to_packed(main_packed_scene)
 
 
 
@@ -41,9 +39,7 @@ func _on_Timer_timeout():
 
 
 func _on_VideoPlayer_finished():
-	if is_instance_valid(main_scene):
-		# warning-ignore: RETURN_VALUE_DISCARDED
-		ril.wait()
+	if is_instance_valid(main_packed_scene):
+		main_packed_scene = ResourceLoader.load_threaded_get(ResourceUID.uid_to_path(main_scene))
 
-	# warning-ignore: RETURN_VALUE_DISCARDED
-	get_tree().change_scene_to_packed(main_scene)
+	get_tree().change_scene_to_packed(main_packed_scene)

@@ -4,7 +4,7 @@ extends VBoxContainer
 
 @export var numbers: SpriteFrames: set = set_numbers
 @export var history: PackedStringArray: set = set_history
-@export var number_nodes # (Array, NodePath)
+@export var number_nodes : Array[Texture2D] # (Array, Texture2D)
 
 
 # Called when the node enters the scene tree for the first time.
@@ -35,5 +35,5 @@ func set_history(v):
 		for i in range(number_nodes_size):
 			var h = history[i]
 			var number_index = 0 if h == "37" else int(min(numbers.get_frame_count(anim_name), max(1, int(h) + 1)))
-			get_node(number_nodes[i]).visible = not h.is_empty()
-			get_node(number_nodes[i]).texture = numbers.get_frame(anim_name, number_index)
+			number_nodes[i].visible = not h.is_empty()
+			number_nodes[i].texture = numbers.get_frame(anim_name, number_index)

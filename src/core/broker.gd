@@ -80,10 +80,9 @@ func _healthcheck_timeout():
 	publish("sts/%s/c/%s/alive" % [Config.APP_ID, Config.APP_CLIENT_ID], \
 		JSON.stringify({
 			"status": "OK",
-			"ts": OS.get_system_time_msecs(),
+			"ts": Time.get_ticks_msec(),
 		}))
 
 
 func sort_array_by_value(a, b):
 	return a[1] < b[1]
-

@@ -8,9 +8,10 @@ enum BoardType {
 	FRANCES_0,
 }
 
-@export var board_type: BoardType: set = set_board_type
-@export var winner: String: set = set_winner
-@export var board_textures : set = set_board_textures
+@export var board_type : BoardType: set = set_board_type
+@export var winner : String: set = set_winner
+@export var board_textures : Array[Texture2D] : set = set_board_textures
+
 
 var numbers := [
 	# AMERICANO_00

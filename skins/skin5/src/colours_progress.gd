@@ -2,15 +2,15 @@
 extends AspectRatioContainer
 
 
-@export var red_value : set = set_red_value
-@export var green_value : set = set_green_value
-@export var black_value : set = set_black_value
-@export var max_angle : set = set_max_angle
-@export var ease_curve = 1.0: set = set_ease_curve
+@export var red_value : float : set = set_red_value
+@export var green_value : float : set = set_green_value
+@export var black_value : float : set = set_black_value
+@export var max_angle = 360 : set = set_max_angle
+@export var ease_curve = 1.0 : set = set_ease_curve
 
-@export var tween_duration # (float, 0, 120)
-@export var tween_delay # (float, 0, 120)
-@export var tween_values: bool: set = _tween_values
+@export_range(0, 120) var tween_duration
+@export_range(0, 120) var tween_delay
+@export var tween_values : bool : set = _tween_values
 
 
 var red_numbers = [2,4,6,8,10,13,15,17,19,20,22,24,26,28,31,33,35]
@@ -18,27 +18,11 @@ var red_numbers = [2,4,6,8,10,13,15,17,19,20,22,24,26,28,31,33,35]
 
 # Called when the node enters the scene tree for the first time.
 func _ready():
-	minimum_size_changed()
+	update_minimum_size()
 	if not Engine.is_editor_hint():
 		set_red_value(  Broker.data["historicalStatistics"]["red"])
 		set_green_value(Broker.data["historicalStatistics"]["green"])
 		set_black_value(Broker.data["historicalStatistics"]["black"])
-#		var r_value := 0.0
-#		var g_value := 0.0
-#		var b_value := 0.0
-#		var t_value := 0.0
-#		for i in range(Broker.data["statistics"].size()):
-#			if i in [0, 37]: # 0 or 00
-#				g_value += Broker.data["statistics"][i][1]
-#			elif i in red_numbers:
-#				r_value += Broker.data["statistics"][i][1]
-#			else:
-#				b_value += Broker.data["statistics"][i][1]
-#			t_value += Broker.data["statistics"][i][1]
-#
-#		set_red_value(  round(r_value / t_value * 100))
-#		set_green_value(round(g_value / t_value * 100))
-#		set_black_value(round(b_value / t_value * 100))
 
 
 func set_red_value(v: int):

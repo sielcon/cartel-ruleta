@@ -97,7 +97,7 @@ func populate_needles(needle, values):
 
 	for number in values:
 		if str(number) in numbers[board_type]:
-			var needle_instance = needle.duplicate(DUPLICATE_USE_INSTANCING)
+			var needle_instance = needle.duplicate(DUPLICATE_USE_INSTANTIATION)
 			var number_position = numbers[board_type].find(str(number))
 			var number_space = 360.0 / numbers[board_type].size()
 			needle_instance.set_rotation(deg_to_rad(number_position * number_space))

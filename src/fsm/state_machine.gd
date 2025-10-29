@@ -79,8 +79,7 @@ func _ready():
 		ProjectSettings.set("debug/settings/stdout/print_fps", cmdline_args.has("print_fps"))
 
 		if cmdline_args.has("clear_cache"):
-			var d := DirAccess.new()
-			d.remove(Config.CACHE_FILE)
+			DirAccess.remove_absolute(Config.CACHE_FILE)
 			Config.paytable_index = -1
 			Config.paytable_index_2 = 0
 
@@ -93,7 +92,7 @@ func _ready():
 
 				# Auto-enter first state of the selected skin
 				if cmdline_args.has("skin"):
-					skin = int(cmdline_args.get("skin", 0))
+					skin = int(cmdline_args.get("skin", 0)) as UISkin
 					if states[skin].size() > 0:
 						next = 0
 						load_next_scene()
@@ -103,8 +102,7 @@ func _ready():
 		var image = Image.new()
 		image.load(Config.logos["screen"])
 
-		var logo = ImageTexture.new()
-		logo.create_from_image(image)
+		var logo = ImageTexture.create_from_image(image)
 		$Overlay/ClosedTable/TextureRect.texture = logo
 		$Overlay/ClosedTable/TextureRect.visible = true
 
@@ -127,7 +125,7 @@ func load_next_scene():
 
 	match typeof(states[skin][next]):
 		TYPE_STRING:
-			$LoadingSpinner.raise()
+			$LoadingSpinner.move_to_front()
 			thread = Thread.new()
 			if thread.start(Callable(self, "scene_load").bind(states[skin][next])) != OK:
 				printerr("cant create thread")
@@ -137,16 +135,17 @@ func load_next_scene():
 
 
 func scene_load(path):
-	var ril = ResourceLoader.load_threaded_request(path)
-	while true:
-		var err = ril.poll()
-		if err == ERR_FILE_EOF:
-			next_scene = ril.get_resource()
-			break
-		elif err != OK:
-			printerr("error loading ", path)
-			break
-	call_deferred("enter_state")
+	if ResourceLoader.load_threaded_request(path) == OK:
+		while true:
+			var err = ResourceLoader.load_threaded_get_status(path)
+			if err == ResourceLoader.THREAD_LOAD_LOADED:
+				next_scene = ResourceLoader.load_threaded_get(path)
+				break
+			elif err != ResourceLoader.THREAD_LOAD_IN_PROGRESS:
+				printerr("error loading ", path)
+				break
+
+		call_deferred("enter_state")
 
 
 func enter_state():
@@ -157,10 +156,10 @@ func enter_state():
 	current = next_scene.instantiate()
 	add_child(current)
 	if is_instance_valid(old):
-		old.raise()
+		old.move_to_front()
 
 	# Always have this node on top
-	$Overlay.raise()
+	$Overlay.move_to_front()
 
 	# Transition new and old screens simultaneusly
 	is_transitioning = true
@@ -288,4 +287,4 @@ func _on_broker_data_updated():
 
 
 func _on_child_entered_tree(_node):
-	$Services.call_deferred("raise")
+	$Services.call_deferred("move_to_front")

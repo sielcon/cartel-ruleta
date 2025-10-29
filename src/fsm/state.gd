@@ -1,11 +1,10 @@
 @tool
 extends Control
 
-
-# warning-ignore: UNUSED_SIGNAL
+@warning_ignore_start("unused_signal")
 signal entered
-# warning-ignore: UNUSED_SIGNAL
 signal exited
+@warning_ignore_restore("unused_signal")
 
 
 @export var transition_in: bool: set = _transition_in

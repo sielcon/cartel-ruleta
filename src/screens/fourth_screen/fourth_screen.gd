@@ -9,8 +9,7 @@ func _ready():
 			var image = Image.new()
 			image.load(Config.logos["header_big"])
 
-			var logo = ImageTexture.new()
-			logo.create_from_image(image)
+			var logo = ImageTexture.create_from_image(image)
 			$Header/HBoxContainer/Logo.texture = logo
 
 

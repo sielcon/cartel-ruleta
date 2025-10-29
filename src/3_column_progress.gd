@@ -1,16 +1,16 @@
 @tool
 extends VBoxContainer
 
-@export var first_value : set = set_first_value
-@export var second_value : set = set_second_value
-@export var third_value : set = set_third_value
+@export var first_value : float : set = set_first_value
+@export var second_value : float : set = set_second_value
+@export var third_value : float : set = set_third_value
 
 @export var first_column: NodePath
 @export var second_column: NodePath
 @export var third_column: NodePath
 
-@export var tween_duration # (float, 0, 120)
-@export var tween_delay # (float, 0, 120)
+@export_range(0, 120) var tween_duration
+@export_range(0, 120) var tween_delay
 @export var tween_values: bool: set = _tween_values
 
 @export var ease_curve = 1.0: set = set_ease_curve

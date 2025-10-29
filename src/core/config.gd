@@ -49,9 +49,9 @@ func _ready():
 	load_cache()
 
 	var config := ConfigFile.new()
-	var file := FileAccess.new()
 	if not FileAccess.file_exists(ENV_FILE):
-		if file.open(ENV_FILE, File.WRITE) != OK:
+		var file = FileAccess.open(ENV_FILE, FileAccess.WRITE)
+		if FileAccess.get_open_error() != OK:
 			printerr("Unable to create super.env file.")
 #			return
 
@@ -98,7 +98,7 @@ func get_video_for(screen_id: int) -> PackedStringArray:
 		for _i in range(number_of_videos[screen_id]):
 			var idx = randi() % possible_videos.size()
 			v.push_back(dir.plus_file(possible_videos[idx]))
-			possible_videos.remove(idx)
+			possible_videos.remove_at(idx)
 	else:
 		match screen_id:
 			2:
@@ -134,19 +134,20 @@ func format_price(value: int) -> String:
 
 
 func load_cache():
-	var file := File.new()
-	if file.file_exists(CACHE_FILE):
-		if file.open(CACHE_FILE, File.READ) == OK:
+	if FileAccess.file_exists(CACHE_FILE):
+		var file := FileAccess.open(CACHE_FILE, FileAccess.READ)
+		if FileAccess.get_open_error() == OK:
 			paytable_index = file.get_var(0)
 			paytable_index_2 = file.get_var(0)
 			file.close()
 
 func save_cache():
-	var file := File.new()
-	if file.open(CACHE_FILE, File.WRITE) == OK:
-		file.store_var(paytable_index)
-		file.store_var(paytable_index_2)
-		file.close()
+	if FileAccess.file_exists(CACHE_FILE):
+		var file := FileAccess.open(CACHE_FILE, FileAccess.WRITE)
+		if FileAccess.get_open_error() == OK:
+			file.store_var(paytable_index)
+			file.store_var(paytable_index_2)
+			file.close()
 
 func set_paytable_index(v):
 	paytable_index = v

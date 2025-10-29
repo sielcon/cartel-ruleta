@@ -25,8 +25,8 @@ var chip_textures = [
 ]
 
 @export var chip_color: ChipColor: set = set_chip_color
-@export var chip_value : set = set_chip_value
-@export var mesa_id : set = set_mesa_id
+@export var chip_value : int : set = set_chip_value
+@export var mesa_id : int : set = set_mesa_id
 
 @onready var paytable1_size = Config.CHIP_VALUES.size()
 @onready var paytable2_size = Config.CHIP_VALUES_2.size()
@@ -43,8 +43,7 @@ func _ready():
 			var image = Image.new()
 			image.load(Config.logos["header_small"])
 
-			var logo = ImageTexture.new()
-			logo.create_from_image(image)
+			var logo = ImageTexture.create_from_image(image)
 			$HBoxContainer/Logo.texture = logo
 
 		if has_node("HBoxContainer/ChipContainer/Chip"):
