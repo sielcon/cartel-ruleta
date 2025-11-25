@@ -56,10 +56,9 @@ func _on_PahoClient_received(topic, payload):
 		return
 
 	var test_json_conv = JSON.new()
-	test_json_conv.parse(payload)
-	var json = test_json_conv.get_data()
-	if json.error == OK:
-		_mqtt_data.push_back({topic: json.result})
+	if test_json_conv.parse(payload) == OK:
+		var json = test_json_conv.get_data()
+		_mqtt_data.push_back({topic: json})
 
 
 func _on_PahoClient_connected(_reason_code):

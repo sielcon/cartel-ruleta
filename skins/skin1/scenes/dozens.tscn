@@ -1,220 +1,204 @@
-[gd_scene load_steps=16 format=2]
+[gd_scene load_steps=16 format=3 uid="uid://cdtirbe7mvqj2"]
 
-[ext_resource path="res://src/autoresize_font.gd" type="Script" id=1]
-[ext_resource path="res://assets/sprites/skin1/right_bottom_celeste.png" type="Texture2D" id=2]
-[ext_resource path="res://assets/fonts/bitmap/skin1/MyriadPro-BoldSemiCn_105/MyriadPro-BoldSemiCn_105.fnt" type="FontFile" id=3]
-[ext_resource path="res://assets/sprites/skin1/left_bottom_celeste.png" type="Texture2D" id=4]
-[ext_resource path="res://assets/sprites/skin1/center_top_celeste.png" type="Texture2D" id=5]
-[ext_resource path="res://assets/sprites/skin1/center_center_celeste.png" type="Texture2D" id=6]
-[ext_resource path="res://assets/fonts/bitmap/skin1/myriad_135 titulos grandes/myriad_135.fnt" type="FontFile" id=7]
-[ext_resource path="res://assets/fonts/bitmap/skin1/MyriadPro-BoldSemiCn_125/MyriadPro-BoldSemiCn_125.fnt" type="FontFile" id=8]
-[ext_resource path="res://assets/fonts/bitmap/skin1/MyriadPro-BoldSemiCn_115/MyriadPro-BoldSemiCn_115.fnt" type="FontFile" id=9]
-[ext_resource path="res://assets/sprites/skin1/center_bottom_celeste.png" type="Texture2D" id=10]
-[ext_resource path="res://assets/fonts/vector/myriadpro/MyriadPro-BoldCond.otf" type="FontFile" id=11]
-[ext_resource path="res://src/dozens.gd" type="Script" id=12]
+[ext_resource type="Script" uid="uid://c3j6775lii7hf" path="res://src/autoresize_font.gd" id="1"]
+[ext_resource type="Texture2D" uid="uid://2nnmw4bmg0c3" path="res://assets/sprites/skin1/right_bottom_celeste.png" id="2"]
+[ext_resource type="FontFile" uid="uid://dyoow5xosboux" path="res://assets/fonts/bitmap/skin1/MyriadPro-BoldSemiCn_105/MyriadPro-BoldSemiCn_105.fnt" id="3"]
+[ext_resource type="Texture2D" uid="uid://c2b2n45ae77vh" path="res://assets/sprites/skin1/left_bottom_celeste.png" id="4"]
+[ext_resource type="Texture2D" uid="uid://cx4jpcdi8gagc" path="res://assets/sprites/skin1/center_top_celeste.png" id="5"]
+[ext_resource type="Texture2D" uid="uid://d1730n2xdrfb6" path="res://assets/sprites/skin1/center_center_celeste.png" id="6"]
+[ext_resource type="FontFile" uid="uid://d367ty8u5m40" path="res://assets/fonts/bitmap/skin1/myriad_135 titulos grandes/myriad_135.fnt" id="7"]
+[ext_resource type="FontFile" uid="uid://dbpoeciafrga4" path="res://assets/fonts/bitmap/skin1/MyriadPro-BoldSemiCn_125/MyriadPro-BoldSemiCn_125.fnt" id="8"]
+[ext_resource type="FontFile" uid="uid://dmh31ld04oa8m" path="res://assets/fonts/bitmap/skin1/MyriadPro-BoldSemiCn_115/MyriadPro-BoldSemiCn_115.fnt" id="9"]
+[ext_resource type="Texture2D" uid="uid://c4ijrp7jxpnk5" path="res://assets/sprites/skin1/center_bottom_celeste.png" id="10"]
+[ext_resource type="FontFile" uid="uid://ckc1yajw3cqvw" path="res://assets/fonts/vector/myriadpro/MyriadPro-BoldCond.otf" id="11"]
+[ext_resource type="Script" uid="uid://b6gi5kye2mfkl" path="res://src/dozens.gd" id="12"]
 
-[sub_resource type="FontFile" id=1]
-size = 96
-use_filter = true
-font_data = ExtResource( 11 )
+[sub_resource type="FontFile" id="1"]
+fallbacks = Array[Font]([ExtResource("11")])
+cache/0/16/0/ascent = 0.0
+cache/0/16/0/descent = 0.0
+cache/0/16/0/underline_position = 0.0
+cache/0/16/0/underline_thickness = 0.0
+cache/0/16/0/scale = 1.0
 
-[sub_resource type="FontFile" id=3]
-size = 56
-use_filter = true
-font_data = ExtResource( 11 )
+[sub_resource type="FontFile" id="3"]
+fallbacks = Array[Font]([ExtResource("11")])
+cache/0/16/0/ascent = 0.0
+cache/0/16/0/descent = 0.0
+cache/0/16/0/underline_position = 0.0
+cache/0/16/0/underline_thickness = 0.0
+cache/0/16/0/scale = 1.0
 
-[sub_resource type="FontFile" id=4]
-size = 56
-use_filter = true
-font_data = ExtResource( 11 )
+[sub_resource type="FontFile" id="4"]
+fallbacks = Array[Font]([ExtResource("11")])
+cache/0/16/0/ascent = 0.0
+cache/0/16/0/descent = 0.0
+cache/0/16/0/underline_position = 0.0
+cache/0/16/0/underline_thickness = 0.0
+cache/0/16/0/scale = 1.0
 
 [node name="Docenas" type="VBoxContainer"]
+anchors_preset = 15
 anchor_right = 1.0
 anchor_bottom = 1.0
 size_flags_horizontal = 3
 size_flags_vertical = 3
 size_flags_stretch_ratio = 2.0
-script = ExtResource( 12 )
+script = ExtResource("12")
 first_column = NodePath("ColumnsProgressCeleste/LeftColumn")
 second_column = NodePath("ColumnsProgressCeleste/CenterColumn")
 third_column = NodePath("ColumnsProgressCeleste/RightColumn")
 ease_curve = 1.1
 
 [node name="Dozens" type="Label" parent="."]
-offset_right = 1080.0
-offset_bottom = 135.0
+layout_mode = 2
 size_flags_vertical = 1
-theme_override_fonts/font = ExtResource( 7 )
+theme_override_fonts/font = ExtResource("7")
 text = "dozens"
-align = 1
-valign = 1
-autowrap = true
+horizontal_alignment = 1
+vertical_alignment = 1
 uppercase = true
-script = ExtResource( 1 )
-fonts = [ ExtResource( 7 ), ExtResource( 8 ), ExtResource( 9 ), ExtResource( 3 ) ]
+script = ExtResource("1")
+fonts = [ExtResource("7"), ExtResource("8"), ExtResource("9"), ExtResource("3")]
 
 [node name="ColumnsProgressCeleste" type="HBoxContainer" parent="."]
-offset_top = 139.0
-offset_right = 1080.0
-offset_bottom = 2580.0
+layout_mode = 2
 size_flags_vertical = 3
 
 [node name="LeftColumn" type="VBoxContainer" parent="ColumnsProgressCeleste"]
-offset_right = 357.0
-offset_bottom = 2441.0
+layout_mode = 2
 size_flags_horizontal = 3
 theme_override_constants/separation = 0
 
 [node name="Control" type="Control" parent="ColumnsProgressCeleste/LeftColumn"]
-offset_right = 357.0
-offset_bottom = 2234.0
+layout_mode = 2
 size_flags_horizontal = 3
 size_flags_vertical = 11
 
 [node name="Top" type="NinePatchRect" parent="ColumnsProgressCeleste/LeftColumn"]
-offset_top = 2234.0
-offset_right = 357.0
-offset_bottom = 2253.0
-custom_minimum_size = Vector2( 182, 19 )
-texture = ExtResource( 5 )
+custom_minimum_size = Vector2(182, 19)
+layout_mode = 2
+texture = ExtResource("5")
 
 [node name="Center" type="NinePatchRect" parent="ColumnsProgressCeleste/LeftColumn"]
-offset_top = 2253.0
-offset_right = 357.0
-offset_bottom = 2353.0
-custom_minimum_size = Vector2( 182, 100 )
+custom_minimum_size = Vector2(182, 100)
+layout_mode = 2
 size_flags_vertical = 3
 size_flags_stretch_ratio = 0.0
-texture = ExtResource( 6 )
+texture = ExtResource("6")
 
 [node name="Label" type="Label" parent="ColumnsProgressCeleste/LeftColumn/Center"]
+layout_mode = 0
 anchor_right = 1.0
 anchor_bottom = 1.0
-theme_override_fonts/font = SubResource( 1 )
+theme_override_fonts/font = SubResource("1")
 text = "0%"
-align = 1
-valign = 1
+horizontal_alignment = 1
+vertical_alignment = 1
 
 [node name="Bottom" type="TextureRect" parent="ColumnsProgressCeleste/LeftColumn"]
-offset_top = 2353.0
-offset_right = 357.0
-offset_bottom = 2441.0
-custom_minimum_size = Vector2( 182, 88 )
-texture = ExtResource( 4 )
-expand = true
+custom_minimum_size = Vector2(182, 88)
+layout_mode = 2
+texture = ExtResource("4")
+expand_mode = 1
 
 [node name="Label" type="Label" parent="ColumnsProgressCeleste/LeftColumn/Bottom"]
+layout_mode = 0
 anchor_right = 1.0
 anchor_bottom = 1.0
-theme_override_fonts/font = SubResource( 3 )
+theme_override_fonts/font = SubResource("3")
 text = "1º"
-align = 1
-valign = 1
+horizontal_alignment = 1
+vertical_alignment = 1
 
 [node name="CenterColumn" type="VBoxContainer" parent="ColumnsProgressCeleste"]
-offset_left = 361.0
-offset_right = 718.0
-offset_bottom = 2441.0
+layout_mode = 2
 size_flags_horizontal = 3
 theme_override_constants/separation = 0
 
 [node name="Control" type="Control" parent="ColumnsProgressCeleste/CenterColumn"]
-offset_right = 357.0
-offset_bottom = 2234.0
+layout_mode = 2
 size_flags_horizontal = 3
 size_flags_vertical = 11
 
 [node name="Top" type="NinePatchRect" parent="ColumnsProgressCeleste/CenterColumn"]
-offset_top = 2234.0
-offset_right = 357.0
-offset_bottom = 2253.0
-custom_minimum_size = Vector2( 182, 19 )
-texture = ExtResource( 5 )
+custom_minimum_size = Vector2(182, 19)
+layout_mode = 2
+texture = ExtResource("5")
 
 [node name="Center" type="NinePatchRect" parent="ColumnsProgressCeleste/CenterColumn"]
-offset_top = 2253.0
-offset_right = 357.0
-offset_bottom = 2353.0
-custom_minimum_size = Vector2( 182, 100 )
+custom_minimum_size = Vector2(182, 100)
+layout_mode = 2
 size_flags_vertical = 3
 size_flags_stretch_ratio = 0.0
-texture = ExtResource( 6 )
+texture = ExtResource("6")
 
 [node name="Label" type="Label" parent="ColumnsProgressCeleste/CenterColumn/Center"]
+layout_mode = 0
 anchor_right = 1.0
 anchor_bottom = 1.0
-theme_override_fonts/font = SubResource( 1 )
+theme_override_fonts/font = SubResource("1")
 text = "0%"
-align = 1
-valign = 1
+horizontal_alignment = 1
+vertical_alignment = 1
 
 [node name="Bottom" type="TextureRect" parent="ColumnsProgressCeleste/CenterColumn"]
-offset_top = 2353.0
-offset_right = 357.0
-offset_bottom = 2441.0
-custom_minimum_size = Vector2( 182, 88 )
-texture = ExtResource( 10 )
-expand = true
+custom_minimum_size = Vector2(182, 88)
+layout_mode = 2
+texture = ExtResource("10")
+expand_mode = 1
 
 [node name="Label" type="Label" parent="ColumnsProgressCeleste/CenterColumn/Bottom"]
+layout_mode = 0
 anchor_right = 1.0
 anchor_bottom = 1.0
-theme_override_fonts/font = SubResource( 3 )
+theme_override_fonts/font = SubResource("3")
 text = "2º"
-align = 1
-valign = 1
+horizontal_alignment = 1
+vertical_alignment = 1
 
 [node name="RightColumn" type="VBoxContainer" parent="ColumnsProgressCeleste"]
-offset_left = 722.0
-offset_right = 1080.0
-offset_bottom = 2441.0
+layout_mode = 2
 size_flags_horizontal = 3
 theme_override_constants/separation = 0
 
 [node name="Control" type="Control" parent="ColumnsProgressCeleste/RightColumn"]
-offset_right = 358.0
-offset_bottom = 2234.0
+layout_mode = 2
 size_flags_horizontal = 3
 size_flags_vertical = 11
 
 [node name="Top" type="NinePatchRect" parent="ColumnsProgressCeleste/RightColumn"]
-offset_top = 2234.0
-offset_right = 358.0
-offset_bottom = 2253.0
-custom_minimum_size = Vector2( 182, 19 )
-texture = ExtResource( 5 )
+custom_minimum_size = Vector2(182, 19)
+layout_mode = 2
+texture = ExtResource("5")
 
 [node name="Center" type="NinePatchRect" parent="ColumnsProgressCeleste/RightColumn"]
-offset_top = 2253.0
-offset_right = 358.0
-offset_bottom = 2353.0
-custom_minimum_size = Vector2( 182, 100 )
+custom_minimum_size = Vector2(182, 100)
+layout_mode = 2
 size_flags_vertical = 3
 size_flags_stretch_ratio = 0.0
-texture = ExtResource( 6 )
+texture = ExtResource("6")
 
 [node name="Label" type="Label" parent="ColumnsProgressCeleste/RightColumn/Center"]
+layout_mode = 0
 anchor_right = 1.0
 anchor_bottom = 1.0
-theme_override_fonts/font = SubResource( 1 )
+theme_override_fonts/font = SubResource("1")
 text = "0%"
-align = 1
-valign = 1
+horizontal_alignment = 1
+vertical_alignment = 1
 
 [node name="Bottom" type="TextureRect" parent="ColumnsProgressCeleste/RightColumn"]
-offset_top = 2353.0
-offset_right = 358.0
-offset_bottom = 2441.0
-custom_minimum_size = Vector2( 182, 88 )
-texture = ExtResource( 2 )
-expand = true
+custom_minimum_size = Vector2(182, 88)
+layout_mode = 2
+texture = ExtResource("2")
+expand_mode = 1
 
 [node name="Label" type="Label" parent="ColumnsProgressCeleste/RightColumn/Bottom"]
+layout_mode = 0
 anchor_right = 1.0
 anchor_bottom = 1.0
-theme_override_fonts/font = SubResource( 4 )
+theme_override_fonts/font = SubResource("4")
 text = "3º"
-align = 1
-valign = 1
-
-[node name="Tween" type="Tween" parent="."]
+horizontal_alignment = 1
+vertical_alignment = 1

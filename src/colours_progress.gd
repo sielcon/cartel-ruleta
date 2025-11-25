@@ -4,12 +4,12 @@ extends VBoxContainer
 
 @export var min_value = 1 # (int, 0, 100)
 
-@export var red_value : set = set_red_value
-@export var green_value : set = set_green_value
-@export var black_value : set = set_black_value
+@export var red_value := 0 : set = set_red_value
+@export var green_value := 0 : set = set_green_value
+@export var black_value := 0 : set = set_black_value
 
-@export var tween_duration # (float, 0, 120)
-@export var tween_delay # (float, 0, 120)
+@export_range(0, 120) var tween_duration
+@export_range(0, 120) var tween_delay
 @export var tween_values: bool: set = _tween_values
 
 @export var ease_curve = 1.0: set = set_ease_curve
@@ -58,20 +58,20 @@ func set_red_value(v: int):
 	red_value = v
 	if has_node("ColoursProgress/Red"):
 		$ColoursProgress/Red.size_flags_stretch_ratio = max(ease(v / 100.0, ease_curve), min_value / 100.0)
-		$ColoursProgress/Red/RedCenter/Label.text = String(v) + "%"
+		$ColoursProgress/Red/RedCenter/Label.text = str(v) + "%"
 
 
 func set_green_value(v: int):
 	green_value = v
 	if has_node("ColoursProgress/Green"):
-		$ColoursProgress/Green/Label.text = String(v) + "%"
+		$ColoursProgress/Green/Label.text = str(v) + "%"
 
 
 func set_black_value(v: int):
 	black_value = v
 	if has_node("ColoursProgress/Black"):
 		$ColoursProgress/Black.size_flags_stretch_ratio = max(ease(v / 100.0, ease_curve), min_value / 100.0)
-		$ColoursProgress/Black/BlackCenter/Label.text = String(v) + "%"
+		$ColoursProgress/Black/BlackCenter/Label.text = str(v) + "%"
 
 
 func _tween_values(_v):

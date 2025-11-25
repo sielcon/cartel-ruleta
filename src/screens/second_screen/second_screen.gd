@@ -36,9 +36,9 @@ func _transition_in(_v):
 	if not Engine.is_editor_hint():
 		if get_tree().current_scene.get_meta("demo_mode", false):
 			$Message.text = "Modo de prueba"
-			$Message.percent_visible = 1
+			$Message.visible_ratio = 1
 		else:
-			$Message.percent_visible = 1 if Broker.data["table_state"] == 1 else 0
+			$Message.visible_ratio = 1 if Broker.data["table_state"] == 1 else 0
 
 	$AnimationPlayer.play("in")
 	await $AnimationPlayer.animation_finished

@@ -2,7 +2,7 @@
 extends Label
 
 
-@export var fonts : set = set_fonts
+@export var fonts := [Font] : set = set_fonts
 
 
 func _ready():
@@ -25,6 +25,6 @@ func update_size():
 		for f in fonts:
 			add_theme_font_override("font", f)
 			if size.y >= f.get_height() \
-				and f.get_wordwrap_string_size(text, size.x).y <= f.get_height() \
+				and f.get_multiline_string_size(text, size.x).y <= f.get_height() \
 				and get_line_count() == 1:
 					break

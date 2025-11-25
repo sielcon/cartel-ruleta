@@ -120,14 +120,14 @@ func _input(event):
 
 func load_next_scene():
 #	scene_load(states[skin][next])
-	if thread and thread.is_active():
+	if thread and thread.is_started():
 		thread.wait_to_finish()
 
 	match typeof(states[skin][next]):
 		TYPE_STRING:
 			$LoadingSpinner.move_to_front()
 			thread = Thread.new()
-			if thread.start(Callable(self, "scene_load").bind(states[skin][next])) != OK:
+			if thread.start(scene_load.bind(states[skin][next])) != OK:
 				printerr("cant create thread")
 		TYPE_OBJECT:
 			next_scene = states[skin][next]
@@ -150,13 +150,14 @@ func scene_load(path):
 
 func enter_state():
 	# Always wait for threads to finish, this is required on Windows.
-	if thread and thread.is_active():
+	if thread and thread.is_alive():
 		thread.wait_to_finish()
 
-	current = next_scene.instantiate()
-	add_child(current)
-	if is_instance_valid(old):
-		old.move_to_front()
+	if next_scene.can_instantiate():
+		current = next_scene.instantiate()
+		add_child(current)
+		if is_instance_valid(old):
+			old.move_to_front()
 
 	# Always have this node on top
 	$Overlay.move_to_front()
@@ -269,7 +270,7 @@ func _on_broker_data_updated():
 				show_overlay = true
 
 		if not is_instance_valid(current):
-			if thread == null or not thread.is_active():
+			if thread == null or not thread.is_alive():
 				next = 0
 				load_next_scene()
 

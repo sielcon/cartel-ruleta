@@ -2,9 +2,9 @@
 extends HBoxContainer
 
 
-@export var chip_value : set = set_chip_value
-@export var max_bet : set = set_max_bet
-@export var min_bet : set = set_min_bet
+@export var chip_value := 0 : set = set_chip_value
+@export var max_bet := 0 : set = set_max_bet
+@export var min_bet := 0 : set = set_min_bet
 
 
 # Called when the node enters the scene tree for the first time.
@@ -48,10 +48,10 @@ func set_chip_value(v):
 func set_max_bet(v):
 	max_bet = v
 	if has_node("VBoxContainer/Max/Value"):
-		$VBoxContainer/Max/Value.text = String(v)
+		$VBoxContainer/Max/Value.text = str(v)
 
 
 func set_min_bet(v):
 	min_bet = v
 	if has_node("VBoxContainer/Min/Value"):
-		$VBoxContainer/Min/Value.text = String(v)
+		$VBoxContainer/Min/Value.text = str(v)

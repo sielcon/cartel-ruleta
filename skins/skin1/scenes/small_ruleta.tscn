@@ -1,50 +1,57 @@
-[gd_scene load_steps=6 format=2]
+[gd_scene load_steps=6 format=3 uid="uid://6sg26j0mwney"]
 
-[ext_resource path="res://assets/sprites/ruleta/skin1_cilest_fdo.png" type="Texture2D" id=1]
-[ext_resource path="res://assets/sprites/ruleta/skin1_cilest_00_americano.png" type="Texture2D" id=2]
-[ext_resource path="res://assets/sprites/ruleta/skin1_cilest_cold.png" type="Texture2D" id=3]
-[ext_resource path="res://assets/sprites/ruleta/skin1_cilest_hot.png" type="Texture2D" id=4]
-[ext_resource path="res://src/ruletas/small_ruleta.gd" type="Script" id=5]
+[ext_resource type="Texture2D" uid="uid://i6qiirgvyyb0" path="res://assets/sprites/ruleta/skin1_cilest_fdo.png" id="1"]
+[ext_resource type="Texture2D" uid="uid://bvhggjxxa74h" path="res://assets/sprites/ruleta/skin1_cilest_00_americano.png" id="2"]
+[ext_resource type="Texture2D" uid="uid://tugfjyndjrl1" path="res://assets/sprites/ruleta/skin1_cilest_cold.png" id="3"]
+[ext_resource type="Texture2D" uid="uid://pyondy4d78ef" path="res://assets/sprites/ruleta/skin1_cilest_hot.png" id="4"]
+[ext_resource type="Script" uid="uid://ugq8nsvakidq" path="res://src/ruletas/small_ruleta.gd" id="5"]
 
 [node name="Ruleta" type="Control"]
+layout_mode = 3
+anchors_preset = 15
 anchor_right = 1.0
 anchor_bottom = 1.0
-script = ExtResource( 5 )
+script = ExtResource("5")
 
 [node name="Base" type="TextureRect" parent="."]
+layout_mode = 0
 anchor_right = 1.0
 anchor_bottom = 1.0
-texture = ExtResource( 1 )
-expand = true
+texture = ExtResource("1")
+expand_mode = 1
 stretch_mode = 6
 
 [node name="HotNeedle" type="TextureRect" parent="."]
 visible = false
+layout_mode = 0
 anchor_right = 1.0
 anchor_bottom = 1.0
 rotation = 360.0
-pivot_offset = Vector2( 540, 1290 )
-texture = ExtResource( 4 )
-expand = true
+pivot_offset = Vector2(540, 1290)
+texture = ExtResource("4")
+expand_mode = 1
 stretch_mode = 6
 
 [node name="ColdNeedle" type="TextureRect" parent="."]
 visible = false
+layout_mode = 0
 anchor_right = 1.0
 anchor_bottom = 1.0
-pivot_offset = Vector2( 540, 1290 )
-texture = ExtResource( 3 )
-expand = true
+pivot_offset = Vector2(540, 1290)
+texture = ExtResource("3")
+expand_mode = 1
 stretch_mode = 6
 
 [node name="Needles" type="Control" parent="."]
+anchors_preset = 0
 anchor_right = 1.0
 anchor_bottom = 1.0
-pivot_offset = Vector2( 540, 1290 )
+pivot_offset = Vector2(540, 1290)
 
 [node name="Table" type="TextureRect" parent="."]
+layout_mode = 0
 anchor_right = 1.0
 anchor_bottom = 1.0
-texture = ExtResource( 2 )
-expand = true
+texture = ExtResource("2")
+expand_mode = 1
 stretch_mode = 6

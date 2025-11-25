@@ -1,164 +1,141 @@
-[gd_scene load_steps=16 format=2]
+[gd_scene load_steps=16 format=3 uid="uid://4nrcp533yak6"]
 
-[ext_resource path="res://assets/sprites/skin1/black_center.png" type="Texture2D" id=1]
-[ext_resource path="res://assets/sprites/skin1/black_right.png" type="Texture2D" id=2]
-[ext_resource path="res://assets/sprites/skin1/green.png" type="Texture2D" id=3]
-[ext_resource path="res://assets/sprites/skin1/red_left.png" type="Texture2D" id=4]
-[ext_resource path="res://assets/sprites/skin1/red_right.png" type="Texture2D" id=5]
-[ext_resource path="res://assets/sprites/skin1/red_center.png" type="Texture2D" id=6]
-[ext_resource path="res://assets/sprites/skin1/black_left.png" type="Texture2D" id=7]
-[ext_resource path="res://assets/fonts/bitmap/skin1/myriad_135 titulos grandes/myriad_135.fnt" type="FontFile" id=8]
-[ext_resource path="res://src/colours_progress.gd" type="Script" id=9]
-[ext_resource path="res://assets/fonts/vector/myriadpro/MyriadPro-BoldCond.otf" type="FontFile" id=10]
-[ext_resource path="res://src/autoresize_font.gd" type="Script" id=11]
-[ext_resource path="res://assets/fonts/bitmap/skin1/MyriadPro-BoldSemiCn_125/MyriadPro-BoldSemiCn_125.fnt" type="FontFile" id=12]
-[ext_resource path="res://assets/fonts/bitmap/skin1/MyriadPro-BoldSemiCn_115/MyriadPro-BoldSemiCn_115.fnt" type="FontFile" id=13]
-[ext_resource path="res://assets/fonts/bitmap/skin1/MyriadPro-BoldSemiCn_105/MyriadPro-BoldSemiCn_105.fnt" type="FontFile" id=14]
+[ext_resource type="Texture2D" uid="uid://bksetth8qd0cb" path="res://assets/sprites/skin1/black_center.png" id="1"]
+[ext_resource type="Texture2D" uid="uid://b12ntlns1tef2" path="res://assets/sprites/skin1/black_right.png" id="2"]
+[ext_resource type="Texture2D" uid="uid://d1o26q0metpya" path="res://assets/sprites/skin1/green.png" id="3"]
+[ext_resource type="Texture2D" uid="uid://x54l1mdgp1vq" path="res://assets/sprites/skin1/red_left.png" id="4"]
+[ext_resource type="Texture2D" uid="uid://c3lwmhexvcvgt" path="res://assets/sprites/skin1/red_right.png" id="5"]
+[ext_resource type="Texture2D" uid="uid://doom3t4nj2ptx" path="res://assets/sprites/skin1/red_center.png" id="6"]
+[ext_resource type="Texture2D" uid="uid://cavjpebubotcm" path="res://assets/sprites/skin1/black_left.png" id="7"]
+[ext_resource type="FontFile" uid="uid://d367ty8u5m40" path="res://assets/fonts/bitmap/skin1/myriad_135 titulos grandes/myriad_135.fnt" id="8"]
+[ext_resource type="Script" uid="uid://brrj8r6wt4ipo" path="res://src/colours_progress.gd" id="9"]
+[ext_resource type="FontFile" uid="uid://ckc1yajw3cqvw" path="res://assets/fonts/vector/myriadpro/MyriadPro-BoldCond.otf" id="10"]
+[ext_resource type="Script" uid="uid://c3j6775lii7hf" path="res://src/autoresize_font.gd" id="11"]
+[ext_resource type="FontFile" uid="uid://dbpoeciafrga4" path="res://assets/fonts/bitmap/skin1/MyriadPro-BoldSemiCn_125/MyriadPro-BoldSemiCn_125.fnt" id="12"]
+[ext_resource type="FontFile" uid="uid://dmh31ld04oa8m" path="res://assets/fonts/bitmap/skin1/MyriadPro-BoldSemiCn_115/MyriadPro-BoldSemiCn_115.fnt" id="13"]
+[ext_resource type="FontFile" uid="uid://dyoow5xosboux" path="res://assets/fonts/bitmap/skin1/MyriadPro-BoldSemiCn_105/MyriadPro-BoldSemiCn_105.fnt" id="14"]
 
-[sub_resource type="FontFile" id=1]
-size = 96
-use_filter = true
-font_data = ExtResource( 10 )
+[sub_resource type="FontFile" id="1"]
+fallbacks = Array[Font]([ExtResource("10")])
+cache/0/16/0/ascent = 0.0
+cache/0/16/0/descent = 0.0
+cache/0/16/0/underline_position = 0.0
+cache/0/16/0/underline_thickness = 0.0
+cache/0/16/0/scale = 1.0
 
 [node name="Colores" type="VBoxContainer"]
+anchors_preset = 15
 anchor_right = 1.0
 anchor_bottom = 1.0
 size_flags_horizontal = 3
-script = ExtResource( 9 )
+script = ExtResource("9")
 ease_curve = 1.1
 
 [node name="Colours" type="Label" parent="."]
-offset_right = 1080.0
-offset_bottom = 135.0
+layout_mode = 2
 size_flags_horizontal = 3
 size_flags_vertical = 1
-theme_override_fonts/font = ExtResource( 8 )
+theme_override_fonts/font = ExtResource("8")
 text = "colors"
-align = 1
-valign = 1
-autowrap = true
+horizontal_alignment = 1
+vertical_alignment = 1
 uppercase = true
-script = ExtResource( 11 )
-fonts = [ ExtResource( 8 ), ExtResource( 12 ), ExtResource( 13 ), ExtResource( 14 ) ]
+script = ExtResource("11")
+fonts = [ExtResource("8"), ExtResource("12"), ExtResource("13"), ExtResource("14")]
 
 [node name="ColoursProgress" type="HBoxContainer" parent="."]
-offset_top = 139.0
-offset_right = 1080.0
-offset_bottom = 361.0
-custom_minimum_size = Vector2( 720, 0 )
+custom_minimum_size = Vector2(720, 0)
+layout_mode = 2
 size_flags_horizontal = 3
 theme_override_constants/separation = 0
-__meta__ = {
-"_edit_group_": true
-}
 
 [node name="Red" type="HBoxContainer" parent="ColoursProgress"]
-offset_right = 433.0
-offset_bottom = 222.0
+layout_mode = 2
 size_flags_horizontal = 3
 size_flags_stretch_ratio = 0.01
 theme_override_constants/separation = 0
 
 [node name="RedLeft" type="TextureRect" parent="ColoursProgress/Red"]
-offset_right = 57.0
-offset_bottom = 222.0
-custom_minimum_size = Vector2( 57, 222 )
-texture = ExtResource( 4 )
-expand = true
+custom_minimum_size = Vector2(57, 222)
+layout_mode = 2
+texture = ExtResource("4")
+expand_mode = 1
 
 [node name="RedCenter" type="TextureRect" parent="ColoursProgress/Red"]
-offset_left = 57.0
-offset_right = 406.0
-offset_bottom = 222.0
-custom_minimum_size = Vector2( 0, 222 )
+custom_minimum_size = Vector2(0, 222)
+layout_mode = 2
 size_flags_horizontal = 3
-texture = ExtResource( 6 )
-expand = true
+texture = ExtResource("6")
+expand_mode = 1
 stretch_mode = 1
 
 [node name="Label" type="Label" parent="ColoursProgress/Red/RedCenter"]
+layout_mode = 0
 anchor_left = -0.163324
 anchor_right = 1.0745
 anchor_bottom = 1.0
-theme_override_fonts/font = SubResource( 1 )
+theme_override_fonts/font = SubResource("1")
 text = "0%"
-align = 1
-valign = 1
-__meta__ = {
-"_edit_use_anchors_": true
-}
+horizontal_alignment = 1
+vertical_alignment = 1
 
 [node name="RedRight" type="TextureRect" parent="ColoursProgress/Red"]
 show_behind_parent = true
-offset_left = 406.0
-offset_right = 433.0
-offset_bottom = 222.0
-custom_minimum_size = Vector2( 27, 222 )
-texture = ExtResource( 5 )
-expand = true
+custom_minimum_size = Vector2(27, 222)
+layout_mode = 2
+texture = ExtResource("5")
+expand_mode = 1
 
 [node name="Green" type="TextureRect" parent="ColoursProgress"]
-offset_left = 433.0
-offset_right = 647.0
-offset_bottom = 222.0
-custom_minimum_size = Vector2( 214, 222 )
-texture = ExtResource( 3 )
-expand = true
+custom_minimum_size = Vector2(214, 222)
+layout_mode = 2
+texture = ExtResource("3")
+expand_mode = 1
 
 [node name="Label" type="Label" parent="ColoursProgress/Green"]
 visible = false
+layout_mode = 0
 anchor_right = 1.0
 anchor_bottom = 1.0
-theme_override_fonts/font = SubResource( 1 )
+theme_override_fonts/font = SubResource("1")
 text = "0%"
-align = 1
-valign = 1
+horizontal_alignment = 1
+vertical_alignment = 1
 
 [node name="Black" type="HBoxContainer" parent="ColoursProgress"]
-offset_left = 647.0
-offset_right = 1080.0
-offset_bottom = 222.0
+layout_mode = 2
 size_flags_horizontal = 3
 size_flags_stretch_ratio = 0.01
 theme_override_constants/separation = 0
 
 [node name="BlackLeft" type="TextureRect" parent="ColoursProgress/Black"]
-offset_right = 15.0
-offset_bottom = 222.0
-custom_minimum_size = Vector2( 15, 222 )
-texture = ExtResource( 7 )
-expand = true
+custom_minimum_size = Vector2(15, 222)
+layout_mode = 2
+texture = ExtResource("7")
+expand_mode = 1
 
 [node name="BlackCenter" type="TextureRect" parent="ColoursProgress/Black"]
-offset_left = 15.0
-offset_right = 374.0
-offset_bottom = 222.0
-custom_minimum_size = Vector2( 0, 222 )
+custom_minimum_size = Vector2(0, 222)
+layout_mode = 2
 size_flags_horizontal = 3
-texture = ExtResource( 1 )
-expand = true
+texture = ExtResource("1")
+expand_mode = 1
 stretch_mode = 1
 
 [node name="Label" type="Label" parent="ColoursProgress/Black/BlackCenter"]
+layout_mode = 0
 anchor_left = -0.0389972
 anchor_right = 1.16435
 anchor_bottom = 1.0
 offset_right = 3.05176e-05
-theme_override_fonts/font = SubResource( 1 )
+theme_override_fonts/font = SubResource("1")
 text = "0%"
-align = 1
-valign = 1
-__meta__ = {
-"_edit_use_anchors_": true
-}
+horizontal_alignment = 1
+vertical_alignment = 1
 
 [node name="BlackRight" type="TextureRect" parent="ColoursProgress/Black"]
 show_behind_parent = true
-offset_left = 374.0
-offset_right = 433.0
-offset_bottom = 222.0
-custom_minimum_size = Vector2( 59, 222 )
-texture = ExtResource( 2 )
-expand = true
-
-[node name="Tween" type="Tween" parent="."]
+custom_minimum_size = Vector2(59, 222)
+layout_mode = 2
+texture = ExtResource("2")
+expand_mode = 1

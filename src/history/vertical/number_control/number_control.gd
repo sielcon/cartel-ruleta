@@ -23,11 +23,11 @@ func set_value(v: String):
 	var anim_name = numbers.get_animation_names()[0]
 	var number_index = 0 if v == "37" else int(min(numbers.get_frame_count(anim_name), max(1, int(v) + 1)))
 	if number_index < 2:
-		$GreenNumber.get_node("TextureRect").texture = numbers.get_frame(anim_name, number_index)
+		$GreenNumber.get_node("TextureRect").texture = numbers.get_frame_texture(anim_name, number_index)
 		show_number($GreenNumber)
 	else:
 		var node = $RedNumber if number_index in red_numbers else $BlackNumber
-		node.get_node("TextureRect").texture = numbers.get_frame(anim_name, number_index)
+		node.get_node("TextureRect").texture = numbers.get_frame_texture(anim_name, number_index)
 		show_number(node)
 
 func show_number(node: Node):

@@ -47,7 +47,7 @@ func update_value(group, value):
 	if has_node(group):
 		var group_node = get_node(group)
 		group_node.size_flags_stretch_ratio = max(ease(value / 100.0, ease_curve), min_value / 100.0)
-		group_node.get_node("Label").text = String(value) + "%"
+		group_node.get_node("Label").text = str(value) + "%"
 
 
 func _tween_values(_v):

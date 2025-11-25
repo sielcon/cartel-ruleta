@@ -57,7 +57,7 @@ func update_value(column, value):
 			var column_node = get_node(column)
 			column_node.get_node("Control").size_flags_stretch_ratio = (1 - value01) * height_ratio
 			column_node.get_node("Center").size_flags_stretch_ratio = value01 / height_ratio
-			column_node.get_node("Center/Label").text = String(value) + "%"
+			column_node.get_node("Center/Label").text = str(value) + "%"
 
 
 func on_item_rect_changed():

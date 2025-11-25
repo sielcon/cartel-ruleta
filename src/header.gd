@@ -105,7 +105,7 @@ func set_mesa_id(v):
 	var container_label = get_node_or_null("HBoxContainer/VBoxContainer/Label")
 
 	if container_label != null and is_instance_valid(container_label):
-		$HBoxContainer/VBoxContainer/Label.text = String(v).pad_zeros(3)
+		$HBoxContainer/VBoxContainer/Label.text = str(v).pad_zeros(3)
 
 
 func set_chip_value(v):
@@ -119,7 +119,7 @@ func set_chip_value(v):
 
 
 func _on_broker_data_updated():
-	set_mesa_id(Broker.data.get("tableNumber", 8))
+	set_mesa_id(int(Broker.data.get("tableNumber", "8")))
 
 	if Config.paytable_index == -1:
 		set_chip_value(Broker.data.get("betConfig", {"chip": 10})["chip"])

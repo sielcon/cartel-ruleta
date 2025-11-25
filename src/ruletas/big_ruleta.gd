@@ -31,7 +31,7 @@ var black_numbers = [2,4,6,8,10,11,13,15,17,20,22,24,26,28,29,31,33,35]
 func _ready():
 	if not Engine.is_editor_hint():
 		set_board_type(Broker.data["roulette_type"])
-		set_winner(String(Broker.data["last_numbers"][0]))
+		set_winner(str(int(Broker.data["last_numbers"][0])))
 
 
 func set_board_type(v):
