@@ -85,7 +85,7 @@ func _tween_values(_v):
 			$Tween.interpolate_method(self, "set_" + property, 100, max(get(property) - 10, 0.0), step_duration * 1.7, Tween.TRANS_LINEAR, Tween.EASE_IN, tween_delay + step_duration)
 			$Tween.interpolate_method(self, "set_" + property, max(get(property) - 10, 0.0), get(property), step_duration * 0.3, Tween.TRANS_LINEAR, Tween.EASE_IN, tween_delay + (step_duration * 2.7))
 
-		$Tween.start()
+		#$Tween.start()
 
 
 func _on_Gauges_resized(color):

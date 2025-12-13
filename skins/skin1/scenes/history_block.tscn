@@ -1,291 +1,244 @@
-[gd_scene load_steps=8 format=2]
+[gd_scene load_steps=9 format=3 uid="uid://dfswo6qpjy4h0"]
 
-[ext_resource path="res://skins/skin1/scenes/number_frames.tres" type="SpriteFrames" id=1]
-[ext_resource path="res://assets/sprites/skin1/number_0.png" type="Texture2D" id=2]
-[ext_resource path="res://src/history/vertical/number_control/number_control.tscn" type="PackedScene" id=32]
-[ext_resource path="res://src/history/vertical/history_vertical.gd" type="Script" id=38]
+[ext_resource type="SpriteFrames" path="res://skins/skin1/scenes/number_frames.tres" id="1"]
+[ext_resource type="Texture2D" uid="uid://tfptvkladc0o" path="res://assets/sprites/skin1/number_00.png" id="3_x5gr7"]
+[ext_resource type="PackedScene" uid="uid://bokcvxhnjacp7" path="res://src/history/vertical/number_control/number_control.tscn" id="32"]
+[ext_resource type="Script" uid="uid://uiqmbmkcketn" path="res://src/history/vertical/history_vertical.gd" id="38"]
 
-[sub_resource type="Animation" id=1]
+[sub_resource type="Animation" id="1"]
 length = 0.001
 tracks/0/type = "value"
+tracks/0/imported = false
+tracks/0/enabled = true
 tracks/0/path = NodePath("MarginContainer:theme_override_constants/margin_top")
 tracks/0/interp = 1
 tracks/0/loop_wrap = true
-tracks/0/imported = false
-tracks/0/enabled = true
 tracks/0/keys = {
-"times": PackedFloat32Array( 0 ),
-"transitions": PackedFloat32Array( 1 ),
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
 "update": 0,
-"values": [ -164 ]
+"values": [-164]
 }
 tracks/1/type = "value"
+tracks/1/imported = false
+tracks/1/enabled = true
 tracks/1/path = NodePath("MarginContainer:theme_override_constants/margin_bottom")
 tracks/1/interp = 1
 tracks/1/loop_wrap = true
-tracks/1/imported = false
-tracks/1/enabled = true
 tracks/1/keys = {
-"times": PackedFloat32Array( 0 ),
-"transitions": PackedFloat32Array( 1 ),
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
 "update": 0,
-"values": [ 0 ]
+"values": [0]
 }
 tracks/2/type = "value"
+tracks/2/imported = false
+tracks/2/enabled = true
 tracks/2/path = NodePath("Number:modulate")
 tracks/2/interp = 1
 tracks/2/loop_wrap = true
-tracks/2/imported = false
-tracks/2/enabled = true
 tracks/2/keys = {
-"times": PackedFloat32Array( 0 ),
-"transitions": PackedFloat32Array( 1 ),
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
 "update": 0,
-"values": [ Color( 1, 1, 1, 1 ) ]
+"values": [Color(1, 1, 1, 1)]
 }
 tracks/3/type = "value"
+tracks/3/imported = false
+tracks/3/enabled = true
 tracks/3/path = NodePath("MarginContainer/VBoxContainer/NumberControl11:modulate")
 tracks/3/interp = 1
 tracks/3/loop_wrap = true
-tracks/3/imported = false
-tracks/3/enabled = true
 tracks/3/keys = {
-"times": PackedFloat32Array( 0 ),
-"transitions": PackedFloat32Array( 1 ),
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
 "update": 0,
-"values": [ Color( 1, 1, 1, 1 ) ]
+"values": [Color(1, 1, 1, 1)]
 }
 
-[sub_resource type="Animation" id=2]
+[sub_resource type="Animation" id="2"]
 resource_name = "new_number"
 length = 2.0
 tracks/0/type = "value"
+tracks/0/imported = false
+tracks/0/enabled = true
 tracks/0/path = NodePath("MarginContainer:theme_override_constants/margin_top")
 tracks/0/interp = 1
 tracks/0/loop_wrap = true
-tracks/0/imported = false
-tracks/0/enabled = true
 tracks/0/keys = {
-"times": PackedFloat32Array( 0, 1, 2 ),
-"transitions": PackedFloat32Array( 1, 1, 1 ),
+"times": PackedFloat32Array(0, 1, 2),
+"transitions": PackedFloat32Array(1, 1, 1),
 "update": 0,
-"values": [ -164, -164, 0 ]
+"values": [-164, -164, 0]
 }
 tracks/1/type = "value"
+tracks/1/imported = false
+tracks/1/enabled = true
 tracks/1/path = NodePath("MarginContainer:theme_override_constants/margin_bottom")
 tracks/1/interp = 1
 tracks/1/loop_wrap = true
-tracks/1/imported = false
-tracks/1/enabled = true
 tracks/1/keys = {
-"times": PackedFloat32Array( 0, 1, 2 ),
-"transitions": PackedFloat32Array( 1, 1, 1 ),
+"times": PackedFloat32Array(0, 1, 2),
+"transitions": PackedFloat32Array(1, 1, 1),
 "update": 0,
-"values": [ 0, 0, -164 ]
+"values": [0, 0, -164]
 }
 tracks/2/type = "value"
+tracks/2/imported = false
+tracks/2/enabled = true
 tracks/2/path = NodePath("Number:modulate")
 tracks/2/interp = 1
 tracks/2/loop_wrap = true
-tracks/2/imported = false
-tracks/2/enabled = true
 tracks/2/keys = {
-"times": PackedFloat32Array( 0, 1, 2 ),
-"transitions": PackedFloat32Array( 1, 1, 1 ),
+"times": PackedFloat32Array(0, 1, 2),
+"transitions": PackedFloat32Array(1, 1, 1),
 "update": 0,
-"values": [ Color( 1, 1, 1, 1 ), Color( 1, 1, 1, 0 ), Color( 1, 1, 1, 1 ) ]
+"values": [Color(1, 1, 1, 1), Color(1, 1, 1, 0), Color(1, 1, 1, 1)]
 }
 tracks/3/type = "value"
+tracks/3/imported = false
+tracks/3/enabled = true
 tracks/3/path = NodePath("MarginContainer/VBoxContainer/NumberControl11:modulate")
 tracks/3/interp = 1
 tracks/3/loop_wrap = true
-tracks/3/imported = false
-tracks/3/enabled = true
 tracks/3/keys = {
-"times": PackedFloat32Array( 1, 2 ),
-"transitions": PackedFloat32Array( 1, 1 ),
+"times": PackedFloat32Array(1, 2),
+"transitions": PackedFloat32Array(1, 1),
 "update": 0,
-"values": [ Color( 1, 1, 1, 1 ), Color( 1, 1, 1, 0 ) ]
+"values": [Color(1, 1, 1, 1), Color(1, 1, 1, 0)]
 }
 
-[sub_resource type="Animation" id=3]
+[sub_resource type="Animation" id="3"]
 resource_name = "no new number"
 length = 0.01
 tracks/0/type = "value"
+tracks/0/imported = false
+tracks/0/enabled = true
 tracks/0/path = NodePath("MarginContainer:theme_override_constants/margin_top")
 tracks/0/interp = 1
 tracks/0/loop_wrap = true
-tracks/0/imported = false
-tracks/0/enabled = true
 tracks/0/keys = {
-"times": PackedFloat32Array( 0 ),
-"transitions": PackedFloat32Array( 1 ),
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
 "update": 1,
-"values": [ 0 ]
+"values": [0]
 }
 tracks/1/type = "value"
+tracks/1/imported = false
+tracks/1/enabled = true
 tracks/1/path = NodePath("MarginContainer:theme_override_constants/margin_bottom")
 tracks/1/interp = 1
 tracks/1/loop_wrap = true
-tracks/1/imported = false
-tracks/1/enabled = true
 tracks/1/keys = {
-"times": PackedFloat32Array( 0 ),
-"transitions": PackedFloat32Array( 1 ),
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
 "update": 1,
-"values": [ -164 ]
+"values": [-164]
 }
 tracks/2/type = "value"
+tracks/2/imported = false
+tracks/2/enabled = true
 tracks/2/path = NodePath("Number:modulate")
 tracks/2/interp = 1
 tracks/2/loop_wrap = true
-tracks/2/imported = false
-tracks/2/enabled = true
 tracks/2/keys = {
-"times": PackedFloat32Array( 0 ),
-"transitions": PackedFloat32Array( 1 ),
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
 "update": 0,
-"values": [ Color( 1, 1, 1, 1 ) ]
+"values": [Color(1, 1, 1, 1)]
+}
+
+[sub_resource type="AnimationLibrary" id="AnimationLibrary_puvbs"]
+_data = {
+&"RESET": SubResource("1"),
+&"new_number": SubResource("2"),
+&"no new number": SubResource("3")
 }
 
 [node name="History" type="VBoxContainer"]
+anchors_preset = -1
 anchor_left = 0.666667
 anchor_top = 0.15
 anchor_right = 0.983333
 anchor_bottom = 0.983333
 offset_top = -3.05176e-05
 offset_right = 18.0
-scale = Vector2( 0.95, 1 )
+scale = Vector2(0.95, 1)
 theme_override_constants/separation = 5
-script = ExtResource( 38 )
-__meta__ = {
-"_edit_use_anchors_": true,
-"_editor_description_": ""
-}
+script = ExtResource("38")
 next_number = "17"
-numbers = ExtResource( 1 )
+numbers = ExtResource("1")
+history = PackedStringArray("11", "37", "10", "9", "2", "18", "31", "30", "8", "14", "0", "26", "16")
 
 [node name="Number" type="TextureRect" parent="."]
-offset_right = 359.0
-offset_bottom = 282.0
-texture = ExtResource( 2 )
-stretch_mode = 6
+layout_mode = 2
+texture = ExtResource("3_x5gr7")
+stretch_mode = 5
 
 [node name="MarginContainer" type="MarginContainer" parent="."]
-offset_top = 287.0
-offset_right = 359.0
-offset_bottom = 2149.0
 clip_contents = true
+layout_mode = 2
 size_flags_horizontal = 3
 size_flags_vertical = 3
 theme_override_constants/margin_top = -164
 theme_override_constants/margin_bottom = 0
 
 [node name="VBoxContainer" type="VBoxContainer" parent="MarginContainer"]
-offset_top = -164.0
-offset_right = 359.0
-offset_bottom = 1862.0
+layout_mode = 2
 
-[node name="NumberControl12" parent="MarginContainer/VBoxContainer" instance=ExtResource( 32 )]
-anchor_right = 0.0
-anchor_bottom = 0.0
-offset_right = 359.0
-offset_bottom = 165.0
-value = "00"
+[node name="NumberControl12" parent="MarginContainer/VBoxContainer" instance=ExtResource("32")]
+layout_mode = 2
+value = "37"
 
-[node name="NumberControl" parent="MarginContainer/VBoxContainer" instance=ExtResource( 32 )]
-anchor_right = 0.0
-anchor_bottom = 0.0
-offset_top = 169.0
-offset_right = 359.0
-offset_bottom = 334.0
+[node name="NumberControl" parent="MarginContainer/VBoxContainer" instance=ExtResource("32")]
+layout_mode = 2
 value = "10"
 
-[node name="NumberControl2" parent="MarginContainer/VBoxContainer" instance=ExtResource( 32 )]
-anchor_right = 0.0
-anchor_bottom = 0.0
-offset_top = 338.0
-offset_right = 359.0
-offset_bottom = 503.0
+[node name="NumberControl2" parent="MarginContainer/VBoxContainer" instance=ExtResource("32")]
+layout_mode = 2
 value = "9"
 
-[node name="NumberControl3" parent="MarginContainer/VBoxContainer" instance=ExtResource( 32 )]
-anchor_right = 0.0
-anchor_bottom = 0.0
-offset_top = 507.0
-offset_right = 359.0
-offset_bottom = 672.0
+[node name="NumberControl3" parent="MarginContainer/VBoxContainer" instance=ExtResource("32")]
+layout_mode = 2
 value = "2"
 
-[node name="NumberControl4" parent="MarginContainer/VBoxContainer" instance=ExtResource( 32 )]
-anchor_right = 0.0
-anchor_bottom = 0.0
-offset_top = 676.0
-offset_right = 359.0
-offset_bottom = 841.0
+[node name="NumberControl4" parent="MarginContainer/VBoxContainer" instance=ExtResource("32")]
+layout_mode = 2
 value = "18"
 
-[node name="NumberControl5" parent="MarginContainer/VBoxContainer" instance=ExtResource( 32 )]
-anchor_right = 0.0
-anchor_bottom = 0.0
-offset_top = 845.0
-offset_right = 359.0
-offset_bottom = 1011.0
+[node name="NumberControl5" parent="MarginContainer/VBoxContainer" instance=ExtResource("32")]
+layout_mode = 2
 value = "31"
 
-[node name="NumberControl6" parent="MarginContainer/VBoxContainer" instance=ExtResource( 32 )]
-anchor_right = 0.0
-anchor_bottom = 0.0
-offset_top = 1015.0
-offset_right = 359.0
-offset_bottom = 1180.0
+[node name="NumberControl6" parent="MarginContainer/VBoxContainer" instance=ExtResource("32")]
+layout_mode = 2
 value = "30"
 
-[node name="NumberControl7" parent="MarginContainer/VBoxContainer" instance=ExtResource( 32 )]
-anchor_right = 0.0
-anchor_bottom = 0.0
-offset_top = 1184.0
-offset_right = 359.0
-offset_bottom = 1349.0
+[node name="NumberControl7" parent="MarginContainer/VBoxContainer" instance=ExtResource("32")]
+layout_mode = 2
 value = "8"
 
-[node name="NumberControl8" parent="MarginContainer/VBoxContainer" instance=ExtResource( 32 )]
-anchor_right = 0.0
-anchor_bottom = 0.0
-offset_top = 1353.0
-offset_right = 359.0
-offset_bottom = 1518.0
+[node name="NumberControl8" parent="MarginContainer/VBoxContainer" instance=ExtResource("32")]
+layout_mode = 2
 value = "14"
 
-[node name="NumberControl9" parent="MarginContainer/VBoxContainer" instance=ExtResource( 32 )]
-anchor_right = 0.0
-anchor_bottom = 0.0
-offset_top = 1522.0
-offset_right = 359.0
-offset_bottom = 1687.0
+[node name="NumberControl9" parent="MarginContainer/VBoxContainer" instance=ExtResource("32")]
+layout_mode = 2
 value = "0"
 
-[node name="NumberControl10" parent="MarginContainer/VBoxContainer" instance=ExtResource( 32 )]
-anchor_right = 0.0
-anchor_bottom = 0.0
-offset_top = 1691.0
-offset_right = 359.0
-offset_bottom = 1856.0
+[node name="NumberControl10" parent="MarginContainer/VBoxContainer" instance=ExtResource("32")]
+layout_mode = 2
 value = "26"
 
-[node name="NumberControl11" parent="MarginContainer/VBoxContainer" instance=ExtResource( 32 )]
-anchor_right = 0.0
-anchor_bottom = 0.0
-offset_top = 1860.0
-offset_right = 359.0
-offset_bottom = 2026.0
+[node name="NumberControl11" parent="MarginContainer/VBoxContainer" instance=ExtResource("32")]
+layout_mode = 2
 value = "16"
 
 [node name="AnimationPlayer" type="AnimationPlayer" parent="."]
-method_call_mode = 1
-anims/RESET = SubResource( 1 )
-anims/new_number = SubResource( 2 )
-"anims/no new number" = SubResource( 3 )
+callback_mode_method = 1
+libraries = {
+&"": SubResource("AnimationLibrary_puvbs")
+}
 
 [node name="NewNumber" type="Timer" parent="."]
 wait_time = 2.0
@@ -294,6 +247,6 @@ one_shot = true
 [node name="UpdateBigNumber" type="Timer" parent="."]
 one_shot = true
 
-[connection signal="timeout" from="NewNumber" to="AnimationPlayer" method="play" binds= [ "new_number" ]]
 [connection signal="timeout" from="NewNumber" to="UpdateBigNumber" method="start"]
+[connection signal="timeout" from="NewNumber" to="AnimationPlayer" method="play" binds= ["new_number"]]
 [connection signal="timeout" from="UpdateBigNumber" to="." method="_on_update_big_number_timeout"]

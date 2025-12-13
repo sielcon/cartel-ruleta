@@ -1,4 +1,4 @@
-[gd_scene load_steps=16 format=3 uid="uid://cdtirbe7mvqj2"]
+[gd_scene load_steps=17 format=3 uid="uid://cdtirbe7mvqj2"]
 
 [ext_resource type="Script" uid="uid://c3j6775lii7hf" path="res://src/autoresize_font.gd" id="1"]
 [ext_resource type="Texture2D" uid="uid://2nnmw4bmg0c3" path="res://assets/sprites/skin1/right_bottom_celeste.png" id="2"]
@@ -12,9 +12,13 @@
 [ext_resource type="Texture2D" uid="uid://c4ijrp7jxpnk5" path="res://assets/sprites/skin1/center_bottom_celeste.png" id="10"]
 [ext_resource type="FontFile" uid="uid://ckc1yajw3cqvw" path="res://assets/fonts/vector/myriadpro/MyriadPro-BoldCond.otf" id="11"]
 [ext_resource type="Script" uid="uid://b6gi5kye2mfkl" path="res://src/dozens.gd" id="12"]
+[ext_resource type="Script" uid="uid://dbvj84k4pufml" path="res://src/core/tween.gd" id="13_cue8s"]
 
 [sub_resource type="FontFile" id="1"]
 fallbacks = Array[Font]([ExtResource("11")])
+subpixel_positioning = 0
+msdf_pixel_range = 14
+msdf_size = 128
 cache/0/16/0/ascent = 0.0
 cache/0/16/0/descent = 0.0
 cache/0/16/0/underline_position = 0.0
@@ -23,6 +27,9 @@ cache/0/16/0/scale = 1.0
 
 [sub_resource type="FontFile" id="3"]
 fallbacks = Array[Font]([ExtResource("11")])
+subpixel_positioning = 0
+msdf_pixel_range = 14
+msdf_size = 128
 cache/0/16/0/ascent = 0.0
 cache/0/16/0/descent = 0.0
 cache/0/16/0/underline_position = 0.0
@@ -31,6 +38,9 @@ cache/0/16/0/scale = 1.0
 
 [sub_resource type="FontFile" id="4"]
 fallbacks = Array[Font]([ExtResource("11")])
+subpixel_positioning = 0
+msdf_pixel_range = 14
+msdf_size = 128
 cache/0/16/0/ascent = 0.0
 cache/0/16/0/descent = 0.0
 cache/0/16/0/underline_position = 0.0
@@ -53,7 +63,7 @@ ease_curve = 1.1
 [node name="Dozens" type="Label" parent="."]
 layout_mode = 2
 size_flags_vertical = 1
-theme_override_fonts/font = ExtResource("7")
+theme_override_fonts/font = ExtResource("3")
 text = "dozens"
 horizontal_alignment = 1
 vertical_alignment = 1
@@ -202,3 +212,7 @@ theme_override_fonts/font = SubResource("4")
 text = "3º"
 horizontal_alignment = 1
 vertical_alignment = 1
+
+[node name="Tween" type="Node" parent="."]
+script = ExtResource("13_cue8s")
+metadata/_custom_type_script = "uid://dbvj84k4pufml"

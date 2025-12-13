@@ -15,7 +15,7 @@ var current = "23"
 func _ready():
 	if not Engine.is_editor_hint():
 		var updated_history := PackedStringArray()
-		updated_history.resize(13)
+		updated_history.resize(12)
 		updated_history.fill("")
 
 		for i in range(updated_history.size()):
@@ -31,9 +31,9 @@ func _ready():
 
 
 func set_history(v):
+	history = v
 	if has_node("MarginContainer/VBoxContainer"):
 		v.resize($MarginContainer/VBoxContainer.get_child_count())
-		history = v
 		update_history_numbers()
 		update_big_number()
 
@@ -48,7 +48,7 @@ func update_big_number():
 func update_history_numbers():
 	if has_node("MarginContainer/VBoxContainer"):
 		for i in range(1, history.size()):
-			$MarginContainer/VBoxContainer.get_child(i - 1).value = history[i]
+			$MarginContainer/VBoxContainer.get_child(i).value = history[i]
 
 
 func set_numbers(v):
@@ -77,3 +77,4 @@ func show_old_number():
 	$AnimationPlayer.play("no new number")
 	current = next_number
 	update_big_number()
+	$MarginContainer/VBoxContainer.get_child($MarginContainer/VBoxContainer.get_child_count() - 1).value = ""

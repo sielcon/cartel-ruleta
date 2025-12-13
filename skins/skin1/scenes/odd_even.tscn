@@ -1,4 +1,4 @@
-[gd_scene load_steps=15 format=3 uid="uid://ceb0vek3p8sr5"]
+[gd_scene load_steps=16 format=3 uid="uid://ceb0vek3p8sr5"]
 
 [ext_resource type="Texture2D" uid="uid://cf8kf1pegat73" path="res://assets/sprites/skin1/even_center_green.png" id="1"]
 [ext_resource type="Texture2D" uid="uid://djqbyh15be57o" path="res://assets/sprites/skin1/even_right_green.png" id="2"]
@@ -13,9 +13,13 @@
 [ext_resource type="FontFile" uid="uid://dyoow5xosboux" path="res://assets/fonts/bitmap/skin1/MyriadPro-BoldSemiCn_105/MyriadPro-BoldSemiCn_105.fnt" id="11"]
 [ext_resource type="FontFile" uid="uid://dbpoeciafrga4" path="res://assets/fonts/bitmap/skin1/MyriadPro-BoldSemiCn_125/MyriadPro-BoldSemiCn_125.fnt" id="12"]
 [ext_resource type="FontFile" uid="uid://dmh31ld04oa8m" path="res://assets/fonts/bitmap/skin1/MyriadPro-BoldSemiCn_115/MyriadPro-BoldSemiCn_115.fnt" id="13"]
+[ext_resource type="Script" uid="uid://dbvj84k4pufml" path="res://src/core/tween.gd" id="14_aw64s"]
 
 [sub_resource type="FontFile" id="1"]
 fallbacks = Array[Font]([ExtResource("8")])
+subpixel_positioning = 0
+msdf_pixel_range = 14
+msdf_size = 128
 cache/0/16/0/ascent = 0.0
 cache/0/16/0/descent = 0.0
 cache/0/16/0/underline_position = 0.0
@@ -39,7 +43,7 @@ size_flags_horizontal = 3
 [node name="Even" type="Label" parent="HBoxContainer"]
 layout_mode = 2
 size_flags_horizontal = 3
-theme_override_fonts/font = ExtResource("7")
+theme_override_fonts/font = ExtResource("11")
 text = "even_odd"
 horizontal_alignment = 1
 vertical_alignment = 1
@@ -108,3 +112,7 @@ custom_minimum_size = Vector2(33, 136)
 layout_mode = 2
 texture = ExtResource("2")
 expand_mode = 1
+
+[node name="Tween" type="Node" parent="."]
+script = ExtResource("14_aw64s")
+metadata/_custom_type_script = "uid://dbvj84k4pufml"

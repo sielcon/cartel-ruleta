@@ -1,4 +1,4 @@
-[gd_scene load_steps=16 format=3 uid="uid://dithv4u5lr4vv"]
+[gd_scene load_steps=17 format=3 uid="uid://dithv4u5lr4vv"]
 
 [ext_resource type="Texture2D" uid="uid://cegcrh4c7rkrk" path="res://assets/sprites/skin1/low_right_violet.png" id="1"]
 [ext_resource type="Texture2D" uid="uid://cth1yn6bal444" path="res://assets/sprites/skin1/high_righ_violet.png" id="2"]
@@ -13,9 +13,13 @@
 [ext_resource type="FontFile" uid="uid://dyoow5xosboux" path="res://assets/fonts/bitmap/skin1/MyriadPro-BoldSemiCn_105/MyriadPro-BoldSemiCn_105.fnt" id="11"]
 [ext_resource type="FontFile" uid="uid://dbpoeciafrga4" path="res://assets/fonts/bitmap/skin1/MyriadPro-BoldSemiCn_125/MyriadPro-BoldSemiCn_125.fnt" id="12"]
 [ext_resource type="FontFile" uid="uid://dmh31ld04oa8m" path="res://assets/fonts/bitmap/skin1/MyriadPro-BoldSemiCn_115/MyriadPro-BoldSemiCn_115.fnt" id="13"]
+[ext_resource type="Script" uid="uid://dbvj84k4pufml" path="res://src/core/tween.gd" id="14_kad5x"]
 
 [sub_resource type="FontFile" id="1"]
 fallbacks = Array[Font]([ExtResource("8")])
+subpixel_positioning = 0
+msdf_pixel_range = 14
+msdf_size = 128
 cache/0/16/0/ascent = 0.0
 cache/0/16/0/descent = 0.0
 cache/0/16/0/underline_position = 0.0
@@ -24,6 +28,9 @@ cache/0/16/0/scale = 1.0
 
 [sub_resource type="FontFile" id="2"]
 fallbacks = Array[Font]([ExtResource("8")])
+subpixel_positioning = 0
+msdf_pixel_range = 14
+msdf_size = 128
 cache/0/16/0/ascent = 0.0
 cache/0/16/0/descent = 0.0
 cache/0/16/0/underline_position = 0.0
@@ -44,7 +51,7 @@ second_group = NodePath("LowHighViolet/HighCenter")
 [node name="LowHigh" type="Label" parent="."]
 layout_mode = 2
 size_flags_vertical = 1
-theme_override_fonts/font = ExtResource("4")
+theme_override_fonts/font = ExtResource("11")
 text = "low_high"
 horizontal_alignment = 1
 vertical_alignment = 1
@@ -142,3 +149,7 @@ custom_minimum_size = Vector2(35, 196)
 layout_mode = 2
 texture = ExtResource("2")
 expand_mode = 1
+
+[node name="Tween" type="Node" parent="."]
+script = ExtResource("14_kad5x")
+metadata/_custom_type_script = "uid://dbvj84k4pufml"

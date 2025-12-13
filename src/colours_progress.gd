@@ -91,4 +91,4 @@ func _tween_values(_v):
 		$Tween.interpolate_method(self, "set_black_value", 0, black_value, tween_duration, Tween.TRANS_LINEAR, Tween.EASE_IN, tween_delay)
 		$Tween.interpolate_method(self, "set_green_value", 0, green_value, tween_duration, Tween.TRANS_LINEAR, Tween.EASE_IN, tween_delay)
 
-		$Tween.start()
+		#$Tween.start()

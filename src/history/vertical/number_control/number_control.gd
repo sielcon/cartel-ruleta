@@ -17,6 +17,12 @@ func _ready():
 func set_value(v: String):
 	value = v
 
+	if v.is_empty():
+		for n in [$RedNumber, $GreenNumber, $BlackNumber]:
+			n.get_node("TextureRect").set_visible(false)
+
+		return
+
 	if not has_node("RedNumber") and v.is_valid_int():
 		return
 

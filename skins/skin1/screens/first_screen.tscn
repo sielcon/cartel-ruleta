@@ -1,13 +1,13 @@
 [gd_scene load_steps=15 format=3 uid="uid://cvsbg68ogq5mt"]
 
-[ext_resource type="PackedScene" path="res://skins/skin1/scenes/dozens.tscn" id="1"]
+[ext_resource type="PackedScene" uid="uid://cdtirbe7mvqj2" path="res://skins/skin1/scenes/dozens.tscn" id="1"]
 [ext_resource type="PackedScene" path="res://skins/skin1/scenes/header.tscn" id="2"]
-[ext_resource type="PackedScene" path="res://skins/skin1/scenes/odd_even.tscn" id="3"]
-[ext_resource type="PackedScene" path="res://skins/skin1/scenes/colours_progress.tscn" id="4"]
-[ext_resource type="PackedScene" path="res://skins/skin1/scenes/low_high.tscn" id="5"]
-[ext_resource type="PackedScene" path="res://skins/skin1/scenes/columns_progress.tscn" id="6"]
-[ext_resource type="PackedScene" path="res://skins/skin1/scenes/history_block.tscn" id="7"]
-[ext_resource type="PackedScene" path="res://skins/skin1/scenes/small_ruleta.tscn" id="8"]
+[ext_resource type="PackedScene" uid="uid://ceb0vek3p8sr5" path="res://skins/skin1/scenes/odd_even.tscn" id="3"]
+[ext_resource type="PackedScene" uid="uid://4nrcp533yak6" path="res://skins/skin1/scenes/colours_progress.tscn" id="4"]
+[ext_resource type="PackedScene" uid="uid://dithv4u5lr4vv" path="res://skins/skin1/scenes/low_high.tscn" id="5"]
+[ext_resource type="PackedScene" uid="uid://cx4dmf3jfcxvc" path="res://skins/skin1/scenes/columns_progress.tscn" id="6"]
+[ext_resource type="PackedScene" uid="uid://dfswo6qpjy4h0" path="res://skins/skin1/scenes/history_block.tscn" id="7"]
+[ext_resource type="PackedScene" uid="uid://6sg26j0mwney" path="res://skins/skin1/scenes/small_ruleta.tscn" id="8"]
 [ext_resource type="Script" uid="uid://bgbga8sqipeqh" path="res://src/screens/first_screen/first_screen.gd" id="9"]
 [ext_resource type="Animation" path="res://src/screens/first_screen/out.anim" id="10"]
 [ext_resource type="Animation" path="res://src/screens/first_screen/in.anim" id="11"]
@@ -148,6 +148,8 @@ layout_mode = 3
 anchors_preset = 15
 anchor_right = 1.0
 anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
 script = ExtResource("9")
 
 [node name="Background" type="TextureRect" parent="."]
@@ -160,6 +162,10 @@ texture = ExtResource("49")
 [node name="FirstBlock" parent="." instance=ExtResource("2")]
 modulate = Color(1, 1, 1, 0)
 layout_mode = 0
+anchor_right = 0.0
+anchor_bottom = 0.0
+offset_right = 1080.0
+offset_bottom = 301.0
 
 [node name="SecondBlock" type="VBoxContainer" parent="."]
 layout_mode = 0
@@ -250,9 +256,19 @@ cold_values = PackedStringArray("28", "34", "30", "0")
 [node name="History" parent="." instance=ExtResource("7")]
 modulate = Color(1, 1, 1, 0)
 layout_mode = 0
+anchors_preset = 0
+anchor_left = 0.0
+anchor_top = 0.0
+anchor_right = 0.0
+anchor_bottom = 0.0
+offset_left = 720.00037
+offset_top = 343.9991
+offset_right = 1080.0004
+offset_bottom = 2553.0
+next_number = "16"
+history = PackedStringArray("11", "37", "10", "9", "2", "18", "31", "30", "8", "14", "20", "30")
 
 [node name="AnimationPlayer" type="AnimationPlayer" parent="."]
-reset_on_save = false
 libraries = {
 &"": SubResource("AnimationLibrary_icexa")
 }

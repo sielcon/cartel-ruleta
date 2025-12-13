@@ -1,4 +1,4 @@
-[gd_scene load_steps=16 format=3 uid="uid://4nrcp533yak6"]
+[gd_scene load_steps=17 format=3 uid="uid://4nrcp533yak6"]
 
 [ext_resource type="Texture2D" uid="uid://bksetth8qd0cb" path="res://assets/sprites/skin1/black_center.png" id="1"]
 [ext_resource type="Texture2D" uid="uid://b12ntlns1tef2" path="res://assets/sprites/skin1/black_right.png" id="2"]
@@ -14,6 +14,7 @@
 [ext_resource type="FontFile" uid="uid://dbpoeciafrga4" path="res://assets/fonts/bitmap/skin1/MyriadPro-BoldSemiCn_125/MyriadPro-BoldSemiCn_125.fnt" id="12"]
 [ext_resource type="FontFile" uid="uid://dmh31ld04oa8m" path="res://assets/fonts/bitmap/skin1/MyriadPro-BoldSemiCn_115/MyriadPro-BoldSemiCn_115.fnt" id="13"]
 [ext_resource type="FontFile" uid="uid://dyoow5xosboux" path="res://assets/fonts/bitmap/skin1/MyriadPro-BoldSemiCn_105/MyriadPro-BoldSemiCn_105.fnt" id="14"]
+[ext_resource type="Script" uid="uid://dbvj84k4pufml" path="res://src/core/tween.gd" id="15_7cwoh"]
 
 [sub_resource type="FontFile" id="1"]
 fallbacks = Array[Font]([ExtResource("10")])
@@ -35,7 +36,8 @@ ease_curve = 1.1
 layout_mode = 2
 size_flags_horizontal = 3
 size_flags_vertical = 1
-theme_override_fonts/font = ExtResource("8")
+theme_override_fonts/font = ExtResource("14")
+theme_override_font_sizes/font_size = 86
 text = "colors"
 horizontal_alignment = 1
 vertical_alignment = 1
@@ -139,3 +141,6 @@ custom_minimum_size = Vector2(59, 222)
 layout_mode = 2
 texture = ExtResource("2")
 expand_mode = 1
+
+[node name="Tween" type="Node" parent="."]
+script = ExtResource("15_7cwoh")

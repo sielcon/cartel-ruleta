@@ -69,7 +69,7 @@ func on_item_rect_changed():
 func _tween_values(_v):
 	if has_node("Tween"):
 		# weird issue on screen 1 skin 4, didn't reset the values before tweening
-		await get_tree().idle_frame
+		await get_tree().process_frame
 		update_value(first_column, 0)
 		update_value(second_column, 0)
 		update_value(third_column, 0)
@@ -78,4 +78,4 @@ func _tween_values(_v):
 		$Tween.interpolate_method(self, "set_second_value", 0, second_value, tween_duration, Tween.TRANS_LINEAR, Tween.EASE_IN, tween_delay)
 		$Tween.interpolate_method(self, "set_third_value", 0, third_value, tween_duration, Tween.TRANS_LINEAR, Tween.EASE_IN, tween_delay)
 
-		$Tween.start()
+		#$Tween.start()
