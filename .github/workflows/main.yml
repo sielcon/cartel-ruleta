@@ -4,10 +4,6 @@ on:
   push:
     tags:
       - "v*"
-#  workflow_dispatch:
-
-permissions:
-  contents: write   # necesario para crear releases y subir assets
 
 env:
   GODOT_VERSION: "4.5.1"
@@ -15,6 +11,11 @@ env:
 jobs:
   export:
     runs-on: ubuntu-latest
+
+    permissions:
+      contents: write
+
+    name: Export Game 🚀
 
     steps:
       - name: Checkout repository
