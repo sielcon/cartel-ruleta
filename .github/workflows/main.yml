@@ -1,47 +1,50 @@
-name: "godot-ci export"
-on: push
+name: Export Godot & Create Release
+
+on:
+  push:
+    tags:
+      - "v*"
+#  workflow_dispatch:
+
+permissions:
+  contents: write   # necesario para crear releases y subir assets
 
 env:
-  GODOT_VERSION: 3.5.1
-  EXPORT_NAME: cartel-ruleta
+  GODOT_VERSION: "4.5.1"
+  PROJECT_PATH: "./"
+  PRESET_WINDOWS: "Windows Desktop"
+  PRESET_LINUX: "Linux/X11"
 
 jobs:
-  export-windows:
-    name: Windows Export
+  export:
     runs-on: ubuntu-latest
-    container:
-      image: barichello/godot-ci:3.5.1
-    steps:
-      - name: Checkout
-        uses: actions/checkout@v1
-      - name: Setup
-        run: |
-          mkdir -v -p build/windows ~/.local/share/godot/templates
-          mv /root/.local/share/godot/templates/${GODOT_VERSION}.stable ~/.local/share/godot/templates/${GODOT_VERSION}.stable
-      - name: Windows Build
-        run: godot -v --export "Windows Desktop" ./build/windows/$EXPORT_NAME.exe
-      - name: Upload Artifact
-        uses: actions/upload-artifact@v1
-        with:
-          name: $EXPORT_NAME-windows
-          path: ./build/windows/
 
-  export-linux:
-    name: Linux Export
-    runs-on: ubuntu-latest
-    container:
-      image: barichello/godot-ci:3.5.1
     steps:
-      - name: Checkout
-        uses: actions/checkout@v1
-      - name: Setup
-        run: |
-          mkdir -v -p build/linux ~/.local/share/godot/templates
-          mv /root/.local/share/godot/templates/${GODOT_VERSION}.stable ~/.local/share/godot/templates/${GODOT_VERSION}.stable
-      - name: Linux Build
-        run: godot -v --export "Linux/X11" ./build/linux/$EXPORT_NAME.x86_64
-      - name: Upload Artifact
-        uses: actions/upload-artifact@v1
+      - name: Checkout repository
+        uses: actions/checkout@v5
+
+      - name: Export Godot project
+        id: godot-export
+        uses: firebelley/godot-export@v7.0.0
         with:
-          name: $EXPORT_NAME-linux
-          path: ./build/linux/
+          godot_executable_download_url: "https://downloads.godotengine.org/?version=${{ env.GODOT_VERSION }}&flavor=stable&slug=linux.x86_64.zip&platform=linux.64"
+          godot_export_templates_download_url: "https://downloads.godotengine.org/?version=${{ env.GODOT_VERSION }}&flavor=stable&slug=export_templates.tpz&platform=templates"
+          relative_project_path: ${{ env.PROJECT_PATH }}
+          presets_to_export: "${{ env.PRESET_WINDOWS }},${{ env.PRESET_LINUX }}"
+          archive_output: false
+          cache: true
+
+      - name: Prepare release assets
+        run: |
+          mkdir -p release
+          cp EXPORT/*.exe release/
+          cp EXPORT/*.x86_64 release/
+
+      - name: Create GitHub Release
+        uses: ncipollo/release-action@v1.18.0
+        with:
+          tag: ${{ github.ref_name }}
+          name: Release ${{ github.ref_name }}
+          artifacts: "release/*"
+          allowUpdates: true
+          generateReleaseNotes: true
