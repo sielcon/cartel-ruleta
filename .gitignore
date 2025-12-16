@@ -6,6 +6,8 @@
 *.import
 export.cfg
 
+EXPORT/
+
 # Imported translations (automatically generated from CSV files)
 *.translation
 

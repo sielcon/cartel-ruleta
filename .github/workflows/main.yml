@@ -11,9 +11,6 @@ permissions:
 
 env:
   GODOT_VERSION: "4.5.1"
-  PROJECT_PATH: "./"
-  PRESET_WINDOWS: "Windows Desktop"
-  PRESET_LINUX: "Linux/X11"
 
 jobs:
   export:
@@ -27,24 +24,16 @@ jobs:
         id: godot-export
         uses: firebelley/godot-export@v7.0.0
         with:
+          archive_output: false
+          relative_project_path: ./
+          relative_export_path: ./EXPORT
           godot_executable_download_url: "https://downloads.godotengine.org/?version=${{ env.GODOT_VERSION }}&flavor=stable&slug=linux.x86_64.zip&platform=linux.64"
           godot_export_templates_download_url: "https://downloads.godotengine.org/?version=${{ env.GODOT_VERSION }}&flavor=stable&slug=export_templates.tpz&platform=templates"
-          relative_project_path: ${{ env.PROJECT_PATH }}
-          presets_to_export: "${{ env.PRESET_WINDOWS }},${{ env.PRESET_LINUX }}"
-          archive_output: false
-          cache: true
-
-      - name: Prepare release assets
-        run: |
-          mkdir -p release
-          cp EXPORT/*.exe release/
-          cp EXPORT/*.x86_64 release/
 
       - name: Create GitHub Release
         uses: ncipollo/release-action@v1.18.0
         with:
+          token: ${{ secrets.GITHUB_TOKEN }}
           tag: ${{ github.ref_name }}
-          name: Release ${{ github.ref_name }}
-          artifacts: "release/*"
-          allowUpdates: true
+          artifacts: ./EXPORT/*
           generateReleaseNotes: true
