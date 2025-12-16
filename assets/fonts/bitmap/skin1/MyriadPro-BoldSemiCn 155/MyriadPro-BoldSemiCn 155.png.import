@@ -1,3 +1,14 @@
 [remap]
 
-importer="skip"
+importer="image"
+type="Image"
+uid="uid://d2u2g64rodgje"
+path="res://.godot/imported/MyriadPro-BoldSemiCn 155.png-658930c200b66db265bbdb2c442cc864.image"
+
+[deps]
+
+source_file="res://assets/fonts/bitmap/skin1/MyriadPro-BoldSemiCn 155/MyriadPro-BoldSemiCn 155.png"
+dest_files=["res://.godot/imported/MyriadPro-BoldSemiCn 155.png-658930c200b66db265bbdb2c442cc864.image"]
+
+[params]
+

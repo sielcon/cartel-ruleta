@@ -1,3 +1,14 @@
 [remap]
 
-importer="skip"
+importer="image"
+type="Image"
+uid="uid://cfen8jbqg2qok"
+path="res://.godot/imported/Matamata-Bold-58.png-31266a21a75f71aa38f25d207c2e0b5d.image"
+
+[deps]
+
+source_file="res://assets/fonts/bitmap/skin5/font vista1-Matamata - Bold-58/Matamata-Bold-58.png"
+dest_files=["res://.godot/imported/Matamata-Bold-58.png-31266a21a75f71aa38f25d207c2e0b5d.image"]
+
+[params]
+

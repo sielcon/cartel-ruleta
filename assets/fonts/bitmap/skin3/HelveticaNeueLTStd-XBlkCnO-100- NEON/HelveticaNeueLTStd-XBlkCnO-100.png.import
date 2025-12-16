@@ -1,3 +1,14 @@
 [remap]
 
-importer="skip"
+importer="image"
+type="Image"
+uid="uid://b6s65lcsofis6"
+path="res://.godot/imported/HelveticaNeueLTStd-XBlkCnO-100.png-59ac20311c3943d5fe2f020733b7e1e8.image"
+
+[deps]
+
+source_file="res://assets/fonts/bitmap/skin3/HelveticaNeueLTStd-XBlkCnO-100- NEON/HelveticaNeueLTStd-XBlkCnO-100.png"
+dest_files=["res://.godot/imported/HelveticaNeueLTStd-XBlkCnO-100.png-59ac20311c3943d5fe2f020733b7e1e8.image"]
+
+[params]
+

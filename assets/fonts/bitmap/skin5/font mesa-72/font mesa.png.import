@@ -1,3 +1,14 @@
 [remap]
 
-importer="skip"
+importer="image"
+type="Image"
+uid="uid://dg47y7sa4ldcr"
+path="res://.godot/imported/font mesa.png-9236dd51913290f2e0f3082f70cb4131.image"
+
+[deps]
+
+source_file="res://assets/fonts/bitmap/skin5/font mesa-72/font mesa.png"
+dest_files=["res://.godot/imported/font mesa.png-9236dd51913290f2e0f3082f70cb4131.image"]
+
+[params]
+

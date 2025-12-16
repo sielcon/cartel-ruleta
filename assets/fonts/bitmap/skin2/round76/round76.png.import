@@ -1,3 +1,14 @@
 [remap]
 
-importer="skip"
+importer="image"
+type="Image"
+uid="uid://cuo4aitsldnum"
+path="res://.godot/imported/round76.png-1da793029eb73a42a9428a5a24997e9f.image"
+
+[deps]
+
+source_file="res://assets/fonts/bitmap/skin2/round76/round76.png"
+dest_files=["res://.godot/imported/round76.png-1da793029eb73a42a9428a5a24997e9f.image"]
+
+[params]
+

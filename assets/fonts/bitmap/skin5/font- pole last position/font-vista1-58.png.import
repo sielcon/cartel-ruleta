@@ -1,3 +1,14 @@
 [remap]
 
-importer="skip"
+importer="image"
+type="Image"
+uid="uid://c1gxqxdbpuiq"
+path="res://.godot/imported/font-vista1-58.png-1033c02338d5fea5c2cab0c980f2c05f.image"
+
+[deps]
+
+source_file="res://assets/fonts/bitmap/skin5/font- pole last position/font-vista1-58.png"
+dest_files=["res://.godot/imported/font-vista1-58.png-1033c02338d5fea5c2cab0c980f2c05f.image"]
+
+[params]
+
