@@ -1,18 +1,15 @@
-[gd_scene load_steps=17 format=3 uid="uid://dithv4u5lr4vv"]
+[gd_scene load_steps=14 format=3 uid="uid://dithv4u5lr4vv"]
 
 [ext_resource type="Texture2D" uid="uid://cegcrh4c7rkrk" path="res://assets/sprites/skin1/low_right_violet.png" id="1"]
 [ext_resource type="Texture2D" uid="uid://cth1yn6bal444" path="res://assets/sprites/skin1/high_righ_violet.png" id="2"]
 [ext_resource type="Texture2D" uid="uid://db6ej6otuymka" path="res://assets/sprites/skin1/low_center_violet.png" id="3"]
-[ext_resource type="FontFile" uid="uid://d367ty8u5m40" path="res://assets/fonts/bitmap/skin1/myriad_135 titulos grandes/myriad_135.fnt" id="4"]
 [ext_resource type="Texture2D" uid="uid://dw5q4ro8uoxuy" path="res://assets/sprites/skin1/high_center_violet.png" id="5"]
 [ext_resource type="Texture2D" uid="uid://bj7jubuhq4tw7" path="res://assets/sprites/skin1/high_left_violet.png" id="6"]
 [ext_resource type="Texture2D" uid="uid://5u0kd6pteq8i" path="res://assets/sprites/skin1/low_left_violet.png" id="7"]
 [ext_resource type="FontFile" uid="uid://ckc1yajw3cqvw" path="res://assets/fonts/vector/myriadpro/MyriadPro-BoldCond.otf" id="8"]
 [ext_resource type="Script" uid="uid://yj4hgekoo2t" path="res://src/low_high.gd" id="9"]
-[ext_resource type="Script" uid="uid://c3j6775lii7hf" path="res://src/autoresize_font.gd" id="10"]
+[ext_resource type="Script" uid="uid://c4g4lom64rbin" path="res://src/autorize_label.gd" id="10"]
 [ext_resource type="FontFile" uid="uid://dyoow5xosboux" path="res://assets/fonts/bitmap/skin1/MyriadPro-BoldSemiCn_105/MyriadPro-BoldSemiCn_105.fnt" id="11"]
-[ext_resource type="FontFile" uid="uid://dbpoeciafrga4" path="res://assets/fonts/bitmap/skin1/MyriadPro-BoldSemiCn_125/MyriadPro-BoldSemiCn_125.fnt" id="12"]
-[ext_resource type="FontFile" uid="uid://dmh31ld04oa8m" path="res://assets/fonts/bitmap/skin1/MyriadPro-BoldSemiCn_115/MyriadPro-BoldSemiCn_115.fnt" id="13"]
 [ext_resource type="Script" uid="uid://dbvj84k4pufml" path="res://src/core/tween.gd" id="14_kad5x"]
 
 [sub_resource type="FontFile" id="1"]
@@ -49,15 +46,17 @@ first_group = NodePath("LowHighViolet/LowCenter")
 second_group = NodePath("LowHighViolet/HighCenter")
 
 [node name="LowHigh" type="Label" parent="."]
+custom_minimum_size = Vector2(0, 105)
 layout_mode = 2
 size_flags_vertical = 1
 theme_override_fonts/font = ExtResource("11")
+theme_override_font_sizes/font_size = 105
 text = "low_high"
 horizontal_alignment = 1
 vertical_alignment = 1
 uppercase = true
 script = ExtResource("10")
-fonts = [ExtResource("4"), ExtResource("12"), ExtResource("13"), ExtResource("11")]
+_max_size = 105
 
 [node name="LowHighViolet" type="HBoxContainer" parent="."]
 layout_mode = 2

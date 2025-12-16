@@ -1,14 +1,11 @@
-[gd_scene load_steps=17 format=3 uid="uid://cdtirbe7mvqj2"]
+[gd_scene load_steps=14 format=3 uid="uid://cdtirbe7mvqj2"]
 
-[ext_resource type="Script" uid="uid://c3j6775lii7hf" path="res://src/autoresize_font.gd" id="1"]
+[ext_resource type="Script" uid="uid://c4g4lom64rbin" path="res://src/autorize_label.gd" id="1"]
 [ext_resource type="Texture2D" uid="uid://2nnmw4bmg0c3" path="res://assets/sprites/skin1/right_bottom_celeste.png" id="2"]
 [ext_resource type="FontFile" uid="uid://dyoow5xosboux" path="res://assets/fonts/bitmap/skin1/MyriadPro-BoldSemiCn_105/MyriadPro-BoldSemiCn_105.fnt" id="3"]
 [ext_resource type="Texture2D" uid="uid://c2b2n45ae77vh" path="res://assets/sprites/skin1/left_bottom_celeste.png" id="4"]
 [ext_resource type="Texture2D" uid="uid://cx4jpcdi8gagc" path="res://assets/sprites/skin1/center_top_celeste.png" id="5"]
 [ext_resource type="Texture2D" uid="uid://d1730n2xdrfb6" path="res://assets/sprites/skin1/center_center_celeste.png" id="6"]
-[ext_resource type="FontFile" uid="uid://d367ty8u5m40" path="res://assets/fonts/bitmap/skin1/myriad_135 titulos grandes/myriad_135.fnt" id="7"]
-[ext_resource type="FontFile" uid="uid://dbpoeciafrga4" path="res://assets/fonts/bitmap/skin1/MyriadPro-BoldSemiCn_125/MyriadPro-BoldSemiCn_125.fnt" id="8"]
-[ext_resource type="FontFile" uid="uid://dmh31ld04oa8m" path="res://assets/fonts/bitmap/skin1/MyriadPro-BoldSemiCn_115/MyriadPro-BoldSemiCn_115.fnt" id="9"]
 [ext_resource type="Texture2D" uid="uid://c4ijrp7jxpnk5" path="res://assets/sprites/skin1/center_bottom_celeste.png" id="10"]
 [ext_resource type="FontFile" uid="uid://ckc1yajw3cqvw" path="res://assets/fonts/vector/myriadpro/MyriadPro-BoldCond.otf" id="11"]
 [ext_resource type="Script" uid="uid://b6gi5kye2mfkl" path="res://src/dozens.gd" id="12"]
@@ -61,15 +58,16 @@ third_column = NodePath("ColumnsProgressCeleste/RightColumn")
 ease_curve = 1.1
 
 [node name="Dozens" type="Label" parent="."]
+custom_minimum_size = Vector2(0, 105)
 layout_mode = 2
-size_flags_vertical = 1
 theme_override_fonts/font = ExtResource("3")
+theme_override_font_sizes/font_size = 105
 text = "dozens"
 horizontal_alignment = 1
 vertical_alignment = 1
 uppercase = true
 script = ExtResource("1")
-fonts = [ExtResource("7"), ExtResource("8"), ExtResource("9"), ExtResource("3")]
+_max_size = 105
 
 [node name="ColumnsProgressCeleste" type="HBoxContainer" parent="."]
 layout_mode = 2

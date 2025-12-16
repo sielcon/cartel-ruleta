@@ -1,17 +1,14 @@
-[gd_scene load_steps=16 format=3 uid="uid://cx4dmf3jfcxvc"]
+[gd_scene load_steps=13 format=3 uid="uid://cx4dmf3jfcxvc"]
 
 [ext_resource type="Texture2D" uid="uid://f5ms3gqk1cwn" path="res://assets/sprites/skin1/center_top_yellow.png" id="1"]
 [ext_resource type="Script" uid="uid://cadxrpxklt3d2" path="res://src/columns.gd" id="2"]
-[ext_resource type="Script" uid="uid://c3j6775lii7hf" path="res://src/autoresize_font.gd" id="3"]
+[ext_resource type="Script" uid="uid://c4g4lom64rbin" path="res://src/autorize_label.gd" id="3"]
 [ext_resource type="FontFile" uid="uid://dyoow5xosboux" path="res://assets/fonts/bitmap/skin1/MyriadPro-BoldSemiCn_105/MyriadPro-BoldSemiCn_105.fnt" id="4"]
 [ext_resource type="Texture2D" uid="uid://do624n7q2m0hh" path="res://assets/sprites/skin1/center_bottom_yellow.png" id="5"]
 [ext_resource type="Texture2D" uid="uid://ckf33a4drqo02" path="res://assets/sprites/skin1/center_center_yellow.png" id="6"]
 [ext_resource type="Texture2D" uid="uid://b74gibrotdiig" path="res://assets/sprites/skin1/left_bottom_yellow.png" id="7"]
 [ext_resource type="Texture2D" uid="uid://b773h4nkju8x6" path="res://assets/sprites/skin1/right_bottom_yellow.png" id="8"]
-[ext_resource type="FontFile" uid="uid://dbpoeciafrga4" path="res://assets/fonts/bitmap/skin1/MyriadPro-BoldSemiCn_125/MyriadPro-BoldSemiCn_125.fnt" id="9"]
-[ext_resource type="FontFile" uid="uid://d367ty8u5m40" path="res://assets/fonts/bitmap/skin1/myriad_135 titulos grandes/myriad_135.fnt" id="10"]
 [ext_resource type="FontFile" uid="uid://ckc1yajw3cqvw" path="res://assets/fonts/vector/myriadpro/MyriadPro-BoldCond.otf" id="11"]
-[ext_resource type="FontFile" uid="uid://dmh31ld04oa8m" path="res://assets/fonts/bitmap/skin1/MyriadPro-BoldSemiCn_115/MyriadPro-BoldSemiCn_115.fnt" id="12"]
 [ext_resource type="Script" uid="uid://dbvj84k4pufml" path="res://src/core/tween.gd" id="13_2kmgk"]
 
 [sub_resource type="FontFile" id="1"]
@@ -50,15 +47,17 @@ third_column = NodePath("ColumnsProgressYellow/RightColumn")
 ease_curve = 1.1
 
 [node name="Columns" type="Label" parent="."]
+custom_minimum_size = Vector2(0, 105)
 layout_mode = 2
 size_flags_vertical = 1
 theme_override_fonts/font = ExtResource("4")
+theme_override_font_sizes/font_size = 105
 text = "columns"
 horizontal_alignment = 1
 vertical_alignment = 1
 uppercase = true
 script = ExtResource("3")
-fonts = [ExtResource("10"), ExtResource("9"), ExtResource("12"), ExtResource("4")]
+_max_size = 105
 
 [node name="ColumnsProgressYellow" type="HBoxContainer" parent="."]
 layout_mode = 2

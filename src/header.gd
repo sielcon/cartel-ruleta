@@ -52,13 +52,13 @@ func _ready():
 
 				if Config.paytable_index > -1:
 					$HBoxContainer/ChipContainer/Chip/Price.text = Config.format_price(Config.CHIP_VALUES[Config.paytable_index])
-					$HBoxContainer/ChipContainer/Chip/Price.update_size()
+					#$HBoxContainer/ChipContainer/Chip/Price.update_size()
 
 				if Config.CURRENCIES.size() > 1:
 					$HBoxContainer/ChipContainer2.visible = true
 					$HBoxContainer/ChipContainer2/Chip/Money_bottom.text = Config.CURRENCIES[1]
 					$HBoxContainer/ChipContainer2/Chip/Price.text = Config.format_price(Config.CHIP_VALUES_2[Config.paytable_index_2])
-					$HBoxContainer/ChipContainer2/Chip/Price.update_size()
+					#$HBoxContainer/ChipContainer2/Chip/Price.update_size()
 					$HBoxContainer/Logo.visible = false
 
 				else:
@@ -80,13 +80,13 @@ func _unhandled_input(event: InputEvent):
 	if event.is_action_pressed("bets2_down"):
 		Config.paytable_index_2 = clamp(Config.paytable_index_2 - 1, 0, paytable2_size - 1)
 		$HBoxContainer/ChipContainer2/Chip/Price.text = Config.format_price(Config.CHIP_VALUES_2[Config.paytable_index_2])
-		$HBoxContainer/ChipContainer2/Chip/Price.update_size()
+		#$HBoxContainer/ChipContainer2/Chip/Price.update_size()
 		return
 
 	if event.is_action_pressed("bets2_up"):
 		Config.paytable_index_2 = clamp(Config.paytable_index_2 + 1, 0, paytable2_size - 1)
 		$HBoxContainer/ChipContainer2/Chip/Price.text = Config.format_price(Config.CHIP_VALUES_2[Config.paytable_index_2])
-		$HBoxContainer/ChipContainer2/Chip/Price.update_size()
+		#$HBoxContainer/ChipContainer2/Chip/Price.update_size()
 		return
 
 
@@ -115,7 +115,7 @@ func set_chip_value(v):
 
 	if chip_price != null and is_instance_valid(chip_price):
 		$HBoxContainer/ChipContainer/Chip/Price.text = Config.format_price(v)
-		$HBoxContainer/ChipContainer/Chip/Price.update_size()
+		#$HBoxContainer/ChipContainer/Chip/Price.update_size()
 
 
 func _on_broker_data_updated():

@@ -21,7 +21,7 @@ anchor_right = 1.0
 anchor_bottom = 1.0
 texture = ExtResource("1")
 expand_mode = 1
-stretch_mode = 6
+stretch_mode = 5
 
 [node name="HotNeedle" type="TextureRect" parent="."]
 visible = false
@@ -32,7 +32,7 @@ rotation = 360.0
 pivot_offset = Vector2(540, 1290)
 texture = ExtResource("4")
 expand_mode = 1
-stretch_mode = 6
+stretch_mode = 5
 
 [node name="ColdNeedle" type="TextureRect" parent="."]
 visible = false
@@ -42,7 +42,7 @@ anchor_bottom = 1.0
 pivot_offset = Vector2(540, 1290)
 texture = ExtResource("3")
 expand_mode = 1
-stretch_mode = 6
+stretch_mode = 5
 
 [node name="Needles" type="Control" parent="."]
 anchors_preset = 0
@@ -56,4 +56,4 @@ anchor_right = 1.0
 anchor_bottom = 1.0
 texture = ExtResource("2")
 expand_mode = 1
-stretch_mode = 6
+stretch_mode = 5

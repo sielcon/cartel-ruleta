@@ -259,11 +259,15 @@ cold_values = PackedStringArray("28", "34", "30", "0")
 layout_mode = 0
 anchors_preset = 0
 anchor_left = 0.0
-anchor_top = 0.133333
+anchor_top = 0.0
 anchor_right = 0.0
-anchor_bottom = 0.989535
-offset_top = 0.0
-offset_bottom = -0.000244141
+anchor_bottom = 0.0
+offset_left = 720.00037
+offset_top = 343.9991
+offset_right = 1080.0004
+offset_bottom = 2553.0
+next_number = "16"
+history = PackedStringArray("11", "37", "10", "9", "2", "18", "31", "30", "8", "14", "20", "30")
 
 [node name="AnimationPlayer" type="AnimationPlayer" parent="."]
 reset_on_save = false

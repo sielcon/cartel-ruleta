@@ -1,4 +1,4 @@
-[gd_scene load_steps=17 format=3 uid="uid://4nrcp533yak6"]
+[gd_scene load_steps=14 format=3 uid="uid://4nrcp533yak6"]
 
 [ext_resource type="Texture2D" uid="uid://bksetth8qd0cb" path="res://assets/sprites/skin1/black_center.png" id="1"]
 [ext_resource type="Texture2D" uid="uid://b12ntlns1tef2" path="res://assets/sprites/skin1/black_right.png" id="2"]
@@ -7,12 +7,9 @@
 [ext_resource type="Texture2D" uid="uid://c3lwmhexvcvgt" path="res://assets/sprites/skin1/red_right.png" id="5"]
 [ext_resource type="Texture2D" uid="uid://doom3t4nj2ptx" path="res://assets/sprites/skin1/red_center.png" id="6"]
 [ext_resource type="Texture2D" uid="uid://cavjpebubotcm" path="res://assets/sprites/skin1/black_left.png" id="7"]
-[ext_resource type="FontFile" uid="uid://d367ty8u5m40" path="res://assets/fonts/bitmap/skin1/myriad_135 titulos grandes/myriad_135.fnt" id="8"]
 [ext_resource type="Script" uid="uid://brrj8r6wt4ipo" path="res://src/colours_progress.gd" id="9"]
 [ext_resource type="FontFile" uid="uid://ckc1yajw3cqvw" path="res://assets/fonts/vector/myriadpro/MyriadPro-BoldCond.otf" id="10"]
-[ext_resource type="Script" uid="uid://c3j6775lii7hf" path="res://src/autoresize_font.gd" id="11"]
-[ext_resource type="FontFile" uid="uid://dbpoeciafrga4" path="res://assets/fonts/bitmap/skin1/MyriadPro-BoldSemiCn_125/MyriadPro-BoldSemiCn_125.fnt" id="12"]
-[ext_resource type="FontFile" uid="uid://dmh31ld04oa8m" path="res://assets/fonts/bitmap/skin1/MyriadPro-BoldSemiCn_115/MyriadPro-BoldSemiCn_115.fnt" id="13"]
+[ext_resource type="Script" uid="uid://c4g4lom64rbin" path="res://src/autorize_label.gd" id="11"]
 [ext_resource type="FontFile" uid="uid://dyoow5xosboux" path="res://assets/fonts/bitmap/skin1/MyriadPro-BoldSemiCn_105/MyriadPro-BoldSemiCn_105.fnt" id="14"]
 [ext_resource type="Script" uid="uid://dbvj84k4pufml" path="res://src/core/tween.gd" id="15_7cwoh"]
 
@@ -33,17 +30,16 @@ script = ExtResource("9")
 ease_curve = 1.1
 
 [node name="Colours" type="Label" parent="."]
+custom_minimum_size = Vector2(0, 105)
 layout_mode = 2
-size_flags_horizontal = 3
-size_flags_vertical = 1
 theme_override_fonts/font = ExtResource("14")
-theme_override_font_sizes/font_size = 86
+theme_override_font_sizes/font_size = 105
 text = "colors"
 horizontal_alignment = 1
 vertical_alignment = 1
 uppercase = true
 script = ExtResource("11")
-fonts = [ExtResource("8"), ExtResource("12"), ExtResource("13"), ExtResource("14")]
+_max_size = 105
 
 [node name="ColoursProgress" type="HBoxContainer" parent="."]
 custom_minimum_size = Vector2(720, 0)
