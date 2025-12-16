@@ -80,6 +80,10 @@ bets2_down={
 
 buffering/agile_event_flushing=true
 
+[internationalization]
+
+locale/translations=PackedStringArray("res://locales/Sielcon Cartel - Traducciones.en.translation", "res://locales/Sielcon Cartel - Traducciones.es.translation", "res://locales/Sielcon Cartel - Traducciones.pt.translation")
+
 [locale]
 
 translations=PackedStringArray("res://locales/Sielcon Cartel - Traducciones.en.translation", "res://locales/Sielcon Cartel - Traducciones.es.translation", "res://locales/Sielcon Cartel - Traducciones.pt.translation")
