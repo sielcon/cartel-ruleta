@@ -7,6 +7,7 @@ on:
 
 env:
   GODOT_VERSION: "4.5.1"
+  EXPORT_PATH: "EXPORT"
 
 jobs:
   export:
@@ -15,26 +16,58 @@ jobs:
     permissions:
       contents: write
 
-    name: Export Game 🚀
+    strategy:
+      matrix:
+        preset:
+          - name: "Windows Desktop"
+            dir: "windows"
+            output: "game.exe"
+          - name: "Linux"
+            dir: "linux"
+            output: "game.x86_64"
+
+    name: Export ${{ matrix.preset.name }} 🚀
 
     steps:
       - name: Checkout repository
         uses: actions/checkout@v5
 
-      - name: Export Godot project
-        id: godot-export
-        uses: firebelley/godot-export@v7.0.0
-        with:
-          archive_output: false
-          relative_project_path: ./
-          relative_export_path: ./EXPORT
-          godot_executable_download_url: "https://downloads.godotengine.org/?version=${{ env.GODOT_VERSION }}&flavor=stable&slug=linux.x86_64.zip&platform=linux.64"
-          godot_export_templates_download_url: "https://downloads.godotengine.org/?version=${{ env.GODOT_VERSION }}&flavor=stable&slug=export_templates.tpz&platform=templates"
+      - name: Download Godot Headless
+        run: |
+          wget -q https://downloads.godotengine.org/?version=${GODOT_VERSION}\&flavor=stable\&slug=linux.x86_64.zip\&platform=linux.64 -O godot.zip
+          unzip godot.zip
+          mv Godot_v${GODOT_VERSION}-stable_linux.x86_64 godot
+          chmod +x godot
 
-      - name: Create GitHub Release
-        uses: ncipollo/release-action@v1.18.0
+      - name: Download Export Templates
+        run: |
+          wget -q https://downloads.godotengine.org/?version=${GODOT_VERSION}\&flavor=stable\&slug=export_templates.tpz -O templates.tpz
+          mkdir -p ~/.local/share/godot/export_templates/${GODOT_VERSION}.stable
+          unzip templates.tpz
+          mv templates/* ~/.local/share/godot/export_templates/${GODOT_VERSION}.stable
+
+      - name: Export game
+        run: |
+          mkdir -p ${{ env.EXPORT_PATH }}/${{ matrix.preset.dir }}
+          ./godot \
+            --headless \
+            --verbose \
+            --export-release "${{ matrix.preset.name }}" \
+            "${{ env.EXPORT_PATH }}/${{ matrix.preset.dir }}/${{ matrix.preset.output }}"
+
+      - name: Zip export
+        run: |
+          cd ${{ env.EXPORT_PATH }}
+          zip -r ${{ matrix.preset.dir }}.zip ${{ matrix.preset.dir }}
+
+      - name: Upload artifact
+        uses: actions/upload-artifact@v4
         with:
-          token: ${{ secrets.GITHUB_TOKEN }}
-          tag: ${{ github.ref_name }}
-          artifacts: ./EXPORT/*
-          generateReleaseNotes: true
+          name: ${{ matrix.preset.dir }}.zip
+          path: ${{ env.EXPORT_PATH }}/${{ matrix.preset.dir }}.zip
+
+      - name: Attach binaries to release
+        uses: softprops/action-gh-release@v2
+        with:
+          files: |
+            ${{ env.EXPORT_PATH }}/${{ matrix.preset.dir }}.zip
