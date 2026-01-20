@@ -1,14 +1,3 @@
 [remap]
 
-importer="image"
-type="Image"
-uid="uid://6v77kxp11ify"
-path="res://.godot/imported/odometro mesa.png-da16f4c74530ce258caf5d3172da84d2.image"
-
-[deps]
-
-source_file="res://assets/fonts/bitmap/skin5/font odometro mesa/odometro mesa.png"
-dest_files=["res://.godot/imported/odometro mesa.png-da16f4c74530ce258caf5d3172da84d2.image"]
-
-[params]
-
+importer="skip"

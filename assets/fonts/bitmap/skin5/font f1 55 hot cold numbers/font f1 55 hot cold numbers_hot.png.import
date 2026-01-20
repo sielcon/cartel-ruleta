@@ -1,14 +1,3 @@
 [remap]
 
-importer="image"
-type="Image"
-uid="uid://b0apj07nw8nrv"
-path="res://.godot/imported/font f1 55 hot cold numbers_hot.png-f9b79e97bfd352b129ec7ac67abbb56d.image"
-
-[deps]
-
-source_file="res://assets/fonts/bitmap/skin5/font f1 55 hot cold numbers/font f1 55 hot cold numbers_hot.png"
-dest_files=["res://.godot/imported/font f1 55 hot cold numbers_hot.png-f9b79e97bfd352b129ec7ac67abbb56d.image"]
-
-[params]
-
+importer="skip"

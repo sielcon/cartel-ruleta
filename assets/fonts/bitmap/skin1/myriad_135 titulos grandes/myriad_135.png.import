@@ -1,14 +1,3 @@
 [remap]
 
-importer="image"
-type="Image"
-uid="uid://b1fkjb7rjrau"
-path="res://.godot/imported/myriad_135.png-c6592a82f6e0cf53dea71a393b633210.image"
-
-[deps]
-
-source_file="res://assets/fonts/bitmap/skin1/myriad_135 titulos grandes/myriad_135.png"
-dest_files=["res://.godot/imported/myriad_135.png-c6592a82f6e0cf53dea71a393b633210.image"]
-
-[params]
-
+importer="skip"

@@ -102,10 +102,10 @@ func set_chip_color(v):
 func set_mesa_id(v):
 	mesa_id = v
 
-	var container_label = get_node_or_null("HBoxContainer/VBoxContainer/Label")
+	var container_label = get_node_or_null("HBoxContainer/MarginContainer/VBoxContainer/Label")
 
 	if container_label != null and is_instance_valid(container_label):
-		$HBoxContainer/VBoxContainer/Label.text = str(v).pad_zeros(3)
+		$HBoxContainer/MarginContainer/VBoxContainer/Label.text = str(v).pad_zeros(3)
 
 
 func set_chip_value(v):

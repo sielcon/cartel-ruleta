@@ -21,8 +21,7 @@ func _ready():
 	$Hot/LabelFX/AnimationPlayer.play("heat_beat")
 	$Cold/AnimationPlayer.play("cold_beat")
 	$Hot/LabelFX.material.set_shader_parameter("screen_texture", $Hot/LabelFX/SubViewport.get_texture())
-	$Cold/LabelFX.material.set_shader_parameter("screen_texture", $Cold/LabelFX/SubViewport.get_texture())
-	$Cold/LabelFX/Glow.texture = $Cold/LabelFX/Glow/SubViewport.get_texture()
+	$Cold/LabelFX/ColorRect.material.set_shader_parameter("screen_texture", $Cold/SubViewport.get_texture())
 
 	#$Hot/LabelFX/Label.connect("resized", $Hot/LabelFX/Viewport, "set_size", [$Hot/LabelFX/Label.get_rect_size()])
 

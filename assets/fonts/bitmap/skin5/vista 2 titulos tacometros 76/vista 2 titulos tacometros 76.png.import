@@ -1,14 +1,3 @@
 [remap]
 
-importer="image"
-type="Image"
-uid="uid://d0vodreuu5bnj"
-path="res://.godot/imported/vista 2 titulos tacometros 76.png-6fc4be69ee56fc88a85e21aee32834fc.image"
-
-[deps]
-
-source_file="res://assets/fonts/bitmap/skin5/vista 2 titulos tacometros 76/vista 2 titulos tacometros 76.png"
-dest_files=["res://.godot/imported/vista 2 titulos tacometros 76.png-6fc4be69ee56fc88a85e21aee32834fc.image"]
-
-[params]
-
+importer="skip"

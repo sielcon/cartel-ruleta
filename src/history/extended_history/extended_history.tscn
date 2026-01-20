@@ -1,173 +1,145 @@
-[gd_scene load_steps=11 format=2]
+[gd_scene load_steps=11 format=3 uid="uid://74pewarncdti"]
 
-[ext_resource path="res://assets/sprites/skin1/number_00.png" type="Texture2D" id=1]
-[ext_resource path="res://src/history/extended_history/extended_history.gd" type="Script" id=2]
-[ext_resource path="res://skins/skin1/scenes/number_frames.tres" type="SpriteFrames" id=3]
-[ext_resource path="res://assets/sprites/skin1/number_13.png" type="Texture2D" id=4]
-[ext_resource path="res://assets/sprites/skin1/number_32.png" type="Texture2D" id=5]
-[ext_resource path="res://assets/sprites/skin1/number_29.png" type="Texture2D" id=6]
-[ext_resource path="res://assets/sprites/skin1/number_31.png" type="Texture2D" id=7]
-[ext_resource path="res://assets/sprites/skin1/number_1.png" type="Texture2D" id=8]
-[ext_resource path="res://assets/sprites/skin1/number_16.png" type="Texture2D" id=9]
-[ext_resource path="res://assets/sprites/skin1/number_0.png" type="Texture2D" id=10]
+[ext_resource type="Texture2D" uid="uid://tfptvkladc0o" path="res://assets/sprites/skin1/number_00.png" id="1"]
+[ext_resource type="Script" uid="uid://d3k0qdod5111e" path="res://src/history/extended_history/extended_history.gd" id="2"]
+[ext_resource type="SpriteFrames" path="res://skins/skin1/scenes/number_frames.tres" id="3"]
+[ext_resource type="Texture2D" uid="uid://bqgo08ts5ujyx" path="res://assets/sprites/skin1/number_13.png" id="4"]
+[ext_resource type="Texture2D" uid="uid://cq0luvke2p14y" path="res://assets/sprites/skin1/number_32.png" id="5"]
+[ext_resource type="Texture2D" uid="uid://c6rv185161gyw" path="res://assets/sprites/skin1/number_29.png" id="6"]
+[ext_resource type="Texture2D" uid="uid://cdr36hpsrn52r" path="res://assets/sprites/skin1/number_31.png" id="7"]
+[ext_resource type="Texture2D" uid="uid://bywoopd3j5vrv" path="res://assets/sprites/skin1/number_1.png" id="8"]
+[ext_resource type="Texture2D" uid="uid://cjvdbe665a8iq" path="res://assets/sprites/skin1/number_16.png" id="9"]
+[ext_resource type="Texture2D" uid="uid://c13odfdslr28" path="res://assets/sprites/skin1/number_0.png" id="10"]
 
-[node name="VBoxContainer" type="VBoxContainer"]
+[node name="VBoxContainer" type="VBoxContainer" node_paths=PackedStringArray("number_nodes")]
+anchors_preset = -1
 anchor_right = 0.937037
 anchor_bottom = 0.208915
-script = ExtResource( 2 )
-__meta__ = {
-"_edit_use_anchors_": true
-}
-numbers = ExtResource( 3 )
-number_nodes = [ NodePath("HBoxContainer/Control/TextureRect"), NodePath("HBoxContainer/VBoxContainer/HBoxContainer/TextureRect"), NodePath("HBoxContainer/VBoxContainer/HBoxContainer/TextureRect2"), NodePath("HBoxContainer/VBoxContainer/HBoxContainer/TextureRect3"), NodePath("HBoxContainer/VBoxContainer/HBoxContainer/TextureRect4"), NodePath("HBoxContainer/VBoxContainer/HBoxContainer2/TextureRect"), NodePath("HBoxContainer/VBoxContainer/HBoxContainer2/TextureRect2"), NodePath("HBoxContainer/VBoxContainer/HBoxContainer2/TextureRect3"), NodePath("HBoxContainer/VBoxContainer/HBoxContainer2/TextureRect4"), NodePath("HBoxContainer2/TextureRect"), NodePath("HBoxContainer2/TextureRect2"), NodePath("HBoxContainer2/TextureRect3"), NodePath("HBoxContainer2/TextureRect4"), NodePath("HBoxContainer2/TextureRect5") ]
+script = ExtResource("2")
+numbers = ExtResource("3")
+number_nodes = [NodePath("HBoxContainer/Control/TextureRect"), NodePath("HBoxContainer/VBoxContainer/HBoxContainer/TextureRect"), NodePath("HBoxContainer/VBoxContainer/HBoxContainer/TextureRect2"), NodePath("HBoxContainer/VBoxContainer/HBoxContainer/TextureRect3"), NodePath("HBoxContainer/VBoxContainer/HBoxContainer/TextureRect4"), NodePath("HBoxContainer/VBoxContainer/HBoxContainer2/TextureRect"), NodePath("HBoxContainer/VBoxContainer/HBoxContainer2/TextureRect2"), NodePath("HBoxContainer/VBoxContainer/HBoxContainer2/TextureRect3"), NodePath("HBoxContainer/VBoxContainer/HBoxContainer2/TextureRect4"), NodePath("HBoxContainer2/TextureRect"), NodePath("HBoxContainer2/TextureRect2"), NodePath("HBoxContainer2/TextureRect3"), NodePath("HBoxContainer2/TextureRect4"), NodePath("HBoxContainer2/TextureRect5")]
 
 [node name="HBoxContainer" type="HBoxContainer" parent="."]
-offset_right = 1011.0
-offset_bottom = 358.0
+layout_mode = 2
 size_flags_horizontal = 3
 size_flags_vertical = 3
 
 [node name="Control" type="Control" parent="HBoxContainer"]
-offset_right = 329.0
-offset_bottom = 358.0
+layout_mode = 2
 size_flags_horizontal = 3
 size_flags_vertical = 3
 size_flags_stretch_ratio = 0.6
 
 [node name="TextureRect" type="TextureRect" parent="HBoxContainer/Control"]
+layout_mode = 0
 anchor_right = 1.10909
 anchor_bottom = 1.0
 offset_bottom = 3.05176e-05
-texture = ExtResource( 5 )
-expand = true
+texture = ExtResource("5")
+expand_mode = 1
 stretch_mode = 6
-__meta__ = {
-"_edit_use_anchors_": true,
-"_editor_description_": ""
-}
 
 [node name="VBoxContainer" type="VBoxContainer" parent="HBoxContainer"]
-offset_left = 333.0
-offset_right = 1011.0
-offset_bottom = 358.0
+layout_mode = 2
 size_flags_horizontal = 3
 size_flags_vertical = 3
 
 [node name="HBoxContainer" type="HBoxContainer" parent="HBoxContainer/VBoxContainer"]
-offset_right = 678.0
-offset_bottom = 177.0
+layout_mode = 2
 size_flags_horizontal = 3
 size_flags_vertical = 3
 theme_override_constants/separation = -10
 alignment = 2
 
 [node name="TextureRect" type="TextureRect" parent="HBoxContainer/VBoxContainer/HBoxContainer"]
-offset_right = 177.0
-offset_bottom = 177.0
-custom_minimum_size = Vector2( 177, 177 )
+custom_minimum_size = Vector2(177, 177)
+layout_mode = 2
 size_flags_horizontal = 0
 size_flags_vertical = 0
 size_flags_stretch_ratio = 0.6
-texture = ExtResource( 4 )
-expand = true
-stretch_mode = 6
+texture = ExtResource("4")
+expand_mode = 1
+stretch_mode = 5
 
 [node name="TextureRect2" type="TextureRect" parent="HBoxContainer/VBoxContainer/HBoxContainer"]
-offset_left = 167.0
-offset_right = 344.0
-offset_bottom = 177.0
-custom_minimum_size = Vector2( 177, 177 )
+custom_minimum_size = Vector2(177, 177)
+layout_mode = 2
 size_flags_horizontal = 0
 size_flags_vertical = 0
 size_flags_stretch_ratio = 0.6
-texture = ExtResource( 6 )
-expand = true
-stretch_mode = 6
+texture = ExtResource("6")
+expand_mode = 1
+stretch_mode = 5
 
 [node name="TextureRect3" type="TextureRect" parent="HBoxContainer/VBoxContainer/HBoxContainer"]
-offset_left = 334.0
-offset_right = 511.0
-offset_bottom = 177.0
-custom_minimum_size = Vector2( 177, 177 )
+custom_minimum_size = Vector2(177, 177)
+layout_mode = 2
 size_flags_horizontal = 0
 size_flags_vertical = 0
 size_flags_stretch_ratio = 0.6
-texture = ExtResource( 8 )
-expand = true
-stretch_mode = 6
+texture = ExtResource("8")
+expand_mode = 1
+stretch_mode = 5
 
 [node name="TextureRect4" type="TextureRect" parent="HBoxContainer/VBoxContainer/HBoxContainer"]
-offset_left = 501.0
-offset_right = 678.0
-offset_bottom = 177.0
-custom_minimum_size = Vector2( 177, 177 )
+custom_minimum_size = Vector2(177, 177)
+layout_mode = 2
 size_flags_horizontal = 0
 size_flags_vertical = 0
 size_flags_stretch_ratio = 0.6
-texture = ExtResource( 1 )
-expand = true
-stretch_mode = 6
+texture = ExtResource("1")
+expand_mode = 1
+stretch_mode = 5
 
 [node name="HBoxContainer2" type="HBoxContainer" parent="HBoxContainer/VBoxContainer"]
-offset_top = 181.0
-offset_right = 678.0
-offset_bottom = 358.0
+layout_mode = 2
 size_flags_horizontal = 3
 size_flags_vertical = 3
 theme_override_constants/separation = -10
 alignment = 1
 
 [node name="TextureRect" type="TextureRect" parent="HBoxContainer/VBoxContainer/HBoxContainer2"]
-offset_right = 177.0
-offset_bottom = 177.0
-custom_minimum_size = Vector2( 177, 177 )
+custom_minimum_size = Vector2(177, 177)
+layout_mode = 2
 size_flags_horizontal = 0
 size_flags_vertical = 0
 size_flags_stretch_ratio = 0.6
-texture = ExtResource( 4 )
-expand = true
-stretch_mode = 6
+texture = ExtResource("4")
+expand_mode = 1
+stretch_mode = 5
 
 [node name="TextureRect2" type="TextureRect" parent="HBoxContainer/VBoxContainer/HBoxContainer2"]
-offset_left = 167.0
-offset_right = 344.0
-offset_bottom = 177.0
-custom_minimum_size = Vector2( 177, 177 )
+custom_minimum_size = Vector2(177, 177)
+layout_mode = 2
 size_flags_horizontal = 0
 size_flags_vertical = 0
 size_flags_stretch_ratio = 0.6
-texture = ExtResource( 6 )
-expand = true
-stretch_mode = 6
+texture = ExtResource("6")
+expand_mode = 1
+stretch_mode = 5
 
 [node name="TextureRect3" type="TextureRect" parent="HBoxContainer/VBoxContainer/HBoxContainer2"]
-offset_left = 334.0
-offset_right = 511.0
-offset_bottom = 177.0
-custom_minimum_size = Vector2( 177, 177 )
+custom_minimum_size = Vector2(177, 177)
+layout_mode = 2
 size_flags_horizontal = 0
 size_flags_vertical = 0
 size_flags_stretch_ratio = 0.6
-texture = ExtResource( 8 )
-expand = true
-stretch_mode = 6
+texture = ExtResource("8")
+expand_mode = 1
+stretch_mode = 5
 
 [node name="TextureRect4" type="TextureRect" parent="HBoxContainer/VBoxContainer/HBoxContainer2"]
-offset_left = 501.0
-offset_right = 678.0
-offset_bottom = 177.0
-custom_minimum_size = Vector2( 177, 177 )
+custom_minimum_size = Vector2(177, 177)
+layout_mode = 2
 size_flags_horizontal = 0
 size_flags_vertical = 0
 size_flags_stretch_ratio = 0.6
-texture = ExtResource( 9 )
-expand = true
-stretch_mode = 6
+texture = ExtResource("9")
+expand_mode = 1
+stretch_mode = 5
 
 [node name="HBoxContainer2" type="HBoxContainer" parent="."]
-offset_top = 362.0
-offset_right = 1011.0
-offset_bottom = 539.0
+layout_mode = 2
 size_flags_horizontal = 3
 size_flags_vertical = 3
 size_flags_stretch_ratio = 0.5
@@ -175,74 +147,62 @@ theme_override_constants/separation = -10
 alignment = 1
 
 [node name="TextureRect" type="TextureRect" parent="HBoxContainer2"]
-offset_left = 83.0
-offset_right = 260.0
-offset_bottom = 177.0
-custom_minimum_size = Vector2( 177, 177 )
+custom_minimum_size = Vector2(177, 177)
+layout_mode = 2
 size_flags_horizontal = 0
 size_flags_vertical = 0
 size_flags_stretch_ratio = 0.6
-texture = ExtResource( 7 )
-expand = true
-stretch_mode = 6
+texture = ExtResource("7")
+expand_mode = 1
+stretch_mode = 5
 
 [node name="TextureRect2" type="TextureRect" parent="HBoxContainer2"]
-offset_left = 250.0
-offset_right = 427.0
-offset_bottom = 177.0
-custom_minimum_size = Vector2( 177, 177 )
+custom_minimum_size = Vector2(177, 177)
+layout_mode = 2
 size_flags_horizontal = 0
 size_flags_vertical = 0
 size_flags_stretch_ratio = 0.6
-texture = ExtResource( 9 )
-expand = true
-stretch_mode = 6
+texture = ExtResource("9")
+expand_mode = 1
+stretch_mode = 5
 
 [node name="TextureRect3" type="TextureRect" parent="HBoxContainer2"]
-offset_left = 417.0
-offset_right = 594.0
-offset_bottom = 177.0
-custom_minimum_size = Vector2( 177, 177 )
+custom_minimum_size = Vector2(177, 177)
+layout_mode = 2
 size_flags_horizontal = 0
 size_flags_vertical = 0
 size_flags_stretch_ratio = 0.6
-texture = ExtResource( 8 )
-expand = true
-stretch_mode = 6
+texture = ExtResource("8")
+expand_mode = 1
+stretch_mode = 5
 
 [node name="TextureRect4" type="TextureRect" parent="HBoxContainer2"]
-offset_left = 584.0
-offset_right = 761.0
-offset_bottom = 177.0
-custom_minimum_size = Vector2( 177, 177 )
+custom_minimum_size = Vector2(177, 177)
+layout_mode = 2
 size_flags_horizontal = 0
 size_flags_vertical = 0
 size_flags_stretch_ratio = 0.6
-texture = ExtResource( 4 )
-expand = true
-stretch_mode = 6
+texture = ExtResource("4")
+expand_mode = 1
+stretch_mode = 5
 
 [node name="TextureRect5" type="TextureRect" parent="HBoxContainer2"]
-offset_left = 751.0
-offset_right = 928.0
-offset_bottom = 177.0
-custom_minimum_size = Vector2( 177, 177 )
+custom_minimum_size = Vector2(177, 177)
+layout_mode = 2
 size_flags_horizontal = 0
 size_flags_vertical = 0
 size_flags_stretch_ratio = 0.6
-texture = ExtResource( 6 )
-expand = true
-stretch_mode = 6
+texture = ExtResource("6")
+expand_mode = 1
+stretch_mode = 5
 
 [node name="TextureRect6" type="TextureRect" parent="HBoxContainer2"]
 visible = false
-offset_left = 835.0
-offset_right = 1012.0
-offset_bottom = 177.0
-custom_minimum_size = Vector2( 177, 177 )
+custom_minimum_size = Vector2(177, 177)
+layout_mode = 2
 size_flags_horizontal = 0
 size_flags_vertical = 0
 size_flags_stretch_ratio = 0.6
-texture = ExtResource( 10 )
-expand = true
-stretch_mode = 6
+texture = ExtResource("10")
+expand_mode = 1
+stretch_mode = 5

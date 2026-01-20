@@ -1,14 +1,3 @@
 [remap]
 
-importer="image"
-type="Image"
-uid="uid://bpc3f0de4vq0e"
-path="res://.godot/imported/HelveticaNeueLTStd-XBlkCnO-15.png-ea91a355d45bab96ace724800b446d10.image"
-
-[deps]
-
-source_file="res://assets/fonts/bitmap/skin4/HelveticaNeueLTStd-XBlkCnO-150 - GOLD/HelveticaNeueLTStd-XBlkCnO-15.png"
-dest_files=["res://.godot/imported/HelveticaNeueLTStd-XBlkCnO-15.png-ea91a355d45bab96ace724800b446d10.image"]
-
-[params]
-
+importer="skip"

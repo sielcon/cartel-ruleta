@@ -1,14 +1,3 @@
 [remap]
 
-importer="image"
-type="Image"
-uid="uid://cgky3keetmt6q"
-path="res://.godot/imported/HelveticaNeueLTStd-XBlkCnO_neon_227.png-9202669d9a8919502af40e3f69530209.image"
-
-[deps]
-
-source_file="res://assets/fonts/bitmap/skin4/HelveticaNeueLTStd-XBlkCnO_gold_227/HelveticaNeueLTStd-XBlkCnO_neon_227.png"
-dest_files=["res://.godot/imported/HelveticaNeueLTStd-XBlkCnO_neon_227.png-9202669d9a8919502af40e3f69530209.image"]
-
-[params]
-
+importer="skip"

@@ -1,7 +1,7 @@
-[gd_scene load_steps=19 format=3 uid="uid://b41pr5tuc82vf"]
+[gd_scene load_steps=20 format=3 uid="uid://b41pr5tuc82vf"]
 
 [ext_resource type="Script" uid="uid://c3yk8uua3f5u2" path="res://src/timed_swapper.gd" id="1"]
-[ext_resource type="PackedScene" path="res://src/history/extended_history/extended_history.tscn" id="2"]
+[ext_resource type="PackedScene" uid="uid://74pewarncdti" path="res://src/history/extended_history/extended_history.tscn" id="2"]
 [ext_resource type="Script" uid="uid://fuasndrs78ua" path="res://src/screens/second_screen/second_screen.gd" id="3"]
 [ext_resource type="PackedScene" path="res://src/video_control/video_control.tscn" id="4"]
 [ext_resource type="PackedScene" uid="uid://4nrcp533yak6" path="res://skins/skin1/scenes/colours_progress.tscn" id="5"]
@@ -10,8 +10,9 @@
 [ext_resource type="Texture2D" uid="uid://bn0ly3jvvay07" path="res://assets/sprites/skin1/background_two.png" id="8"]
 [ext_resource type="FontFile" uid="uid://cg2a33l0e4kkn" path="res://assets/fonts/vector/myriadpro/MyriadPro-Cond.otf" id="9"]
 [ext_resource type="PackedScene" uid="uid://dithv4u5lr4vv" path="res://skins/skin1/scenes/low_high.tscn" id="11"]
-[ext_resource type="PackedScene" path="res://skins/skin1/scenes/information_scored.tscn" id="12"]
-[ext_resource type="PackedScene" path="res://skins/skin1/scenes/header.tscn" id="13"]
+[ext_resource type="PackedScene" uid="uid://cuepy5jtpp4kd" path="res://skins/skin1/scenes/information_scored.tscn" id="12"]
+[ext_resource type="Script" uid="uid://dbvj84k4pufml" path="res://src/core/tween.gd" id="12_5vvfy"]
+[ext_resource type="PackedScene" uid="uid://dds1b61gyrrbb" path="res://skins/skin1/scenes/header.tscn" id="13"]
 [ext_resource type="Animation" path="res://src/screens/second_screen/in.anim" id="16"]
 [ext_resource type="Animation" path="res://src/screens/second_screen/out.anim" id="17"]
 [ext_resource type="Animation" path="res://src/screens/second_screen/show_msg.anim" id="18"]
@@ -124,28 +125,32 @@ layout_mode = 3
 anchors_preset = 15
 anchor_right = 1.0
 anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
 script = ExtResource("3")
 
 [node name="Background" type="TextureRect" parent="."]
-modulate = Color(1, 1, 1, 0)
 layout_mode = 0
 anchor_right = 1.0
 anchor_bottom = 1.0
 texture = ExtResource("8")
 
 [node name="Header" parent="." instance=ExtResource("13")]
-modulate = Color(1, 1, 1, 0)
 layout_mode = 0
+anchors_preset = 0
+anchor_right = 0.0
+anchor_bottom = 0.0
+offset_right = 1075.0
+offset_bottom = 301.0
 
 [node name="FirstVideo" parent="." instance=ExtResource("4")]
-modulate = Color(1, 1, 1, 0)
 layout_mode = 0
 anchor_top = 0.130233
+anchor_right = 0.0
 anchor_bottom = 0.378295
 offset_bottom = -6.10352e-05
 
 [node name="CentralFrame" type="Control" parent="."]
-modulate = Color(1, 1, 1, 0)
 anchors_preset = 0
 anchor_top = 0.383333
 anchor_right = 1.0
@@ -155,17 +160,15 @@ time_per_item = 5.0
 items = Array[NodePath]([NodePath("NumberHorizontal"), NodePath("LogoInformation"), NodePath("Colores"), NodePath("LowHigh"), NodePath("Docenas"), NodePath("InformationScored")])
 
 [node name="NumberHorizontal" parent="CentralFrame" instance=ExtResource("2")]
-visible = false
-modulate = Color(1, 1, 1, 0)
-layout_mode = 0
+layout_mode = 1
 anchor_left = 0.0296296
 anchor_top = 0.0597015
 anchor_right = 0.966667
 anchor_bottom = 0.953565
-offset_left = 40.0
-offset_right = 39.9987
-offset_bottom = 0.000183105
-number_nodes = Array[Texture2D]([])
+offset_left = 5.0000324
+offset_right = 4.998291
+offset_bottom = 0.00018310547
+history = PackedStringArray("32", "13", "29", "1", "00", "13", "29", "1", "16", "31", "16", "1", "13", "29")
 
 [node name="LogoInformation" type="Control" parent="CentralFrame"]
 visible = false
@@ -199,7 +202,7 @@ anchor_top = 0.21393
 anchor_right = 0.95
 anchor_bottom = 0.855721
 offset_left = 20.0
-offset_right = 19.999
+offset_right = 19.999268
 min_value = 35
 red_value = 50
 green_value = 3
@@ -214,19 +217,21 @@ anchor_left = 0.0500001
 anchor_top = 0.214759
 anchor_right = 0.95
 anchor_bottom = 0.785241
-offset_left = 20.0
-offset_right = 19.9761
+offset_left = 19.999996
+offset_right = 19.97522
 first_value = 55
 second_value = 45
 
 [node name="Docenas" parent="CentralFrame" instance=ExtResource("7")]
+visible = false
+modulate = Color(1, 1, 1, 0)
 layout_mode = 0
 anchors_preset = 0
 anchor_left = 0.0407407
 anchor_top = 0.0713101
 anchor_right = 0.966667
 anchor_bottom = 0.927031
-offset_right = 0.0488281
+offset_right = 0.048828125
 first_value = 39
 second_value = 32
 third_value = 29
@@ -235,6 +240,7 @@ third_value = 29
 visible = false
 modulate = Color(1, 1, 1, 0)
 layout_mode = 0
+anchors_preset = 0
 anchor_left = 0.00833322
 anchor_top = -0.00995096
 anchor_right = 0.991667
@@ -252,16 +258,19 @@ offset_bottom = 603.0
 texture = ExtResource("6")
 stretch_mode = 6
 
+[node name="Tween" type="Node" parent="CentralFrame"]
+script = ExtResource("12_5vvfy")
+metadata/_custom_type_script = "uid://dbvj84k4pufml"
+
 [node name="SecondVideo" parent="." instance=ExtResource("4")]
-modulate = Color(1, 1, 1, 0)
 layout_mode = 0
 anchor_top = 0.623256
+anchor_right = 0.0
 anchor_bottom = 0.883721
 offset_top = 0.00012207
 offset_bottom = 0.0
 
 [node name="Message" type="Label" parent="."]
-modulate = Color(1, 1, 1, 0)
 layout_mode = 0
 anchor_top = 0.9
 anchor_right = 1.0

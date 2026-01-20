@@ -1,14 +1,3 @@
 [remap]
 
-importer="image"
-type="Image"
-uid="uid://b73rgc5pm7ktv"
-path="res://.godot/imported/ArialRoundedMTBold 137 gold.png-ea1ec338db3849d00c3b27d61bb7958f.image"
-
-[deps]
-
-source_file="res://assets/fonts/bitmap/skin4/ArialRoundedMTBold 137 gold/ArialRoundedMTBold 137 gold.png"
-dest_files=["res://.godot/imported/ArialRoundedMTBold 137 gold.png-ea1ec338db3849d00c3b27d61bb7958f.image"]
-
-[params]
-
+importer="skip"

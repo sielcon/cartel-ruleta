@@ -7,11 +7,14 @@
 [ext_resource type="FontFile" uid="uid://cujom0gjhyvmk" path="res://assets/fonts/vector/myriadpro/MyriadPro-BlackIt.otf" id="5"]
 [ext_resource type="FontFile" uid="uid://c3hbqwyasq47q" path="res://assets/fonts/vector/myriadpro/MyriadPro-BlackSemiCnIt.otf" id="6"]
 [ext_resource type="Script" uid="uid://b5s82bmcmx7t3" path="res://src/header.gd" id="7"]
-[ext_resource type="Script" uid="uid://c4g4lom64rbin" path="res://src/autorize_label.gd" id="8"]
+[ext_resource type="Script" uid="uid://c4g4lom64rbin" path="res://src/autoresize_label.gd" id="8"]
 [ext_resource type="Texture2D" uid="uid://4ed82fw63rte" path="res://assets/sprites/chips/denom_mon_fu.png" id="9"]
 
 [sub_resource type="FontFile" id="2"]
 fallbacks = Array[Font]([ExtResource("6")])
+subpixel_positioning = 0
+msdf_pixel_range = 14
+msdf_size = 128
 cache/0/16/0/ascent = 0.0
 cache/0/16/0/descent = 0.0
 cache/0/16/0/underline_position = 0.0
@@ -32,9 +35,27 @@ cache/0/32/0/descent = 0.0
 cache/0/32/0/underline_position = 0.0
 cache/0/32/0/underline_thickness = 0.0
 cache/0/32/0/scale = 1.0
+cache/0/54/0/ascent = 0.0
+cache/0/54/0/descent = 0.0
+cache/0/54/0/underline_position = 0.0
+cache/0/54/0/underline_thickness = 0.0
+cache/0/54/0/scale = 1.0
+cache/0/53/0/ascent = 0.0
+cache/0/53/0/descent = 0.0
+cache/0/53/0/underline_position = 0.0
+cache/0/53/0/underline_thickness = 0.0
+cache/0/53/0/scale = 1.0
+cache/0/52/0/ascent = 0.0
+cache/0/52/0/descent = 0.0
+cache/0/52/0/underline_position = 0.0
+cache/0/52/0/underline_thickness = 0.0
+cache/0/52/0/scale = 1.0
 
 [sub_resource type="FontFile" id="8"]
 fallbacks = Array[Font]([ExtResource("5")])
+subpixel_positioning = 0
+msdf_pixel_range = 14
+msdf_size = 128
 cache/0/16/0/ascent = 0.0
 cache/0/16/0/descent = 0.0
 cache/0/16/0/underline_position = 0.0
@@ -278,6 +299,9 @@ cache/0/36/0/scale = 1.0
 
 [sub_resource type="FontFile" id="3"]
 fallbacks = Array[Font]([ExtResource("1")])
+subpixel_positioning = 0
+msdf_pixel_range = 14
+msdf_size = 128
 cache/0/16/0/ascent = 0.0
 cache/0/16/0/descent = 0.0
 cache/0/16/0/underline_position = 0.0
@@ -391,6 +415,9 @@ cache/0/92/0/scale = 1.0
 
 [sub_resource type="FontFile" id="4"]
 fallbacks = Array[Font]([ExtResource("3")])
+subpixel_positioning = 0
+msdf_pixel_range = 14
+msdf_size = 128
 cache/0/16/0/ascent = 0.0
 cache/0/16/0/descent = 0.0
 cache/0/16/0/underline_position = 0.0
@@ -546,7 +573,7 @@ layout_mode = 2
 size_flags_horizontal = 3
 texture = ExtResource("2")
 expand_mode = 1
-stretch_mode = 6
+stretch_mode = 5
 
 [node name="Money_top" type="Label" parent="HBoxContainer/ChipContainer2/Chip"]
 visible = false
@@ -563,40 +590,48 @@ clip_text = true
 uppercase = true
 
 [node name="Price" type="Label" parent="HBoxContainer/ChipContainer2/Chip"]
-layout_mode = 0
+layout_mode = 1
+anchors_preset = -1
 anchor_left = 0.24058
 anchor_top = 0.354717
 anchor_right = 0.710145
 anchor_bottom = 0.664151
-offset_left = 4.00001
+offset_left = 4.0000076
+offset_top = -19.0
 offset_right = 4.0
+offset_bottom = -19.0
 theme_override_colors/font_color = Color(0, 0, 0, 1)
 theme_override_fonts/font = SubResource("8")
 theme_override_font_sizes/font_size = 36
 text = "$999 MM"
 horizontal_alignment = 1
-vertical_alignment = 1
+vertical_alignment = 2
 clip_text = true
 max_lines_visible = 1
 script = ExtResource("8")
-_max_size = 82
+_min_size = 32
+_max_size = 72
 
 [node name="Money_bottom" type="Label" parent="HBoxContainer/ChipContainer2/Chip"]
-layout_mode = 0
+layout_mode = 1
+anchors_preset = -1
 anchor_left = 0.291353
 anchor_top = 0.656604
 anchor_right = 0.708647
 anchor_bottom = 0.788679
+offset_top = -12.0
+offset_bottom = 7.000122
 theme_override_colors/font_color = Color(0, 0, 0, 1)
 theme_override_fonts/font = SubResource("2")
-theme_override_font_sizes/font_size = 32
+theme_override_font_sizes/font_size = 52
 text = "Pesos"
 horizontal_alignment = 1
 vertical_alignment = 2
 clip_text = true
 uppercase = true
 script = ExtResource("8")
-_max_size = 34
+_min_size = 26
+_max_size = 54
 
 [node name="ChipContainer" type="MarginContainer" parent="HBoxContainer"]
 layout_mode = 2
@@ -607,7 +642,7 @@ layout_mode = 2
 size_flags_horizontal = 3
 texture = ExtResource("9")
 expand_mode = 1
-stretch_mode = 6
+stretch_mode = 5
 
 [node name="Money_top" type="Label" parent="HBoxContainer/ChipContainer/Chip"]
 visible = false
@@ -624,60 +659,72 @@ clip_text = true
 uppercase = true
 
 [node name="Price" type="Label" parent="HBoxContainer/ChipContainer/Chip"]
-layout_mode = 0
+layout_mode = 1
+anchors_preset = -1
 anchor_left = 0.24058
 anchor_top = 0.354717
 anchor_right = 0.710145
 anchor_bottom = 0.664151
-offset_left = 4.00001
+offset_left = 4.0000076
+offset_top = -19.0
 offset_right = 4.0
+offset_bottom = -19.0
 theme_override_colors/font_color = Color(0, 0, 0, 1)
 theme_override_fonts/font = SubResource("8")
 theme_override_font_sizes/font_size = 36
 text = "$999 MM"
 horizontal_alignment = 1
-vertical_alignment = 1
+vertical_alignment = 2
 clip_text = true
 max_lines_visible = 1
 script = ExtResource("8")
-_max_size = 82
+_min_size = 32
+_max_size = 72
 
 [node name="Money_bottom" type="Label" parent="HBoxContainer/ChipContainer/Chip"]
-layout_mode = 0
+layout_mode = 1
+anchors_preset = -1
 anchor_left = 0.291353
 anchor_top = 0.656604
 anchor_right = 0.708647
 anchor_bottom = 0.788679
+offset_top = -12.0
+offset_bottom = 7.000122
 theme_override_colors/font_color = Color(0, 0, 0, 1)
 theme_override_fonts/font = SubResource("2")
-theme_override_font_sizes/font_size = 32
+theme_override_font_sizes/font_size = 52
 text = "Pesos"
 horizontal_alignment = 1
 vertical_alignment = 2
 clip_text = true
 uppercase = true
 script = ExtResource("8")
-_max_size = 34
+_min_size = 26
+_max_size = 54
+metadata/_edit_use_anchors_ = true
 
-[node name="VBoxContainer" type="VBoxContainer" parent="HBoxContainer"]
+[node name="MarginContainer" type="MarginContainer" parent="HBoxContainer"]
+layout_mode = 2
+
+[node name="VBoxContainer" type="VBoxContainer" parent="HBoxContainer/MarginContainer"]
 layout_mode = 2
 size_flags_horizontal = 3
 size_flags_vertical = 3
 
-[node name="Table" type="Label" parent="HBoxContainer/VBoxContainer"]
+[node name="Table" type="Label" parent="HBoxContainer/MarginContainer/VBoxContainer"]
 layout_mode = 2
 size_flags_horizontal = 3
 size_flags_vertical = 7
 theme_override_fonts/font = SubResource("3")
-theme_override_font_sizes/font_size = 92
+theme_override_font_sizes/font_size = 96
 text = "table"
 horizontal_alignment = 1
 vertical_alignment = 2
 uppercase = true
 script = ExtResource("8")
-_max_size = 94
+_max_size = 96
 
-[node name="Label" type="Label" parent="HBoxContainer/VBoxContainer"]
+[node name="Label" type="Label" parent="HBoxContainer/MarginContainer/VBoxContainer"]
 layout_mode = 2
 size_flags_horizontal = 3
 size_flags_vertical = 7

@@ -1,198 +1,215 @@
-[gd_scene load_steps=22 format=2]
+[gd_scene load_steps=23 format=3 uid="uid://cm0ue3aee04ly"]
 
-[ext_resource path="res://src/timed_swapper.gd" type="Script" id=1]
-[ext_resource path="res://src/history/extended_history/extended_history.tscn" type="PackedScene" id=2]
-[ext_resource path="res://src/screens/second_screen/second_screen.gd" type="Script" id=3]
-[ext_resource path="res://src/video_control/video_control.tscn" type="PackedScene" id=4]
-[ext_resource path="res://skins/skin4/scenes/colours_progress.tscn" type="PackedScene" id=5]
-[ext_resource path="res://assets/sprites/skin4/marco_central.png" type="Texture2D" id=6]
-[ext_resource path="res://skins/skin4/scenes/dozens.tscn" type="PackedScene" id=7]
-[ext_resource path="res://assets/sprites/skin4/skin4_fdo2-3.png" type="Texture2D" id=8]
-[ext_resource path="res://assets/fonts/vector/myriadpro/MyriadPro-Cond.otf" type="FontFile" id=9]
-[ext_resource path="res://videos/video2.ogv" type="VideoStream" id=10]
-[ext_resource path="res://skins/skin4/scenes/low_high.tscn" type="PackedScene" id=11]
-[ext_resource path="res://skins/skin4/scenes/information_scored.tscn" type="PackedScene" id=12]
-[ext_resource path="res://skins/skin4/scenes/header.tscn" type="PackedScene" id=13]
-[ext_resource path="res://assets/sprites/logo_melicue.png" type="Texture2D" id=14]
-[ext_resource path="res://skins/skin2/scenes/number_frames.tres" type="SpriteFrames" id=15]
-[ext_resource path="res://src/screens/second_screen/in.anim" type="Animation" id=16]
-[ext_resource path="res://src/screens/second_screen/out.anim" type="Animation" id=17]
-[ext_resource path="res://src/screens/second_screen/show_msg.anim" type="Animation" id=18]
-[ext_resource path="res://videos/video1.ogv" type="VideoStream" id=19]
+[ext_resource type="Script" uid="uid://c3yk8uua3f5u2" path="res://src/timed_swapper.gd" id="1"]
+[ext_resource type="PackedScene" uid="uid://74pewarncdti" path="res://src/history/extended_history/extended_history.tscn" id="2"]
+[ext_resource type="Script" uid="uid://fuasndrs78ua" path="res://src/screens/second_screen/second_screen.gd" id="3"]
+[ext_resource type="PackedScene" path="res://src/video_control/video_control.tscn" id="4"]
+[ext_resource type="PackedScene" uid="uid://6ope0aigo3ly" path="res://skins/skin4/scenes/colours_progress.tscn" id="5"]
+[ext_resource type="Texture2D" uid="uid://bfix0jqx08ucu" path="res://assets/sprites/skin4/marco_central.png" id="6"]
+[ext_resource type="PackedScene" path="res://skins/skin4/scenes/dozens.tscn" id="7"]
+[ext_resource type="Texture2D" uid="uid://ml04qxhs4tbj" path="res://assets/sprites/skin4/skin4_fdo2-3.png" id="8"]
+[ext_resource type="FontFile" uid="uid://cg2a33l0e4kkn" path="res://assets/fonts/vector/myriadpro/MyriadPro-Cond.otf" id="9"]
+[ext_resource type="VideoStream" uid="uid://chi1iqtexw3a6" path="res://videos/video2.ogv" id="10"]
+[ext_resource type="PackedScene" path="res://skins/skin4/scenes/low_high.tscn" id="11"]
+[ext_resource type="PackedScene" path="res://skins/skin4/scenes/information_scored.tscn" id="12"]
+[ext_resource type="PackedScene" uid="uid://c1tk1vhxhs6ym" path="res://skins/skin4/scenes/header.tscn" id="13"]
+[ext_resource type="SpriteFrames" path="res://skins/skin2/scenes/number_frames.tres" id="15"]
+[ext_resource type="Script" uid="uid://dbvj84k4pufml" path="res://src/core/tween.gd" id="15_fddmt"]
+[ext_resource type="Animation" path="res://src/screens/second_screen/in.anim" id="16"]
+[ext_resource type="Animation" path="res://src/screens/second_screen/out.anim" id="17"]
+[ext_resource type="Animation" path="res://src/screens/second_screen/show_msg.anim" id="18"]
+[ext_resource type="VideoStream" uid="uid://bx2qhprhxmjq" path="res://videos/video1.ogv" id="19"]
 
-[sub_resource type="FontFile" id=5]
-size = 94
-use_filter = true
-font_data = ExtResource( 9 )
+[sub_resource type="FontFile" id="5"]
+fallbacks = Array[Font]([ExtResource("9")])
+cache/0/16/0/ascent = 0.0
+cache/0/16/0/descent = 0.0
+cache/0/16/0/underline_position = 0.0
+cache/0/16/0/underline_thickness = 0.0
+cache/0/16/0/scale = 1.0
 
-[sub_resource type="Animation" id=1]
+[sub_resource type="Animation" id="1"]
 length = 0.001
 tracks/0/type = "value"
+tracks/0/imported = false
+tracks/0/enabled = true
 tracks/0/path = NodePath("Background:modulate")
 tracks/0/interp = 1
 tracks/0/loop_wrap = true
-tracks/0/imported = false
-tracks/0/enabled = true
 tracks/0/keys = {
-"times": PackedFloat32Array( 0 ),
-"transitions": PackedFloat32Array( 1 ),
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
 "update": 0,
-"values": [ Color( 1, 1, 1, 0 ) ]
+"values": [Color(1, 1, 1, 0)]
 }
 tracks/1/type = "value"
+tracks/1/imported = false
+tracks/1/enabled = true
 tracks/1/path = NodePath("FirstVideo:modulate")
 tracks/1/interp = 1
 tracks/1/loop_wrap = true
-tracks/1/imported = false
-tracks/1/enabled = true
 tracks/1/keys = {
-"times": PackedFloat32Array( 0 ),
-"transitions": PackedFloat32Array( 1 ),
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
 "update": 0,
-"values": [ Color( 1, 1, 1, 0 ) ]
+"values": [Color(1, 1, 1, 0)]
 }
 tracks/2/type = "value"
+tracks/2/imported = false
+tracks/2/enabled = true
 tracks/2/path = NodePath("SecondVideo:modulate")
 tracks/2/interp = 1
 tracks/2/loop_wrap = true
-tracks/2/imported = false
-tracks/2/enabled = true
 tracks/2/keys = {
-"times": PackedFloat32Array( 0 ),
-"transitions": PackedFloat32Array( 1 ),
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
 "update": 0,
-"values": [ Color( 1, 1, 1, 0 ) ]
+"values": [Color(1, 1, 1, 0)]
 }
 tracks/3/type = "value"
+tracks/3/imported = false
+tracks/3/enabled = true
 tracks/3/path = NodePath("CentralFrame:modulate")
 tracks/3/interp = 1
 tracks/3/loop_wrap = true
-tracks/3/imported = false
-tracks/3/enabled = true
 tracks/3/keys = {
-"times": PackedFloat32Array( 0 ),
-"transitions": PackedFloat32Array( 1 ),
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
 "update": 0,
-"values": [ Color( 1, 1, 1, 0 ) ]
+"values": [Color(1, 1, 1, 0)]
 }
 tracks/4/type = "value"
+tracks/4/imported = false
+tracks/4/enabled = true
 tracks/4/path = NodePath("Message:percent_visible")
 tracks/4/interp = 1
 tracks/4/loop_wrap = true
-tracks/4/imported = false
-tracks/4/enabled = true
 tracks/4/keys = {
-"times": PackedFloat32Array( 0 ),
-"transitions": PackedFloat32Array( 1 ),
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
 "update": 0,
-"values": [ 0.0 ]
+"values": [0.0]
 }
 tracks/5/type = "value"
+tracks/5/imported = false
+tracks/5/enabled = true
 tracks/5/path = NodePath("Message:modulate")
 tracks/5/interp = 1
 tracks/5/loop_wrap = true
-tracks/5/imported = false
-tracks/5/enabled = true
 tracks/5/keys = {
-"times": PackedFloat32Array( 0 ),
-"transitions": PackedFloat32Array( 1 ),
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
 "update": 0,
-"values": [ Color( 1, 1, 1, 1 ) ]
+"values": [Color(1, 1, 1, 1)]
 }
 tracks/6/type = "value"
+tracks/6/imported = false
+tracks/6/enabled = true
 tracks/6/path = NodePath("Header:modulate")
 tracks/6/interp = 1
 tracks/6/loop_wrap = true
-tracks/6/imported = false
-tracks/6/enabled = true
 tracks/6/keys = {
-"times": PackedFloat32Array( 0 ),
-"transitions": PackedFloat32Array( 1 ),
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
 "update": 0,
-"values": [ Color( 1, 1, 1, 0 ) ]
+"values": [Color(1, 1, 1, 0)]
+}
+
+[sub_resource type="AnimationLibrary" id="AnimationLibrary_amq45"]
+_data = {
+&"RESET": SubResource("1"),
+&"in": ExtResource("16"),
+&"out": ExtResource("17"),
+&"show_msg": ExtResource("18")
 }
 
 [node name="SecondScreen" type="Control"]
+layout_mode = 3
+anchors_preset = 15
 anchor_right = 1.0
 anchor_bottom = 1.0
-script = ExtResource( 3 )
+grow_horizontal = 2
+grow_vertical = 2
+script = ExtResource("3")
 
 [node name="Background" type="TextureRect" parent="."]
+modulate = Color(1, 1, 1, 0)
+layout_mode = 0
 anchor_right = 1.0
 anchor_bottom = 1.0
-texture = ExtResource( 8 )
+texture = ExtResource("8")
 
-[node name="Header" parent="." instance=ExtResource( 13 )]
+[node name="Header" parent="." instance=ExtResource("13")]
+modulate = Color(1, 1, 1, 0)
+layout_mode = 0
+anchors_preset = 0
+anchor_right = 0.0
+anchor_bottom = 0.0
+offset_right = 1061.0
+offset_bottom = 301.0
 
-[node name="FirstVideo" parent="." instance=ExtResource( 4 )]
+[node name="FirstVideo" parent="." instance=ExtResource("4")]
+modulate = Color(1, 1, 1, 0)
+layout_mode = 0
 anchor_top = 0.130233
+anchor_right = 0.0
 anchor_bottom = 0.378295
 offset_bottom = -6.10352e-05
-stream = ExtResource( 19 )
-__meta__ = {
-"_edit_use_anchors_": true
-}
+stream = ExtResource("19")
 
 [node name="CentralFrame" type="Control" parent="."]
+modulate = Color(1, 1, 1, 0)
+anchors_preset = 0
 anchor_top = 0.383333
 anchor_right = 1.0
 anchor_bottom = 0.617054
-script = ExtResource( 1 )
-__meta__ = {
-"_edit_use_anchors_": true,
-"_editor_description_": ""
-}
+script = ExtResource("1")
 time_per_item = 5.0
-items = [ NodePath("NumberHorizontal"), NodePath("LogoInformation"), NodePath("Colores"), NodePath("LowHigh"), NodePath("Docenas"), NodePath("InformationScored") ]
+items = Array[NodePath]([NodePath("NumberHorizontal"), NodePath("LogoInformation"), NodePath("Colores"), NodePath("LowHigh"), NodePath("Docenas"), NodePath("InformationScored")])
 
 [node name="TextureRect" type="TextureRect" parent="CentralFrame"]
+layout_mode = 0
 anchor_top = -0.00165837
 anchor_right = 1.00093
 anchor_bottom = 0.998341
-texture = ExtResource( 6 )
-expand = true
-__meta__ = {
-"_edit_use_anchors_": true,
-"_editor_description_": ""
-}
+texture = ExtResource("6")
+expand_mode = 1
 
-[node name="NumberHorizontal" parent="CentralFrame" instance=ExtResource( 2 )]
+[node name="NumberHorizontal" parent="CentralFrame" instance=ExtResource("2")]
+layout_mode = 0
+anchors_preset = 0
 anchor_left = 0.0138889
 anchor_top = 0.053068
 anchor_right = 0.950925
 anchor_bottom = 0.946932
 offset_right = 0.00256348
 offset_bottom = 0.00012207
-__meta__ = {
-"_edit_use_anchors_": true,
-"_editor_description_": ""
-}
-numbers = ExtResource( 15 )
-history = PackedStringArray( "", "", "", "", "", "", "", "", "", "", "", "", "", "" )
+numbers = ExtResource("15")
+history = PackedStringArray("", "", "", "", "", "", "", "", "", "", "", "", "", "")
 
 [node name="LogoInformation" type="Control" parent="CentralFrame"]
 visible = false
-modulate = Color( 1, 1, 1, 0 )
+modulate = Color(1, 1, 1, 0)
+anchors_preset = 0
 anchor_right = 1.0
 anchor_bottom = 1.0
 offset_left = 20.0
 offset_right = 20.0
 
 [node name="Logo" type="TextureRect" parent="CentralFrame/LogoInformation"]
+layout_mode = 0
 anchor_left = 0.0166667
 anchor_top = 0.0248757
 anchor_right = 0.983333
 anchor_bottom = 0.951907
-texture = ExtResource( 14 )
-expand = true
+expand_mode = 1
 stretch_mode = 6
-__meta__ = {
-"_edit_use_anchors_": true
-}
 
-[node name="Colores" parent="CentralFrame" instance=ExtResource( 5 )]
+[node name="Colores" parent="CentralFrame" instance=ExtResource("5")]
 visible = false
-modulate = Color( 1, 1, 1, 0 )
+modulate = Color(1, 1, 1, 0)
+layout_mode = 0
+anchors_preset = 0
 anchor_left = 0.0499997
 anchor_top = 0.177446
 anchor_right = 0.95
@@ -200,17 +217,16 @@ anchor_bottom = 0.822554
 offset_left = 20.0
 offset_right = 19.999
 offset_bottom = -3.05176e-05
-__meta__ = {
-"_edit_use_anchors_": true
-}
 min_value = 35
 red_value = 50
 green_value = 3
 black_value = 47
 
-[node name="LowHigh" parent="CentralFrame" instance=ExtResource( 11 )]
+[node name="LowHigh" parent="CentralFrame" instance=ExtResource("11")]
 visible = false
-modulate = Color( 1, 1, 1, 0 )
+modulate = Color(1, 1, 1, 0)
+layout_mode = 0
+anchors_preset = 0
 anchor_left = 0.05
 anchor_top = 0.170813
 anchor_right = 0.95
@@ -221,9 +237,11 @@ offset_bottom = -3.05176e-05
 first_value = 55
 second_value = 45
 
-[node name="Docenas" parent="CentralFrame" instance=ExtResource( 7 )]
+[node name="Docenas" parent="CentralFrame" instance=ExtResource("7")]
 visible = false
-modulate = Color( 1, 1, 1, 0 )
+modulate = Color(1, 1, 1, 0)
+layout_mode = 0
+anchors_preset = 0
 anchor_left = 0.0666667
 anchor_top = 0.0713101
 anchor_right = 0.933333
@@ -235,45 +253,44 @@ first_value = 39
 second_value = 32
 third_value = 29
 
-[node name="InformationScored" parent="CentralFrame" instance=ExtResource( 12 )]
+[node name="InformationScored" parent="CentralFrame" instance=ExtResource("12")]
 visible = false
-modulate = Color( 1, 1, 1, 0 )
+modulate = Color(1, 1, 1, 0)
+layout_mode = 0
+anchors_preset = 0
 anchor_left = 0.0314815
 anchor_top = -0.00829178
 anchor_right = 0.998148
 anchor_bottom = 0.976783
 offset_right = 0.00012207
-__meta__ = {
-"_edit_use_anchors_": true,
-"_editor_description_": ""
-}
 
-[node name="SecondVideo" parent="." instance=ExtResource( 4 )]
+[node name="Tween" type="Node" parent="CentralFrame"]
+script = ExtResource("15_fddmt")
+metadata/_custom_type_script = "uid://dbvj84k4pufml"
+
+[node name="SecondVideo" parent="." instance=ExtResource("4")]
+modulate = Color(1, 1, 1, 0)
+layout_mode = 0
 anchor_top = 0.623256
+anchor_right = 0.0
 anchor_bottom = 0.883721
 offset_top = 0.00012207
 offset_bottom = 0.0
-stream = ExtResource( 10 )
-__meta__ = {
-"_edit_use_anchors_": true
-}
+stream = ExtResource("10")
 
 [node name="Message" type="Label" parent="."]
+layout_mode = 0
 anchor_top = 0.9
 anchor_right = 1.0
 anchor_bottom = 1.0
-theme_override_fonts/font = SubResource( 5 )
+theme_override_fonts/font = SubResource("5")
 text = "no_more_bets"
-align = 1
-valign = 1
+horizontal_alignment = 1
+vertical_alignment = 1
 uppercase = true
-__meta__ = {
-"_edit_use_anchors_": true
-}
 
 [node name="AnimationPlayer" type="AnimationPlayer" parent="."]
 reset_on_save = false
-anims/RESET = SubResource( 1 )
-anims/in = ExtResource( 16 )
-anims/out = ExtResource( 17 )
-anims/show_msg = ExtResource( 18 )
+libraries = {
+&"": SubResource("AnimationLibrary_amq45")
+}

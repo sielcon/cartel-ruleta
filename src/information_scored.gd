@@ -48,10 +48,10 @@ func set_chip_value(v):
 func set_max_bet(v):
 	max_bet = v
 	if has_node("VBoxContainer/Max/Value"):
-		$VBoxContainer/Max/Value.text = str(v)
+		$VBoxContainer/Max/Value.text = str(int(v))
 
 
 func set_min_bet(v):
 	min_bet = v
 	if has_node("VBoxContainer/Min/Value"):
-		$VBoxContainer/Min/Value.text = str(v)
+		$VBoxContainer/Min/Value.text = str(int(v))

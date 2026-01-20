@@ -1,14 +1,3 @@
 [remap]
 
-importer="image"
-type="Image"
-uid="uid://bkb4f1qrrknfu"
-path="res://.godot/imported/round140.png-7f6595078bbe54a63a24926da70a3ef9.image"
-
-[deps]
-
-source_file="res://assets/fonts/bitmap/skin2/round140/round140.png"
-dest_files=["res://.godot/imported/round140.png-7f6595078bbe54a63a24926da70a3ef9.image"]
-
-[params]
-
+importer="skip"

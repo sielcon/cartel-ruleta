@@ -4,7 +4,7 @@ uniform float speed;
 uniform float displacement;
 
 uniform sampler2D screen_texture;
-uniform sampler2D noise_texture;
+uniform sampler2D noise_texture: repeat_enable;
 
 void fragment() {
 	float noise_h = texture(noise_texture, vec2(UV.x + TIME * speed, UV.y + TIME * speed)).r - TEXTURE_PIXEL_SIZE.x * 0.5;

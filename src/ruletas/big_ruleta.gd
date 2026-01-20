@@ -60,8 +60,10 @@ func update_winner():
 		$Numbers/TextureRect.set_rotation(-deg_to_rad(number_position * number_space))
 		if winner in ["0", "37"]:
 			$Information/Color.text = tr("number_zero") if winner == "0" else tr("number_double_zero")
+			$Information/Color.visible = false
 			$Information/OddEven.visible = false
 		else:
 			$Information/Color.text = tr("number_black") if w in black_numbers else tr("number_red")
 			$Information/OddEven.text = tr("number_even") if w % 2 == 0 else tr("number_odd")
+			$Information/Color.visible = true
 			$Information/OddEven.visible = true

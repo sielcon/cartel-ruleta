@@ -8,7 +8,7 @@
 [ext_resource type="Texture2D" uid="uid://biruftltxvnv5" path="res://assets/sprites/skin1/odd_left_green.png" id="6"]
 [ext_resource type="FontFile" uid="uid://ckc1yajw3cqvw" path="res://assets/fonts/vector/myriadpro/MyriadPro-BoldCond.otf" id="8"]
 [ext_resource type="Script" uid="uid://c4a4nmt7uejag" path="res://src/odd_even.gd" id="9"]
-[ext_resource type="Script" uid="uid://c4g4lom64rbin" path="res://src/autorize_label.gd" id="10"]
+[ext_resource type="Script" uid="uid://c4g4lom64rbin" path="res://src/autoresize_label.gd" id="10"]
 [ext_resource type="FontFile" uid="uid://dyoow5xosboux" path="res://assets/fonts/bitmap/skin1/MyriadPro-BoldSemiCn_105/MyriadPro-BoldSemiCn_105.fnt" id="11"]
 [ext_resource type="Script" uid="uid://dbvj84k4pufml" path="res://src/core/tween.gd" id="14_aw64s"]
 
@@ -22,6 +22,11 @@ cache/0/16/0/descent = 0.0
 cache/0/16/0/underline_position = 0.0
 cache/0/16/0/underline_thickness = 0.0
 cache/0/16/0/scale = 1.0
+cache/0/96/0/ascent = 0.0
+cache/0/96/0/descent = 0.0
+cache/0/96/0/underline_position = 0.0
+cache/0/96/0/underline_thickness = 0.0
+cache/0/96/0/scale = 1.0
 
 [node name="ParImpar" type="VBoxContainer"]
 anchors_preset = 15
@@ -48,7 +53,7 @@ horizontal_alignment = 1
 vertical_alignment = 1
 uppercase = true
 script = ExtResource("10")
-_max_size = 0
+_max_size = 105
 
 [node name="OddEvenGreen" type="HBoxContainer" parent="."]
 layout_mode = 2
@@ -74,6 +79,7 @@ layout_mode = 0
 anchor_right = 1.0
 anchor_bottom = 1.0
 theme_override_fonts/font = SubResource("1")
+theme_override_font_sizes/font_size = 96
 text = "0%"
 horizontal_alignment = 1
 vertical_alignment = 1
@@ -102,6 +108,7 @@ layout_mode = 0
 anchor_right = 1.0
 anchor_bottom = 1.0
 theme_override_fonts/font = SubResource("1")
+theme_override_font_sizes/font_size = 96
 text = "0%"
 horizontal_alignment = 1
 vertical_alignment = 1

@@ -1,6 +1,6 @@
 [gd_scene load_steps=14 format=3 uid="uid://cdtirbe7mvqj2"]
 
-[ext_resource type="Script" uid="uid://c4g4lom64rbin" path="res://src/autorize_label.gd" id="1"]
+[ext_resource type="Script" uid="uid://c4g4lom64rbin" path="res://src/autoresize_label.gd" id="1"]
 [ext_resource type="Texture2D" uid="uid://2nnmw4bmg0c3" path="res://assets/sprites/skin1/right_bottom_celeste.png" id="2"]
 [ext_resource type="FontFile" uid="uid://dyoow5xosboux" path="res://assets/fonts/bitmap/skin1/MyriadPro-BoldSemiCn_105/MyriadPro-BoldSemiCn_105.fnt" id="3"]
 [ext_resource type="Texture2D" uid="uid://c2b2n45ae77vh" path="res://assets/sprites/skin1/left_bottom_celeste.png" id="4"]
@@ -21,6 +21,11 @@ cache/0/16/0/descent = 0.0
 cache/0/16/0/underline_position = 0.0
 cache/0/16/0/underline_thickness = 0.0
 cache/0/16/0/scale = 1.0
+cache/0/96/0/ascent = 0.0
+cache/0/96/0/descent = 0.0
+cache/0/96/0/underline_position = 0.0
+cache/0/96/0/underline_thickness = 0.0
+cache/0/96/0/scale = 1.0
 
 [sub_resource type="FontFile" id="3"]
 fallbacks = Array[Font]([ExtResource("11")])
@@ -32,6 +37,11 @@ cache/0/16/0/descent = 0.0
 cache/0/16/0/underline_position = 0.0
 cache/0/16/0/underline_thickness = 0.0
 cache/0/16/0/scale = 1.0
+cache/0/56/0/ascent = 0.0
+cache/0/56/0/descent = 0.0
+cache/0/56/0/underline_position = 0.0
+cache/0/56/0/underline_thickness = 0.0
+cache/0/56/0/scale = 1.0
 
 [sub_resource type="FontFile" id="4"]
 fallbacks = Array[Font]([ExtResource("11")])
@@ -43,6 +53,11 @@ cache/0/16/0/descent = 0.0
 cache/0/16/0/underline_position = 0.0
 cache/0/16/0/underline_thickness = 0.0
 cache/0/16/0/scale = 1.0
+cache/0/56/0/ascent = 0.0
+cache/0/56/0/descent = 0.0
+cache/0/56/0/underline_position = 0.0
+cache/0/56/0/underline_thickness = 0.0
+cache/0/56/0/scale = 1.0
 
 [node name="Docenas" type="VBoxContainer"]
 anchors_preset = 15
@@ -61,13 +76,13 @@ ease_curve = 1.1
 custom_minimum_size = Vector2(0, 105)
 layout_mode = 2
 theme_override_fonts/font = ExtResource("3")
-theme_override_font_sizes/font_size = 105
+theme_override_font_sizes/font_size = 101
 text = "dozens"
 horizontal_alignment = 1
 vertical_alignment = 1
 uppercase = true
 script = ExtResource("1")
-_max_size = 105
+_max_size = 101
 
 [node name="ColumnsProgressCeleste" type="HBoxContainer" parent="."]
 layout_mode = 2
@@ -100,6 +115,7 @@ layout_mode = 0
 anchor_right = 1.0
 anchor_bottom = 1.0
 theme_override_fonts/font = SubResource("1")
+theme_override_font_sizes/font_size = 96
 text = "0%"
 horizontal_alignment = 1
 vertical_alignment = 1
@@ -115,6 +131,7 @@ layout_mode = 0
 anchor_right = 1.0
 anchor_bottom = 1.0
 theme_override_fonts/font = SubResource("3")
+theme_override_font_sizes/font_size = 56
 text = "1º"
 horizontal_alignment = 1
 vertical_alignment = 1
@@ -146,6 +163,7 @@ layout_mode = 0
 anchor_right = 1.0
 anchor_bottom = 1.0
 theme_override_fonts/font = SubResource("1")
+theme_override_font_sizes/font_size = 96
 text = "0%"
 horizontal_alignment = 1
 vertical_alignment = 1
@@ -161,6 +179,7 @@ layout_mode = 0
 anchor_right = 1.0
 anchor_bottom = 1.0
 theme_override_fonts/font = SubResource("3")
+theme_override_font_sizes/font_size = 56
 text = "2º"
 horizontal_alignment = 1
 vertical_alignment = 1
@@ -192,6 +211,7 @@ layout_mode = 0
 anchor_right = 1.0
 anchor_bottom = 1.0
 theme_override_fonts/font = SubResource("1")
+theme_override_font_sizes/font_size = 96
 text = "0%"
 horizontal_alignment = 1
 vertical_alignment = 1
@@ -207,6 +227,7 @@ layout_mode = 0
 anchor_right = 1.0
 anchor_bottom = 1.0
 theme_override_fonts/font = SubResource("4")
+theme_override_font_sizes/font_size = 56
 text = "3º"
 horizontal_alignment = 1
 vertical_alignment = 1
