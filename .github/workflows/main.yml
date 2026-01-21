@@ -52,7 +52,7 @@ jobs:
           ./godot \
             --headless \
             --verbose \
-            --export-release "${{ matrix.preset.name }}" \
+            --export-debug "${{ matrix.preset.name }}" \
             "${{ env.EXPORT_PATH }}/${{ matrix.preset.dir }}/${{ matrix.preset.output }}"
 
       - name: Zip export
