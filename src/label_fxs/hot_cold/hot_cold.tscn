@@ -1,4 +1,4 @@
-[gd_scene load_steps=34 format=3 uid="uid://bstd7metxc2kk"]
+[gd_scene load_steps=40 format=3 uid="uid://bstd7metxc2kk"]
 
 [ext_resource type="Shader" uid="uid://ynidkt6xqwho" path="res://shaders/hot.gdshader" id="1"]
 [ext_resource type="Shader" uid="uid://c63eujh2kg5yp" path="res://shaders/cold.gdshader" id="2"]
@@ -22,17 +22,33 @@ height = 1024
 generate_mipmaps = false
 noise = SubResource("6")
 seamless = true
-seamless_blend_skirt = 0.0
+seamless_blend_skirt = 0.5
 
 [sub_resource type="ViewportTexture" id="ViewportTexture_elo21"]
-viewport_path = NodePath("CentralFrame/HotCold/Hot/LabelFX/SubViewport")
+viewport_path = NodePath("Hot/LabelFX/SubViewport")
 
 [sub_resource type="ShaderMaterial" id="9"]
 shader = ExtResource("1")
-shader_parameter/speed = 0.105
-shader_parameter/displacement = 0.06
+shader_parameter/speed = 0.06
+shader_parameter/displacement = 0.03
 shader_parameter/screen_texture = SubResource("ViewportTexture_elo21")
 shader_parameter/noise_texture = SubResource("7")
+
+[sub_resource type="Environment" id="Environment_elo21"]
+resource_local_to_scene = true
+background_mode = 3
+glow_enabled = true
+glow_levels/2 = 12.0
+glow_intensity = 0.19
+glow_strength = 0.75
+glow_bloom = 0.6
+glow_blend_mode = 0
+adjustment_enabled = true
+adjustment_saturation = 1.5
+
+[sub_resource type="World3D" id="World3D_ktbu8"]
+resource_local_to_scene = true
+environment = SubResource("Environment_elo21")
 
 [sub_resource type="FontFile" id="40"]
 fallbacks = Array[Font]([ExtResource("3"), ExtResource("3")])
@@ -290,9 +306,23 @@ cache/0/70/0/underline_position = 0.0
 cache/0/70/0/underline_thickness = 0.0
 cache/0/70/0/scale = 1.0
 
-[sub_resource type="StyleBoxEmpty" id="39"]
-content_margin_left = 70.0
-content_margin_right = 70.0
+[sub_resource type="LabelSettings" id="LabelSettings_elo21"]
+font = SubResource("40")
+font_size = 70
+font_color = Color(1.1638972, 0.6922222, 0, 1)
+stacked_outline_count = 6
+stacked_outline_0/size = 35
+stacked_outline_0/color = Color(0.4, 0.050980393, 0, 1)
+stacked_outline_1/size = 35
+stacked_outline_1/color = Color(0.20784314, 0.02745098, 0, 1)
+stacked_outline_2/size = 30
+stacked_outline_2/color = Color(0.20906562, 0.025840001, 0, 0.8)
+stacked_outline_3/size = 30
+stacked_outline_3/color = Color(0.20906562, 0.025840001, 0, 0.6)
+stacked_outline_4/size = 30
+stacked_outline_4/color = Color(0.20906562, 0.025840001, 0, 0.4)
+stacked_outline_5/size = 30
+stacked_outline_5/color = Color(0.20906562, 0.025840001, 0, 0.2)
 
 [sub_resource type="FontFile" id="41"]
 fallbacks = Array[Font]([ExtResource("3"), ExtResource("3")])
@@ -869,6 +899,15 @@ cache/0/136/0/descent = 0.0
 cache/0/136/0/underline_position = 0.0
 cache/0/136/0/underline_thickness = 0.0
 cache/0/136/0/scale = 1.0
+cache/0/70/0/ascent = 0.0
+cache/0/70/0/descent = 0.0
+cache/0/70/0/underline_position = 0.0
+cache/0/70/0/underline_thickness = 0.0
+cache/0/70/0/scale = 1.0
+
+[sub_resource type="StyleBoxEmpty" id="39"]
+content_margin_left = 70.0
+content_margin_right = 70.0
 
 [sub_resource type="FontFile" id="35"]
 fallbacks = Array[Font]([ExtResource("3"), ExtResource("3")])
@@ -1445,6 +1484,11 @@ cache/0/136/0/descent = 0.0
 cache/0/136/0/underline_position = 0.0
 cache/0/136/0/underline_thickness = 0.0
 cache/0/136/0/scale = 1.0
+cache/0/70/0/ascent = 0.0
+cache/0/70/0/descent = 0.0
+cache/0/70/0/underline_position = 0.0
+cache/0/70/0/underline_thickness = 0.0
+cache/0/70/0/scale = 1.0
 
 [sub_resource type="FontFile" id="36"]
 fallbacks = Array[Font]([ExtResource("3"), ExtResource("3")])
@@ -2021,6 +2065,11 @@ cache/0/136/0/descent = 0.0
 cache/0/136/0/underline_position = 0.0
 cache/0/136/0/underline_thickness = 0.0
 cache/0/136/0/scale = 1.0
+cache/0/70/0/ascent = 0.0
+cache/0/70/0/descent = 0.0
+cache/0/70/0/underline_position = 0.0
+cache/0/70/0/underline_thickness = 0.0
+cache/0/70/0/scale = 1.0
 
 [sub_resource type="FontFile" id="1"]
 fallbacks = Array[Font]([ExtResource("3"), ExtResource("3")])
@@ -2597,20 +2646,25 @@ cache/0/136/0/descent = 0.0
 cache/0/136/0/underline_position = 0.0
 cache/0/136/0/underline_thickness = 0.0
 cache/0/136/0/scale = 1.0
+cache/0/70/0/ascent = 0.0
+cache/0/70/0/descent = 0.0
+cache/0/70/0/underline_position = 0.0
+cache/0/70/0/underline_thickness = 0.0
+cache/0/70/0/scale = 1.0
 
 [sub_resource type="Animation" id="13"]
 length = 0.001
 tracks/0/type = "value"
 tracks/0/imported = false
 tracks/0/enabled = true
-tracks/0/path = NodePath("SubViewport:world:environment:glow_intensity")
+tracks/0/path = NodePath("SubViewport:world_3d:environment:glow_intensity")
 tracks/0/interp = 1
 tracks/0/loop_wrap = true
 tracks/0/keys = {
 "times": PackedFloat32Array(0),
 "transitions": PackedFloat32Array(1),
 "update": 0,
-"values": [3.0]
+"values": [0.19]
 }
 
 [sub_resource type="Animation" id="14"]
@@ -2620,14 +2674,14 @@ loop_mode = 1
 tracks/0/type = "value"
 tracks/0/imported = false
 tracks/0/enabled = true
-tracks/0/path = NodePath("SubViewport:world:environment:glow_intensity")
+tracks/0/path = NodePath("SubViewport:world_3d:environment:glow_intensity")
 tracks/0/interp = 1
 tracks/0/loop_wrap = true
 tracks/0/keys = {
 "times": PackedFloat32Array(0, 1.5, 3),
 "transitions": PackedFloat32Array(1, 1, 1),
 "update": 0,
-"values": [4.0, 3.0, 4.0]
+"values": [0.19, 0.4, 0.19]
 }
 
 [sub_resource type="AnimationLibrary" id="AnimationLibrary_ktbu8"]
@@ -2643,22 +2697,22 @@ frequency = 0.0033
 [sub_resource type="NoiseTexture2D" id="NoiseTexture2D_ktbu8"]
 noise = SubResource("FastNoiseLite_elo21")
 seamless = true
+seamless_blend_skirt = 0.5
 
-[sub_resource type="ViewportTexture" id="ViewportTexture_2vnhp"]
+[sub_resource type="ViewportTexture" id="ViewportTexture_ktbu8"]
 viewport_path = NodePath("Cold/SubViewport")
 
 [sub_resource type="ShaderMaterial" id="ShaderMaterial_tsx7m"]
 resource_local_to_scene = true
 shader = ExtResource("2")
-shader_parameter/speed = 0.03
-shader_parameter/screen_texture = SubResource("ViewportTexture_2vnhp")
+shader_parameter/speed = 0.05
+shader_parameter/screen_texture = SubResource("ViewportTexture_ktbu8")
 shader_parameter/noise_texture = SubResource("NoiseTexture2D_ktbu8")
 shader_parameter/power = 1.11000004946512
 shader_parameter/min_threshold = 0.1510000071725
 shader_parameter/max_threshold = 0.8
-shader_parameter/edge_min = 0.925
-shader_parameter/edge_max = 2.325
-shader_parameter/edge_gain = 10.51600045201
+shader_parameter/radial_filter = 0.5000000074506
+shader_parameter/radial_radius = 0.80000001192096
 
 [sub_resource type="FontFile" id="51"]
 fallbacks = Array[Font]([ExtResource("3"), ExtResource("3")])
@@ -2982,6 +3036,18 @@ _data = {
 &"cold_beat": SubResource("31")
 }
 
+[sub_resource type="Environment" id="Environment_2vnhp"]
+background_mode = 3
+background_energy_multiplier = 0.0
+glow_enabled = true
+glow_blend_mode = 0
+adjustment_enabled = true
+adjustment_brightness = 1.2
+adjustment_saturation = 1.5
+
+[sub_resource type="World3D" id="World3D_tsx7m"]
+environment = SubResource("Environment_2vnhp")
+
 [sub_resource type="FontFile" id="45"]
 fallbacks = Array[Font]([ExtResource("3"), ExtResource("3")])
 subpixel_positioning = 0
@@ -3213,6 +3279,32 @@ cache/0/55/0/underline_position = 0.0
 cache/0/55/0/underline_thickness = 0.0
 cache/0/55/0/scale = 1.0
 
+[sub_resource type="LabelSettings" id="LabelSettings_2vnhp"]
+font = SubResource("45")
+font_size = 90
+font_color = Color(1.1638972, 1.1638972, 1.1638972, 1)
+stacked_outline_count = 10
+stacked_outline_0/size = 12
+stacked_outline_0/color = Color(0.70712715, 1.2817693, 1.2817693, 1)
+stacked_outline_1/size = 12
+stacked_outline_1/color = Color(0.6046489, 1.1020228, 1.1020228, 1)
+stacked_outline_2/size = 12
+stacked_outline_2/color = Color(0.5326804, 0.97579, 0.97579, 1)
+stacked_outline_3/size = 12
+stacked_outline_3/color = Color(0.4996964, 0.91793627, 0.91793627, 0.50200003)
+stacked_outline_4/size = 12
+stacked_outline_4/color = Color(0.4685637, 0.86332947, 0.86332947, 0.50200003)
+stacked_outline_5/size = 9
+stacked_outline_5/color = Color(0.64705884, 0.8117647, 0.8117647, 1)
+stacked_outline_6/size = 9
+stacked_outline_6/color = Color(0.64685506, 0.81178766, 0.81178766, 0.8)
+stacked_outline_7/size = 9
+stacked_outline_7/color = Color(0.64685506, 0.81178766, 0.81178766, 0.6)
+stacked_outline_8/size = 9
+stacked_outline_8/color = Color(0.64685506, 0.81178766, 0.81178766, 0.4)
+stacked_outline_9/size = 12
+stacked_outline_9/color = Color(0.64685506, 0.81178766, 0.81178766, 0.2)
+
 [node name="HotCold" type="HBoxContainer"]
 anchors_preset = -1
 anchor_right = 0.966667
@@ -3233,9 +3325,13 @@ layout_mode = 2
 
 [node name="SubViewport" type="SubViewport" parent="Hot/LabelFX"]
 disable_3d = true
+own_world_3d = true
+world_3d = SubResource("World3D_ktbu8")
 transparent_bg = true
 handle_input_locally = false
+use_hdr_2d = true
 gui_disable_input = true
+oversampling_override = 0.3
 size = Vector2i(520, 294)
 render_target_update_mode = 4
 
@@ -3246,17 +3342,8 @@ anchor_bottom = 1.0
 size_flags_horizontal = 3
 size_flags_vertical = 3
 size_flags_stretch_ratio = 1.2
-theme_override_colors/font_color = Color(0.5, 0.08833334, 0.025000006, 1)
-theme_override_colors/font_shadow_color = Color(0.28537747, 0.020847829, 4.813075e-08, 1)
-theme_override_colors/font_outline_color = Color(0.13, 0.008666666, 0, 1)
-theme_override_constants/shadow_offset_x = -2
-theme_override_constants/shadow_offset_y = 1
-theme_override_constants/outline_size = 12
-theme_override_constants/shadow_outline_size = 90
-theme_override_fonts/font = SubResource("40")
-theme_override_font_sizes/font_size = 70
-theme_override_styles/normal = SubResource("39")
 text = "hot"
+label_settings = SubResource("LabelSettings_elo21")
 horizontal_alignment = 1
 vertical_alignment = 1
 uppercase = true
@@ -3270,10 +3357,10 @@ size_flags_horizontal = 3
 size_flags_vertical = 3
 size_flags_stretch_ratio = 1.2
 theme_override_colors/font_color = Color(1, 0.431373, 0.301961, 0)
-theme_override_colors/font_outline_color = Color(1, 1, 1, 1)
+theme_override_colors/font_outline_color = Color(1, 0.8901961, 0.49019608, 1)
 theme_override_constants/outline_size = 6
 theme_override_fonts/font = SubResource("41")
-theme_override_font_sizes/font_size = 61
+theme_override_font_sizes/font_size = 70
 theme_override_styles/normal = SubResource("39")
 text = "hot"
 horizontal_alignment = 1
@@ -3370,7 +3457,10 @@ libraries = {
 }
 
 [node name="SubViewport" type="SubViewport" parent="Cold"]
+own_world_3d = true
+world_3d = SubResource("World3D_tsx7m")
 transparent_bg = true
+use_hdr_2d = true
 size = Vector2i(520, 294)
 render_target_update_mode = 3
 
@@ -3381,16 +3471,17 @@ pivot_offset = Vector2(-752, -400)
 size_flags_horizontal = 3
 size_flags_vertical = 3
 size_flags_stretch_ratio = 1.2
-theme_override_colors/font_color = Color(1, 1, 1, 1)
-theme_override_colors/font_shadow_color = Color(0.648, 0.81, 0.81, 1)
-theme_override_colors/font_outline_color = Color(0.4392157, 0.8117647, 0.8117647, 1)
-theme_override_constants/outline_size = 45
-theme_override_constants/shadow_outline_size = 76
-theme_override_fonts/font = SubResource("45")
-theme_override_font_sizes/font_size = 90
-theme_override_styles/normal = SubResource("42")
 text = "cold"
+label_settings = SubResource("LabelSettings_2vnhp")
 horizontal_alignment = 1
 vertical_alignment = 1
 uppercase = true
 max_lines_visible = 1
+
+[node name="ColorRect" type="ColorRect" parent="Cold/SubViewport"]
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+color = Color(1, 1, 1, 0.23500001)
