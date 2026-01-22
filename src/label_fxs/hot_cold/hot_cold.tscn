@@ -2711,8 +2711,9 @@ shader_parameter/noise_texture = SubResource("NoiseTexture2D_ktbu8")
 shader_parameter/power = 1.11000004946512
 shader_parameter/min_threshold = 0.1510000071725
 shader_parameter/max_threshold = 0.8
-shader_parameter/radial_filter = 0.5000000074506
-shader_parameter/radial_radius = 0.80000001192096
+shader_parameter/radial_filter_max = 0.999999977648
+shader_parameter/radial_filter_min = 0.3999999910592
+shader_parameter/radial_radius = 1.10000001639132
 
 [sub_resource type="FontFile" id="51"]
 fallbacks = Array[Font]([ExtResource("3"), ExtResource("3")])
