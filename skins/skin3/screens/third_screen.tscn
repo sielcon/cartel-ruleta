@@ -3,15 +3,15 @@
 [ext_resource type="Texture2D" uid="uid://2cau0fvpwy0f" path="res://assets/sprites/skin3/skin3_fdo2-3.png" id="1"]
 [ext_resource type="PackedScene" uid="uid://dvfxohgwhum87" path="res://skins/skin3/scenes/header.tscn" id="2"]
 [ext_resource type="Script" uid="uid://duej61nnsur20" path="res://src/screens/third_screen/third_screen.gd" id="3"]
-[ext_resource type="Animation" path="res://src/screens/third_screen/out.anim" id="4"]
-[ext_resource type="Animation" path="res://src/screens/third_screen/in.anim" id="5"]
-[ext_resource type="Animation" path="res://src/screens/third_screen/show_msg.anim" id="6"]
+[ext_resource type="Animation" uid="uid://ckhs2h3mesngl" path="res://src/screens/third_screen/out.anim" id="4"]
+[ext_resource type="Animation" uid="uid://b8mf1imi37cxt" path="res://src/screens/third_screen/in.anim" id="5"]
+[ext_resource type="Animation" uid="uid://bcs462jmkfxlk" path="res://src/screens/third_screen/show_msg.anim" id="6"]
 [ext_resource type="VideoStream" uid="uid://d3rkct46vl7kg" path="res://videos/video3.ogv" id="7"]
 [ext_resource type="PackedScene" path="res://src/video_control/video_control.tscn" id="8"]
 [ext_resource type="FontFile" uid="uid://cg2a33l0e4kkn" path="res://assets/fonts/vector/myriadpro/MyriadPro-Cond.otf" id="9"]
 [ext_resource type="Script" uid="uid://c4g4lom64rbin" path="res://src/autoresize_label.gd" id="9_l6i4g"]
 [ext_resource type="Texture2D" uid="uid://donck125mxo4a" path="res://assets/sprites/skin3/marco_central.png" id="10"]
-[ext_resource type="PackedScene" path="res://src/label_fxs/hot_cold/hot_cold.tscn" id="11"]
+[ext_resource type="PackedScene" uid="uid://bstd7metxc2kk" path="res://src/label_fxs/hot_cold/hot_cold.tscn" id="11"]
 
 [sub_resource type="Animation" id="29"]
 length = 0.001
@@ -101,6 +101,8 @@ layout_mode = 3
 anchors_preset = 15
 anchor_right = 1.0
 anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
 script = ExtResource("3")
 
 [node name="Background" type="TextureRect" parent="."]
@@ -114,12 +116,14 @@ texture = ExtResource("1")
 layout_mode = 0
 
 [node name="VideoStreamPlayer" parent="." instance=ExtResource("8")]
-layout_mode = 0
+layout_mode = 1
+anchors_preset = -1
 anchor_top = 0.167248
 anchor_right = 1.00093
 anchor_bottom = 0.58624
-offset_top = 3.05176e-05
-offset_bottom = 0.0
+offset_left = 1.0043945
+offset_top = 3.0517578e-05
+offset_bottom = 161.00073
 stream = ExtResource("7")
 
 [node name="CentralFrame" type="Control" parent="."]
@@ -130,15 +134,20 @@ anchor_right = 0.977778
 anchor_bottom = 0.871318
 
 [node name="TextureRect" type="TextureRect" parent="CentralFrame"]
-layout_mode = 0
-anchor_right = 1.0
-anchor_bottom = 1.0
+layout_mode = 1
+anchors_preset = -1
+anchor_left = -0.017307688
+anchor_top = 0.019736629
+anchor_right = 1.0240382
+anchor_bottom = 1.124999
 texture = ExtResource("10")
 expand_mode = 1
-stretch_mode = 7
+stretch_mode = 5
+metadata/_edit_use_anchors_ = true
 
 [node name="HotCold" parent="CentralFrame" instance=ExtResource("11")]
 layout_mode = 0
+anchors_preset = 0
 anchor_left = -0.0019229
 anchor_top = 0.0756569
 anchor_right = 1.00192
