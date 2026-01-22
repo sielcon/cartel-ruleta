@@ -78,7 +78,7 @@ tracks/3/keys = {
 tracks/4/type = "value"
 tracks/4/imported = false
 tracks/4/enabled = true
-tracks/4/path = NodePath("Message:percent_visible")
+tracks/4/path = NodePath("Message:visible_ratio")
 tracks/4/interp = 1
 tracks/4/loop_wrap = true
 tracks/4/keys = {
@@ -130,12 +130,14 @@ grow_vertical = 2
 script = ExtResource("3")
 
 [node name="Background" type="TextureRect" parent="."]
+modulate = Color(1, 1, 1, 0)
 layout_mode = 0
 anchor_right = 1.0
 anchor_bottom = 1.0
 texture = ExtResource("8")
 
 [node name="Header" parent="." instance=ExtResource("13")]
+modulate = Color(1, 1, 1, 0)
 layout_mode = 0
 anchors_preset = 0
 anchor_right = 0.0
@@ -144,6 +146,7 @@ offset_right = 1075.0
 offset_bottom = 301.0
 
 [node name="FirstVideo" parent="." instance=ExtResource("4")]
+modulate = Color(1, 1, 1, 0)
 layout_mode = 0
 anchor_top = 0.130233
 anchor_right = 0.0
@@ -151,6 +154,7 @@ anchor_bottom = 0.378295
 offset_bottom = -6.10352e-05
 
 [node name="CentralFrame" type="Control" parent="."]
+modulate = Color(1, 1, 1, 0)
 anchors_preset = 0
 anchor_top = 0.383333
 anchor_right = 1.0
@@ -247,6 +251,8 @@ anchor_right = 0.991667
 anchor_bottom = 1.00995
 offset_left = 20.0
 offset_right = 20.0
+grow_horizontal = 1
+grow_vertical = 1
 
 [node name="TextureRect" type="TextureRect" parent="CentralFrame"]
 layout_mode = 0
@@ -263,6 +269,7 @@ script = ExtResource("12_5vvfy")
 metadata/_custom_type_script = "uid://dbvj84k4pufml"
 
 [node name="SecondVideo" parent="." instance=ExtResource("4")]
+modulate = Color(1, 1, 1, 0)
 layout_mode = 0
 anchor_top = 0.623256
 anchor_right = 0.0
@@ -280,6 +287,8 @@ text = "no_more_bets"
 horizontal_alignment = 1
 vertical_alignment = 1
 uppercase = true
+visible_characters = 0
+visible_ratio = 0.0
 
 [node name="AnimationPlayer" type="AnimationPlayer" parent="."]
 reset_on_save = false
